@@ -1,83 +1,7 @@
 {
- "at": "2026-11-28T18:04:21+00:00",
+ "at": "2026-11-28T18:35:36+00:00",
  "quakes": [],
  "trending": [
-  {
-   "qid": "Q21642629",
-   "title": "Bronson Reed",
-   "fame": 175000,
-   "views": 0,
-   "traffic": 0,
-   "news": 175000,
-   "news_at": "2026-11-28T16:09:55+00:00",
-   "headlines": [
-    "Jermaine Haley, WWE star Bronson Reed, shockingly dies at 38 due to 'medical complications'",
-    "WWE star Bronson Reed dies at 38 due to 'medical complications'",
-    "Australian wrestler Bronson Reed dies aged 38, WWE says"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Jermaine Haley, WWE star Bronson Reed, shockingly dies at 38 due to 'medical complications'",
-    "google-news:WWE star Bronson Reed dies at 38 due to 'medical complications'",
-    "google-news:Australian wrestler Bronson Reed dies aged 38, WWE says",
-    "outlet:Disney (ABC News)",
-    "outlet:BBC"
-   ],
-   "owners": [
-    "Disney (ABC News)",
-    "BBC"
-   ],
-   "reports": [
-    {
-     "title": "WWE star Bronson Reed dies at 38 due to 'medical complications'",
-     "url": "https://abcnews.com/US/wwe-star-bronson-reed-dies-38-due-medical/story?id=138490946",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-28T15:07:52+00:00"
-    },
-    {
-     "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-     "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-28T07:31:14+00:00"
-    }
-   ],
-   "id": "wk-Q21642629",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-27"
-  },
-  {
-   "qid": null,
-   "title": "2026 Black Sea Cyclone",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-11-27T21:09:12+00:00",
-   "headlines": [
-    "Ukraine submits Black Sea ceasefire offer, awaits Russian response"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Ukraine submits Black Sea ceasefire offer, awaits Russian response"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wp-2026_Black_Sea_Cyclone",
-   "kind": "incident",
-   "category": "cyclone",
-   "date": "2026-11-28",
-   "coords": null,
-   "has_coords": false
-  },
   {
    "qid": "Q7119473",
    "title": "P. J. Gallagher (comedian)",
@@ -114,6 +38,82 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-27"
+  },
+  {
+   "id": "nw-20261128-los-angeles-earthquake",
+   "qid": null,
+   "title": "Magnitude 5 earthquake hits Los Angeles area",
+   "name": "Los Angeles",
+   "kind": "incident",
+   "category": "earthquake",
+   "date": "2026-11-28",
+   "news_at": "2026-11-28T18:29:42+00:00",
+   "owners": [
+    "NBCUniversal",
+    "Independent Digital News",
+    "Guardian Media Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "5-magnitude earthquake hits Los Angeles area, USGS says",
+    "Los Angeles shaken by a 4.7-magnitude earthquake",
+    "Magnitude 5 earthquake hits Los Angeles area"
+   ],
+   "places": [
+    "Angeles",
+    "USGS"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Magnitude 5 earthquake hits Los Angeles area",
+     "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T18:29:42+00:00"
+    },
+    {
+     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
+     "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T18:26:26+00:00"
+    },
+    {
+     "title": "5-magnitude earthquake hits Los Angeles area, USGS says",
+     "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T18:20:25+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NBCUniversal",
+    "outlet:Independent Digital News",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "qid": "Q527834",
@@ -171,43 +171,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-27"
-  },
-  {
-   "qid": "Q1287886",
-   "title": "Strobe Talbott",
-   "fame": 36896,
-   "views": 11896,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-11-27T06:12:45+00:00",
-   "headlines": [
-    "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-11-27",
-    "google-news:Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
-    "outlet:NPR"
-   ],
-   "owners": [
-    "NPR"
-   ],
-   "reports": [
-    {
-     "title": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
-     "url": "https://www.npr.org/2026/11/27/g-s1-155990/strobe-talbott-obit",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-27T06:12:45+00:00"
-    }
-   ],
-   "id": "wk-Q1287886",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-26"
   },
   {
    "qid": "Q64610",
@@ -311,6 +274,42 @@
    "date": "2026-11-19"
   },
   {
+   "qid": "Q21642629",
+   "title": "Bronson Reed",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-11-28T07:31:14+00:00",
+   "headlines": [
+    "Australian wrestler Bronson Reed dies aged 38, WWE says"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Australian wrestler Bronson Reed dies aged 38, WWE says",
+    "outlet:BBC"
+   ],
+   "owners": [
+    "BBC"
+   ],
+   "reports": [
+    {
+     "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+     "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-11-28T07:31:14+00:00"
+    }
+   ],
+   "id": "wk-Q21642629",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-27"
+  },
+  {
    "qid": "Q17562446",
    "title": "Ingvar Jónsson",
    "fame": 18598,
@@ -333,15 +332,16 @@
   {
    "qid": "Q7032653",
    "title": "Nigel Starmer-Smith",
-   "fame": 16499,
+   "fame": 16999,
    "views": 16499,
-   "traffic": 0,
+   "traffic": 500,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-11-27"
+    "wikipedia-top-2026-11-27",
+    "google-trends-GB:starmer smith"
    ],
    "owners": [],
    "reports": [],
@@ -369,6 +369,26 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-20"
+  },
+  {
+   "qid": "Q1287886",
+   "title": "Strobe Talbott",
+   "fame": 11896,
+   "views": 11896,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-11-27"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1287886",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-26"
   },
   {
    "qid": "Q449502",
@@ -413,13 +433,97 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 692,
+  "headlines": 691,
   "feeds": 30,
   "owners": 21,
   "matched": 30,
   "corroborated": 1
  },
- "emerging": [],
- "outlet_note": "outlets: 692 headlines from 30 feeds (21 owners), 30 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "emerging": [
+  {
+   "id": "nw-20261128-los-angeles-earthquake",
+   "qid": null,
+   "title": "Magnitude 5 earthquake hits Los Angeles area",
+   "name": "Los Angeles",
+   "kind": "incident",
+   "category": "earthquake",
+   "date": "2026-11-28",
+   "news_at": "2026-11-28T18:29:42+00:00",
+   "owners": [
+    "NBCUniversal",
+    "Independent Digital News",
+    "Guardian Media Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "5-magnitude earthquake hits Los Angeles area, USGS says",
+    "Los Angeles shaken by a 4.7-magnitude earthquake",
+    "Magnitude 5 earthquake hits Los Angeles area"
+   ],
+   "places": [
+    "Angeles",
+    "USGS"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Magnitude 5 earthquake hits Los Angeles area",
+     "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T18:29:42+00:00"
+    },
+    {
+     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
+     "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T18:26:26+00:00"
+    },
+    {
+     "title": "5-magnitude earthquake hits Los Angeles area, USGS says",
+     "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T18:20:25+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NBCUniversal",
+    "outlet:Independent Digital News",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 691 headlines from 30 feeds (21 owners), 30 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
 }
