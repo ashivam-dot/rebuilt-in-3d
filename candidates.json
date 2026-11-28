@@ -1,22 +1,24 @@
 {
- "at": "2026-11-28T19:06:38+00:00",
+ "at": "2026-11-28T19:37:11+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q21642629",
    "title": "Bronson Reed",
-   "fame": 150000,
+   "fame": 275000,
    "views": 0,
    "traffic": 0,
-   "news": 150000,
+   "news": 275000,
    "news_at": "2026-11-28T16:09:55+00:00",
    "headlines": [
     "Jermaine Haley, WWE star Bronson Reed, shockingly dies at 38 due to 'medical complications'",
+    "WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38",
     "Australian wrestler Bronson Reed dies aged 38, WWE says"
    ],
    "region": "world",
    "via": [
     "google-news:Jermaine Haley, WWE star Bronson Reed, shockingly dies at 38 due to 'medical complications'",
+    "google-news:WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38",
     "google-news:Australian wrestler Bronson Reed dies aged 38, WWE says",
     "outlet:BBC"
    ],
@@ -47,13 +49,13 @@
    "views": 0,
    "traffic": 0,
    "news": 125000,
-   "news_at": "2026-11-27T21:09:12+00:00",
+   "news_at": "2026-11-27T21:17:40+00:00",
    "headlines": [
-    "Ukraine submits Black Sea ceasefire offer, awaits Russian response"
+    "Kyiv offers Black Sea ceasefire to protect grain exports"
    ],
    "region": "world",
    "via": [
-    "google-news:Ukraine submits Black Sea ceasefire offer, awaits Russian response"
+    "google-news:Kyiv offers Black Sea ceasefire to protect grain exports"
    ],
    "owners": [],
    "reports": [],
@@ -65,43 +67,6 @@
    "has_coords": false
   },
   {
-   "qid": "Q7119473",
-   "title": "P. J. Gallagher (comedian)",
-   "fame": 87769,
-   "views": 62769,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-11-28T13:34:39+00:00",
-   "headlines": [
-    "Actor and comedian PJ Gallagher dies aged 51"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-11-27",
-    "google-news:Actor and comedian PJ Gallagher dies aged 51",
-    "outlet:BBC"
-   ],
-   "owners": [
-    "BBC"
-   ],
-   "reports": [
-    {
-     "title": "Actor and comedian PJ Gallagher dies aged 51",
-     "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-28T13:34:39+00:00"
-    }
-   ],
-   "id": "wk-Q7119473",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-27"
-  },
-  {
    "id": "nw-20261128-los-angeles-earthquake",
    "qid": null,
    "title": "Magnitude 5 earthquake hits Los Angeles area",
@@ -109,20 +74,22 @@
    "kind": "incident",
    "category": "earthquake",
    "date": "2026-11-28",
-   "news_at": "2026-11-28T18:29:42+00:00",
+   "news_at": "2026-11-28T19:32:40+00:00",
    "owners": [
     "NBCUniversal",
     "Independent Digital News",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "Disney (ABC News)"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "5-magnitude earthquake hits Los Angeles area, USGS says",
     "Los Angeles shaken by a 4.7-magnitude earthquake",
-    "Magnitude 5 earthquake hits Los Angeles area"
+    "Magnitude 5 earthquake hits Los Angeles area",
+    "Magnitude 5 earthquake shakes Los Angeles area"
    ],
    "places": [
     "Angeles",
@@ -159,6 +126,16 @@
      "at": "2026-11-28T18:26:26+00:00"
     },
     {
+     "title": "Magnitude 5 earthquake shakes Los Angeles area",
+     "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T19:32:40+00:00"
+    },
+    {
      "title": "5-magnitude earthquake hits Los Angeles area, USGS says",
      "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
      "outlet": "NBC News",
@@ -172,7 +149,8 @@
    "via": [
     "outlet:NBCUniversal",
     "outlet:Independent Digital News",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:Disney (ABC News)"
    ],
    "emerging": true,
    "article": null
@@ -196,6 +174,26 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-23"
+  },
+  {
+   "qid": "Q7119473",
+   "title": "P. J. Gallagher (comedian)",
+   "fame": 62769,
+   "views": 62769,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-11-27"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q7119473",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-27"
   },
   {
    "qid": "Q4755286",
@@ -241,7 +239,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-11-28T19:06:38.061291+00:00",
+   "news_at": "2026-11-28T19:37:11.409301+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -479,59 +477,12 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": null,
-   "title": "2026 Black Sea Cyclone",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-11-27T21:09:12+00:00",
-   "headlines": [
-    "Ukraine submits Black Sea ceasefire offer, awaits Russian response"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Ukraine submits Black Sea ceasefire offer, awaits Russian response"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wp-2026_Black_Sea_Cyclone",
-   "kind": "incident",
-   "category": "cyclone",
-   "date": "2026-11-28",
-   "coords": null,
-   "has_coords": false
-  },
-  {
-   "qid": "Q139998119",
-   "title": "Flamingo Revolution",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-11-28T19:06:38.061291+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-11-28"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q139998119-2026w48",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-11-28",
-   "coords": null,
-   "has_coords": true
-  }
- ],
+ "candidates": [],
  "outlets": {
   "headlines": 693,
   "feeds": 30,
   "owners": 21,
-  "matched": 28,
+  "matched": 27,
   "corroborated": 1
  },
  "emerging": [
@@ -543,20 +494,22 @@
    "kind": "incident",
    "category": "earthquake",
    "date": "2026-11-28",
-   "news_at": "2026-11-28T18:29:42+00:00",
+   "news_at": "2026-11-28T19:32:40+00:00",
    "owners": [
     "NBCUniversal",
     "Independent Digital News",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "Disney (ABC News)"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "5-magnitude earthquake hits Los Angeles area, USGS says",
     "Los Angeles shaken by a 4.7-magnitude earthquake",
-    "Magnitude 5 earthquake hits Los Angeles area"
+    "Magnitude 5 earthquake hits Los Angeles area",
+    "Magnitude 5 earthquake shakes Los Angeles area"
    ],
    "places": [
     "Angeles",
@@ -593,6 +546,16 @@
      "at": "2026-11-28T18:26:26+00:00"
     },
     {
+     "title": "Magnitude 5 earthquake shakes Los Angeles area",
+     "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T19:32:40+00:00"
+    },
+    {
      "title": "5-magnitude earthquake hits Los Angeles area, USGS says",
      "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
      "outlet": "NBC News",
@@ -606,11 +569,12 @@
    "via": [
     "outlet:NBCUniversal",
     "outlet:Independent Digital News",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:Disney (ABC News)"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 693 headlines from 30 feeds (21 owners), 28 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
+ "outlet_note": "outlets: 693 headlines from 30 feeds (21 owners), 27 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
 }
