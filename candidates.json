@@ -1,7 +1,69 @@
 {
- "at": "2026-11-28T18:35:36+00:00",
+ "at": "2026-11-28T19:06:38+00:00",
  "quakes": [],
  "trending": [
+  {
+   "qid": "Q21642629",
+   "title": "Bronson Reed",
+   "fame": 150000,
+   "views": 0,
+   "traffic": 0,
+   "news": 150000,
+   "news_at": "2026-11-28T16:09:55+00:00",
+   "headlines": [
+    "Jermaine Haley, WWE star Bronson Reed, shockingly dies at 38 due to 'medical complications'",
+    "Australian wrestler Bronson Reed dies aged 38, WWE says"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Jermaine Haley, WWE star Bronson Reed, shockingly dies at 38 due to 'medical complications'",
+    "google-news:Australian wrestler Bronson Reed dies aged 38, WWE says",
+    "outlet:BBC"
+   ],
+   "owners": [
+    "BBC"
+   ],
+   "reports": [
+    {
+     "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+     "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-11-28T07:31:14+00:00"
+    }
+   ],
+   "id": "wk-Q21642629",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-27"
+  },
+  {
+   "qid": null,
+   "title": "2026 Black Sea Cyclone",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-11-27T21:09:12+00:00",
+   "headlines": [
+    "Ukraine submits Black Sea ceasefire offer, awaits Russian response"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Ukraine submits Black Sea ceasefire offer, awaits Russian response"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Black_Sea_Cyclone",
+   "kind": "incident",
+   "category": "cyclone",
+   "date": "2026-11-28",
+   "coords": null,
+   "has_coords": false
+  },
   {
    "qid": "Q7119473",
    "title": "P. J. Gallagher (comedian)",
@@ -173,6 +235,28 @@
    "date": "2026-11-27"
   },
   {
+   "qid": "Q139998119",
+   "title": "Flamingo Revolution",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-11-28T19:06:38.061291+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-11-28"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q139998119-2026w48",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-11-28",
+   "coords": null,
+   "has_coords": true
+  },
+  {
    "qid": "Q64610",
    "title": "Veruschka",
    "fame": 33308,
@@ -274,42 +358,6 @@
    "date": "2026-11-19"
   },
   {
-   "qid": "Q21642629",
-   "title": "Bronson Reed",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-11-28T07:31:14+00:00",
-   "headlines": [
-    "Australian wrestler Bronson Reed dies aged 38, WWE says"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Australian wrestler Bronson Reed dies aged 38, WWE says",
-    "outlet:BBC"
-   ],
-   "owners": [
-    "BBC"
-   ],
-   "reports": [
-    {
-     "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-     "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-28T07:31:14+00:00"
-    }
-   ],
-   "id": "wk-Q21642629",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-27"
-  },
-  {
    "qid": "Q17562446",
    "title": "Ingvar Jónsson",
    "fame": 18598,
@@ -332,16 +380,15 @@
   {
    "qid": "Q7032653",
    "title": "Nigel Starmer-Smith",
-   "fame": 16999,
+   "fame": 16499,
    "views": 16499,
-   "traffic": 500,
+   "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-11-27",
-    "google-trends-GB:starmer smith"
+    "wikipedia-top-2026-11-27"
    ],
    "owners": [],
    "reports": [],
@@ -432,19 +479,59 @@
   }
  ],
  "hazards": [],
- "candidates": [],
- "trend_errors": [
-  "google news IN: HTTP 503",
-  "google news IN-nation: HTTP 503",
-  "google news US: HTTP 503",
-  "google news world: HTTP 503",
-  "google news GB: HTTP 503"
+ "candidates": [
+  {
+   "qid": null,
+   "title": "2026 Black Sea Cyclone",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-11-27T21:09:12+00:00",
+   "headlines": [
+    "Ukraine submits Black Sea ceasefire offer, awaits Russian response"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Ukraine submits Black Sea ceasefire offer, awaits Russian response"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Black_Sea_Cyclone",
+   "kind": "incident",
+   "category": "cyclone",
+   "date": "2026-11-28",
+   "coords": null,
+   "has_coords": false
+  },
+  {
+   "qid": "Q139998119",
+   "title": "Flamingo Revolution",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-11-28T19:06:38.061291+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-11-28"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q139998119-2026w48",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-11-28",
+   "coords": null,
+   "has_coords": true
+  }
  ],
  "outlets": {
-  "headlines": 691,
+  "headlines": 693,
   "feeds": 30,
   "owners": 21,
-  "matched": 30,
+  "matched": 28,
   "corroborated": 1
  },
  "emerging": [
@@ -525,5 +612,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 691 headlines from 30 feeds (21 owners), 30 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
+ "outlet_note": "outlets: 693 headlines from 30 feeds (21 owners), 28 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
 }
