@@ -1995,9 +1995,17 @@
   "kind": "incident"
  },
  "wk-Q139998119-2026w48": {
+  "count": 3,
+  "reason": "gate: no draft passed the fact checks: these names or numbers are not in the sources: Brandenburg, Toronto",
+  "at": "2026-11-28T23:56:13+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
+ },
+ "nw-20261128-peru-flood": {
   "count": 2,
-  "reason": "gate: no draft passed the fact checks: these names or numbers are not in the sources: Berlin, Toronto",
-  "at": "2026-11-28T23:16:52+00:00",
+  "reason": "gate: faceless: no free photo shows Peru or the event itself (only 3 photos of places or things near it)",
+  "at": "2026-11-28T23:41:18+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"

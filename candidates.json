@@ -1,94 +1,7 @@
 {
- "at": "2026-11-28T22:51:03+00:00",
+ "at": "2026-11-28T23:38:05+00:00",
  "quakes": [],
  "trending": [
-  {
-   "qid": "Q21642629",
-   "title": "Bronson Reed",
-   "fame": 275000,
-   "views": 0,
-   "traffic": 0,
-   "news": 275000,
-   "news_at": "2026-11-28T09:59:56+00:00",
-   "headlines": [
-    "WWE wrestler Bronson Reed dies at 38",
-    "WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38",
-    "Australian wrestler Bronson Reed dies aged 38, WWE says"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:WWE wrestler Bronson Reed dies at 38",
-    "google-news:WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38",
-    "google-news:Australian wrestler Bronson Reed dies aged 38, WWE says",
-    "outlet:BBC"
-   ],
-   "owners": [
-    "BBC"
-   ],
-   "reports": [
-    {
-     "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-     "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-28T07:31:14+00:00"
-    }
-   ],
-   "id": "wk-Q21642629",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-27"
-  },
-  {
-   "qid": "Q7119473",
-   "title": "P. J. Gallagher (comedian)",
-   "fame": 187769,
-   "views": 62769,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-11-28T08:34:16+00:00",
-   "headlines": [
-    "Actor and comedian PJ Gallagher dies aged 51"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-11-27",
-    "google-news:Actor and comedian PJ Gallagher dies aged 51"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q7119473",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-27"
-  },
-  {
-   "qid": null,
-   "title": "2026 Black Sea Cyclone",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-11-27T21:09:12+00:00",
-   "headlines": [
-    "Ukraine submits Black Sea ceasefire offer, awaits Russian response"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Ukraine submits Black Sea ceasefire offer, awaits Russian response"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wp-2026_Black_Sea_Cyclone",
-   "kind": "incident",
-   "category": "cyclone",
-   "date": "2026-11-28",
-   "coords": null,
-   "has_coords": false
-  },
   {
    "id": "nw-20261128-los-angeles-earthquake",
    "qid": null,
@@ -97,12 +10,12 @@
    "kind": "incident",
    "category": "earthquake",
    "date": "2026-11-28",
-   "news_at": "2026-11-28T21:47:52+00:00",
+   "news_at": "2026-11-28T23:08:18+00:00",
    "owners": [
     "Guardian Media Group",
-    "Independent Digital News",
     "Fox Corporation",
-    "Disney (ABC News)"
+    "Disney (ABC News)",
+    "Independent Digital News"
    ],
    "fame": 100000,
    "news": 100000,
@@ -110,9 +23,9 @@
    "traffic": 0,
    "headlines": [
     "Magnitude 5 earthquake hits Los Angeles area",
-    "Los Angeles shaken by a 4.7-magnitude earthquake",
     "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
-    "2 earthquakes, aftershocks shake Los Angeles"
+    "2 earthquakes, aftershocks shake Los Angeles",
+    "Los Angeles shaken by a 4.7-magnitude earthquake"
    ],
    "places": [
     "Angeles",
@@ -136,7 +49,7 @@
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-11-28T20:35:43+00:00"
+     "at": "2026-11-28T23:08:18+00:00"
     },
     {
      "title": "Magnitude 5 earthquake hits Los Angeles area",
@@ -171,9 +84,86 @@
    ],
    "via": [
     "outlet:Guardian Media Group",
-    "outlet:Independent Digital News",
     "outlet:Fox Corporation",
-    "outlet:Disney (ABC News)"
+    "outlet:Disney (ABC News)",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261128-peru-flood",
+   "qid": null,
+   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+   "name": "Peru",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-11-28",
+   "news_at": "2026-11-28T22:52:21+00:00",
+   "owners": [
+    "SCMP Group",
+    "Euronews",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Peru, Ecuador hit by El Nino-linked floods",
+    "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+    "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations"
+   ],
+   "places": [
+    "Ecuador",
+    "Nino-linked",
+    "Nino"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+     "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T22:52:21+00:00"
+    },
+    {
+     "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+     "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T21:42:17+00:00"
+    },
+    {
+     "title": "Peru, Ecuador hit by El Nino-linked floods",
+     "url": "https://www.scmp.com/news/world/americas/article/3376127/peru-ecuador-hit-el-nino-linked-floods",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T09:38:59+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Euronews",
+    "outlet:Al Jazeera Media Network"
    ],
    "emerging": true,
    "article": null
@@ -197,6 +187,26 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-23"
+  },
+  {
+   "qid": "Q7119473",
+   "title": "P. J. Gallagher (comedian)",
+   "fame": 62769,
+   "views": 62769,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-11-27"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q7119473",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-27"
   },
   {
    "qid": "Q4755286",
@@ -242,7 +252,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-11-28T22:51:03.649256+00:00",
+   "news_at": "2026-11-28T23:38:05.120400+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -256,6 +266,56 @@
    "date": "2026-11-28",
    "coords": null,
    "has_coords": true
+  },
+  {
+   "qid": "Q21642629",
+   "title": "Bronson Reed",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 50000,
+   "news_at": "2026-11-28T23:13:34+00:00",
+   "headlines": [
+    "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
+    "Australian wrestler Bronson Reed dies aged 38, WWE says"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
+    "google-news:Australian wrestler Bronson Reed dies aged 38, WWE says",
+    "outlet:Fox Corporation",
+    "outlet:BBC"
+   ],
+   "owners": [
+    "Fox Corporation",
+    "BBC"
+   ],
+   "reports": [
+    {
+     "title": "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
+     "url": "https://www.foxnews.com/outkick-sports/wwe-pays-tribute-bronson-reed-survivor-series-wargames-new-details-emerge-death",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T23:13:34+00:00"
+    },
+    {
+     "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+     "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-11-28T07:31:14+00:00"
+    }
+   ],
+   "id": "wk-Q21642629",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-27"
   },
   {
    "qid": "Q64610",
@@ -446,13 +506,167 @@
  "hazards": [],
  "candidates": [
   {
+   "id": "nw-20261128-peru-flood",
+   "qid": null,
+   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+   "name": "Peru",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-11-28",
+   "news_at": "2026-11-28T22:52:21+00:00",
+   "owners": [
+    "SCMP Group",
+    "Euronews",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Peru, Ecuador hit by El Nino-linked floods",
+    "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+    "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations"
+   ],
+   "places": [
+    "Ecuador",
+    "Nino-linked",
+    "Nino"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+     "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T22:52:21+00:00"
+    },
+    {
+     "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+     "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T21:42:17+00:00"
+    },
+    {
+     "title": "Peru, Ecuador hit by El Nino-linked floods",
+     "url": "https://www.scmp.com/news/world/americas/article/3376127/peru-ecuador-hit-el-nino-linked-floods",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T09:38:59+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Euronews",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261128-peru-flood",
+   "qid": null,
+   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+   "name": "Peru",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-11-28",
+   "news_at": "2026-11-28T22:52:21+00:00",
+   "owners": [
+    "SCMP Group",
+    "Euronews",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Peru, Ecuador hit by El Nino-linked floods",
+    "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+    "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations"
+   ],
+   "places": [
+    "Ecuador",
+    "Nino-linked",
+    "Nino"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+     "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T22:52:21+00:00"
+    },
+    {
+     "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+     "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T21:42:17+00:00"
+    },
+    {
+     "title": "Peru, Ecuador hit by El Nino-linked floods",
+     "url": "https://www.scmp.com/news/world/americas/article/3376127/peru-ecuador-hit-el-nino-linked-floods",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T09:38:59+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Euronews",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q139998119",
    "title": "Flamingo Revolution",
    "fame": 50000,
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-11-28T22:51:03.649256+00:00",
+   "news_at": "2026-11-28T23:38:05.120400+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -468,12 +682,19 @@
    "has_coords": true
   }
  ],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 687,
+  "headlines": 679,
   "feeds": 29,
   "owners": 21,
-  "matched": 24,
-  "corroborated": 1
+  "matched": 21,
+  "corroborated": 3
  },
  "emerging": [
   {
@@ -484,12 +705,12 @@
    "kind": "incident",
    "category": "earthquake",
    "date": "2026-11-28",
-   "news_at": "2026-11-28T21:47:52+00:00",
+   "news_at": "2026-11-28T23:08:18+00:00",
    "owners": [
     "Guardian Media Group",
-    "Independent Digital News",
     "Fox Corporation",
-    "Disney (ABC News)"
+    "Disney (ABC News)",
+    "Independent Digital News"
    ],
    "fame": 100000,
    "news": 100000,
@@ -497,9 +718,9 @@
    "traffic": 0,
    "headlines": [
     "Magnitude 5 earthquake hits Los Angeles area",
-    "Los Angeles shaken by a 4.7-magnitude earthquake",
     "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
-    "2 earthquakes, aftershocks shake Los Angeles"
+    "2 earthquakes, aftershocks shake Los Angeles",
+    "Los Angeles shaken by a 4.7-magnitude earthquake"
    ],
    "places": [
     "Angeles",
@@ -523,7 +744,7 @@
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-11-28T20:35:43+00:00"
+     "at": "2026-11-28T23:08:18+00:00"
     },
     {
      "title": "Magnitude 5 earthquake hits Los Angeles area",
@@ -558,13 +779,90 @@
    ],
    "via": [
     "outlet:Guardian Media Group",
-    "outlet:Independent Digital News",
     "outlet:Fox Corporation",
-    "outlet:Disney (ABC News)"
+    "outlet:Disney (ABC News)",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261128-peru-flood",
+   "qid": null,
+   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+   "name": "Peru",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-11-28",
+   "news_at": "2026-11-28T22:52:21+00:00",
+   "owners": [
+    "SCMP Group",
+    "Euronews",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Peru, Ecuador hit by El Nino-linked floods",
+    "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+    "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations"
+   ],
+   "places": [
+    "Ecuador",
+    "Nino-linked",
+    "Nino"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+     "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T22:52:21+00:00"
+    },
+    {
+     "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+     "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T21:42:17+00:00"
+    },
+    {
+     "title": "Peru, Ecuador hit by El Nino-linked floods",
+     "url": "https://www.scmp.com/news/world/americas/article/3376127/peru-ecuador-hit-el-nino-linked-floods",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T09:38:59+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Euronews",
+    "outlet:Al Jazeera Media Network"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 687 headlines from 29 feeds (21 owners), 24 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
+ "outlet_note": "outlets: 679 headlines from 29 feeds (21 owners), 21 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261128-los-angeles-earthquake, nw-20261128-peru-flood"
 }
