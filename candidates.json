@@ -1,23 +1,21 @@
 {
- "at": "2026-11-29T00:51:30+00:00",
+ "at": "2026-11-29T01:22:45+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q21642629",
    "title": "Bronson Reed",
-   "fame": 300000,
+   "fame": 175000,
    "views": 0,
    "traffic": 0,
-   "news": 300000,
+   "news": 175000,
    "news_at": "2026-11-28T23:13:34+00:00",
    "headlines": [
-    "WWE wrestler Bronson Reed dies at 38",
     "Australian wrestler Bronson Reed dies aged 38, WWE says",
     "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death"
    ],
    "region": "world",
    "via": [
-    "google-news:WWE wrestler Bronson Reed dies at 38",
     "google-news:Australian wrestler Bronson Reed dies aged 38, WWE says",
     "google-news:WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
     "outlet:Fox Corporation",
@@ -77,6 +75,95 @@
    "date": "2026-11-28",
    "coords": null,
    "has_coords": false
+  },
+  {
+   "id": "nw-20261128-los-angeles-earthquake",
+   "qid": null,
+   "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
+   "name": "Los Angeles",
+   "kind": "incident",
+   "category": "earthquake",
+   "date": "2026-11-28",
+   "news_at": "2026-11-29T01:08:07+00:00",
+   "owners": [
+    "Fox Corporation",
+    "Disney (ABC News)",
+    "Independent Digital News",
+    "Bennett, Coleman & Co."
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+    "2 earthquakes, aftershocks shake Los Angeles",
+    "Los Angeles shaken by a 4.7-magnitude earthquake",
+    "California rocked by 5.0-magnitude earthquake as tremors rattle Los Angeles"
+   ],
+   "places": [
+    "Angeles",
+    "LAX"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
+     "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T23:08:18+00:00"
+    },
+    {
+     "title": "2 earthquakes, aftershocks shake Los Angeles",
+     "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T21:47:52+00:00"
+    },
+    {
+     "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+     "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T21:23:30+00:00"
+    },
+    {
+     "title": "California rocked by 5.0-magnitude earthquake as tremors rattle Los Angeles",
+     "url": "https://timesofindia.indiatimes.com/world/us/california-rocked-by-5-0-magnitude-earthquake-as-tremors-rattle-los-angeles/articleshow/136258078.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-11-29T01:08:07+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Fox Corporation",
+    "outlet:Disney (ABC News)",
+    "outlet:Independent Digital News",
+    "outlet:Bennett, Coleman & Co."
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "id": "nw-20261128-peru-flood",
@@ -151,82 +238,6 @@
     "outlet:SCMP Group",
     "outlet:Euronews",
     "outlet:Al Jazeera Media Network"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261128-los-angeles-earthquake",
-   "qid": null,
-   "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
-   "name": "Los Angeles",
-   "kind": "incident",
-   "category": "earthquake",
-   "date": "2026-11-28",
-   "news_at": "2026-11-28T23:08:18+00:00",
-   "owners": [
-    "Fox Corporation",
-    "Disney (ABC News)",
-    "Independent Digital News"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
-    "2 earthquakes, aftershocks shake Los Angeles",
-    "Los Angeles shaken by a 4.7-magnitude earthquake"
-   ],
-   "places": [
-    "Angeles",
-    "LAX"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
-     "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-28T23:08:18+00:00"
-    },
-    {
-     "title": "2 earthquakes, aftershocks shake Los Angeles",
-     "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-28T21:47:52+00:00"
-    },
-    {
-     "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
-     "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-28T21:23:30+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Fox Corporation",
-    "outlet:Disney (ABC News)",
-    "outlet:Independent Digital News"
    ],
    "emerging": true,
    "article": null
@@ -517,38 +528,104 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q139998119",
-   "title": "Flamingo Revolution",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-11-29T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-11-28"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q139998119-2026w48",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-11-29",
-   "coords": null,
-   "has_coords": true
-  }
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 659,
+  "headlines": 669,
   "feeds": 29,
   "owners": 21,
-  "matched": 26,
+  "matched": 25,
   "corroborated": 3
  },
  "emerging": [
+  {
+   "id": "nw-20261128-los-angeles-earthquake",
+   "qid": null,
+   "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
+   "name": "Los Angeles",
+   "kind": "incident",
+   "category": "earthquake",
+   "date": "2026-11-28",
+   "news_at": "2026-11-29T01:08:07+00:00",
+   "owners": [
+    "Fox Corporation",
+    "Disney (ABC News)",
+    "Independent Digital News",
+    "Bennett, Coleman & Co."
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+    "2 earthquakes, aftershocks shake Los Angeles",
+    "Los Angeles shaken by a 4.7-magnitude earthquake",
+    "California rocked by 5.0-magnitude earthquake as tremors rattle Los Angeles"
+   ],
+   "places": [
+    "Angeles",
+    "LAX"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
+     "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T23:08:18+00:00"
+    },
+    {
+     "title": "2 earthquakes, aftershocks shake Los Angeles",
+     "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T21:47:52+00:00"
+    },
+    {
+     "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+     "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T21:23:30+00:00"
+    },
+    {
+     "title": "California rocked by 5.0-magnitude earthquake as tremors rattle Los Angeles",
+     "url": "https://timesofindia.indiatimes.com/world/us/california-rocked-by-5-0-magnitude-earthquake-as-tremors-rattle-los-angeles/articleshow/136258078.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-11-29T01:08:07+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Fox Corporation",
+    "outlet:Disney (ABC News)",
+    "outlet:Independent Digital News",
+    "outlet:Bennett, Coleman & Co."
+   ],
+   "emerging": true,
+   "article": null
+  },
   {
    "id": "nw-20261128-peru-flood",
    "qid": null,
@@ -625,83 +702,7 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "id": "nw-20261128-los-angeles-earthquake",
-   "qid": null,
-   "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
-   "name": "Los Angeles",
-   "kind": "incident",
-   "category": "earthquake",
-   "date": "2026-11-28",
-   "news_at": "2026-11-28T23:08:18+00:00",
-   "owners": [
-    "Fox Corporation",
-    "Disney (ABC News)",
-    "Independent Digital News"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
-    "2 earthquakes, aftershocks shake Los Angeles",
-    "Los Angeles shaken by a 4.7-magnitude earthquake"
-   ],
-   "places": [
-    "Angeles",
-    "LAX"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
-     "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-28T23:08:18+00:00"
-    },
-    {
-     "title": "2 earthquakes, aftershocks shake Los Angeles",
-     "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-28T21:47:52+00:00"
-    },
-    {
-     "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
-     "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-28T21:23:30+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Fox Corporation",
-    "outlet:Disney (ABC News)",
-    "outlet:Independent Digital News"
-   ],
-   "emerging": true,
-   "article": null
   }
  ],
- "outlet_note": "outlets: 659 headlines from 29 feeds (21 owners), 26 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261128-peru-flood, nw-20261128-los-angeles-earthquake"
+ "outlet_note": "outlets: 669 headlines from 29 feeds (21 owners), 25 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261128-los-angeles-earthquake, nw-20261128-peru-flood"
 }
