@@ -1,95 +1,82 @@
 {
- "at": "2026-11-29T00:07:32+00:00",
+ "at": "2026-11-29T00:51:30+00:00",
  "quakes": [],
  "trending": [
   {
-   "id": "nw-20261128-los-angeles-earthquake",
-   "qid": null,
-   "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
-   "name": "Los Angeles",
-   "kind": "incident",
-   "category": "earthquake",
-   "date": "2026-11-28",
-   "news_at": "2026-11-28T23:08:18+00:00",
-   "owners": [
-    "Guardian Media Group",
-    "Fox Corporation",
-    "Disney (ABC News)",
-    "Independent Digital News"
-   ],
-   "fame": 100000,
-   "news": 100000,
+   "qid": "Q21642629",
+   "title": "Bronson Reed",
+   "fame": 300000,
    "views": 0,
    "traffic": 0,
+   "news": 300000,
+   "news_at": "2026-11-28T23:13:34+00:00",
    "headlines": [
-    "Magnitude 5 earthquake hits Los Angeles area",
-    "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
-    "2 earthquakes, aftershocks shake Los Angeles",
-    "Los Angeles shaken by a 4.7-magnitude earthquake"
-   ],
-   "places": [
-    "Angeles",
-    "LAX"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
+    "WWE wrestler Bronson Reed dies at 38",
+    "Australian wrestler Bronson Reed dies aged 38, WWE says",
+    "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death"
    ],
    "region": "world",
-   "india_link": false,
-   "label_hi": null,
+   "via": [
+    "google-news:WWE wrestler Bronson Reed dies at 38",
+    "google-news:Australian wrestler Bronson Reed dies aged 38, WWE says",
+    "google-news:WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
+    "outlet:Fox Corporation",
+    "outlet:BBC"
+   ],
+   "owners": [
+    "Fox Corporation",
+    "BBC"
+   ],
    "reports": [
     {
-     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
-     "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-28T23:08:18+00:00"
-    },
-    {
-     "title": "Magnitude 5 earthquake hits Los Angeles area",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-28T18:29:42+00:00"
-    },
-    {
-     "title": "2 earthquakes, aftershocks shake Los Angeles",
-     "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-28T21:47:52+00:00"
-    },
-    {
-     "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
-     "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
+     "title": "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
+     "url": "https://www.foxnews.com/outkick-sports/wwe-pays-tribute-bronson-reed-survivor-series-wargames-new-details-emerge-death",
      "outlet": "Fox News",
      "outlet_hi": "फ़ॉक्स न्यूज़",
      "owner": "Fox Corporation",
      "group": "national",
      "lang": "en",
-     "at": "2026-11-28T21:23:30+00:00"
+     "at": "2026-11-28T23:13:34+00:00"
+    },
+    {
+     "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+     "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-11-28T07:31:14+00:00"
     }
    ],
-   "via": [
-    "outlet:Guardian Media Group",
-    "outlet:Fox Corporation",
-    "outlet:Disney (ABC News)",
-    "outlet:Independent Digital News"
+   "id": "wk-Q21642629",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-27"
+  },
+  {
+   "qid": null,
+   "title": "2026 Black Sea Cyclone",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-11-27T21:09:12+00:00",
+   "headlines": [
+    "Ukraine submits Black Sea ceasefire offer, awaits Russian response"
    ],
-   "emerging": true,
-   "article": null
+   "region": "world",
+   "via": [
+    "google-news:Ukraine submits Black Sea ceasefire offer, awaits Russian response"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Black_Sea_Cyclone",
+   "kind": "incident",
+   "category": "cyclone",
+   "date": "2026-11-28",
+   "coords": null,
+   "has_coords": false
   },
   {
    "id": "nw-20261128-peru-flood",
@@ -169,6 +156,82 @@
    "article": null
   },
   {
+   "id": "nw-20261128-los-angeles-earthquake",
+   "qid": null,
+   "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
+   "name": "Los Angeles",
+   "kind": "incident",
+   "category": "earthquake",
+   "date": "2026-11-28",
+   "news_at": "2026-11-28T23:08:18+00:00",
+   "owners": [
+    "Fox Corporation",
+    "Disney (ABC News)",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+    "2 earthquakes, aftershocks shake Los Angeles",
+    "Los Angeles shaken by a 4.7-magnitude earthquake"
+   ],
+   "places": [
+    "Angeles",
+    "LAX"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
+     "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T23:08:18+00:00"
+    },
+    {
+     "title": "2 earthquakes, aftershocks shake Los Angeles",
+     "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T21:47:52+00:00"
+    },
+    {
+     "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+     "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T21:23:30+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Fox Corporation",
+    "outlet:Disney (ABC News)",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q527834",
    "title": "Andy Taylor (guitarist)",
    "fame": 69281,
@@ -241,57 +304,6 @@
     }
    ],
    "id": "wk-Q4755286",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-27"
-  },
-  {
-   "qid": "Q21642629",
-   "title": "Bronson Reed",
-   "fame": 50200,
-   "views": 0,
-   "traffic": 200,
-   "news": 50000,
-   "news_at": "2026-11-28T23:13:34+00:00",
-   "headlines": [
-    "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
-    "Australian wrestler Bronson Reed dies aged 38, WWE says"
-   ],
-   "region": "world",
-   "via": [
-    "google-trends-US:ric flair",
-    "google-news:WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
-    "google-news:Australian wrestler Bronson Reed dies aged 38, WWE says",
-    "outlet:Fox Corporation",
-    "outlet:BBC"
-   ],
-   "owners": [
-    "Fox Corporation",
-    "BBC"
-   ],
-   "reports": [
-    {
-     "title": "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
-     "url": "https://www.foxnews.com/outkick-sports/wwe-pays-tribute-bronson-reed-survivor-series-wargames-new-details-emerge-death",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-28T23:13:34+00:00"
-    },
-    {
-     "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-     "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-28T07:31:14+00:00"
-    }
-   ],
-   "id": "wk-Q21642629",
    "kind": "death",
    "category": "death",
    "date": "2026-11-27"
@@ -529,110 +541,14 @@
    "has_coords": true
   }
  ],
- "trend_errors": [
-  "google news IN: HTTP 503",
-  "google news IN-nation: HTTP 503",
-  "google news US: HTTP 503",
-  "google news world: HTTP 503",
-  "google news GB: HTTP 503"
- ],
  "outlets": {
-  "headlines": 661,
+  "headlines": 659,
   "feeds": 29,
   "owners": 21,
-  "matched": 24,
+  "matched": 26,
   "corroborated": 3
  },
  "emerging": [
-  {
-   "id": "nw-20261128-los-angeles-earthquake",
-   "qid": null,
-   "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
-   "name": "Los Angeles",
-   "kind": "incident",
-   "category": "earthquake",
-   "date": "2026-11-28",
-   "news_at": "2026-11-28T23:08:18+00:00",
-   "owners": [
-    "Guardian Media Group",
-    "Fox Corporation",
-    "Disney (ABC News)",
-    "Independent Digital News"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Magnitude 5 earthquake hits Los Angeles area",
-    "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
-    "2 earthquakes, aftershocks shake Los Angeles",
-    "Los Angeles shaken by a 4.7-magnitude earthquake"
-   ],
-   "places": [
-    "Angeles",
-    "LAX"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
-     "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-28T23:08:18+00:00"
-    },
-    {
-     "title": "Magnitude 5 earthquake hits Los Angeles area",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-28T18:29:42+00:00"
-    },
-    {
-     "title": "2 earthquakes, aftershocks shake Los Angeles",
-     "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-28T21:47:52+00:00"
-    },
-    {
-     "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
-     "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-28T21:23:30+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Guardian Media Group",
-    "outlet:Fox Corporation",
-    "outlet:Disney (ABC News)",
-    "outlet:Independent Digital News"
-   ],
-   "emerging": true,
-   "article": null
-  },
   {
    "id": "nw-20261128-peru-flood",
    "qid": null,
@@ -709,7 +625,83 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261128-los-angeles-earthquake",
+   "qid": null,
+   "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
+   "name": "Los Angeles",
+   "kind": "incident",
+   "category": "earthquake",
+   "date": "2026-11-28",
+   "news_at": "2026-11-28T23:08:18+00:00",
+   "owners": [
+    "Fox Corporation",
+    "Disney (ABC News)",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+    "2 earthquakes, aftershocks shake Los Angeles",
+    "Los Angeles shaken by a 4.7-magnitude earthquake"
+   ],
+   "places": [
+    "Angeles",
+    "LAX"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
+     "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T23:08:18+00:00"
+    },
+    {
+     "title": "2 earthquakes, aftershocks shake Los Angeles",
+     "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T21:47:52+00:00"
+    },
+    {
+     "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+     "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T21:23:30+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Fox Corporation",
+    "outlet:Disney (ABC News)",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 661 headlines from 29 feeds (21 owners), 24 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261128-los-angeles-earthquake, nw-20261128-peru-flood"
+ "outlet_note": "outlets: 659 headlines from 29 feeds (21 owners), 26 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261128-peru-flood, nw-20261128-los-angeles-earthquake"
 }
