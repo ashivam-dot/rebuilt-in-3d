@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T02:22:33+00:00",
+ "at": "2026-11-29T02:52:51+00:00",
  "quakes": [],
  "trending": [
   {
@@ -34,29 +34,28 @@
    "kind": "incident",
    "category": "earthquake",
    "date": "2026-11-28",
-   "news_at": "2026-11-29T01:31:16+00:00",
+   "news_at": "2026-11-29T01:08:07+00:00",
    "owners": [
+    "NBCUniversal",
     "Fox Corporation",
     "Disney (ABC News)",
     "Independent Digital News",
-    "Bennett, Coleman & Co.",
-    "NDTV"
+    "Bennett, Coleman & Co."
    ],
    "fame": 125000,
    "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
+    "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
     "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
     "2 earthquakes, aftershocks shake Los Angeles",
     "Los Angeles shaken by a 4.7-magnitude earthquake",
-    "California rocked by 5.0-magnitude earthquake as tremors rattle Los Angeles",
-    "Airport, Homes Damaged As Magnitude 5 Earthquake Hits Los Angeles"
+    "California rocked by 5.0-magnitude earthquake as tremors rattle Los Angeles"
    ],
    "places": [
     "Angeles",
-    "LAX",
-    "Homes"
+    "LAX"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -99,14 +98,14 @@
      "at": "2026-11-28T21:23:30+00:00"
     },
     {
-     "title": "Airport, Homes Damaged As Magnitude 5 Earthquake Hits Los Angeles",
-     "url": "https://www.ndtv.com/world-news/earthquake-los-angeles-manhattan-beach-homes-damaged-flight-diverted-as-magnitude-5-earthquake-hits-los-angeles-12390908#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
+     "title": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
+     "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
      "lang": "en",
-     "at": "2026-11-29T01:31:16+00:00"
+     "at": "2026-11-28T18:20:25+00:00"
     },
     {
      "title": "California rocked by 5.0-magnitude earthquake as tremors rattle Los Angeles",
@@ -120,11 +119,11 @@
     }
    ],
    "via": [
+    "outlet:NBCUniversal",
     "outlet:Fox Corporation",
     "outlet:Disney (ABC News)",
     "outlet:Independent Digital News",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:NDTV"
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
@@ -202,6 +201,81 @@
     "outlet:SCMP Group",
     "outlet:Euronews",
     "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261128-college-board-cyberattack",
+   "qid": null,
+   "title": "SAT College Board cyberattack leaves student financial aid info at risk",
+   "name": "College Board",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-11-28",
+   "news_at": "2026-11-29T02:15:54+00:00",
+   "owners": [
+    "Paramount (CBS)",
+    "Independent Digital News",
+    "Fox Corporation"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "College Board hit by cyberattack during college application season",
+    "SAT College Board cyberattack leaves student financial aid info at risk",
+    "College Board hacked as cyberattack exposes user data, disrupts financial aid service"
+   ],
+   "places": [
+    "Board"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "SAT College Board cyberattack leaves student financial aid info at risk",
+     "url": "https://www.independent.co.uk/news/world/americas/sats-college-board-financial-aid-risk-cyberattack-b3093333.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T22:14:00+00:00"
+    },
+    {
+     "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
+     "url": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-29T02:15:54+00:00"
+    },
+    {
+     "title": "College Board hit by cyberattack during college application season",
+     "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T21:19:00+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Paramount (CBS)",
+    "outlet:Independent Digital News",
+    "outlet:Fox Corporation"
    ],
    "emerging": true,
    "article": null
@@ -559,13 +633,164 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261128-college-board-cyberattack",
+   "qid": null,
+   "title": "SAT College Board cyberattack leaves student financial aid info at risk",
+   "name": "College Board",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-11-28",
+   "news_at": "2026-11-29T02:15:54+00:00",
+   "owners": [
+    "Paramount (CBS)",
+    "Independent Digital News",
+    "Fox Corporation"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "College Board hit by cyberattack during college application season",
+    "SAT College Board cyberattack leaves student financial aid info at risk",
+    "College Board hacked as cyberattack exposes user data, disrupts financial aid service"
+   ],
+   "places": [
+    "Board"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "SAT College Board cyberattack leaves student financial aid info at risk",
+     "url": "https://www.independent.co.uk/news/world/americas/sats-college-board-financial-aid-risk-cyberattack-b3093333.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T22:14:00+00:00"
+    },
+    {
+     "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
+     "url": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-29T02:15:54+00:00"
+    },
+    {
+     "title": "College Board hit by cyberattack during college application season",
+     "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T21:19:00+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Paramount (CBS)",
+    "outlet:Independent Digital News",
+    "outlet:Fox Corporation"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261128-college-board-cyberattack",
+   "qid": null,
+   "title": "SAT College Board cyberattack leaves student financial aid info at risk",
+   "name": "College Board",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-11-28",
+   "news_at": "2026-11-29T02:15:54+00:00",
+   "owners": [
+    "Paramount (CBS)",
+    "Independent Digital News",
+    "Fox Corporation"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "College Board hit by cyberattack during college application season",
+    "SAT College Board cyberattack leaves student financial aid info at risk",
+    "College Board hacked as cyberattack exposes user data, disrupts financial aid service"
+   ],
+   "places": [
+    "Board"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "SAT College Board cyberattack leaves student financial aid info at risk",
+     "url": "https://www.independent.co.uk/news/world/americas/sats-college-board-financial-aid-risk-cyberattack-b3093333.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T22:14:00+00:00"
+    },
+    {
+     "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
+     "url": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-29T02:15:54+00:00"
+    },
+    {
+     "title": "College Board hit by cyberattack during college application season",
+     "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T21:19:00+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Paramount (CBS)",
+    "outlet:Independent Digital News",
+    "outlet:Fox Corporation"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
  "outlets": {
-  "headlines": 659,
+  "headlines": 668,
   "feeds": 29,
   "owners": 21,
-  "matched": 32,
-  "corroborated": 3
+  "matched": 31,
+  "corroborated": 4
  },
  "emerging": [
   {
@@ -576,29 +801,28 @@
    "kind": "incident",
    "category": "earthquake",
    "date": "2026-11-28",
-   "news_at": "2026-11-29T01:31:16+00:00",
+   "news_at": "2026-11-29T01:08:07+00:00",
    "owners": [
+    "NBCUniversal",
     "Fox Corporation",
     "Disney (ABC News)",
     "Independent Digital News",
-    "Bennett, Coleman & Co.",
-    "NDTV"
+    "Bennett, Coleman & Co."
    ],
    "fame": 125000,
    "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
+    "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
     "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
     "2 earthquakes, aftershocks shake Los Angeles",
     "Los Angeles shaken by a 4.7-magnitude earthquake",
-    "California rocked by 5.0-magnitude earthquake as tremors rattle Los Angeles",
-    "Airport, Homes Damaged As Magnitude 5 Earthquake Hits Los Angeles"
+    "California rocked by 5.0-magnitude earthquake as tremors rattle Los Angeles"
    ],
    "places": [
     "Angeles",
-    "LAX",
-    "Homes"
+    "LAX"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -641,14 +865,14 @@
      "at": "2026-11-28T21:23:30+00:00"
     },
     {
-     "title": "Airport, Homes Damaged As Magnitude 5 Earthquake Hits Los Angeles",
-     "url": "https://www.ndtv.com/world-news/earthquake-los-angeles-manhattan-beach-homes-damaged-flight-diverted-as-magnitude-5-earthquake-hits-los-angeles-12390908#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
+     "title": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
+     "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
      "lang": "en",
-     "at": "2026-11-29T01:31:16+00:00"
+     "at": "2026-11-28T18:20:25+00:00"
     },
     {
      "title": "California rocked by 5.0-magnitude earthquake as tremors rattle Los Angeles",
@@ -662,11 +886,11 @@
     }
    ],
    "via": [
+    "outlet:NBCUniversal",
     "outlet:Fox Corporation",
     "outlet:Disney (ABC News)",
     "outlet:Independent Digital News",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:NDTV"
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
@@ -747,7 +971,82 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261128-college-board-cyberattack",
+   "qid": null,
+   "title": "SAT College Board cyberattack leaves student financial aid info at risk",
+   "name": "College Board",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-11-28",
+   "news_at": "2026-11-29T02:15:54+00:00",
+   "owners": [
+    "Paramount (CBS)",
+    "Independent Digital News",
+    "Fox Corporation"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "College Board hit by cyberattack during college application season",
+    "SAT College Board cyberattack leaves student financial aid info at risk",
+    "College Board hacked as cyberattack exposes user data, disrupts financial aid service"
+   ],
+   "places": [
+    "Board"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "SAT College Board cyberattack leaves student financial aid info at risk",
+     "url": "https://www.independent.co.uk/news/world/americas/sats-college-board-financial-aid-risk-cyberattack-b3093333.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-28T22:14:00+00:00"
+    },
+    {
+     "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
+     "url": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-29T02:15:54+00:00"
+    },
+    {
+     "title": "College Board hit by cyberattack during college application season",
+     "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-28T21:19:00+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Paramount (CBS)",
+    "outlet:Independent Digital News",
+    "outlet:Fox Corporation"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 659 headlines from 29 feeds (21 owners), 32 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261128-los-angeles-earthquake, nw-20261128-peru-flood"
+ "outlet_note": "outlets: 668 headlines from 29 feeds (21 owners), 31 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261128-los-angeles-earthquake, nw-20261128-peru-flood, nw-20261128-college-board-cyberattack"
 }
