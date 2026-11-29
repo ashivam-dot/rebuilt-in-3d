@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T15:22:40+00:00",
+ "at": "2026-11-29T15:52:01+00:00",
  "quakes": [],
  "trending": [
   {
@@ -454,33 +454,15 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q527834",
-   "title": "Andy Taylor (guitarist)",
-   "fame": 30256,
-   "views": 30256,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-11-28"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q527834",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-23"
-  }
+ "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 124 people)"
  ],
  "outlets": {
-  "headlines": 644,
+  "headlines": 657,
   "feeds": 29,
   "owners": 21,
-  "matched": 26,
+  "matched": 29,
   "corroborated": 2
  },
  "emerging": [
@@ -586,5 +568,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 644 headlines from 29 feeds (21 owners), 26 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
+ "outlet_note": "outlets: 657 headlines from 29 feeds (21 owners), 29 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
 }
