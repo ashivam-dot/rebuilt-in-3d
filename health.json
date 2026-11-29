@@ -1,10 +1,18 @@
 {
- "at": "2026-11-29T06:38:15+00:00",
+ "at": "2026-11-29T07:06:37+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 47 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 48 units today",
   "watch: 1 candidates (0 quakes, 14 trending), 0 hazard alerts",
-  "outlets: 648 headlines from 29 feeds (21 owners), 34 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261128-los-angeles-earthquake, nw-20261128-peru-flood, nw-20261128-college-board-cyberattack",
-  "hold wk-Q453330: outside the world window"
- ]
+  "outlets: 646 headlines from 29 feeds (21 owners), 35 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261128-los-angeles-earthquake, nw-20261128-peru-flood, nw-20261128-college-board-cyberattack",
+  "trend radar errors: ['wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 124 people)']",
+  "published wk-Q453330: https://www.youtube.com/shorts/yqywd94NsAw"
+ ],
+ "published": {
+  "video_id": "yqywd94NsAw",
+  "url": "https://www.youtube.com/shorts/yqywd94NsAw",
+  "title": "Mike Love, Beach Boys Member, Dies at 85",
+  "privacy": "public",
+  "synthetic_declared": true
+ }
 }
