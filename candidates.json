@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T19:54:30+00:00",
+ "at": "2026-11-29T20:21:55+00:00",
  "quakes": [],
  "trending": [
   {
@@ -25,24 +25,23 @@
   {
    "qid": "Q453330",
    "title": "Mike Love",
-   "fame": 300000,
+   "fame": 275000,
    "views": 0,
    "traffic": 0,
-   "news": 300000,
-   "news_at": "2026-11-29T16:03:00+00:00",
+   "news": 275000,
+   "news_at": "2026-11-29T19:09:47+00:00",
    "headlines": [
-    "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
-    "Beach Boys co-founder and singer Mike Love dies aged 85",
-    "Mike Love, a founding member of the Beach Boys, has died at 85",
+    "Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85",
     "The Beach Boys co-founder Mike Love dies aged 85",
-    "Mike Love, whose voice helped define the sound of summer, dies at 85"
+    "Mike Love, whose voice helped define the sound of summer, dies at 85",
+    "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
+    "US musician and Beach Boys co-founder Mike Love dies at 85"
    ],
    "region": "world",
    "via": [
-    "google-news:Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
-    "google-news:Beach Boys co-founder and singer Mike Love dies aged 85",
-    "google-news:Mike Love, a founding member of the Beach Boys, has died at 85",
-    "outlet:France Médias Monde",
+    "google-news:Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85",
+    "google-news:The Beach Boys co-founder Mike Love dies aged 85",
+    "google-news:Mike Love, whose voice helped define the sound of summer, dies at 85",
     "outlet:BBC",
     "outlet:ABC (Australia)",
     "outlet:Euronews",
@@ -53,7 +52,6 @@
     "outlet:NBCUniversal"
    ],
    "owners": [
-    "France Médias Monde",
     "BBC",
     "ABC (Australia)",
     "Euronews",
@@ -64,16 +62,6 @@
     "NBCUniversal"
    ],
    "reports": [
-    {
-     "title": "Mike Love, a founding member of the Beach Boys, has died at 85",
-     "url": "https://www.france24.com/en/mike-love-a-founding-member-of-the-beach-boys-has-died-at-85",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-29T14:07:08+00:00"
-    },
     {
      "title": "The Beach Boys co-founder Mike Love dies aged 85",
      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
@@ -143,6 +131,16 @@
      "group": "national",
      "lang": "en",
      "at": "2026-11-29T05:23:29+00:00"
+    },
+    {
+     "title": "Mike Love, Beach Boys co-founder, dies at 85",
+     "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-29T04:36:23+00:00"
     }
    ],
    "id": "wk-Q453330",
@@ -173,7 +171,7 @@
   {
    "id": "nw-20261128-los-angeles-earthquake",
    "qid": null,
-   "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
+   "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
    "name": "Los Angeles",
    "kind": "incident",
    "category": "earthquake",
@@ -182,20 +180,19 @@
    "owners": [
     "Independent Digital News",
     "BBC",
-    "France Médias Monde",
     "Fox Corporation",
     "Disney (ABC News)"
    ],
-   "fame": 125000,
-   "news": 125000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
     "Los Angeles shaken by a 4.7-magnitude earthquake",
     "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-    "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
-    "Los Angeles mom's split-second maternal instinct caught on camera during 5.0 earthquake"
+    "Los Angeles mom's split-second maternal instinct caught on camera during 5.0 earthquake",
+    "More than 100 aftershocks recorded after 5.0 earthquake rocks Los Angeles"
    ],
    "places": [
     "Angeles"
@@ -210,16 +207,6 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
-    {
-     "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
-     "url": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-29T12:15:56+00:00"
-    },
     {
      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
@@ -284,7 +271,6 @@
    "via": [
     "outlet:Independent Digital News",
     "outlet:BBC",
-    "outlet:France Médias Monde",
     "outlet:Fox Corporation",
     "outlet:Disney (ABC News)"
    ],
@@ -479,17 +465,17 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 676,
-  "feeds": 29,
-  "owners": 21,
-  "matched": 31,
+  "headlines": 656,
+  "feeds": 28,
+  "owners": 20,
+  "matched": 32,
   "corroborated": 2
  },
  "emerging": [
   {
    "id": "nw-20261128-los-angeles-earthquake",
    "qid": null,
-   "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
+   "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
    "name": "Los Angeles",
    "kind": "incident",
    "category": "earthquake",
@@ -498,20 +484,19 @@
    "owners": [
     "Independent Digital News",
     "BBC",
-    "France Médias Monde",
     "Fox Corporation",
     "Disney (ABC News)"
    ],
-   "fame": 125000,
-   "news": 125000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
     "Los Angeles shaken by a 4.7-magnitude earthquake",
     "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-    "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
-    "Los Angeles mom's split-second maternal instinct caught on camera during 5.0 earthquake"
+    "Los Angeles mom's split-second maternal instinct caught on camera during 5.0 earthquake",
+    "More than 100 aftershocks recorded after 5.0 earthquake rocks Los Angeles"
    ],
    "places": [
     "Angeles"
@@ -526,16 +511,6 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
-    {
-     "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
-     "url": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-29T12:15:56+00:00"
-    },
     {
      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
@@ -600,7 +575,6 @@
    "via": [
     "outlet:Independent Digital News",
     "outlet:BBC",
-    "outlet:France Médias Monde",
     "outlet:Fox Corporation",
     "outlet:Disney (ABC News)"
    ],
@@ -608,5 +582,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 676 headlines from 29 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
+ "outlet_note": "outlets: 656 headlines from 28 feeds (20 owners), 32 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
 }
