@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T22:55:37+00:00",
+ "at": "2026-11-29T23:25:24+00:00",
  "quakes": [],
  "trending": [
   {
@@ -29,9 +29,9 @@
    "views": 0,
    "traffic": 0,
    "news": 300000,
-   "news_at": "2026-11-29T21:06:17+00:00",
+   "news_at": "2026-11-29T19:15:00+00:00",
    "headlines": [
-    "Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85",
+    "Beach Boys singer Mike Love went into cardiac arrest before death: 911 audio",
     "Beach Boys co-founder and singer Mike Love dies aged 85",
     "Mike Love, a founding member of the Beach Boys, has died at 85",
     "The Beach Boys co-founder Mike Love dies aged 85",
@@ -39,7 +39,7 @@
    ],
    "region": "world",
    "via": [
-    "google-news:Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85",
+    "google-news:Beach Boys singer Mike Love went into cardiac arrest before death: 911 audio",
     "google-news:Beach Boys co-founder and singer Mike Love dies aged 85",
     "google-news:Mike Love, a founding member of the Beach Boys, has died at 85",
     "outlet:France Médias Monde",
@@ -169,17 +169,17 @@
    "date": "2026-11-27"
   },
   {
-   "id": "nw-20261128-los-angeles-earthquake",
+   "id": "nw-20261129-los-angeles-earthquake",
    "qid": null,
    "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
    "name": "Los Angeles",
    "kind": "incident",
    "category": "earthquake",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "news_at": "2026-11-29T18:52:39+00:00",
    "owners": [
-    "Independent Digital News",
     "BBC",
+    "Independent Digital News",
     "Disney (ABC News)"
    ],
    "fame": 75000,
@@ -187,8 +187,6 @@
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
-    "Los Angeles shaken by a 4.7-magnitude earthquake",
     "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
     "More than 100 aftershocks recorded after 5.0 earthquake rocks Los Angeles",
     "2 earthquakes, aftershocks shake Los Angeles"
@@ -227,16 +225,6 @@
      "at": "2026-11-29T18:30:42+00:00"
     },
     {
-     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
-     "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-28T23:08:18+00:00"
-    },
-    {
      "title": "2 earthquakes, aftershocks shake Los Angeles",
      "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
      "outlet": "ABC News",
@@ -245,21 +233,11 @@
      "group": "national",
      "lang": "en",
      "at": "2026-11-29T18:52:39+00:00"
-    },
-    {
-     "title": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
-     "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-28T18:20:25+00:00"
     }
    ],
    "via": [
-    "outlet:Independent Digital News",
     "outlet:BBC",
+    "outlet:Independent Digital News",
     "outlet:Disney (ABC News)"
    ],
    "emerging": true,
@@ -448,71 +426,30 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-20"
-  },
-  {
-   "qid": "Q1071060",
-   "title": "Juary",
-   "fame": 500,
-   "views": 0,
-   "traffic": 500,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "india",
-   "via": [
-    "google-trends-IN:porto vs sporting"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1071060",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-26"
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q1071060",
-   "title": "Juary",
-   "fame": 500,
-   "views": 0,
-   "traffic": 500,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "india",
-   "via": [
-    "google-trends-IN:porto vs sporting"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1071060",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-26"
-  }
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 682,
+  "headlines": 673,
   "feeds": 29,
   "owners": 21,
-  "matched": 36,
+  "matched": 31,
   "corroborated": 2
  },
  "emerging": [
   {
-   "id": "nw-20261128-los-angeles-earthquake",
+   "id": "nw-20261129-los-angeles-earthquake",
    "qid": null,
    "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
    "name": "Los Angeles",
    "kind": "incident",
    "category": "earthquake",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "news_at": "2026-11-29T18:52:39+00:00",
    "owners": [
-    "Independent Digital News",
     "BBC",
+    "Independent Digital News",
     "Disney (ABC News)"
    ],
    "fame": 75000,
@@ -520,8 +457,6 @@
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
-    "Los Angeles shaken by a 4.7-magnitude earthquake",
     "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
     "More than 100 aftershocks recorded after 5.0 earthquake rocks Los Angeles",
     "2 earthquakes, aftershocks shake Los Angeles"
@@ -560,16 +495,6 @@
      "at": "2026-11-29T18:30:42+00:00"
     },
     {
-     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
-     "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-28T23:08:18+00:00"
-    },
-    {
      "title": "2 earthquakes, aftershocks shake Los Angeles",
      "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
      "outlet": "ABC News",
@@ -578,26 +503,16 @@
      "group": "national",
      "lang": "en",
      "at": "2026-11-29T18:52:39+00:00"
-    },
-    {
-     "title": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
-     "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-28T18:20:25+00:00"
     }
    ],
    "via": [
-    "outlet:Independent Digital News",
     "outlet:BBC",
+    "outlet:Independent Digital News",
     "outlet:Disney (ABC News)"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 682 headlines from 29 feeds (21 owners), 36 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
+ "outlet_note": "outlets: 673 headlines from 29 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261129-los-angeles-earthquake"
 }
