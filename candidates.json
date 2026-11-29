@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T09:06:55+00:00",
+ "at": "2026-11-29T09:36:07+00:00",
  "quakes": [],
  "trending": [
   {
@@ -60,19 +60,21 @@
    "views": 0,
    "traffic": 0,
    "news": 400000,
-   "news_at": "2026-11-29T08:34:00+00:00",
+   "news_at": "2026-11-29T09:37:19+00:00",
    "headlines": [
     "Beach Boys co-founder Mike Love dies aged 85",
     "Beach Boys co-founder and singer, Mike Love, dies aged 85",
-    "The Beach Boys co-founder Mike Love dies aged 85",
-    "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
-    "US musician and Beach Boys co-founder Mike Love dies at 85"
+    "Mike Love, founding member of The Beach Boys, dies at 85",
+    "Mike Love, Beach Boys co-founder and vocalist, dies at 85",
+    "The Beach Boys co-founder Mike Love dies aged 85"
    ],
    "region": "world",
    "via": [
     "google-news:Beach Boys co-founder Mike Love dies aged 85",
     "google-news:Beach Boys co-founder and singer, Mike Love, dies aged 85",
-    "google-news:The Beach Boys co-founder Mike Love dies aged 85",
+    "google-news:Mike Love, founding member of The Beach Boys, dies at 85",
+    "outlet:Disney (ABC News)",
+    "outlet:ABC (Australia)",
     "outlet:BBC",
     "outlet:Euronews",
     "outlet:SCMP Group",
@@ -80,12 +82,13 @@
     "outlet:NPR",
     "outlet:Bennett, Coleman & Co.",
     "outlet:Deutsche Welle",
-    "outlet:Disney (ABC News)",
     "outlet:Paramount (CBS)",
     "outlet:Fox Corporation",
     "outlet:NBCUniversal"
    ],
    "owners": [
+    "Disney (ABC News)",
+    "ABC (Australia)",
     "BBC",
     "Euronews",
     "SCMP Group",
@@ -93,12 +96,31 @@
     "NPR",
     "Bennett, Coleman & Co.",
     "Deutsche Welle",
-    "Disney (ABC News)",
     "Paramount (CBS)",
     "Fox Corporation",
     "NBCUniversal"
    ],
    "reports": [
+    {
+     "title": "Mike Love, founding member of The Beach Boys, dies at 85",
+     "url": "https://abcnews.com/GMA/Culture/mike-love-founding-member-beach-boys-dies-85/story?id=137717877",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-29T09:37:19+00:00"
+    },
+    {
+     "title": "Mike Love, Beach Boys co-founder and vocalist, dies at 85",
+     "url": "https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-11-29T09:29:48+00:00"
+    },
     {
      "title": "The Beach Boys co-founder Mike Love dies aged 85",
      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
@@ -158,26 +180,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2026-11-29T06:24:49+00:00"
-    },
-    {
-     "title": "Mike Love, Beach Boys co-founder, has died aged 85",
-     "url": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-29T06:06:00+00:00"
-    },
-    {
-     "title": "Mike Love, founding member of The Beach Boys, dies at 85",
-     "url": "https://abcnews.com/GMA/Culture/mike-love-founding-member-beach-boys-dies-85/story?id=137717877",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-29T05:48:49+00:00"
     }
    ],
    "id": "wk-Q453330",
@@ -217,17 +219,15 @@
    "owners": [
     "NBCUniversal",
     "Independent Digital News",
-    "Bennett, Coleman & Co.",
     "Disney (ABC News)"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
     "Los Angeles shaken by a 4.7-magnitude earthquake",
-    "Terrifying moment as flight aborts landing during 5.0 earthquake in Los Angeles",
     "2 earthquakes, aftershocks shake Los Angeles"
    ],
    "places": [
@@ -272,22 +272,11 @@
      "group": "national",
      "lang": "en",
      "at": "2026-11-28T18:20:25+00:00"
-    },
-    {
-     "title": "Terrifying moment as flight aborts landing during 5.0 earthquake in Los Angeles",
-     "url": "https://timesofindia.indiatimes.com/world/us/watch-terrifying-moment-flight-aborts-landing-as-5-0-earthquake-shakes-los-angeles/articleshow/136258135.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-11-29T01:40:19+00:00"
     }
    ],
    "via": [
     "outlet:NBCUniversal",
     "outlet:Independent Digital News",
-    "outlet:Bennett, Coleman & Co.",
     "outlet:Disney (ABC News)"
    ],
    "emerging": true,
@@ -550,11 +539,14 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 124 people)"
+ ],
  "outlets": {
-  "headlines": 639,
+  "headlines": 640,
   "feeds": 29,
   "owners": 21,
-  "matched": 37,
+  "matched": 38,
   "corroborated": 4
  },
  "emerging": [
@@ -570,17 +562,15 @@
    "owners": [
     "NBCUniversal",
     "Independent Digital News",
-    "Bennett, Coleman & Co.",
     "Disney (ABC News)"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
     "Los Angeles shaken by a 4.7-magnitude earthquake",
-    "Terrifying moment as flight aborts landing during 5.0 earthquake in Los Angeles",
     "2 earthquakes, aftershocks shake Los Angeles"
    ],
    "places": [
@@ -625,22 +615,11 @@
      "group": "national",
      "lang": "en",
      "at": "2026-11-28T18:20:25+00:00"
-    },
-    {
-     "title": "Terrifying moment as flight aborts landing during 5.0 earthquake in Los Angeles",
-     "url": "https://timesofindia.indiatimes.com/world/us/watch-terrifying-moment-flight-aborts-landing-as-5-0-earthquake-shakes-los-angeles/articleshow/136258135.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-11-29T01:40:19+00:00"
     }
    ],
    "via": [
     "outlet:NBCUniversal",
     "outlet:Independent Digital News",
-    "outlet:Bennett, Coleman & Co.",
     "outlet:Disney (ABC News)"
    ],
    "emerging": true,
@@ -722,5 +701,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 639 headlines from 29 feeds (21 owners), 37 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261128-los-angeles-earthquake, nw-20261128-college-board-cyberattack"
+ "outlet_note": "outlets: 640 headlines from 29 feeds (21 owners), 38 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261128-los-angeles-earthquake, nw-20261128-college-board-cyberattack"
 }
