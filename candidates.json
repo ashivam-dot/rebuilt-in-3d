@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T14:54:02+00:00",
+ "at": "2026-11-29T15:22:40+00:00",
  "quakes": [],
  "trending": [
   {
@@ -46,7 +46,7 @@
    "views": 0,
    "traffic": 0,
    "news": 400000,
-   "news_at": "2026-11-29T14:07:08+00:00",
+   "news_at": "2026-11-29T14:58:00+00:00",
    "headlines": [
     "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
     "Beach Boys co-founder and singer Mike Love dies aged 85",
@@ -68,7 +68,6 @@
     "outlet:NPR",
     "outlet:Deutsche Welle",
     "outlet:Paramount (CBS)",
-    "outlet:Fox Corporation",
     "outlet:NBCUniversal"
    ],
    "owners": [
@@ -81,7 +80,6 @@
     "NPR",
     "Deutsche Welle",
     "Paramount (CBS)",
-    "Fox Corporation",
     "NBCUniversal"
    ],
    "reports": [
@@ -456,12 +454,33 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q527834",
+   "title": "Andy Taylor (guitarist)",
+   "fame": 30256,
+   "views": 30256,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-11-28"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q527834",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-23"
+  }
+ ],
  "outlets": {
-  "headlines": 646,
+  "headlines": 644,
   "feeds": 29,
   "owners": 21,
-  "matched": 30,
+  "matched": 26,
   "corroborated": 2
  },
  "emerging": [
@@ -567,5 +586,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 646 headlines from 29 feeds (21 owners), 30 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
+ "outlet_note": "outlets: 644 headlines from 29 feeds (21 owners), 26 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261128-los-angeles-earthquake"
 }
