@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T19:01:20+00:00",
+ "at": "2026-11-30T19:27:00+00:00",
  "quakes": [],
  "trending": [
   {
@@ -11,14 +11,14 @@
    "news": 175000,
    "news_at": "2026-11-30T13:40:55+00:00",
    "headlines": [
-    "Mike Love, Face (and Heel) of the Beach Boys, Dies at 85",
+    "Beach Boys co-founder and singer Mike Love dies aged 85",
     "Mike Love, co-founder of the Beach Boys, dies at 85",
     "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-11-29",
-    "google-news:Mike Love, Face (and Heel) of the Beach Boys, Dies at 85",
+    "google-news:Beach Boys co-founder and singer Mike Love dies aged 85",
     "google-news:Mike Love, co-founder of the Beach Boys, dies at 85",
     "google-news:Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
     "outlet:Paramount (CBS)",
@@ -86,79 +86,6 @@
    "date": "2026-11-27"
   },
   {
-   "id": "nw-20261130-myanmar-accident",
-   "qid": null,
-   "title": "At least 24 dead after Myanmar school bus plunges into ravine",
-   "name": "Myanmar",
-   "kind": "incident",
-   "category": "accident",
-   "date": "2026-11-30",
-   "news_at": "2026-11-30T09:54:21+00:00",
-   "owners": [
-    "ABC (Australia)",
-    "Euronews",
-    "Disney (ABC News)"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "At least 24 dead after Myanmar school bus plunges into ravine",
-    "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
-    "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "At least 24 dead after Myanmar school bus plunges into ravine",
-     "url": "https://www.abc.net.au/news/2026-11-30/fatal-myanmar-bus-crash-near-mandalay/107444250",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-30T07:46:45+00:00"
-    },
-    {
-     "title": "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
-     "url": "https://www.euronews.com/2026/11/30/myanmar-bus-carrying-high-school-students-crashes-into-ravine-killing-at-least-24",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-30T08:43:54+00:00"
-    },
-    {
-     "title": "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
-     "url": "https://abcnews.com/International/wireStory/bus-school-trip-crashes-myanmar-ravine-killing-24-138525744",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-30T09:54:21+00:00"
-    }
-   ],
-   "via": [
-    "outlet:ABC (Australia)",
-    "outlet:Euronews",
-    "outlet:Disney (ABC News)"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
    "qid": "Q142084937",
    "title": "2026 Bangladesh garment workers protests",
    "fame": 50000,
@@ -199,6 +126,47 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-27"
+  },
+  {
+   "qid": "Q142278417",
+   "title": "Iowa lead azide detonation",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-11-30T19:03:05+00:00",
+   "headlines": [
+    "EPA says no detectable lead found in air samples after Iowa detonation"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:EPA says no detectable lead found in air samples after Iowa detonation",
+    "outlet:NBCUniversal"
+   ],
+   "owners": [
+    "NBCUniversal"
+   ],
+   "reports": [
+    {
+     "title": "EPA says no detectable lead found in air samples after Iowa detonation",
+     "url": "https://www.nbcnews.com/news/us-news/epa-no-lead-air-samples-iowa-detonation-rcna611957",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-30T19:03:05+00:00"
+    }
+   ],
+   "id": "wk-Q142278417",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-11-25",
+   "coords": [
+    40.80944444,
+    -91.26888889
+   ],
+   "has_coords": true
   },
   {
    "qid": "Q527834",
@@ -302,91 +270,59 @@
   }
  ],
  "hazards": [],
- "candidates": [],
- "trend_errors": [
-  "google news IN-nation: HTTP 429"
- ],
- "outlets": {
-  "headlines": 748,
-  "feeds": 30,
-  "owners": 21,
-  "matched": 23,
-  "corroborated": 2
- },
- "emerging": [
+ "candidates": [
   {
-   "id": "nw-20261130-myanmar-accident",
-   "qid": null,
-   "title": "At least 24 dead after Myanmar school bus plunges into ravine",
-   "name": "Myanmar",
-   "kind": "incident",
-   "category": "accident",
-   "date": "2026-11-30",
-   "news_at": "2026-11-30T09:54:21+00:00",
-   "owners": [
-    "ABC (Australia)",
-    "Euronews",
-    "Disney (ABC News)"
-   ],
-   "fame": 75000,
-   "news": 75000,
+   "qid": "Q142278417",
+   "title": "Iowa lead azide detonation",
+   "fame": 25000,
    "views": 0,
    "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-11-30T19:03:05+00:00",
    "headlines": [
-    "At least 24 dead after Myanmar school bus plunges into ravine",
-    "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
-    "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
+    "EPA says no detectable lead found in air samples after Iowa detonation"
    ],
    "region": "world",
-   "india_link": false,
-   "label_hi": null,
+   "via": [
+    "google-news:EPA says no detectable lead found in air samples after Iowa detonation",
+    "outlet:NBCUniversal"
+   ],
+   "owners": [
+    "NBCUniversal"
+   ],
    "reports": [
     {
-     "title": "At least 24 dead after Myanmar school bus plunges into ravine",
-     "url": "https://www.abc.net.au/news/2026-11-30/fatal-myanmar-bus-crash-near-mandalay/107444250",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-30T07:46:45+00:00"
-    },
-    {
-     "title": "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
-     "url": "https://www.euronews.com/2026/11/30/myanmar-bus-carrying-high-school-students-crashes-into-ravine-killing-at-least-24",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-30T08:43:54+00:00"
-    },
-    {
-     "title": "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
-     "url": "https://abcnews.com/International/wireStory/bus-school-trip-crashes-myanmar-ravine-killing-24-138525744",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
+     "title": "EPA says no detectable lead found in air samples after Iowa detonation",
+     "url": "https://www.nbcnews.com/news/us-news/epa-no-lead-air-samples-iowa-detonation-rcna611957",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
      "group": "national",
      "lang": "en",
-     "at": "2026-11-30T09:54:21+00:00"
+     "at": "2026-11-30T19:03:05+00:00"
     }
    ],
-   "via": [
-    "outlet:ABC (Australia)",
-    "outlet:Euronews",
-    "outlet:Disney (ABC News)"
+   "id": "wk-Q142278417",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-11-25",
+   "coords": [
+    40.80944444,
+    -91.26888889
    ],
-   "emerging": true,
-   "article": null
+   "has_coords": true
   }
  ],
- "outlet_note": "outlets: 748 headlines from 30 feeds (21 owners), 23 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261130-myanmar-accident"
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 504 (used the list from 0.4 h ago, 122 people)"
+ ],
+ "outlets": {
+  "headlines": 744,
+  "feeds": 30,
+  "owners": 21,
+  "matched": 25,
+  "corroborated": 1
+ },
+ "emerging": [],
+ "outlet_note": "outlets: 744 headlines from 30 feeds (21 owners), 25 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
