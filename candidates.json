@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T01:25:50+00:00",
+ "at": "2026-11-30T01:54:35+00:00",
  "quakes": [],
  "trending": [
   {
@@ -23,25 +23,45 @@
    "date": "2026-11-27"
   },
   {
+   "qid": "Q7119473",
+   "title": "P. J. Gallagher (comedian)",
+   "fame": 156034,
+   "views": 156034,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-11-28"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q7119473",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-27"
+  },
+  {
    "qid": "Q453330",
    "title": "Mike Love",
-   "fame": 300000,
+   "fame": 150000,
    "views": 0,
    "traffic": 0,
-   "news": 300000,
+   "news": 150000,
    "news_at": "2026-11-30T00:34:11+00:00",
    "headlines": [
-    "Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85",
-    "Beach Boys co-founder and singer Mike Love dies aged 85",
     "Mike Love, co-founder of the Beach Boys, dies at 85",
     "The Beach Boys co-founder Mike Love dies aged 85",
-    "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85"
+    "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
+    "US musician and Beach Boys co-founder Mike Love dies at 85",
+    "Beach Boys co-founder Mike Love dies"
    ],
    "region": "world",
    "via": [
-    "google-news:Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85",
-    "google-news:Beach Boys co-founder and singer Mike Love dies aged 85",
     "google-news:Mike Love, co-founder of the Beach Boys, dies at 85",
+    "google-news:The Beach Boys co-founder Mike Love dies aged 85",
+    "google-news:Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
     "outlet:Paramount (CBS)",
     "outlet:BBC",
     "outlet:Euronews",
@@ -145,26 +165,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-28"
-  },
-  {
-   "qid": "Q7119473",
-   "title": "P. J. Gallagher (comedian)",
-   "fame": 156034,
-   "views": 156034,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-11-28"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q7119473",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-27"
   },
   {
    "qid": "Q142084937",
@@ -332,35 +332,40 @@
  "hazards": [],
  "candidates": [
   {
-   "qid": "Q142084937",
-   "title": "2026 Bangladesh garment workers protests",
-   "fame": 50000,
-   "views": 0,
+   "qid": "Q7119473",
+   "title": "P. J. Gallagher (comedian)",
+   "fame": 156034,
+   "views": 156034,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-11-30T00:00:00+00:00",
+   "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-current-events-2026-11-29"
+    "wikipedia-top-2026-11-28"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q142084937-2026w49",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-11-30",
-   "coords": null,
-   "has_coords": false
+   "id": "wk-Q7119473",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-27"
   }
  ],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 666,
+  "headlines": 667,
   "feeds": 29,
   "owners": 21,
-  "matched": 34,
+  "matched": 35,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 666 headlines from 29 feeds (21 owners), 34 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 667 headlines from 29 feeds (21 owners), 35 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
