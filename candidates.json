@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T06:55:17+00:00",
+ "at": "2026-11-30T07:26:11+00:00",
  "quakes": [],
  "trending": [
   {
@@ -11,18 +11,18 @@
    "news": 400000,
    "news_at": "2026-11-30T01:53:43+00:00",
    "headlines": [
-    "Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85",
-    "Beach Boys co-founder and singer Mike Love dies aged 85",
     "Beach Boys co-founder Mike Love went into cardiac arrest before his death at 85",
+    "Mike Love, singer-songwriter with the Beach Boys who became reviled for suing his bandmates",
     "Mike Love, co-founder of the Beach Boys, dies at 85",
-    "The Beach Boys co-founder Mike Love dies aged 85"
+    "The Beach Boys co-founder Mike Love dies aged 85",
+    "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-11-29",
-    "google-news:Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85",
-    "google-news:Beach Boys co-founder and singer Mike Love dies aged 85",
     "google-news:Beach Boys co-founder Mike Love went into cardiac arrest before his death at 85",
+    "google-news:Mike Love, singer-songwriter with the Beach Boys who became reviled for suing his bandmates",
+    "google-news:Mike Love, co-founder of the Beach Boys, dies at 85",
     "outlet:Fox Corporation",
     "outlet:Paramount (CBS)",
     "outlet:BBC",
@@ -284,6 +284,26 @@
    "date": "2026-11-23"
   },
   {
+   "qid": "Q8021416",
+   "title": "Willie Carr",
+   "fame": 14011,
+   "views": 14011,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-11-29"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q8021416",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-29"
+  },
+  {
    "qid": "Q27919789",
    "title": "Oluranti Adebule",
    "fame": 10098,
@@ -345,12 +365,33 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q8021416",
+   "title": "Willie Carr",
+   "fame": 14011,
+   "views": 14011,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-11-29"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q8021416",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-29"
+  }
+ ],
  "outlets": {
   "headlines": 665,
   "feeds": 30,
   "owners": 21,
-  "matched": 26,
+  "matched": 27,
   "corroborated": 2
  },
  "emerging": [
@@ -441,5 +482,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 665 headlines from 30 feeds (21 owners), 26 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261129-california-earthquake"
+ "outlet_note": "outlets: 665 headlines from 30 feeds (21 owners), 27 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261129-california-earthquake"
 }
