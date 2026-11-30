@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T17:57:40+00:00",
+ "at": "2026-11-30T18:29:05+00:00",
  "quakes": [],
  "trending": [
   {
@@ -85,93 +85,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-27"
-  },
-  {
-   "id": "nw-20261129-los-angeles-earthquake",
-   "qid": null,
-   "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-   "name": "Los Angeles",
-   "kind": "incident",
-   "category": "earthquake",
-   "date": "2026-11-29",
-   "news_at": "2026-11-30T17:13:04+00:00",
-   "owners": [
-    "Euronews",
-    "Independent Digital News",
-    "BBC"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Strongest Southern California quake since 2014 shakes Los Angeles area",
-    "More than 100 aftershocks recorded after 5.0 earthquake rocks Los Angeles",
-    "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-    "Los Angeles residents brace for evacuations and flooding after earthquake chaos"
-   ],
-   "places": [
-    "Angeles",
-    "California"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-     "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-30T10:37:42+00:00"
-    },
-    {
-     "title": "Los Angeles residents brace for evacuations and flooding after earthquake chaos",
-     "url": "https://www.independent.co.uk/news/world/americas/los-angeles-flood-warning-storm-weather-earthquake-b3094064.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-30T17:13:04+00:00"
-    },
-    {
-     "title": "More than 100 aftershocks recorded after 5.0 earthquake rocks Los Angeles",
-     "url": "https://www.independent.co.uk/news/world/americas/los-angeles-earthquake-aftershocks-b3093524.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-29T18:30:42+00:00"
-    },
-    {
-     "title": "Strongest Southern California quake since 2014 shakes Los Angeles area",
-     "url": "https://www.euronews.com/video/2026/11/29/strongest-southern-california-quake-since-2014-shakes-los-angeles-area",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-29T18:14:13+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Euronews",
-    "outlet:Independent Digital News",
-    "outlet:BBC"
-   ],
-   "emerging": true,
-   "article": null
   },
   {
    "id": "nw-20261130-myanmar-accident",
@@ -309,6 +222,46 @@
    "date": "2026-11-23"
   },
   {
+   "qid": "Q8021416",
+   "title": "Willie Carr",
+   "fame": 14011,
+   "views": 14011,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-11-29"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q8021416",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-29"
+  },
+  {
+   "qid": "Q27919789",
+   "title": "Oluranti Adebule",
+   "fame": 10098,
+   "views": 10098,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-11-29"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q27919789",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-28"
+  },
+  {
    "qid": "Q4755286",
    "title": "Andrea Stewart-Cousins",
    "fame": 9284,
@@ -350,125 +303,18 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q142084937",
-   "title": "2026 Bangladesh garment workers protests",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-11-30T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-11-29"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142084937-2026w49",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-11-30",
-   "coords": null,
-   "has_coords": false
-  }
+ "candidates": [],
+ "trend_errors": [
+  "outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss"
  ],
  "outlets": {
-  "headlines": 742,
-  "feeds": 30,
-  "owners": 21,
-  "matched": 21,
-  "corroborated": 3
+  "headlines": 717,
+  "feeds": 29,
+  "owners": 20,
+  "matched": 20,
+  "corroborated": 2
  },
  "emerging": [
-  {
-   "id": "nw-20261129-los-angeles-earthquake",
-   "qid": null,
-   "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-   "name": "Los Angeles",
-   "kind": "incident",
-   "category": "earthquake",
-   "date": "2026-11-29",
-   "news_at": "2026-11-30T17:13:04+00:00",
-   "owners": [
-    "Euronews",
-    "Independent Digital News",
-    "BBC"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Strongest Southern California quake since 2014 shakes Los Angeles area",
-    "More than 100 aftershocks recorded after 5.0 earthquake rocks Los Angeles",
-    "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-    "Los Angeles residents brace for evacuations and flooding after earthquake chaos"
-   ],
-   "places": [
-    "Angeles",
-    "California"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-     "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-11-30T10:37:42+00:00"
-    },
-    {
-     "title": "Los Angeles residents brace for evacuations and flooding after earthquake chaos",
-     "url": "https://www.independent.co.uk/news/world/americas/los-angeles-flood-warning-storm-weather-earthquake-b3094064.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-30T17:13:04+00:00"
-    },
-    {
-     "title": "More than 100 aftershocks recorded after 5.0 earthquake rocks Los Angeles",
-     "url": "https://www.independent.co.uk/news/world/americas/los-angeles-earthquake-aftershocks-b3093524.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-29T18:30:42+00:00"
-    },
-    {
-     "title": "Strongest Southern California quake since 2014 shakes Los Angeles area",
-     "url": "https://www.euronews.com/video/2026/11/29/strongest-southern-california-quake-since-2014-shakes-los-angeles-area",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-11-29T18:14:13+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Euronews",
-    "outlet:Independent Digital News",
-    "outlet:BBC"
-   ],
-   "emerging": true,
-   "article": null
-  },
   {
    "id": "nw-20261130-myanmar-accident",
    "qid": null,
@@ -543,5 +389,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 742 headlines from 30 feeds (21 owners), 21 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261129-los-angeles-earthquake, nw-20261130-myanmar-accident"
+ "outlet_note": "outlets: 717 headlines from 29 feeds (20 owners), 20 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261130-myanmar-accident"
 }
