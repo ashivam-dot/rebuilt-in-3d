@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T04:54:41+00:00",
+ "at": "2026-11-30T05:25:33+00:00",
  "quakes": [],
  "trending": [
   {
@@ -12,7 +12,7 @@
    "news_at": "2026-11-30T01:53:43+00:00",
    "headlines": [
     "Fans remember the Beach Boys’ record-setting Rhode Island concert after Mike Love’s death",
-    "Mike Love, singer-songwriter with the Beach Boys who became reviled for suing his bandmates",
+    "Beach Boys co-founder and singer Mike Love dies aged 85",
     "Beach Boys co-founder Mike Love went into cardiac arrest before his death at 85",
     "Mike Love, co-founder of the Beach Boys, dies at 85",
     "The Beach Boys co-founder Mike Love dies aged 85"
@@ -21,7 +21,7 @@
    "via": [
     "wikipedia-top-2026-11-29",
     "google-news:Fans remember the Beach Boys’ record-setting Rhode Island concert after Mike Love’s death",
-    "google-news:Mike Love, singer-songwriter with the Beach Boys who became reviled for suing his bandmates",
+    "google-news:Beach Boys co-founder and singer Mike Love dies aged 85",
     "google-news:Beach Boys co-founder Mike Love went into cardiac arrest before his death at 85",
     "outlet:Fox Corporation",
     "outlet:Paramount (CBS)",
@@ -148,6 +148,83 @@
    "date": "2026-11-27"
   },
   {
+   "id": "nw-20261130-alaska-earthquake",
+   "qid": null,
+   "title": "Tsunami warning issued after massive 7.4-magnitude earthquake strikes near Alaska",
+   "name": "Alaska",
+   "kind": "incident",
+   "category": "earthquake",
+   "date": "2026-11-30",
+   "news_at": "2026-11-30T04:57:09+00:00",
+   "owners": [
+    "NDTV",
+    "Disney (ABC News)",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "7.5 Magnitude Earthquake Strikes Near Alaska, Tsunami Warning Issued",
+    "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts tsunami warning",
+    "Tsunami warning issued after massive 7.4-magnitude earthquake strikes near Alaska"
+   ],
+   "places": [
+    "Tsunami",
+    "Warning",
+    "Issued"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Tsunami warning issued after massive 7.4-magnitude earthquake strikes near Alaska",
+     "url": "https://www.independent.co.uk/news/world/americas/alaska-earthquake-tsunami-warning-today-latest-news-b3093648.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-30T04:57:09+00:00"
+    },
+    {
+     "title": "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts tsunami warning",
+     "url": "https://abcnews.com/US/magnitude-75-earthquake-alaskas-aleutian-islands-prompts-tsunami/story?id=138523925",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-30T04:50:04+00:00"
+    },
+    {
+     "title": "7.5 Magnitude Earthquake Strikes Near Alaska, Tsunami Warning Issued",
+     "url": "https://www.ndtv.com/world-news/alaska-earthquake-tsunami-warning-7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued-12394661#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-11-30T04:22:30+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NDTV",
+    "outlet:Disney (ABC News)",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q142084937",
    "title": "2026 Bangladesh garment workers protests",
    "fame": 50000,
@@ -271,57 +348,92 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q142084937",
-   "title": "2026 Bangladesh garment workers protests",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-11-30T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-11-29"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142084937-2026w49",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-11-30",
-   "coords": null,
-   "has_coords": false
-  },
-  {
-   "qid": "Q27919789",
-   "title": "Oluranti Adebule",
-   "fame": 10098,
-   "views": 10098,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-11-29"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q27919789",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-28"
-  }
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 666,
+  "headlines": 668,
   "feeds": 30,
   "owners": 21,
-  "matched": 31,
-  "corroborated": 1
+  "matched": 33,
+  "corroborated": 2
  },
- "emerging": [],
- "outlet_note": "outlets: 666 headlines from 30 feeds (21 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "emerging": [
+  {
+   "id": "nw-20261130-alaska-earthquake",
+   "qid": null,
+   "title": "Tsunami warning issued after massive 7.4-magnitude earthquake strikes near Alaska",
+   "name": "Alaska",
+   "kind": "incident",
+   "category": "earthquake",
+   "date": "2026-11-30",
+   "news_at": "2026-11-30T04:57:09+00:00",
+   "owners": [
+    "NDTV",
+    "Disney (ABC News)",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "7.5 Magnitude Earthquake Strikes Near Alaska, Tsunami Warning Issued",
+    "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts tsunami warning",
+    "Tsunami warning issued after massive 7.4-magnitude earthquake strikes near Alaska"
+   ],
+   "places": [
+    "Tsunami",
+    "Warning",
+    "Issued"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Tsunami warning issued after massive 7.4-magnitude earthquake strikes near Alaska",
+     "url": "https://www.independent.co.uk/news/world/americas/alaska-earthquake-tsunami-warning-today-latest-news-b3093648.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-30T04:57:09+00:00"
+    },
+    {
+     "title": "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts tsunami warning",
+     "url": "https://abcnews.com/US/magnitude-75-earthquake-alaskas-aleutian-islands-prompts-tsunami/story?id=138523925",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-30T04:50:04+00:00"
+    },
+    {
+     "title": "7.5 Magnitude Earthquake Strikes Near Alaska, Tsunami Warning Issued",
+     "url": "https://www.ndtv.com/world-news/alaska-earthquake-tsunami-warning-7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued-12394661#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-11-30T04:22:30+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NDTV",
+    "outlet:Disney (ABC News)",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 668 headlines from 30 feeds (21 owners), 33 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261130-alaska-earthquake"
 }
