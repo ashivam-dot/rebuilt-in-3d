@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T10:25:29+00:00",
+ "at": "2026-11-30T10:56:04+00:00",
  "quakes": [],
  "trending": [
   {
@@ -11,18 +11,18 @@
    "news": 375000,
    "news_at": "2026-11-30T01:53:43+00:00",
    "headlines": [
-    "Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85",
-    "Mike Love, singer-songwriter with the Beach Boys who became reviled for suing his bandmates",
     "Beach Boys co-founder Mike Love went into cardiac arrest before his death at 85",
+    "Mike Love, singer-songwriter with the Beach Boys who became reviled for suing his bandmates",
     "Mike Love, co-founder of the Beach Boys, dies at 85",
-    "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85"
+    "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
+    "Mike Love, Beach Boys co-founder, has died aged 85"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-11-29",
-    "google-news:Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85",
-    "google-news:Mike Love, singer-songwriter with the Beach Boys who became reviled for suing his bandmates",
     "google-news:Beach Boys co-founder Mike Love went into cardiac arrest before his death at 85",
+    "google-news:Mike Love, singer-songwriter with the Beach Boys who became reviled for suing his bandmates",
+    "google-news:Mike Love, co-founder of the Beach Boys, dies at 85",
     "outlet:Fox Corporation",
     "outlet:Paramount (CBS)",
     "outlet:Euronews",
@@ -133,28 +133,22 @@
    "date": "2026-11-30",
    "news_at": "2026-11-30T10:12:29+00:00",
    "owners": [
-    "NDTV",
     "ABC (Australia)",
     "Disney (ABC News)",
     "Euronews",
     "Al Jazeera Media Network"
    ],
-   "fame": 125000,
-   "news": 125000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "24 Killed After Bus Carrying School Students Crashes Into Ravine In Myanmar",
     "At least 24 dead after Myanmar school bus plunges into ravine",
     "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
     "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
     "Bus carrying students and school staff crashes in Myanmar, killing 24"
    ],
-   "places": [
-    "Bus",
-    "Carrying",
-    "School"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -204,24 +198,89 @@
      "group": "national",
      "lang": "en",
      "at": "2026-11-30T08:00:52+00:00"
-    },
-    {
-     "title": "24 Killed After Bus Carrying School Students Crashes Into Ravine In Myanmar",
-     "url": "https://www.ndtv.com/world-news/myanmar-bus-crash-24-killed-after-bus-carrying-school-students-teachers-crashes-into-ravine-in-myanmar-12395219#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-11-30T06:29:40+00:00"
     }
    ],
    "via": [
-    "outlet:NDTV",
     "outlet:ABC (Australia)",
     "outlet:Disney (ABC News)",
     "outlet:Euronews",
     "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261129-los-angeles-earthquake",
+   "qid": null,
+   "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+   "name": "Los Angeles",
+   "kind": "incident",
+   "category": "earthquake",
+   "date": "2026-11-29",
+   "news_at": "2026-11-30T10:37:42+00:00",
+   "owners": [
+    "Euronews",
+    "Independent Digital News",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Strongest Southern California quake since 2014 shakes Los Angeles area",
+    "More than 100 aftershocks recorded after 5.0 earthquake rocks Los Angeles",
+    "More than 100 aftershocks so far recorded after Los Angeles earthquake"
+   ],
+   "places": [
+    "Angeles",
+    "California"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+     "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-11-30T10:37:42+00:00"
+    },
+    {
+     "title": "More than 100 aftershocks recorded after 5.0 earthquake rocks Los Angeles",
+     "url": "https://www.independent.co.uk/news/world/americas/los-angeles-earthquake-aftershocks-b3093524.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-29T18:30:42+00:00"
+    },
+    {
+     "title": "Strongest Southern California quake since 2014 shakes Los Angeles area",
+     "url": "https://www.euronews.com/video/2026/11/29/strongest-southern-california-quake-since-2014-shakes-los-angeles-area",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-29T18:14:13+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Euronews",
+    "outlet:Independent Digital News",
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
@@ -372,11 +431,11 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 673,
+  "headlines": 675,
   "feeds": 30,
   "owners": 21,
-  "matched": 26,
-  "corroborated": 2
+  "matched": 27,
+  "corroborated": 3
  },
  "emerging": [
   {
@@ -389,28 +448,22 @@
    "date": "2026-11-30",
    "news_at": "2026-11-30T10:12:29+00:00",
    "owners": [
-    "NDTV",
     "ABC (Australia)",
     "Disney (ABC News)",
     "Euronews",
     "Al Jazeera Media Network"
    ],
-   "fame": 125000,
-   "news": 125000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "24 Killed After Bus Carrying School Students Crashes Into Ravine In Myanmar",
     "At least 24 dead after Myanmar school bus plunges into ravine",
     "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
     "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
     "Bus carrying students and school staff crashes in Myanmar, killing 24"
    ],
-   "places": [
-    "Bus",
-    "Carrying",
-    "School"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -460,20 +513,9 @@
      "group": "national",
      "lang": "en",
      "at": "2026-11-30T08:00:52+00:00"
-    },
-    {
-     "title": "24 Killed After Bus Carrying School Students Crashes Into Ravine In Myanmar",
-     "url": "https://www.ndtv.com/world-news/myanmar-bus-crash-24-killed-after-bus-carrying-school-students-teachers-crashes-into-ravine-in-myanmar-12395219#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-11-30T06:29:40+00:00"
     }
    ],
    "via": [
-    "outlet:NDTV",
     "outlet:ABC (Australia)",
     "outlet:Disney (ABC News)",
     "outlet:Euronews",
@@ -481,7 +523,83 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261129-los-angeles-earthquake",
+   "qid": null,
+   "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+   "name": "Los Angeles",
+   "kind": "incident",
+   "category": "earthquake",
+   "date": "2026-11-29",
+   "news_at": "2026-11-30T10:37:42+00:00",
+   "owners": [
+    "Euronews",
+    "Independent Digital News",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Strongest Southern California quake since 2014 shakes Los Angeles area",
+    "More than 100 aftershocks recorded after 5.0 earthquake rocks Los Angeles",
+    "More than 100 aftershocks so far recorded after Los Angeles earthquake"
+   ],
+   "places": [
+    "Angeles",
+    "California"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+     "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-11-30T10:37:42+00:00"
+    },
+    {
+     "title": "More than 100 aftershocks recorded after 5.0 earthquake rocks Los Angeles",
+     "url": "https://www.independent.co.uk/news/world/americas/los-angeles-earthquake-aftershocks-b3093524.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-29T18:30:42+00:00"
+    },
+    {
+     "title": "Strongest Southern California quake since 2014 shakes Los Angeles area",
+     "url": "https://www.euronews.com/video/2026/11/29/strongest-southern-california-quake-since-2014-shakes-los-angeles-area",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-29T18:14:13+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Euronews",
+    "outlet:Independent Digital News",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 673 headlines from 30 feeds (21 owners), 26 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261130-myanmar-accident"
+ "outlet_note": "outlets: 675 headlines from 30 feeds (21 owners), 27 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261130-myanmar-accident, nw-20261129-los-angeles-earthquake"
 }
