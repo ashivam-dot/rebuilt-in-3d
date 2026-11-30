@@ -1,9 +1,16 @@
 {
- "at": "2026-11-30T13:55:37+00:00",
+ "at": "2026-11-30T14:30:09+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 12 units today",
-  "watch: 0 candidates (0 quakes, 11 trending), 0 hazard alerts",
-  "outlets: 707 headlines from 30 feeds (21 owners), 22 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261130-myanmar-accident, nw-20261129-los-angeles-earthquake"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 13 units today",
+  "watch: 14 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 710 headlines from 30 feeds (21 owners), 23 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261130-myanmar-accident, nw-20261129-los-angeles-earthquake, nw-20261130-alaska-earthquake",
+  "quiet day (no Short yet today): 14 tribute candidates: Juary, Kitty Hart-Moxon, Doug Gjertsen, Allen Njie",
+  "trend radar errors: ['google news IN: HTTP 429', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
+  "skip wk-Q3714594: gate: no photo on Wikimedia Commons shows Doug Gjertsen's face (a tribute needs one)",
+  "skip wk-Q56678364: gate: no photo on Wikimedia Commons shows Allen Njie's face (a tribute needs one)",
+  "skip wk-Q2414596: gate: no photo on Wikimedia Commons shows Alfredo Escalera's face (a tribute needs one)",
+  "skip wk-Q1071060: gate: no draft passed the fact checks: line 5 (He moved back to Brazil in 2021 to manage the Santos U13s.): partly: The source states he managed the U13s 'up until 2021', which contradicts the implication that he moved there in 2021 to start that specific role (the source says he moved in 2021 to work in the youth setup generally). | second look: The source sentences contain a contradiction regarding the timeline. One sentence states h",
+  "nothing eligible to publish"
  ]
 }
