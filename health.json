@@ -1,9 +1,14 @@
 {
- "at": "2026-11-30T23:58:16+00:00",
+ "at": "2026-12-01T00:30:21+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 83 units today",
-  "watch: 0 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 762 headlines from 30 feeds (21 owners), 26 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 84 units today",
+  "watch: 2 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 762 headlines from 30 feeds (21 owners), 32 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261130-fort-hood-attack",
+  "trend radar errors: ['google news IN: HTTP 429']",
+  "ad-suitability x0.85 (attack, not breaking): nw-20261130-fort-hood-attack, nw-20261130-fort-hood-attack",
+  "skip nw-20261130-fort-hood-attack: gate: faceless: no free photo shows Fort Hood or the event itself (only 5 photos of places or things near it)",
+  "skip nw-20261130-fort-hood-attack: gate: faceless: no free photo shows Fort Hood or the event itself (only 5 photos of places or things near it)",
+  "nothing eligible to publish"
  ]
 }

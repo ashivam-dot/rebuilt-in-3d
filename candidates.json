@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T23:58:17+00:00",
+ "at": "2026-12-01T00:30:22+00:00",
  "quakes": [],
  "trending": [
   {
@@ -153,26 +153,81 @@
    "date": "2026-11-29"
   },
   {
-   "qid": "Q142084937",
-   "title": "2026 Bangladesh garment workers protests",
-   "fame": 50000,
+   "id": "nw-20261130-fort-hood-attack",
+   "qid": null,
+   "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+   "name": "Fort Hood",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-11-30",
+   "news_at": "2026-11-30T23:59:43+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "NBCUniversal",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
-   "news": 0,
-   "news_at": "2026-11-30T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-11-29"
+   "headlines": [
+    "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+    "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
+    "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan"
    ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142084937-2026w49",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-11-30",
-   "coords": null,
-   "has_coords": false
+   "places": [
+    "Hood",
+    "Nidal",
+    "Hasan"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-30T23:59:43+00:00"
+    },
+    {
+     "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
+     "url": "https://www.nbcnews.com/video/trump-admin-appeals-judge-s-ruling-to-pause-the-execution-of-fort-hood-shooter-274387525554",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-30T22:47:53+00:00"
+    },
+    {
+     "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-30T22:29:51+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:NBCUniversal",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "qid": "Q7119473",
@@ -332,14 +387,250 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261130-fort-hood-attack",
+   "qid": null,
+   "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+   "name": "Fort Hood",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-11-30",
+   "news_at": "2026-11-30T23:59:43+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "NBCUniversal",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+    "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
+    "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan"
+   ],
+   "places": [
+    "Hood",
+    "Nidal",
+    "Hasan"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-30T23:59:43+00:00"
+    },
+    {
+     "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
+     "url": "https://www.nbcnews.com/video/trump-admin-appeals-judge-s-ruling-to-pause-the-execution-of-fort-hood-shooter-274387525554",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-30T22:47:53+00:00"
+    },
+    {
+     "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-30T22:29:51+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:NBCUniversal",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261130-fort-hood-attack",
+   "qid": null,
+   "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+   "name": "Fort Hood",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-11-30",
+   "news_at": "2026-11-30T23:59:43+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "NBCUniversal",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+    "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
+    "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan"
+   ],
+   "places": [
+    "Hood",
+    "Nidal",
+    "Hasan"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-30T23:59:43+00:00"
+    },
+    {
+     "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
+     "url": "https://www.nbcnews.com/video/trump-admin-appeals-judge-s-ruling-to-pause-the-execution-of-fort-hood-shooter-274387525554",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-30T22:47:53+00:00"
+    },
+    {
+     "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-30T22:29:51+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:NBCUniversal",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "trend_errors": [
+  "google news IN: HTTP 429"
+ ],
  "outlets": {
   "headlines": 762,
   "feeds": 30,
   "owners": 21,
-  "matched": 26,
-  "corroborated": 1
+  "matched": 32,
+  "corroborated": 2
  },
- "emerging": [],
- "outlet_note": "outlets: 762 headlines from 30 feeds (21 owners), 26 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "emerging": [
+  {
+   "id": "nw-20261130-fort-hood-attack",
+   "qid": null,
+   "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+   "name": "Fort Hood",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-11-30",
+   "news_at": "2026-11-30T23:59:43+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "NBCUniversal",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+    "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
+    "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan"
+   ],
+   "places": [
+    "Hood",
+    "Nidal",
+    "Hasan"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-11-30T23:59:43+00:00"
+    },
+    {
+     "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
+     "url": "https://www.nbcnews.com/video/trump-admin-appeals-judge-s-ruling-to-pause-the-execution-of-fort-hood-shooter-274387525554",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-30T22:47:53+00:00"
+    },
+    {
+     "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-11-30T22:29:51+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:NBCUniversal",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 762 headlines from 30 feeds (21 owners), 32 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261130-fort-hood-attack"
 }
