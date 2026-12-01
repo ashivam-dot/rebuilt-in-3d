@@ -119,6 +119,7 @@ RULES = """RULES (all mandatory):
   ("Abha was also attacked", never "Abha was hit first"), and never moralise ("this tragedy reminds us").
 - Never say "we", "us" or "our": the narrator speaks to the whole world, not for any country. Retell an official's
   words with their name ("Carney said the nation is in mourning"), never as the narrator's own.
+- Total narration across all beats must be between 50 and 200 words (aim for 70 to 150 words).
 - Exactly {beats} beats, one for each PHOTO, and {lo} to {hi} words in total. Each beat is one or two spoken
   sentences of 12 to 20 words. Count the words before you answer.
 - Every beat must carry a specific fact from the SOURCE (a work, a place, a year, an honour, a choice they made);
