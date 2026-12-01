@@ -1,23 +1,21 @@
 {
- "at": "2026-12-01T00:30:22+00:00",
+ "at": "2026-12-01T01:00:09+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q453330",
    "title": "Mike Love",
-   "fame": 578230,
+   "fame": 453230,
    "views": 428230,
    "traffic": 0,
-   "news": 150000,
-   "news_at": "2026-11-30T18:57:00+00:00",
+   "news": 25000,
+   "news_at": "2026-11-30T13:40:55+00:00",
    "headlines": [
-    "Mike Love: Cause of death revealed after Beach Boys co-founder died aged 85",
     "Mike Love, co-founder of the Beach Boys, dies at 85"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-11-29",
-    "google-news:Mike Love: Cause of death revealed after Beach Boys co-founder died aged 85",
     "google-news:Mike Love, co-founder of the Beach Boys, dies at 85",
     "outlet:Paramount (CBS)"
    ],
@@ -160,20 +158,20 @@
    "kind": "incident",
    "category": "attack",
    "date": "2026-11-30",
-   "news_at": "2026-11-30T23:59:43+00:00",
+   "news_at": "2026-12-01T00:45:45+00:00",
    "owners": [
-    "Disney (ABC News)",
     "NBCUniversal",
-    "Al Jazeera Media Network"
+    "Al Jazeera Media Network",
+    "Disney (ABC News)"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
     "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
-    "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan"
+    "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+    "Federal judge blocks execution of Fort Hood shooter Nidal Hasan"
    ],
    "places": [
     "Hood",
@@ -201,6 +199,16 @@
      "at": "2026-11-30T23:59:43+00:00"
     },
     {
+     "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-01T00:45:45+00:00"
+    },
+    {
      "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
      "url": "https://www.nbcnews.com/video/trump-admin-appeals-judge-s-ruling-to-pause-the-execution-of-fort-hood-shooter-274387525554",
      "outlet": "NBC News",
@@ -209,22 +217,12 @@
      "group": "national",
      "lang": "en",
      "at": "2026-11-30T22:47:53+00:00"
-    },
-    {
-     "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
-     "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-30T22:29:51+00:00"
     }
    ],
    "via": [
-    "outlet:Disney (ABC News)",
     "outlet:NBCUniversal",
-    "outlet:Al Jazeera Media Network"
+    "outlet:Al Jazeera Media Network",
+    "outlet:Disney (ABC News)"
    ],
    "emerging": true,
    "article": null
@@ -389,168 +387,75 @@
  "hazards": [],
  "candidates": [
   {
-   "id": "nw-20261130-fort-hood-attack",
-   "qid": null,
-   "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
-   "name": "Fort Hood",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-11-30",
-   "news_at": "2026-11-30T23:59:43+00:00",
-   "owners": [
-    "Disney (ABC News)",
-    "NBCUniversal",
-    "Al Jazeera Media Network"
-   ],
+   "qid": "Q456856",
+   "title": "Thomas Noguchi",
    "fame": 75000,
-   "news": 75000,
    "views": 0,
    "traffic": 0,
+   "news": 75000,
+   "news_at": "2026-11-30T22:33:55+00:00",
    "headlines": [
-    "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
-    "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
-    "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan"
-   ],
-   "places": [
-    "Hood",
-    "Nidal",
-    "Hasan"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
+    "Thomas Noguchi, controversial coroner who performed autopsies on Marilyn Monroe and RFK, dies aged 99",
+    "Controversial former LA coroner Thomas Noguchi dies at 99",
+    "Thomas Noguchi, coroner who probed deaths of Marilyn Monroe, RFK and other stars, dies at 99"
    ],
    "region": "world",
-   "india_link": false,
-   "label_hi": null,
+   "via": [
+    "google-news:Thomas Noguchi, controversial coroner who performed autopsies on Marilyn Monroe and RFK, dies aged 99",
+    "google-news:Controversial former LA coroner Thomas Noguchi dies at 99",
+    "google-news:Thomas Noguchi, coroner who probed deaths of Marilyn Monroe, RFK and other stars, dies at 99",
+    "outlet:Guardian Media Group",
+    "outlet:Disney (ABC News)",
+    "outlet:Independent Digital News"
+   ],
+   "owners": [
+    "Guardian Media Group",
+    "Disney (ABC News)",
+    "Independent Digital News"
+   ],
    "reports": [
     {
-     "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
-     "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
+     "title": "Thomas Noguchi, controversial coroner who performed autopsies on Marilyn Monroe and RFK, dies aged 99",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/thomas-noguchi-coroner-dies-marilyn-monroe-rfk",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-11-30T23:59:43+00:00"
+     "at": "2026-11-30T22:33:55+00:00"
     },
     {
-     "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
-     "url": "https://www.nbcnews.com/video/trump-admin-appeals-judge-s-ruling-to-pause-the-execution-of-fort-hood-shooter-274387525554",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-30T22:47:53+00:00"
-    },
-    {
-     "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
-     "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
+     "title": "Controversial former LA coroner Thomas Noguchi dies at 99",
+     "url": "https://abcnews.com/Entertainment/wireStory/thomas-noguchi-coroner-probed-deaths-marilyn-monroe-rfk-138543763",
      "outlet": "ABC News",
      "outlet_hi": "एबीसी न्यूज़",
      "owner": "Disney (ABC News)",
      "group": "national",
      "lang": "en",
-     "at": "2026-11-30T22:29:51+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Disney (ABC News)",
-    "outlet:NBCUniversal",
-    "outlet:Al Jazeera Media Network"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261130-fort-hood-attack",
-   "qid": null,
-   "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
-   "name": "Fort Hood",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-11-30",
-   "news_at": "2026-11-30T23:59:43+00:00",
-   "owners": [
-    "Disney (ABC News)",
-    "NBCUniversal",
-    "Al Jazeera Media Network"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
-    "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
-    "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan"
-   ],
-   "places": [
-    "Hood",
-    "Nidal",
-    "Hasan"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
+     "at": "2026-11-30T21:30:19+00:00"
+    },
     {
-     "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
-     "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
+     "title": "Thomas Noguchi, coroner who probed deaths of Marilyn Monroe, RFK and other stars, dies at 99",
+     "url": "https://www.independent.co.uk/news/world/americas/sharon-tate-marilyn-monroe-los-angeles-john-belushi-frank-sinatra-b3094193.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-11-30T23:59:43+00:00"
-    },
-    {
-     "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
-     "url": "https://www.nbcnews.com/video/trump-admin-appeals-judge-s-ruling-to-pause-the-execution-of-fort-hood-shooter-274387525554",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-30T22:47:53+00:00"
-    },
-    {
-     "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
-     "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-30T22:29:51+00:00"
+     "at": "2026-11-30T21:02:59+00:00"
     }
    ],
-   "via": [
-    "outlet:Disney (ABC News)",
-    "outlet:NBCUniversal",
-    "outlet:Al Jazeera Media Network"
-   ],
-   "emerging": true,
-   "article": null
+   "id": "wk-Q456856",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-29"
   }
  ],
- "trend_errors": [
-  "google news IN: HTTP 429"
- ],
  "outlets": {
-  "headlines": 762,
+  "headlines": 764,
   "feeds": 30,
   "owners": 21,
-  "matched": 32,
+  "matched": 35,
   "corroborated": 2
  },
  "emerging": [
@@ -562,20 +467,20 @@
    "kind": "incident",
    "category": "attack",
    "date": "2026-11-30",
-   "news_at": "2026-11-30T23:59:43+00:00",
+   "news_at": "2026-12-01T00:45:45+00:00",
    "owners": [
-    "Disney (ABC News)",
     "NBCUniversal",
-    "Al Jazeera Media Network"
+    "Al Jazeera Media Network",
+    "Disney (ABC News)"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
     "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
-    "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan"
+    "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+    "Federal judge blocks execution of Fort Hood shooter Nidal Hasan"
    ],
    "places": [
     "Hood",
@@ -603,6 +508,16 @@
      "at": "2026-11-30T23:59:43+00:00"
     },
     {
+     "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-01T00:45:45+00:00"
+    },
+    {
      "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
      "url": "https://www.nbcnews.com/video/trump-admin-appeals-judge-s-ruling-to-pause-the-execution-of-fort-hood-shooter-274387525554",
      "outlet": "NBC News",
@@ -611,26 +526,16 @@
      "group": "national",
      "lang": "en",
      "at": "2026-11-30T22:47:53+00:00"
-    },
-    {
-     "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
-     "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-11-30T22:29:51+00:00"
     }
    ],
    "via": [
-    "outlet:Disney (ABC News)",
     "outlet:NBCUniversal",
-    "outlet:Al Jazeera Media Network"
+    "outlet:Al Jazeera Media Network",
+    "outlet:Disney (ABC News)"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 762 headlines from 30 feeds (21 owners), 32 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261130-fort-hood-attack"
+ "outlet_note": "outlets: 764 headlines from 30 feeds (21 owners), 35 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261130-fort-hood-attack"
 }
