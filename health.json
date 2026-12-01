@@ -1,10 +1,13 @@
 {
- "at": "2026-12-01T06:16:04+00:00",
+ "at": "2026-12-01T06:45:24+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 96 units today",
-  "watch: 1 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 764 headlines from 30 feeds (21 owners), 27 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261130-fort-hood-attack",
-  "hold wk-Q1151501: outside the world window"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 97 units today",
+  "watch: 3 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 759 headlines from 30 feeds (21 owners), 33 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261130-fort-hood-attack, nw-20261201-ai-assisted-cyberattack",
+  "trend radar errors: ['wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 114 people)']",
+  "hold wk-Q1151501: outside the world window",
+  "hold nw-20261201-ai-assisted-cyberattack: outside the world window",
+  "hold nw-20261201-ai-assisted-cyberattack: outside the world window"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T06:16:05+00:00",
+ "at": "2026-12-01T06:45:25+00:00",
  "quakes": [],
  "trending": [
   {
@@ -42,29 +42,42 @@
   {
    "qid": "Q1151501",
    "title": "Haloti Ngata",
-   "fame": 175000,
+   "fame": 200000,
    "views": 0,
    "traffic": 0,
-   "news": 175000,
-   "news_at": "2026-12-01T03:14:00+00:00",
+   "news": 200000,
+   "news_at": "2026-12-01T06:26:56+00:00",
    "headlines": [
     "Haloti Ngata dies at 42: Former Ravens star DT won Super Bowl XLVII with Baltimore",
+    "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
     "Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
     "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42"
    ],
    "region": "world",
    "via": [
     "google-news:Haloti Ngata dies at 42: Former Ravens star DT won Super Bowl XLVII with Baltimore",
+    "google-news:Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
     "google-news:Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
-    "google-news:Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42",
+    "outlet:NPR",
     "outlet:Guardian Media Group",
     "outlet:Fox Corporation"
    ],
    "owners": [
+    "NPR",
     "Guardian Media Group",
     "Fox Corporation"
    ],
    "reports": [
+    {
+     "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-01T06:26:56+00:00"
+    },
     {
      "title": "Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
      "url": "https://www.theguardian.com/sport/2026/nov/30/haloti-ngata-ravens-legend-and-super-bowl-champion-dies-at-age-of-42",
@@ -253,6 +266,78 @@
    "article": null
   },
   {
+   "id": "nw-20261201-ai-assisted-cyberattack",
+   "qid": null,
+   "title": "Canadian government detects suspected AI-assisted cyberattack",
+   "name": "AI-assisted",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-01",
+   "news_at": "2026-12-01T06:25:17+00:00",
+   "owners": [
+    "SCMP Group",
+    "NPR",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Canadian government detects suspected AI-assisted cyberattack",
+    "Canada detects suspected AI-assisted cyberattack and warns some services could go offline"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Canadian government detects suspected AI-assisted cyberattack",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-01T06:21:51+00:00"
+    },
+    {
+     "title": "Canada detects suspected AI-assisted cyberattack and warns some services could go offline",
+     "url": "https://www.independent.co.uk/news/world/americas/cyber-attack-canada-hacked-ai-b3094295.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-01T06:25:17+00:00"
+    },
+    {
+     "title": "Canadian government detects suspected AI-assisted cyberattack",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-01T04:05:16+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:NPR",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q7119473",
    "title": "P. J. Gallagher (comedian)",
    "fame": 45942,
@@ -371,26 +456,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-26"
-  },
-  {
-   "qid": "Q1317221",
-   "title": "Paul McGuinness",
-   "fame": 5000,
-   "views": 0,
-   "traffic": 5000,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-US:nme"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1317221",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-30"
   }
  ],
  "hazards": [],
@@ -398,29 +463,42 @@
   {
    "qid": "Q1151501",
    "title": "Haloti Ngata",
-   "fame": 175000,
+   "fame": 200000,
    "views": 0,
    "traffic": 0,
-   "news": 175000,
-   "news_at": "2026-12-01T03:14:00+00:00",
+   "news": 200000,
+   "news_at": "2026-12-01T06:26:56+00:00",
    "headlines": [
     "Haloti Ngata dies at 42: Former Ravens star DT won Super Bowl XLVII with Baltimore",
+    "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
     "Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
     "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42"
    ],
    "region": "world",
    "via": [
     "google-news:Haloti Ngata dies at 42: Former Ravens star DT won Super Bowl XLVII with Baltimore",
+    "google-news:Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
     "google-news:Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
-    "google-news:Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42",
+    "outlet:NPR",
     "outlet:Guardian Media Group",
     "outlet:Fox Corporation"
    ],
    "owners": [
+    "NPR",
     "Guardian Media Group",
     "Fox Corporation"
    ],
    "reports": [
+    {
+     "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-01T06:26:56+00:00"
+    },
     {
      "title": "Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
      "url": "https://www.theguardian.com/sport/2026/nov/30/haloti-ngata-ravens-legend-and-super-bowl-champion-dies-at-age-of-42",
@@ -446,14 +524,161 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-30"
+  },
+  {
+   "id": "nw-20261201-ai-assisted-cyberattack",
+   "qid": null,
+   "title": "Canadian government detects suspected AI-assisted cyberattack",
+   "name": "AI-assisted",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-01",
+   "news_at": "2026-12-01T06:25:17+00:00",
+   "owners": [
+    "SCMP Group",
+    "NPR",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Canadian government detects suspected AI-assisted cyberattack",
+    "Canada detects suspected AI-assisted cyberattack and warns some services could go offline"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Canadian government detects suspected AI-assisted cyberattack",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-01T06:21:51+00:00"
+    },
+    {
+     "title": "Canada detects suspected AI-assisted cyberattack and warns some services could go offline",
+     "url": "https://www.independent.co.uk/news/world/americas/cyber-attack-canada-hacked-ai-b3094295.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-01T06:25:17+00:00"
+    },
+    {
+     "title": "Canadian government detects suspected AI-assisted cyberattack",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-01T04:05:16+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:NPR",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261201-ai-assisted-cyberattack",
+   "qid": null,
+   "title": "Canadian government detects suspected AI-assisted cyberattack",
+   "name": "AI-assisted",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-01",
+   "news_at": "2026-12-01T06:25:17+00:00",
+   "owners": [
+    "SCMP Group",
+    "NPR",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Canadian government detects suspected AI-assisted cyberattack",
+    "Canada detects suspected AI-assisted cyberattack and warns some services could go offline"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Canadian government detects suspected AI-assisted cyberattack",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-01T06:21:51+00:00"
+    },
+    {
+     "title": "Canada detects suspected AI-assisted cyberattack and warns some services could go offline",
+     "url": "https://www.independent.co.uk/news/world/americas/cyber-attack-canada-hacked-ai-b3094295.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-01T06:25:17+00:00"
+    },
+    {
+     "title": "Canadian government detects suspected AI-assisted cyberattack",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-01T04:05:16+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:NPR",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 114 people)"
+ ],
  "outlets": {
-  "headlines": 764,
+  "headlines": 759,
   "feeds": 30,
   "owners": 21,
-  "matched": 27,
-  "corroborated": 3
+  "matched": 33,
+  "corroborated": 4
  },
  "emerging": [
   {
@@ -532,7 +757,79 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261201-ai-assisted-cyberattack",
+   "qid": null,
+   "title": "Canadian government detects suspected AI-assisted cyberattack",
+   "name": "AI-assisted",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-01",
+   "news_at": "2026-12-01T06:25:17+00:00",
+   "owners": [
+    "SCMP Group",
+    "NPR",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Canadian government detects suspected AI-assisted cyberattack",
+    "Canada detects suspected AI-assisted cyberattack and warns some services could go offline"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Canadian government detects suspected AI-assisted cyberattack",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-01T06:21:51+00:00"
+    },
+    {
+     "title": "Canada detects suspected AI-assisted cyberattack and warns some services could go offline",
+     "url": "https://www.independent.co.uk/news/world/americas/cyber-attack-canada-hacked-ai-b3094295.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-01T06:25:17+00:00"
+    },
+    {
+     "title": "Canadian government detects suspected AI-assisted cyberattack",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-01T04:05:16+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:NPR",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 764 headlines from 30 feeds (21 owners), 27 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261130-fort-hood-attack"
+ "outlet_note": "outlets: 759 headlines from 30 feeds (21 owners), 33 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261130-fort-hood-attack, nw-20261201-ai-assisted-cyberattack"
 }
