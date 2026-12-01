@@ -1,12 +1,11 @@
 {
- "at": "2026-12-01T21:59:57+00:00",
+ "at": "2026-12-01T22:29:29+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 131 units today",
-  "watch: 3 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 823 headlines from 30 feeds (21 owners), 38 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261201-california-flood",
-  "hold wp-2026_Mauritania_migrant_boat_disaster: last Short went out 1.6 h ago",
-  "hold nw-20261201-california-flood: last Short went out 1.6 h ago",
-  "hold nw-20261201-california-flood: last Short went out 1.6 h ago"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 132 units today",
+  "watch: 1 candidates (0 quakes, 11 trending), 0 hazard alerts",
+  "outlets: 830 headlines from 30 feeds (21 owners), 45 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
+  "skip wp-2026_Mauritania_migrant_boat_disaster: gate: neither Wikidata nor the infobox gives a date for this event",
+  "nothing eligible to publish"
  ]
 }
