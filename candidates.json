@@ -1,21 +1,21 @@
 {
- "at": "2026-12-01T12:00:43+00:00",
+ "at": "2026-12-01T12:31:12+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q1151501",
    "title": "Haloti Ngata",
-   "fame": 225000,
+   "fame": 250000,
    "views": 0,
    "traffic": 0,
-   "news": 225000,
-   "news_at": "2026-12-01T11:31:44+00:00",
+   "news": 250000,
+   "news_at": "2026-12-01T12:26:15+00:00",
    "headlines": [
     "Ravens great Haloti Ngata dies at 42",
     "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion dies at 42",
     "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
-    "Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
-    "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42"
+    "Former Baltimore Ravens legend Haloti Ngata dies at 42",
+    "Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42"
    ],
    "region": "world",
    "via": [
@@ -24,12 +24,14 @@
     "google-news:Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
     "outlet:Disney (ABC News)",
     "outlet:NPR",
+    "outlet:Paramount (CBS)",
     "outlet:Guardian Media Group",
     "outlet:Fox Corporation"
    ],
    "owners": [
     "Disney (ABC News)",
     "NPR",
+    "Paramount (CBS)",
     "Guardian Media Group",
     "Fox Corporation"
    ],
@@ -42,7 +44,7 @@
      "owner": "Disney (ABC News)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-01T11:31:44+00:00"
+     "at": "2026-12-01T12:26:15+00:00"
     },
     {
      "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
@@ -55,6 +57,16 @@
      "at": "2026-12-01T06:26:56+00:00"
     },
     {
+     "title": "Former Baltimore Ravens legend Haloti Ngata dies at 42",
+     "url": "https://www.cbsnews.com/news/former-baltimore-ravens-defensive-lineman-haloti-ngata-dies-at-42/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-01T04:20:00+00:00"
+    },
+    {
      "title": "Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
      "url": "https://www.theguardian.com/sport/2026/nov/30/haloti-ngata-ravens-legend-and-super-bowl-champion-dies-at-age-of-42",
      "outlet": "The Guardian",
@@ -65,7 +77,7 @@
      "at": "2026-12-01T02:50:49+00:00"
     },
     {
-     "title": "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42",
+     "title": "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age of 42",
      "url": "https://www.foxnews.com/outkick-sports/haloti-ngata-nfl-legend-baltimore-ravens-super-bowl-xlvii-champion-dead-age-42",
      "outlet": "Fox News",
      "outlet_hi": "फ़ॉक्स न्यूज़",
@@ -210,43 +222,6 @@
    "date": "2026-11-27"
   },
   {
-   "qid": "Q1317221",
-   "title": "Paul McGuinness",
-   "fame": 46342,
-   "views": 21342,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-01T10:31:00+00:00",
-   "headlines": [
-    "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-11-30",
-    "google-news:U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
-    "outlet:BBC"
-   ],
-   "owners": [
-    "BBC"
-   ],
-   "reports": [
-    {
-     "title": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
-     "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-01T10:31:00+00:00"
-    }
-   ],
-   "id": "wk-Q1317221",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-30"
-  },
-  {
    "qid": "Q7119473",
    "title": "P. J. Gallagher (comedian)",
    "fame": 26638,
@@ -301,6 +276,26 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-29"
+  },
+  {
+   "qid": "Q1317221",
+   "title": "Paul McGuinness",
+   "fame": 21342,
+   "views": 21342,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-11-30"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1317221",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-30"
   },
   {
    "qid": "Q4755286",
@@ -385,15 +380,11 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
-  "google news IN-nation: HTTP 429"
- ],
  "outlets": {
-  "headlines": 760,
-  "feeds": 29,
-  "owners": 20,
-  "matched": 34,
+  "headlines": 787,
+  "feeds": 30,
+  "owners": 21,
+  "matched": 29,
   "corroborated": 2
  },
  "emerging": [
@@ -470,5 +461,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 760 headlines from 29 feeds (20 owners), 34 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261201-ai-assisted-cyberattack"
+ "outlet_note": "outlets: 787 headlines from 30 feeds (21 owners), 29 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261201-ai-assisted-cyberattack"
 }
