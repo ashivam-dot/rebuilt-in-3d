@@ -1,9 +1,10 @@
 {
- "at": "2026-12-01T11:29:25+00:00",
+ "at": "2026-12-01T12:00:42+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 59 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 60 units today",
   "watch: 0 candidates (0 quakes, 11 trending), 0 hazard alerts",
-  "outlets: 784 headlines from 30 feeds (21 owners), 34 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261201-ai-assisted-cyberattack"
+  "outlets: 760 headlines from 29 feeds (20 owners), 34 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261201-ai-assisted-cyberattack",
+  "trend radar errors: ['outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss', 'google news IN-nation: HTTP 429']"
  ]
 }

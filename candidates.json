@@ -1,17 +1,18 @@
 {
- "at": "2026-12-01T11:29:26+00:00",
+ "at": "2026-12-01T12:00:43+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q1151501",
    "title": "Haloti Ngata",
-   "fame": 200000,
+   "fame": 225000,
    "views": 0,
    "traffic": 0,
-   "news": 200000,
-   "news_at": "2026-12-01T08:26:40+00:00",
+   "news": 225000,
+   "news_at": "2026-12-01T11:31:44+00:00",
    "headlines": [
     "Ravens great Haloti Ngata dies at 42",
+    "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion dies at 42",
     "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
     "Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
     "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42"
@@ -19,18 +20,30 @@
    "region": "world",
    "via": [
     "google-news:Ravens great Haloti Ngata dies at 42",
+    "google-news:Haloti Ngata, All-Pro defensive tackle and Super Bowl champion dies at 42",
     "google-news:Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
-    "google-news:Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
+    "outlet:Disney (ABC News)",
     "outlet:NPR",
     "outlet:Guardian Media Group",
     "outlet:Fox Corporation"
    ],
    "owners": [
+    "Disney (ABC News)",
     "NPR",
     "Guardian Media Group",
     "Fox Corporation"
    ],
    "reports": [
+    {
+     "title": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion dies at 42",
+     "url": "https://abcnews.com/Sports/wireStory/haloti-ngata-pro-defensive-tackle-super-bowl-champion-138553498",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-01T11:31:44+00:00"
+    },
     {
      "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
      "url": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
@@ -372,10 +385,14 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
+  "google news IN-nation: HTTP 429"
+ ],
  "outlets": {
-  "headlines": 784,
-  "feeds": 30,
-  "owners": 21,
+  "headlines": 760,
+  "feeds": 29,
+  "owners": 20,
   "matched": 34,
   "corroborated": 2
  },
@@ -453,5 +470,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 784 headlines from 30 feeds (21 owners), 34 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261201-ai-assisted-cyberattack"
+ "outlet_note": "outlets: 760 headlines from 29 feeds (20 owners), 34 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261201-ai-assisted-cyberattack"
 }
