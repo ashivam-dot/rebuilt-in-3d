@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T08:59:38+00:00",
+ "at": "2026-12-01T09:29:20+00:00",
  "quakes": [],
  "trending": [
   {
@@ -40,24 +40,43 @@
    "date": "2026-11-28"
   },
   {
+   "qid": "Q21642629",
+   "title": "Bronson Reed",
+   "fame": 133186,
+   "views": 133186,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-11-29"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q21642629",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-27"
+  },
+  {
    "qid": "Q1151501",
    "title": "Haloti Ngata",
-   "fame": 200000,
+   "fame": 75000,
    "views": 0,
    "traffic": 0,
-   "news": 200000,
-   "news_at": "2026-12-01T08:26:40+00:00",
+   "news": 75000,
+   "news_at": "2026-12-01T06:26:56+00:00",
    "headlines": [
-    "Ravens great Haloti Ngata dies at 42",
     "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
     "Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
     "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42"
    ],
    "region": "world",
    "via": [
-    "google-news:Ravens great Haloti Ngata dies at 42",
     "google-news:Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
     "google-news:Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
+    "google-news:Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42",
     "outlet:NPR",
     "outlet:Guardian Media Group",
     "outlet:Fox Corporation"
@@ -100,75 +119,6 @@
     }
    ],
    "id": "wk-Q1151501",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-30"
-  },
-  {
-   "qid": "Q21642629",
-   "title": "Bronson Reed",
-   "fame": 133186,
-   "views": 133186,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-11-29"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q21642629",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-27"
-  },
-  {
-   "qid": "Q142278417",
-   "title": "Iowa lead azide detonation",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-11-30T21:40:08+00:00",
-   "headlines": [
-    "Did Hegseth reject Black scientist's 'no-blast solution' to remove lead azide in Iowa?"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Did Hegseth reject Black scientist's 'no-blast solution' to remove lead azide in Iowa?"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142278417",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-11-25",
-   "coords": [
-    40.80944444,
-    -91.26888889
-   ],
-   "has_coords": true
-  },
-  {
-   "qid": "Q1317221",
-   "title": "Paul McGuinness",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-11-30T20:15:00+00:00",
-   "headlines": [
-    "Paul McGuinness obituary: manager and ‘fifth member’ of U2"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Paul McGuinness obituary: manager and ‘fifth member’ of U2"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1317221",
    "kind": "death",
    "category": "death",
    "date": "2026-11-30"
@@ -546,11 +496,18 @@
    "date": "2026-11-29"
   }
  ],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 755,
+  "headlines": 760,
   "feeds": 30,
   "owners": 21,
-  "matched": 34,
+  "matched": 30,
   "corroborated": 4
  },
  "emerging": [
@@ -704,5 +661,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 755 headlines from 30 feeds (21 owners), 34 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261130-fort-hood-attack, nw-20261201-ai-assisted-cyberattack"
+ "outlet_note": "outlets: 760 headlines from 30 feeds (21 owners), 30 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261130-fort-hood-attack, nw-20261201-ai-assisted-cyberattack"
 }
