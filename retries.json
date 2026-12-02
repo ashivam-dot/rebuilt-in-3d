@@ -1979,9 +1979,9 @@
   "kind": "incident"
  },
  "wk-Q7119473": {
-  "count": 4,
+  "count": 5,
   "reason": "gate: only 3 usable photos of PJ Gallagher on Wikimedia Commons (want 4)",
-  "at": "2026-11-30T01:57:35+00:00",
+  "at": "2026-12-02T02:43:11+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
@@ -2099,9 +2099,17 @@
   "kind": "incident"
  },
  "wp-2026_Mauritania_migrant_boat_disaster": {
-  "count": 1,
+  "count": 2,
   "reason": "gate: neither Wikidata nor the infobox gives a date for this event",
-  "at": "2026-12-01T22:34:00+00:00",
+  "at": "2026-12-02T02:42:56+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
+ },
+ "nw-20261201-california-flood": {
+  "count": 2,
+  "reason": "gate: faceless: no free photo shows California or the event itself (only 0 photos of places or things near it)",
+  "at": "2026-12-02T02:43:09+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"
