@@ -1,10 +1,12 @@
 {
- "at": "2026-12-02T06:50:40+00:00",
+ "at": "2026-12-02T07:00:57+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 197 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 198 units today",
   "watch: 1 candidates (0 quakes, 13 trending), 0 hazard alerts",
-  "outlets: 832 headlines from 30 feeds (21 owners), 73 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261201-california-flood",
-  "hold wk-Q5069763: outside the world window"
+  "outlets: 827 headlines from 30 feeds (21 owners), 71 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261201-california-flood",
+  "trend radar errors: ['wikidata recent deaths: HTTP 504 (used the list from 0.2 h ago, 110 people)']",
+  "skip wk-Q5069763: gate: only 1 usable photos of Jose Chameleone on Wikimedia Commons (want 4)",
+  "nothing eligible to publish"
  ]
 }
