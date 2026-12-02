@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T18:48:43+00:00",
+ "at": "2026-12-02T19:07:22+00:00",
  "quakes": [],
  "trending": [
   {
@@ -91,24 +91,24 @@
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 739423,
+   "fame": 864423,
    "views": 339423,
    "traffic": 0,
-   "news": 400000,
-   "news_at": "2026-12-02T18:31:17+00:00",
+   "news": 525000,
+   "news_at": "2026-12-02T18:39:53+00:00",
    "headlines": [
+    "Warren Buffet: World loses its ‘Oracle of Omaha’",
     "Stock market today: Dow, S&P 500, Nasdaq mixed as investors mourn Warren Buffett, AI rally stalls",
     "Warren Buffett’s stockpicking skills were matched by his killer zingers",
     "LeBron James pays emotional tribute to ‘dear friend’ Warren Buffett after billionaire’s death at 96",
-    "\"Shark Tank\" star and investor Kevin O'Leary on Warren Buffett's legacy",
-    "Warren Buffett obituary"
+    "\"Shark Tank\" star and investor Kevin O'Leary on Warren Buffett's legacy"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-01",
+    "google-news:Warren Buffet: World loses its ‘Oracle of Omaha’",
     "google-news:Stock market today: Dow, S&P 500, Nasdaq mixed as investors mourn Warren Buffett, AI rally stalls",
     "google-news:Warren Buffett’s stockpicking skills were matched by his killer zingers",
-    "google-news:LeBron James pays emotional tribute to ‘dear friend’ Warren Buffett after billionaire’s death at 96",
     "outlet:Independent Digital News",
     "outlet:Paramount (CBS)",
     "outlet:Guardian Media Group",
@@ -242,28 +242,61 @@
    "date": "2026-11-30"
   },
   {
-   "qid": null,
-   "title": "2026 Mauritania migrant boat disaster",
-   "fame": 125000,
+   "qid": "Q142278417",
+   "title": "Iowa lead azide detonation",
+   "fame": 175000,
    "views": 0,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-01T17:24:49+00:00",
+   "news": 175000,
+   "news_at": "2026-12-02T17:54:07+00:00",
    "headlines": [
-    "More than 220 migrants die after boat capsizes off Mauritania, official says"
+    "Lead azide detonation in Iowa shows no toxic plume, says independent University of Iowa team",
+    "Lead azide detonation in Iowa left no toxic dust, says independent testing team",
+    "Lead azide detonation in Iowa shows no toxic plume, says independent team"
    ],
    "region": "world",
    "via": [
-    "google-news:More than 220 migrants die after boat capsizes off Mauritania, official says"
+    "google-news:Lead azide detonation in Iowa shows no toxic plume, says independent University of Iowa team",
+    "google-news:Lead azide detonation in Iowa left no toxic dust, says independent testing team",
+    "google-news:Lead azide detonation in Iowa shows no toxic plume, says independent team",
+    "outlet:Guardian Media Group",
+    "outlet:Paramount (CBS)"
    ],
-   "owners": [],
-   "reports": [],
-   "id": "wp-2026_Mauritania_migrant_boat_disaster",
+   "owners": [
+    "Guardian Media Group",
+    "Paramount (CBS)"
+   ],
+   "reports": [
+    {
+     "title": "Lead azide detonation in Iowa left no toxic dust, says independent testing team",
+     "url": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-02T17:54:07+00:00"
+    },
+    {
+     "title": "Lead azide detonation in Iowa shows no toxic plume, says independent team",
+     "url": "https://www.cbsnews.com/news/university-iowa-independent-sampling-lead-azide-detonation-army-explosion/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-02T17:36:55+00:00"
+    }
+   ],
+   "id": "wk-Q142278417",
    "kind": "incident",
-   "category": "maritime",
-   "date": "2026-12-01",
-   "coords": null,
-   "has_coords": false
+   "category": "explosion",
+   "date": "2026-11-25",
+   "coords": [
+    40.80944444,
+    -91.26888889
+   ],
+   "has_coords": true
   },
   {
    "id": "nw-20261201-california-flood",
@@ -376,7 +409,7 @@
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-02",
-   "news_at": "2026-12-02T18:22:50+00:00",
+   "news_at": "2026-12-02T19:01:39+00:00",
    "owners": [
     "Deutsche Welle",
     "France Médias Monde",
@@ -416,7 +449,7 @@
      "owner": "BBC",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-02T18:22:50+00:00"
+     "at": "2026-12-02T19:01:39+00:00"
     },
     {
      "title": "Russia unleashes deadly drone attack on central Kyiv, damaging German embassy",
@@ -534,6 +567,57 @@
    "article": null
   },
   {
+   "qid": "Q5069763",
+   "title": "Jose Chameleone",
+   "fame": 69508,
+   "views": 19508,
+   "traffic": 0,
+   "news": 50000,
+   "news_at": "2026-12-02T12:58:22+00:00",
+   "headlines": [
+    "Ugandan music icon Jose Chameleone dies days before farewell concert",
+    "Ugandan music legend Jose Chameleone dies aged 47"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-01",
+    "google-news:Ugandan music icon Jose Chameleone dies days before farewell concert",
+    "google-news:Ugandan music legend Jose Chameleone dies aged 47",
+    "outlet:Disney (ABC News)",
+    "outlet:BBC"
+   ],
+   "owners": [
+    "Disney (ABC News)",
+    "BBC"
+   ],
+   "reports": [
+    {
+     "title": "Ugandan music icon Jose Chameleone dies days before farewell concert",
+     "url": "https://abcnews.com/International/wireStory/ugandan-music-icon-jose-chameleone-dies-days-farewell-138591103",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-02T12:58:22+00:00"
+    },
+    {
+     "title": "Ugandan music legend Jose Chameleone dies aged 47",
+     "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-02T09:25:26+00:00"
+    }
+   ],
+   "id": "wk-Q5069763",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-01"
+  },
+  {
    "qid": "Q453330",
    "title": "Mike Love",
    "fame": 59962,
@@ -596,65 +680,28 @@
    "date": "2026-11-27"
   },
   {
-   "qid": "Q142278417",
-   "title": "Iowa lead azide detonation",
+   "qid": null,
+   "title": "2026 Mauritania migrant boat disaster",
    "fame": 25000,
    "views": 0,
    "traffic": 0,
    "news": 25000,
-   "news_at": "2026-12-02T17:54:07+00:00",
+   "news_at": "2026-12-01T17:24:49+00:00",
    "headlines": [
-    "Lead azide detonation in Iowa left no toxic dust, says independent testing team"
+    "More than 220 migrants die after boat capsizes off Mauritania, official says"
    ],
    "region": "world",
    "via": [
-    "google-news:Lead azide detonation in Iowa left no toxic dust, says independent testing team",
-    "outlet:Guardian Media Group"
-   ],
-   "owners": [
-    "Guardian Media Group"
-   ],
-   "reports": [
-    {
-     "title": "Lead azide detonation in Iowa left no toxic dust, says independent testing team",
-     "url": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-02T17:54:07+00:00"
-    }
-   ],
-   "id": "wk-Q142278417",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-11-25",
-   "coords": [
-    40.80944444,
-    -91.26888889
-   ],
-   "has_coords": true
-  },
-  {
-   "qid": "Q5069763",
-   "title": "Jose Chameleone",
-   "fame": 19508,
-   "views": 19508,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-01"
+    "google-news:More than 220 migrants die after boat capsizes off Mauritania, official says"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q5069763",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-01"
+   "id": "wp-2026_Mauritania_migrant_boat_disaster",
+   "kind": "incident",
+   "category": "maritime",
+   "date": "2026-12-01",
+   "coords": null,
+   "has_coords": false
   },
   {
    "qid": "Q1317221",
@@ -803,11 +850,11 @@
   }
  ],
  "outlets": {
-  "headlines": 850,
+  "headlines": 848,
   "feeds": 30,
   "owners": 21,
-  "matched": 56,
-  "corroborated": 5
+  "matched": 54,
+  "corroborated": 7
  },
  "emerging": [
   {
@@ -921,7 +968,7 @@
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-02",
-   "news_at": "2026-12-02T18:22:50+00:00",
+   "news_at": "2026-12-02T19:01:39+00:00",
    "owners": [
     "Deutsche Welle",
     "France Médias Monde",
@@ -961,7 +1008,7 @@
      "owner": "BBC",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-02T18:22:50+00:00"
+     "at": "2026-12-02T19:01:39+00:00"
     },
     {
      "title": "Russia unleashes deadly drone attack on central Kyiv, damaging German embassy",
@@ -1079,5 +1126,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 850 headlines from 30 feeds (21 owners), 56 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261201-california-flood, nw-20261202-kyiv-strike, nw-20261202-jersey-attack"
+ "outlet_note": "outlets: 848 headlines from 30 feeds (21 owners), 54 matched to articles, 7 candidates with 2+ owners, 3 nw- stories (on): nw-20261201-california-flood, nw-20261202-kyiv-strike, nw-20261202-jersey-attack"
 }
