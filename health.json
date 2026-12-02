@@ -1,19 +1,14 @@
 {
- "at": "2026-12-02T17:17:47+00:00",
+ "at": "2026-12-02T18:09:39+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 22 units today",
-  "watch: 2 candidates (0 quakes, 16 trending), 0 hazard alerts",
-  "outlets: 849 headlines from 30 feeds (21 owners), 49 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261201-california-flood, nw-20261202-kyiv-strike",
-  "quiet day (no Short yet today): 1 tribute candidates: Vladimir Sangi",
-  "published wk-Q455018: https://www.youtube.com/shorts/TYePOB0Yx-s"
- ],
- "published": {
-  "video_id": "TYePOB0Yx-s",
-  "url": "https://www.youtube.com/shorts/TYePOB0Yx-s",
-  "title": "Maceo Parker, Funk and Soul Saxophonist, Dies at 83",
-  "privacy": "scheduled",
-  "publish_at": "2026-12-02T20:30:00Z",
-  "synthetic_declared": true
- }
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 23 units today",
+  "watch: 3 candidates (0 quakes, 19 trending), 0 hazard alerts",
+  "outlets: 849 headlines from 30 feeds (21 owners), 58 matched to articles, 7 candidates with 2+ owners, 3 nw- stories (on): nw-20261201-california-flood, nw-20261202-kyiv-strike, nw-20261202-jersey-attack",
+  "ad-suitability x0.85 (attack, not breaking): nw-20261202-jersey-attack, nw-20261202-jersey-attack, wp-2026_Kiev_drone_attack",
+  "skip nw-20261202-jersey-attack: gate: faceless: no free photo shows Jersey or the event itself (only 0 photos of places or things near it)",
+  "skip nw-20261202-jersey-attack: gate: faceless: no free photo shows Jersey or the event itself (only 0 photos of places or things near it)",
+  "wait wp-2026_Kiev_drone_attack: gate: the article is under 6 hours old; facts may still move (ready in 5.8 h)",
+  "nothing eligible to publish"
+ ]
 }
