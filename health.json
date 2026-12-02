@@ -1,12 +1,14 @@
 {
- "at": "2026-12-02T21:05:02+00:00",
+ "at": "2026-12-02T21:35:06+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 83 units today",
-  "watch: 1 candidates (0 quakes, 15 trending), 0 hazard alerts",
-  "outlets: 844 headlines from 30 feeds (21 owners), 54 matched to articles, 5 candidates with 2+ owners, 1 nw- stories (on): nw-20261202-kyiv-strike",
-  "trend radar errors: ['wikidata recent deaths: HTTP 502 (used the list from 0.5 h ago, 129 people)', \"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f913b6fda6\", 'google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
-  "hold wp-2026_Ocean_County_Shootings: last Short went out 0.8 h ago",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 84 units today",
+  "watch: 3 candidates (0 quakes, 16 trending), 0 hazard alerts",
+  "outlets: 802 headlines from 30 feeds (21 owners), 58 matched to articles, 5 candidates with 2+ owners, 1 nw- stories (on): nw-20261202-california-flood",
+  "trend radar errors: ['wikidata recent deaths: HTTP 504 (used the list from 1.0 h ago, 129 people)']",
+  "hold nw-20261202-california-flood: last Short went out 1.2 h ago",
+  "hold nw-20261202-california-flood: last Short went out 1.2 h ago",
+  "hold wp-2026_Ocean_County_Shootings: last Short went out 1.2 h ago",
   "ad-suitability x0.85 (attack, not breaking): wp-2026_Ocean_County_Shootings"
  ]
 }
