@@ -1,14 +1,14 @@
 {
- "at": "2026-12-02T22:35:59+00:00",
+ "at": "2026-12-02T23:05:44+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 86 units today",
-  "watch: 3 candidates (0 quakes, 18 trending), 0 hazard alerts",
-  "outlets: 835 headlines from 30 feeds (21 owners), 60 matched to articles, 6 candidates with 2+ owners, 2 nw- stories (on): nw-20261202-california-flood, nw-20261202-kyiv-strike",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 87 units today",
+  "watch: 3 candidates (0 quakes, 19 trending), 0 hazard alerts",
+  "outlets: 826 headlines from 30 feeds (21 owners), 63 matched to articles, 7 candidates with 2+ owners, 2 nw- stories (on): nw-20261202-california-flood, nw-20261202-kyiv-strike",
   "ad-suitability x0.85 (attack, not breaking): wp-2026_Ocean_County_Shootings",
-  "skip nw-20261202-california-flood: gate: faceless: no free photo shows California or the event itself (only 0 photos of places or things near it)",
-  "skip nw-20261202-california-flood: gate: faceless: no free photo shows California or the event itself (only 0 photos of places or things near it)",
-  "wait wp-2026_Ocean_County_Shootings: gate: the article is under 6 hours old; facts may still move (ready in 1.8 h)",
+  "skip wk-Q471128: gate: only 3 usable photos of Chi McBride on Wikimedia Commons (want 4)",
+  "skip wk-Q5069763: gate: only 1 usable photos of Jose Chameleone on Wikimedia Commons (want 4)",
+  "wait wp-2026_Ocean_County_Shootings: gate: the article is under 6 hours old; facts may still move (ready in 1.3 h)",
   "nothing eligible to publish"
  ]
 }
