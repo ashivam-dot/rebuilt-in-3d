@@ -1,9 +1,14 @@
 {
- "at": "2026-12-03T03:05:49+00:00",
+ "at": "2026-12-03T03:37:50+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 95 units today",
-  "watch: 0 candidates (0 quakes, 16 trending), 0 hazard alerts",
-  "outlets: 817 headlines from 29 feeds (21 owners), 58 matched to articles, 5 candidates with 2+ owners, 1 nw- stories (on): nw-20261202-kyiv-strike"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 96 units today",
+  "watch: 3 candidates (0 quakes, 14 trending), 0 hazard alerts",
+  "outlets: 812 headlines from 29 feeds (21 owners), 58 matched to articles, 5 candidates with 2+ owners, 1 nw- stories (on): nw-20261202-kyiv-strike",
+  "ad-suitability x0.85 (attack, not breaking): wp-2026_Ocean_County_shootings",
+  "skip wp-2026_Ocean_County_shootings: gate: only 3 usable photos of 2026 Ocean County shootings on Wikimedia Commons (want 4)",
+  "skip wk-Q3959420: gate: only 2 usable photos of Sherry Alberoni on Wikimedia Commons (want 4)",
+  "skip wk-Q377490: gate: no photo on Wikimedia Commons shows Adrienne Kennedy's face (a tribute needs one)",
+  "nothing eligible to publish"
  ]
 }
