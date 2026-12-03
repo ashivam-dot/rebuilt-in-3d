@@ -1,28 +1,28 @@
 {
- "at": "2026-12-03T04:34:58+00:00",
+ "at": "2026-12-03T05:05:42+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 2303088,
+   "fame": 2428088,
    "views": 1903088,
    "traffic": 0,
-   "news": 400000,
+   "news": 525000,
    "news_at": "2026-12-03T04:01:39+00:00",
    "headlines": [
-    "What happens to Warren Buffett’s vast wealth?",
+    "Warren Buffett Sold Coca-Cola As A Child, And Drank 5 Cans A Day As A Billionaire",
+    "Warren Buffett's death isn't expected to lead to big changes at Berkshire Hathaway right away",
     "Berkshire Hathaway faces its future without Warren Buffett",
     "Warren Buffett's India Story: Why He Never Bet Big On A Booming Economy",
-    "When Warren Buffett visited Bengaluru and promised to return at 100",
-    "Ilhan Omar pushes back on calling Warren Buffett an American icon a day after his death"
+    "When Warren Buffett visited Bengaluru and promised to return at 100"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-02",
-    "google-news:What happens to Warren Buffett’s vast wealth?",
+    "google-news:Warren Buffett Sold Coca-Cola As A Child, And Drank 5 Cans A Day As A Billionaire",
+    "google-news:Warren Buffett's death isn't expected to lead to big changes at Berkshire Hathaway right away",
     "google-news:Berkshire Hathaway faces its future without Warren Buffett",
-    "google-news:Warren Buffett's India Story: Why He Never Bet Big On A Booming Economy",
     "outlet:NDTV",
     "outlet:The Hindu Group",
     "outlet:Fox Corporation",
@@ -142,13 +142,12 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 1892466,
+   "fame": 1742466,
    "views": 1542466,
    "traffic": 0,
-   "news": 350000,
+   "news": 200000,
    "news_at": "2026-12-02T17:59:37+00:00",
    "headlines": [
-    "Oscar-winning actor Michael Caine dies at 93",
     "How Sir Michael Caine had the last laugh with his film flops",
     "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
     "Oscar winner Michael Caine dies aged 93",
@@ -157,31 +156,19 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-02",
-    "google-news:Oscar-winning actor Michael Caine dies at 93",
     "google-news:How Sir Michael Caine had the last laugh with his film flops",
     "google-news:Michael Caine, 2-time Oscar-winning actor, dies at age 93",
-    "outlet:BBC",
+    "google-news:Oscar winner Michael Caine dies aged 93",
     "outlet:Paramount (CBS)",
     "outlet:Deutsche Welle",
     "outlet:NBCUniversal"
    ],
    "owners": [
-    "BBC",
     "Paramount (CBS)",
     "Deutsche Welle",
     "NBCUniversal"
    ],
    "reports": [
-    {
-     "title": "How Sir Michael Caine had the last laugh with his film flops",
-     "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-02T17:59:37+00:00"
-    },
     {
      "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
      "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
@@ -221,26 +208,40 @@
   {
    "qid": "Q471128",
    "title": "Chi McBride",
-   "fame": 250372,
+   "fame": 275372,
    "views": 100372,
    "traffic": 0,
-   "news": 150000,
-   "news_at": "2026-12-03T00:49:17+00:00",
+   "news": 175000,
+   "news_at": "2026-12-03T04:50:17+00:00",
    "headlines": [
     "Chi McBride, actor known for roles in \"Boston Public\" and \"Hawaii Five-0,\" dies at age 65",
+    "Chi McBride, actor in Pushing Daisies, House and Hawaii Five-O, dies aged 65",
     "Chi McBride, \"Boston Public\" and \"Hawaii Five-0\" actor, dies at 65"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-02",
     "google-news:Chi McBride, actor known for roles in \"Boston Public\" and \"Hawaii Five-0,\" dies at age 65",
+    "google-news:Chi McBride, actor in Pushing Daisies, House and Hawaii Five-O, dies aged 65",
     "google-news:Chi McBride, \"Boston Public\" and \"Hawaii Five-0\" actor, dies at 65",
+    "outlet:Guardian Media Group",
     "outlet:Paramount (CBS)"
    ],
    "owners": [
+    "Guardian Media Group",
     "Paramount (CBS)"
    ],
    "reports": [
+    {
+     "title": "Chi McBride, actor in Pushing Daisies, House and Hawaii Five-O, dies aged 65",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/chi-mcbride-dies-aged-65-actor-in-pushing-daisies-house-and-hawaii-five-o",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-03T04:50:17+00:00"
+    },
     {
      "title": "Chi McBride, \"Boston Public\" and \"Hawaii Five-0\" actor, dies at 65",
      "url": "https://www.cbsnews.com/news/chi-mcbride-boston-public-hawaii-five-0-actor-dies-age-65/",
@@ -617,13 +618,168 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261202-kyiv-strike",
+   "qid": null,
+   "title": "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
+   "name": "Kyiv",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-02",
+   "news_at": "2026-12-03T04:14:57+00:00",
+   "owners": [
+    "Deutsche Welle",
+    "Fox Corporation",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
+    "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
+    "Ukraine-Russia war latest: German embassy in Kyiv hit by Moscow’s drones one day after UK site struck"
+   ],
+   "places": [
+    "Embassy"
+   ],
+   "attackers": [
+    "Moscow"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
+     "url": "https://www.dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-02T15:14:00+00:00"
+    },
+    {
+     "title": "Ukraine-Russia war latest: German embassy in Kyiv hit by Moscow’s drones one day after UK site struck",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-nato-german-embassy-strikes-b3095859.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-03T04:14:57+00:00"
+    },
+    {
+     "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
+     "url": "https://www.foxnews.com/world/center-kyiv-burning-russian-jet-powered-drones-kill-least-10-damage-german-embassy",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-02T22:14:10+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Deutsche Welle",
+    "outlet:Fox Corporation",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261202-kyiv-strike",
+   "qid": null,
+   "title": "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
+   "name": "Kyiv",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-02",
+   "news_at": "2026-12-03T04:14:57+00:00",
+   "owners": [
+    "Deutsche Welle",
+    "Fox Corporation",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
+    "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
+    "Ukraine-Russia war latest: German embassy in Kyiv hit by Moscow’s drones one day after UK site struck"
+   ],
+   "places": [
+    "Embassy"
+   ],
+   "attackers": [
+    "Moscow"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
+     "url": "https://www.dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-02T15:14:00+00:00"
+    },
+    {
+     "title": "Ukraine-Russia war latest: German embassy in Kyiv hit by Moscow’s drones one day after UK site struck",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-nato-german-embassy-strikes-b3095859.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-03T04:14:57+00:00"
+    },
+    {
+     "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
+     "url": "https://www.foxnews.com/world/center-kyiv-burning-russian-jet-powered-drones-kill-least-10-damage-german-embassy",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-02T22:14:10+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Deutsche Welle",
+    "outlet:Fox Corporation",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
  "outlets": {
-  "headlines": 799,
+  "headlines": 798,
   "feeds": 29,
   "owners": 21,
-  "matched": 54,
-  "corroborated": 5
+  "matched": 50,
+  "corroborated": 6
  },
  "emerging": [
   {
@@ -704,5 +860,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 799 headlines from 29 feeds (21 owners), 54 matched to articles, 5 candidates with 2+ owners, 1 nw- stories (on): nw-20261202-kyiv-strike"
+ "outlet_note": "outlets: 798 headlines from 29 feeds (21 owners), 50 matched to articles, 6 candidates with 2+ owners, 1 nw- stories (on): nw-20261202-kyiv-strike"
 }
