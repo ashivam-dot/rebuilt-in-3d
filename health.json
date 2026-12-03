@@ -1,9 +1,11 @@
 {
- "at": "2026-12-03T18:53:51+00:00",
+ "at": "2026-12-03T19:24:36+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 22 units today",
-  "watch: 0 candidates (0 quakes, 15 trending), 0 hazard alerts",
-  "outlets: 823 headlines from 30 feeds (21 owners), 25 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261203-august-flood, nw-20261203-texas-aviation"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 23 units today",
+  "watch: 1 candidates (0 quakes, 14 trending), 0 hazard alerts",
+  "outlets: 826 headlines from 30 feeds (21 owners), 25 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood",
+  "trend radar errors: [\"wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.5 h ago, 127 people)\"]",
+  "hold wk-Q3959420: a scheduled Short goes out in 1.0 h"
  ]
 }

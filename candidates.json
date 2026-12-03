@@ -1,17 +1,18 @@
 {
- "at": "2026-12-03T18:53:52+00:00",
+ "at": "2026-12-03T19:24:37+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 2079088,
+   "fame": 2105088,
    "views": 1903088,
-   "traffic": 1000,
-   "news": 175000,
-   "news_at": "2026-12-02T22:49:25+00:00",
+   "traffic": 2000,
+   "news": 200000,
+   "news_at": "2026-12-03T19:10:45+00:00",
    "headlines": [
-    "Unpacking Warren Buffett’s remarkable record",
+    "‘A wonderful challenge’: Warren Buffett’s family foundations face $8bn annual giveaway",
+    "School students pay tributes to investment wizard Warren Buffett",
     "Where will Warren Buffett's billions go?",
     "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett"
    ],
@@ -19,17 +20,29 @@
    "via": [
     "wikipedia-top-2026-12-02",
     "google-trends-US:warren buffett daughter kitchen loan",
-    "google-news:Unpacking Warren Buffett’s remarkable record",
+    "google-news:‘A wonderful challenge’: Warren Buffett’s family foundations face $8bn annual giveaway",
+    "google-news:School students pay tributes to investment wizard Warren Buffett",
     "google-news:Where will Warren Buffett's billions go?",
-    "google-news:Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+    "outlet:The Hindu Group",
     "outlet:BBC",
     "outlet:NPR"
    ],
    "owners": [
+    "The Hindu Group",
     "BBC",
     "NPR"
    ],
    "reports": [
+    {
+     "title": "School students pay tributes to investment wizard Warren Buffett",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/school-students-pay-tributes-to-investment-wizard-warren-buffett/article71773816.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-03T19:10:45+00:00"
+    },
     {
      "title": "Where will Warren Buffett's billions go?",
      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
@@ -92,6 +105,54 @@
    "date": "2026-12-01"
   },
   {
+   "qid": "Q1151501",
+   "title": "Haloti Ngata",
+   "fame": 208190,
+   "views": 83190,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-03T11:00:04+00:00",
+   "headlines": [
+    "Haloti Ngata Is Gone, but Not Forgotten: ‘He Was All-Pro in All Aspects of Life’"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-02",
+    "google-news:Haloti Ngata Is Gone, but Not Forgotten: ‘He Was All-Pro in All Aspects of Life’"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1151501",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-30"
+  },
+  {
+   "qid": null,
+   "title": "2026 Ocean County shootings",
+   "fame": 175000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-03T13:06:57+00:00",
+   "headlines": [
+    "Officer, 2 children killed in Ocean County, New Jersey; suspect dead in police shootout, authorities say"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-02",
+    "google-news:Officer, 2 children killed in Ocean County, New Jersey; suspect dead in police shootout, authorities say"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Ocean_County_shootings",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-02",
+   "coords": null,
+   "has_coords": false
+  },
+  {
    "qid": "Q471128",
    "title": "Chi McBride",
    "fame": 125372,
@@ -129,47 +190,27 @@
    "date": "2026-12-02"
   },
   {
-   "qid": "Q1151501",
-   "title": "Haloti Ngata",
-   "fame": 83190,
-   "views": 83190,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-02"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1151501",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-30"
-  },
-  {
    "id": "nw-20261203-august-flood",
    "qid": null,
-   "title": "Nepal declares dead 'thousands' missing since August floods",
+   "title": "Nepal confirms thousands more deaths from August floods",
    "name": "August",
    "kind": "incident",
    "category": "flood",
    "date": "2026-12-03",
    "news_at": "2026-12-03T13:06:21+00:00",
    "owners": [
-    "ABC (Australia)",
-    "Guardian Media Group",
-    "Disney (ABC News)"
+    "BBC",
+    "Disney (ABC News)",
+    "Guardian Media Group"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Nepal declares dead 'thousands' missing since August floods",
-    "Thousands missing since Nepal flood disaster declared dead",
-    "Nepal declares thousands missing in August floods dead, clearing way for closure"
+    "Nepal confirms thousands more deaths from August floods",
+    "Nepal declares thousands missing in August floods dead, clearing way for closure",
+    "Thousands missing since Nepal flood disaster declared dead"
    ],
    "places": [],
    "attackers": [],
@@ -183,14 +224,14 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Nepal declares dead 'thousands' missing since August floods",
-     "url": "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
+     "title": "Nepal confirms thousands more deaths from August floods",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-03T08:19:31+00:00"
+     "at": "2026-12-03T09:28:18+00:00"
     },
     {
      "title": "Thousands missing since Nepal flood disaster declared dead",
@@ -214,85 +255,9 @@
     }
    ],
    "via": [
-    "outlet:ABC (Australia)",
-    "outlet:Guardian Media Group",
-    "outlet:Disney (ABC News)"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261203-texas-aviation",
-   "qid": null,
-   "title": "Pilot and passenger dead after small plane crashes into Texas home and bursts into flames",
-   "name": "Texas",
-   "kind": "incident",
-   "category": "aviation",
-   "date": "2026-12-03",
-   "news_at": "2026-12-03T17:13:36+00:00",
-   "owners": [
-    "Guardian Media Group",
-    "Bennett, Coleman & Co.",
-    "NDTV"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Pilot and passenger dead after small plane crashes into Texas home and bursts into flames",
-    "US plane crashes into Texas home during training flight, pilot and passenger killed",
-    "Small Plane Crashes Into Texas Home Killing 2 Onboard"
-   ],
-   "places": [
-    "home",
-    "Onboard"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Pilot and passenger dead after small plane crashes into Texas home and bursts into flames",
-     "url": "https://www.theguardian.com/us-news/2026/dec/03/dallas-texas-plane-crash-home",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-03T14:48:19+00:00"
-    },
-    {
-     "title": "Small Plane Crashes Into Texas Home Killing 2 Onboard",
-     "url": "https://www.ndtv.com/world-news/small-plane-crashes-into-texas-home-killing-2-onboard-12413784#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-03T17:13:36+00:00"
-    },
-    {
-     "title": "US plane crashes into Texas home during training flight, pilot and passenger killed",
-     "url": "https://timesofindia.indiatimes.com/world/us/us-plane-crashes-into-texas-home-near-dallas-bursts-into-flames-pilot-passenger-killed/articleshow/136423668.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-03T14:49:12+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Guardian Media Group",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:NDTV"
+    "outlet:BBC",
+    "outlet:Disney (ABC News)",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
@@ -316,28 +281,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
-  },
-  {
-   "qid": null,
-   "title": "2026 Ocean County shootings",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-12-03T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-02"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wp-2026_Ocean_County_shootings",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-02",
-   "coords": null,
-   "has_coords": false
   },
   {
    "qid": "Q455018",
@@ -494,15 +437,16 @@
   {
    "qid": "Q7119473",
    "title": "P. J. Gallagher (comedian)",
-   "fame": 9037,
+   "fame": 11037,
    "views": 9037,
-   "traffic": 0,
+   "traffic": 2000,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-02"
+    "wikipedia-top-2026-12-02",
+    "google-trends-US:spurs vs fulham"
    ],
    "owners": [],
    "reports": [],
@@ -513,37 +457,61 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q3959420",
+   "title": "Sherry Alberoni",
+   "fame": 11312,
+   "views": 11312,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-02"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3959420",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-02"
+  }
+ ],
+ "trend_errors": [
+  "wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.5 h ago, 127 people)"
+ ],
  "outlets": {
-  "headlines": 823,
+  "headlines": 826,
   "feeds": 30,
   "owners": 21,
   "matched": 25,
-  "corroborated": 3
+  "corroborated": 2
  },
  "emerging": [
   {
    "id": "nw-20261203-august-flood",
    "qid": null,
-   "title": "Nepal declares dead 'thousands' missing since August floods",
+   "title": "Nepal confirms thousands more deaths from August floods",
    "name": "August",
    "kind": "incident",
    "category": "flood",
    "date": "2026-12-03",
    "news_at": "2026-12-03T13:06:21+00:00",
    "owners": [
-    "ABC (Australia)",
-    "Guardian Media Group",
-    "Disney (ABC News)"
+    "BBC",
+    "Disney (ABC News)",
+    "Guardian Media Group"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Nepal declares dead 'thousands' missing since August floods",
-    "Thousands missing since Nepal flood disaster declared dead",
-    "Nepal declares thousands missing in August floods dead, clearing way for closure"
+    "Nepal confirms thousands more deaths from August floods",
+    "Nepal declares thousands missing in August floods dead, clearing way for closure",
+    "Thousands missing since Nepal flood disaster declared dead"
    ],
    "places": [],
    "attackers": [],
@@ -557,14 +525,14 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Nepal declares dead 'thousands' missing since August floods",
-     "url": "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
+     "title": "Nepal confirms thousands more deaths from August floods",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-03T08:19:31+00:00"
+     "at": "2026-12-03T09:28:18+00:00"
     },
     {
      "title": "Thousands missing since Nepal flood disaster declared dead",
@@ -588,89 +556,13 @@
     }
    ],
    "via": [
-    "outlet:ABC (Australia)",
-    "outlet:Guardian Media Group",
-    "outlet:Disney (ABC News)"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261203-texas-aviation",
-   "qid": null,
-   "title": "Pilot and passenger dead after small plane crashes into Texas home and bursts into flames",
-   "name": "Texas",
-   "kind": "incident",
-   "category": "aviation",
-   "date": "2026-12-03",
-   "news_at": "2026-12-03T17:13:36+00:00",
-   "owners": [
-    "Guardian Media Group",
-    "Bennett, Coleman & Co.",
-    "NDTV"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Pilot and passenger dead after small plane crashes into Texas home and bursts into flames",
-    "US plane crashes into Texas home during training flight, pilot and passenger killed",
-    "Small Plane Crashes Into Texas Home Killing 2 Onboard"
-   ],
-   "places": [
-    "home",
-    "Onboard"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Pilot and passenger dead after small plane crashes into Texas home and bursts into flames",
-     "url": "https://www.theguardian.com/us-news/2026/dec/03/dallas-texas-plane-crash-home",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-03T14:48:19+00:00"
-    },
-    {
-     "title": "Small Plane Crashes Into Texas Home Killing 2 Onboard",
-     "url": "https://www.ndtv.com/world-news/small-plane-crashes-into-texas-home-killing-2-onboard-12413784#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-03T17:13:36+00:00"
-    },
-    {
-     "title": "US plane crashes into Texas home during training flight, pilot and passenger killed",
-     "url": "https://timesofindia.indiatimes.com/world/us/us-plane-crashes-into-texas-home-near-dallas-bursts-into-flames-pilot-passenger-killed/articleshow/136423668.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-03T14:49:12+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Guardian Media Group",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:NDTV"
+    "outlet:BBC",
+    "outlet:Disney (ABC News)",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 823 headlines from 30 feeds (21 owners), 25 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261203-august-flood, nw-20261203-texas-aviation"
+ "outlet_note": "outlets: 826 headlines from 30 feeds (21 owners), 25 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
 }
