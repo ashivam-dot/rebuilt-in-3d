@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T21:55:18+00:00",
+ "at": "2026-12-03T22:24:21+00:00",
  "quakes": [],
  "trending": [
   {
@@ -94,42 +94,21 @@
    "date": "2026-12-01"
   },
   {
-   "qid": "Q1151501",
-   "title": "Haloti Ngata",
-   "fame": 208190,
-   "views": 83190,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-03T16:35:10+00:00",
-   "headlines": [
-    "From Super Bowl champion to high school hall monitor: The Haloti Ngata you didn't know"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-02",
-    "google-news:From Super Bowl champion to high school hall monitor: The Haloti Ngata you didn't know"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1151501",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-30"
-  },
-  {
    "qid": "Q471128",
    "title": "Chi McBride",
-   "fame": 125372,
+   "fame": 250372,
    "views": 100372,
    "traffic": 0,
-   "news": 25000,
+   "news": 150000,
    "news_at": "2026-12-03T13:17:33+00:00",
    "headlines": [
+    "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
     "Chi McBride, \"Boston Public\" and \"Hawaii Five-0\" actor, dies at 65"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-02",
+    "google-news:Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
     "google-news:Chi McBride, \"Boston Public\" and \"Hawaii Five-0\" actor, dies at 65",
     "outlet:Paramount (CBS)"
    ],
@@ -154,41 +133,27 @@
    "date": "2026-12-02"
   },
   {
-   "qid": "Q5069763",
-   "title": "Jose Chameleone",
-   "fame": 95132,
-   "views": 70132,
+   "qid": "Q1151501",
+   "title": "Haloti Ngata",
+   "fame": 208190,
+   "views": 83190,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-02T12:58:22+00:00",
+   "news": 125000,
+   "news_at": "2026-12-03T16:35:10+00:00",
    "headlines": [
-    "Ugandan music icon Jose Chameleone dies days before farewell concert"
+    "From Super Bowl champion to high school hall monitor: The Haloti Ngata you didn't know"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-02",
-    "google-news:Ugandan music icon Jose Chameleone dies days before farewell concert",
-    "outlet:Disney (ABC News)"
+    "google-news:From Super Bowl champion to high school hall monitor: The Haloti Ngata you didn't know"
    ],
-   "owners": [
-    "Disney (ABC News)"
-   ],
-   "reports": [
-    {
-     "title": "Ugandan music icon Jose Chameleone dies days before farewell concert",
-     "url": "https://abcnews.com/International/wireStory/ugandan-music-icon-jose-chameleone-dies-days-farewell-138591103",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-02T12:58:22+00:00"
-    }
-   ],
-   "id": "wk-Q5069763",
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1151501",
    "kind": "death",
    "category": "death",
-   "date": "2026-12-01"
+   "date": "2026-11-30"
   },
   {
    "id": "nw-20261203-august-flood",
@@ -262,6 +227,26 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q5069763",
+   "title": "Jose Chameleone",
+   "fame": 70132,
+   "views": 70132,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-02"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5069763",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-01"
   },
   {
    "qid": null,
@@ -627,8 +612,11 @@
    "date": "2026-12-02"
   }
  ],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 128 people)"
+ ],
  "outlets": {
-  "headlines": 828,
+  "headlines": 822,
   "feeds": 30,
   "owners": 21,
   "matched": 32,
@@ -709,5 +697,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 828 headlines from 30 feeds (21 owners), 32 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
+ "outlet_note": "outlets: 822 headlines from 30 feeds (21 owners), 32 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
 }
