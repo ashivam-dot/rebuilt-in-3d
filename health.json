@@ -1,12 +1,10 @@
 {
- "at": "2026-12-03T15:51:20+00:00",
+ "at": "2026-12-03T16:23:33+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 16 units today",
-  "watch: 1 candidates (0 quakes, 14 trending), 0 hazard alerts",
-  "outlets: 802 headlines from 30 feeds (21 owners), 28 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood",
-  "ad-suitability x0.85 (attack, not breaking): wp-2026_Ocean_County_shootings",
-  "skip wp-2026_Ocean_County_shootings: gate: only 2 usable photos of 2026 Ocean County shootings on Wikimedia Commons (want 4)",
-  "nothing eligible to publish"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 17 units today",
+  "watch: 0 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 815 headlines from 30 feeds (21 owners), 30 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7ff9addedbe\"]"
  ]
 }
