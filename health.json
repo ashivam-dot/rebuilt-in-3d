@@ -1,13 +1,12 @@
 {
- "at": "2026-12-03T00:04:56+00:00",
+ "at": "2026-12-03T00:36:51+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 89 units today",
-  "watch: 1 candidates (0 quakes, 17 trending), 0 hazard alerts",
-  "outlets: 818 headlines from 30 feeds (21 owners), 68 matched to articles, 6 candidates with 2+ owners, 1 nw- stories (on): nw-20261202-kyiv-strike",
-  "trend radar errors: ['wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 130 people)', \"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f8c401ecdd\"]",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 90 units today",
+  "watch: 1 candidates (0 quakes, 18 trending), 0 hazard alerts",
+  "outlets: 817 headlines from 30 feeds (21 owners), 67 matched to articles, 6 candidates with 2+ owners, 1 nw- stories (on): nw-20261202-kyiv-strike",
   "ad-suitability x0.85 (attack, not breaking): wp-2026_Ocean_County_shootings",
-  "wait wp-2026_Ocean_County_shootings: gate: the article is under 6 hours old; facts may still move (ready in 0.1 h)",
+  "skip wp-2026_Ocean_County_shootings: gate: only 3 usable photos of 2026 Ocean County shootings on Wikimedia Commons (want 4)",
   "nothing eligible to publish"
  ]
 }
