@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T23:23:35+00:00",
+ "at": "2026-12-03T23:56:42+00:00",
  "quakes": [],
  "trending": [
   {
@@ -58,19 +58,17 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 1792466,
+   "fame": 1667466,
    "views": 1542466,
    "traffic": 0,
-   "news": 250000,
-   "news_at": "2026-12-03T18:01:18+00:00",
+   "news": 125000,
+   "news_at": "2026-12-03T10:46:00+00:00",
    "headlines": [
-    "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive)",
     "Vin Diesel Pens Heartfelt Tribute to Michael Caine: ‘You Called Me Your Son’ and ‘You Treated Me Like One’"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-02",
-    "google-news:TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive)",
     "google-news:Vin Diesel Pens Heartfelt Tribute to Michael Caine: ‘You Called Me Your Son’ and ‘You Treated Me Like One’"
    ],
    "owners": [],
@@ -118,43 +116,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-02"
-  },
-  {
-   "qid": "Q5069763",
-   "title": "Jose Chameleone",
-   "fame": 95132,
-   "views": 70132,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-02T12:58:22+00:00",
-   "headlines": [
-    "Ugandan music icon Jose Chameleone dies days before farewell concert"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-02",
-    "google-news:Ugandan music icon Jose Chameleone dies days before farewell concert",
-    "outlet:Disney (ABC News)"
-   ],
-   "owners": [
-    "Disney (ABC News)"
-   ],
-   "reports": [
-    {
-     "title": "Ugandan music icon Jose Chameleone dies days before farewell concert",
-     "url": "https://abcnews.com/International/wireStory/ugandan-music-icon-jose-chameleone-dies-days-farewell-138591103",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-02T12:58:22+00:00"
-    }
-   ],
-   "id": "wk-Q5069763",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-01"
   },
   {
    "qid": "Q1151501",
@@ -248,6 +209,26 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q5069763",
+   "title": "Jose Chameleone",
+   "fame": 70132,
+   "views": 70132,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-02"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5069763",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-01"
   },
   {
    "qid": null,
@@ -445,50 +426,12 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q5069763",
-   "title": "Jose Chameleone",
-   "fame": 95132,
-   "views": 70132,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-02T12:58:22+00:00",
-   "headlines": [
-    "Ugandan music icon Jose Chameleone dies days before farewell concert"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-02",
-    "google-news:Ugandan music icon Jose Chameleone dies days before farewell concert",
-    "outlet:Disney (ABC News)"
-   ],
-   "owners": [
-    "Disney (ABC News)"
-   ],
-   "reports": [
-    {
-     "title": "Ugandan music icon Jose Chameleone dies days before farewell concert",
-     "url": "https://abcnews.com/International/wireStory/ugandan-music-icon-jose-chameleone-dies-days-farewell-138591103",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-02T12:58:22+00:00"
-    }
-   ],
-   "id": "wk-Q5069763",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-01"
-  }
- ],
+ "candidates": [],
  "outlets": {
   "headlines": 818,
   "feeds": 30,
   "owners": 21,
-  "matched": 32,
+  "matched": 30,
   "corroborated": 2
  },
  "emerging": [
@@ -566,5 +509,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 818 headlines from 30 feeds (21 owners), 32 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
+ "outlet_note": "outlets: 818 headlines from 30 feeds (21 owners), 30 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
 }
