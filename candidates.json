@@ -1,43 +1,53 @@
 {
- "at": "2026-12-04T05:54:49+00:00",
+ "at": "2026-12-04T06:26:49+00:00",
  "quakes": [],
  "trending": [
   {
-   "qid": "Q47213",
-   "title": "Warren Buffett",
-   "fame": 468121,
-   "views": 468121,
+   "qid": "Q123351",
+   "title": "Michael Caine",
+   "fame": 767694,
+   "views": 392694,
    "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
+   "news": 375000,
+   "news_at": "2026-12-04T05:00:00+00:00",
+   "headlines": [
+    "Michael Caine's India connection",
+    "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive)",
+    "‘He could make those eyelids sweat’: Jude Law, Nicolas Cage, Jane Horrocks and more remember Michael Caine"
+   ],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-03"
+    "wikipedia-top-2026-12-03",
+    "google-news:Michael Caine's India connection",
+    "google-news:TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive)",
+    "google-news:‘He could make those eyelids sweat’: Jude Law, Nicolas Cage, Jane Horrocks and more remember Michael Caine"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q47213",
+   "id": "wk-Q123351",
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
   },
   {
-   "qid": "Q123351",
-   "title": "Michael Caine",
-   "fame": 392694,
-   "views": 392694,
+   "qid": "Q47213",
+   "title": "Warren Buffett",
+   "fame": 593121,
+   "views": 468121,
    "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
+   "news": 125000,
+   "news_at": "2026-12-03T18:01:08+00:00",
+   "headlines": [
+    "Warren Buffett's net worth was $157 billion —here's where his fortune goes now"
+   ],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-03"
+    "wikipedia-top-2026-12-03",
+    "google-news:Warren Buffett's net worth was $157 billion —here's where his fortune goes now"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q123351",
+   "id": "wk-Q47213",
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
@@ -78,6 +88,60 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-02"
+  },
+  {
+   "qid": null,
+   "title": "2026 Papua protests",
+   "fame": 175000,
+   "views": 0,
+   "traffic": 0,
+   "news": 175000,
+   "news_at": "2026-12-03T13:55:56+00:00",
+   "headlines": [
+    "Death toll from Papua riots rises to 10, officials say",
+    "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+    "Indonesia rights group urges restraint after deadly Papua riots"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Death toll from Papua riots rises to 10, officials say",
+    "google-news:At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+    "google-news:Indonesia rights group urges restraint after deadly Papua riots",
+    "outlet:Guardian Media Group",
+    "outlet:SCMP Group"
+   ],
+   "owners": [
+    "Guardian Media Group",
+    "SCMP Group"
+   ],
+   "reports": [
+    {
+     "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+     "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-03T13:55:56+00:00"
+    },
+    {
+     "title": "Indonesia rights group urges restraint after deadly Papua riots",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376768/indonesia-rights-group-urges-restraint-after-deadly-papua-riots",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-03T13:42:29+00:00"
+    }
+   ],
+   "id": "wp-2026_Papua_protests",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-03",
+   "coords": null,
+   "has_coords": false
   },
   {
    "id": "nw-20261203-august-flood",
@@ -151,58 +215,6 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "qid": null,
-   "title": "2026 Papua protests",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 50000,
-   "news_at": "2026-12-03T13:55:56+00:00",
-   "headlines": [
-    "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-    "Indonesia rights group urges restraint after deadly Papua riots"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-    "google-news:Indonesia rights group urges restraint after deadly Papua riots",
-    "outlet:Guardian Media Group",
-    "outlet:SCMP Group"
-   ],
-   "owners": [
-    "Guardian Media Group",
-    "SCMP Group"
-   ],
-   "reports": [
-    {
-     "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-     "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-03T13:55:56+00:00"
-    },
-    {
-     "title": "Indonesia rights group urges restraint after deadly Papua riots",
-     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376768/indonesia-rights-group-urges-restraint-after-deadly-papua-riots",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-03T13:42:29+00:00"
-    }
-   ],
-   "id": "wp-2026_Papua_protests",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-03",
-   "coords": null,
-   "has_coords": false
   },
   {
    "qid": "Q1151501",
@@ -462,17 +474,19 @@
   {
    "qid": null,
    "title": "2026 Papua protests",
-   "fame": 50000,
+   "fame": 175000,
    "views": 0,
    "traffic": 0,
-   "news": 50000,
+   "news": 175000,
    "news_at": "2026-12-03T13:55:56+00:00",
    "headlines": [
+    "Death toll from Papua riots rises to 10, officials say",
     "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
     "Indonesia rights group urges restraint after deadly Papua riots"
    ],
    "region": "world",
    "via": [
+    "google-news:Death toll from Papua riots rises to 10, officials say",
     "google-news:At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
     "google-news:Indonesia rights group urges restraint after deadly Papua riots",
     "outlet:Guardian Media Group",
@@ -532,18 +546,11 @@
    "date": "2026-12-02"
   }
  ],
- "trend_errors": [
-  "google news IN: HTTP 503",
-  "google news IN-nation: HTTP 503",
-  "google news US: HTTP 503",
-  "google news world: HTTP 503",
-  "google news GB: HTTP 503"
- ],
  "outlets": {
-  "headlines": 806,
+  "headlines": 805,
   "feeds": 30,
   "owners": 21,
-  "matched": 19,
+  "matched": 21,
   "corroborated": 2
  },
  "emerging": [
@@ -621,5 +628,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 806 headlines from 30 feeds (21 owners), 19 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
+ "outlet_note": "outlets: 805 headlines from 30 feeds (21 owners), 21 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
 }
