@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T02:55:31+00:00",
+ "at": "2026-12-04T03:25:04+00:00",
  "quakes": [],
  "trending": [
   {
@@ -532,33 +532,16 @@
    "date": "2026-12-03",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "qid": "Q979528",
-   "title": "Palhinha (footballer, born 1967)",
-   "fame": 7850,
-   "views": 7850,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-03"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q979528",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-02"
   }
  ],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fa337bfb08"
+ ],
  "outlets": {
-  "headlines": 809,
+  "headlines": 806,
   "feeds": 30,
   "owners": 21,
-  "matched": 29,
+  "matched": 22,
   "corroborated": 2
  },
  "emerging": [
@@ -636,5 +619,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 809 headlines from 30 feeds (21 owners), 29 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
+ "outlet_note": "outlets: 806 headlines from 30 feeds (21 owners), 22 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fa3269df6e0>, 'Co"
 }
