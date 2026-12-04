@@ -1,36 +1,34 @@
 {
- "at": "2026-12-04T22:59:55+00:00",
+ "at": "2026-12-04T23:28:33+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 568121,
+   "fame": 668121,
    "views": 468121,
    "traffic": 0,
-   "news": 100000,
-   "news_at": "2026-12-04T19:28:24+00:00",
+   "news": 200000,
+   "news_at": "2026-12-04T22:28:00+00:00",
    "headlines": [
+    "Warren Buffett was buried in a small ceremony, his son tells the AP",
     "Warren Buffett Buried In Small Family Ceremony, Says His Son",
     "Warren Buffett has been buried in a small ceremony, his son tells the AP",
-    "Warren Buffett's painfully simple investment strategy worked",
     "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-03",
+    "google-news:Warren Buffett was buried in a small ceremony, his son tells the AP",
     "google-news:Warren Buffett Buried In Small Family Ceremony, Says His Son",
     "google-news:Warren Buffett has been buried in a small ceremony, his son tells the AP",
-    "google-news:Warren Buffett's painfully simple investment strategy worked",
     "outlet:NDTV",
     "outlet:Independent Digital News",
-    "outlet:ABC (Australia)",
     "outlet:Guardian Media Group"
    ],
    "owners": [
     "NDTV",
     "Independent Digital News",
-    "ABC (Australia)",
     "Guardian Media Group"
    ],
    "reports": [
@@ -53,16 +51,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-04T19:12:37+00:00"
-    },
-    {
-     "title": "Warren Buffett's painfully simple investment strategy worked",
-     "url": "https://www.abc.net.au/news/2026-12-05/warren-buffet-simple-investment-strategy/107461590",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-04T18:40:48+00:00"
     },
     {
      "title": "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
@@ -375,43 +363,15 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q3959420",
-   "title": "Sherry Alberoni",
-   "fame": 20339,
-   "views": 20339,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-03"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q3959420",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-02"
-  }
- ],
- "trend_errors": [
-  "google news IN: HTTP 503",
-  "google news IN-nation: HTTP 503",
-  "google news US: HTTP 503",
-  "google news world: HTTP 429",
-  "google news GB: HTTP 503"
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 801,
+  "headlines": 798,
   "feeds": 30,
   "owners": 21,
-  "matched": 43,
+  "matched": 44,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 801 headlines from 30 feeds (21 owners), 43 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
+ "outlet_note": "outlets: 798 headlines from 30 feeds (21 owners), 44 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
  "quiet_note": "quiet day (no Short yet today): 0 tribute candidates"
 }
