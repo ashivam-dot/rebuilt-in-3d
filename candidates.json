@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T08:56:45+00:00",
+ "at": "2026-12-04T09:25:21+00:00",
  "quakes": [],
  "trending": [
   {
@@ -50,9 +50,9 @@
   {
    "qid": "Q471128",
    "title": "Chi McBride",
-   "fame": 378483,
+   "fame": 379483,
    "views": 351483,
-   "traffic": 2000,
+   "traffic": 3000,
    "news": 25000,
    "news_at": "2026-12-04T00:48:22+00:00",
    "headlines": [
@@ -62,6 +62,7 @@
    "via": [
     "wikipedia-top-2026-12-03",
     "google-trends-US:star",
+    "google-trends-IN:star",
     "google-news:'Hawaii Five-O' star Chi McBride dead at 66",
     "outlet:Fox Corporation"
    ],
@@ -86,24 +87,23 @@
    "date": "2026-12-02"
   },
   {
-   "qid": null,
+   "qid": "Q142379003",
    "title": "2026 Papua protests",
    "fame": 200000,
    "views": 0,
    "traffic": 0,
    "news": 200000,
-   "news_at": "2026-12-04T07:57:49+00:00",
+   "news_at": "2026-12-04T08:08:17+00:00",
    "headlines": [
-    "Death toll from Papua riots rises to 10, officials say",
     "Indonesian police report at least 62 people killed in Papua unrest",
     "Riots linked to Papua independence movement kill at least 62 in Indonesia",
     "At least 62 killed in riots in Indonesia's Papua region"
    ],
    "region": "world",
    "via": [
-    "google-news:Death toll from Papua riots rises to 10, officials say",
     "google-news:Indonesian police report at least 62 people killed in Papua unrest",
     "google-news:Riots linked to Papua independence movement kill at least 62 in Indonesia",
+    "google-news:At least 62 killed in riots in Indonesia's Papua region",
     "outlet:Al Jazeera Media Network",
     "outlet:Guardian Media Group",
     "outlet:ABC (Australia)"
@@ -155,85 +155,12 @@
      "at": "2026-12-03T13:55:56+00:00"
     }
    ],
-   "id": "wp-2026_Papua_protests",
+   "id": "wk-Q142379003-2026w49",
    "kind": "incident",
    "category": "protest",
    "date": "2026-12-04",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "id": "nw-20261203-august-flood",
-   "qid": null,
-   "title": "Nepal confirms thousands more deaths from August floods",
-   "name": "August",
-   "kind": "incident",
-   "category": "flood",
-   "date": "2026-12-03",
-   "news_at": "2026-12-03T13:06:21+00:00",
-   "owners": [
-    "BBC",
-    "Disney (ABC News)",
-    "Guardian Media Group"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Nepal confirms thousands more deaths from August floods",
-    "Nepal declares thousands missing in August floods dead, clearing way for closure",
-    "Thousands missing since Nepal flood disaster declared dead"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Nepal confirms thousands more deaths from August floods",
-     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-03T09:28:18+00:00"
-    },
-    {
-     "title": "Thousands missing since Nepal flood disaster declared dead",
-     "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-03T10:29:57+00:00"
-    },
-    {
-     "title": "Nepal declares thousands missing in August floods dead, clearing way for closure",
-     "url": "https://abcnews.com/International/wireStory/nepal-declares-thousands-missing-august-floods-dead-clearing-138625196",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-03T13:06:21+00:00"
-    }
-   ],
-   "via": [
-    "outlet:BBC",
-    "outlet:Disney (ABC News)",
-    "outlet:Guardian Media Group"
-   ],
-   "emerging": true,
-   "article": null
   },
   {
    "qid": "Q1151501",
@@ -406,15 +333,16 @@
   {
    "qid": "Q5069763",
    "title": "Jose Chameleone",
-   "fame": 22275,
+   "fame": 22375,
    "views": 22275,
-   "traffic": 0,
+   "traffic": 100,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-03"
+    "wikipedia-top-2026-12-03",
+    "google-trends-GB:uganda"
    ],
    "owners": [],
    "reports": [],
@@ -527,123 +455,93 @@
  "hazards": [],
  "candidates": [
   {
-   "qid": "Q3434193",
-   "title": "Rob Kerin",
-   "fame": 25000,
+   "qid": "Q142379003",
+   "title": "2026 Papua protests",
+   "fame": 200000,
    "views": 0,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-04T06:26:29+00:00",
+   "news": 200000,
+   "news_at": "2026-12-04T08:08:17+00:00",
    "headlines": [
-    "Former SA Premier Rob Kerin dies aged 72"
+    "Indonesian police report at least 62 people killed in Papua unrest",
+    "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+    "At least 62 killed in riots in Indonesia's Papua region"
    ],
    "region": "world",
    "via": [
-    "google-news:Former SA Premier Rob Kerin dies aged 72",
+    "google-news:Indonesian police report at least 62 people killed in Papua unrest",
+    "google-news:Riots linked to Papua independence movement kill at least 62 in Indonesia",
+    "google-news:At least 62 killed in riots in Indonesia's Papua region",
+    "outlet:Al Jazeera Media Network",
+    "outlet:Guardian Media Group",
     "outlet:ABC (Australia)"
    ],
    "owners": [
+    "Al Jazeera Media Network",
+    "Guardian Media Group",
     "ABC (Australia)"
    ],
    "reports": [
     {
-     "title": "Former SA Premier Rob Kerin dies aged 72",
-     "url": "https://www.abc.net.au/news/2026-12-04/former-sa-premier-rob-kerin-dies/107463882",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
+     "title": "Indonesian police report at least 62 people killed in Papua unrest",
+     "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
      "lang": "en",
-     "at": "2026-12-04T06:26:29+00:00"
-    }
-   ],
-   "id": "wk-Q3434193",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-03"
-  }
- ],
- "outlets": {
-  "headlines": 797,
-  "feeds": 30,
-  "owners": 21,
-  "matched": 26,
-  "corroborated": 2
- },
- "emerging": [
-  {
-   "id": "nw-20261203-august-flood",
-   "qid": null,
-   "title": "Nepal confirms thousands more deaths from August floods",
-   "name": "August",
-   "kind": "incident",
-   "category": "flood",
-   "date": "2026-12-03",
-   "news_at": "2026-12-03T13:06:21+00:00",
-   "owners": [
-    "BBC",
-    "Disney (ABC News)",
-    "Guardian Media Group"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Nepal confirms thousands more deaths from August floods",
-    "Nepal declares thousands missing in August floods dead, clearing way for closure",
-    "Thousands missing since Nepal flood disaster declared dead"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Nepal confirms thousands more deaths from August floods",
-     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-03T09:28:18+00:00"
+     "at": "2026-12-04T07:57:49+00:00"
     },
     {
-     "title": "Thousands missing since Nepal flood disaster declared dead",
-     "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+     "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+     "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
      "outlet": "The Guardian",
      "outlet_hi": "द गार्डियन",
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-03T10:29:57+00:00"
+     "at": "2026-12-04T07:38:20+00:00"
     },
     {
-     "title": "Nepal declares thousands missing in August floods dead, clearing way for closure",
-     "url": "https://abcnews.com/International/wireStory/nepal-declares-thousands-missing-august-floods-dead-clearing-138625196",
-     "outlet": "ABC News",
+     "title": "At least 62 killed in riots in Indonesia's Papua region",
+     "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336",
+     "outlet": "ABC News (Australia)",
      "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-03T13:06:21+00:00"
+     "at": "2026-12-04T06:45:56+00:00"
+    },
+    {
+     "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+     "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-03T13:55:56+00:00"
     }
    ],
-   "via": [
-    "outlet:BBC",
-    "outlet:Disney (ABC News)",
-    "outlet:Guardian Media Group"
-   ],
-   "emerging": true,
-   "article": null
+   "id": "wk-Q142379003-2026w49",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-04",
+   "coords": null,
+   "has_coords": false
   }
  ],
- "outlet_note": "outlets: 797 headlines from 30 feeds (21 owners), 26 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f6ac3df5ac"
+ ],
+ "outlets": {
+  "headlines": 797,
+  "feeds": 30,
+  "owners": 21,
+  "matched": 24,
+  "corroborated": 1
+ },
+ "emerging": [],
+ "outlet_note": "outlets: 797 headlines from 30 feeds (21 owners), 24 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f6ab3c97ce0>, 'Co"
 }
