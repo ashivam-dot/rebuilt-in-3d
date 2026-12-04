@@ -1,53 +1,43 @@
 {
- "at": "2026-12-04T05:25:33+00:00",
+ "at": "2026-12-04T05:54:49+00:00",
  "quakes": [],
  "trending": [
   {
-   "qid": "Q123351",
-   "title": "Michael Caine",
-   "fame": 767694,
-   "views": 392694,
+   "qid": "Q47213",
+   "title": "Warren Buffett",
+   "fame": 468121,
+   "views": 468121,
    "traffic": 0,
-   "news": 375000,
-   "news_at": "2026-12-03T18:01:18+00:00",
-   "headlines": [
-    "Michael Caine's India connection",
-    "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive)",
-    "Vin Diesel Pens Heartfelt Tribute to Michael Caine: ‘You Called Me Your Son’ and ‘You Treated Me Like One’"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-03",
-    "google-news:Michael Caine's India connection",
-    "google-news:TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive)",
-    "google-news:Vin Diesel Pens Heartfelt Tribute to Michael Caine: ‘You Called Me Your Son’ and ‘You Treated Me Like One’"
+    "wikipedia-top-2026-12-03"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q123351",
+   "id": "wk-Q47213",
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
   },
   {
-   "qid": "Q47213",
-   "title": "Warren Buffett",
-   "fame": 593121,
-   "views": 468121,
+   "qid": "Q123351",
+   "title": "Michael Caine",
+   "fame": 392694,
+   "views": 392694,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-03T18:01:08+00:00",
-   "headlines": [
-    "Warren Buffett's net worth was $157 billion —here's where his fortune goes now"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-03",
-    "google-news:Warren Buffett's net worth was $157 billion —here's where his fortune goes now"
+    "wikipedia-top-2026-12-03"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q47213",
+   "id": "wk-Q123351",
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
@@ -520,13 +510,40 @@
    "date": "2026-12-03",
    "coords": null,
    "has_coords": false
+  },
+  {
+   "qid": "Q979528",
+   "title": "Palhinha (footballer, born 1967)",
+   "fame": 7850,
+   "views": 7850,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-03"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q979528",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-02"
   }
  ],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 800,
+  "headlines": 806,
   "feeds": 30,
   "owners": 21,
-  "matched": 20,
+  "matched": 19,
   "corroborated": 2
  },
  "emerging": [
@@ -604,5 +621,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 800 headlines from 30 feeds (21 owners), 20 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
+ "outlet_note": "outlets: 806 headlines from 30 feeds (21 owners), 19 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
 }
