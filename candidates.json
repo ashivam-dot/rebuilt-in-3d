@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T11:55:43+00:00",
+ "at": "2026-12-04T12:25:23+00:00",
  "quakes": [],
  "trending": [
   {
@@ -44,15 +44,18 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 392694,
+   "fame": 517694,
    "views": 392694,
    "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
+   "news": 125000,
+   "news_at": "2026-12-03T18:01:18+00:00",
+   "headlines": [
+    "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive)"
+   ],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-03"
+    "wikipedia-top-2026-12-03",
+    "google-news:TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive)"
    ],
    "owners": [],
    "reports": [],
@@ -62,45 +65,25 @@
    "date": "2026-12-01"
   },
   {
-   "qid": "Q471128",
-   "title": "Chi McBride",
-   "fame": 351483,
-   "views": 351483,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-03"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q471128",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-02"
-  },
-  {
    "qid": "Q142379003",
    "title": "2026 Papua protests",
-   "fame": 250000,
+   "fame": 375000,
    "views": 0,
    "traffic": 0,
-   "news": 250000,
+   "news": 375000,
    "news_at": "2026-12-04T11:11:00+00:00",
    "headlines": [
+    "Riots linked to Papua independence movement kill at least 62 in Indonesia",
     "Indonesian police report at least 62 people killed in Papua unrest",
     "Indonesia: Over 60 killed in Papua region riots",
     "Dozens killed and thousands displaced as riots sweep Indonesia's Papua region",
-    "Riots linked to Papua independence movement kill at least 62 in Indonesia",
     "At least 62 killed in riots in Indonesia's Papua region"
    ],
    "region": "world",
    "via": [
+    "google-news:Riots linked to Papua independence movement kill at least 62 in Indonesia",
     "google-news:Indonesian police report at least 62 people killed in Papua unrest",
     "google-news:Indonesia: Over 60 killed in Papua region riots",
-    "google-news:Dozens killed and thousands displaced as riots sweep Indonesia's Papua region",
     "outlet:Deutsche Welle",
     "outlet:France Médias Monde",
     "outlet:Al Jazeera Media Network",
@@ -182,6 +165,26 @@
    "date": "2026-12-04",
    "coords": null,
    "has_coords": false
+  },
+  {
+   "qid": "Q471128",
+   "title": "Chi McBride",
+   "fame": 351483,
+   "views": 351483,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-03"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q471128",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-02"
   },
   {
    "qid": "Q1151501",
@@ -437,54 +440,14 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q3434193",
-   "title": "Rob Kerin",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-04T06:26:29+00:00",
-   "headlines": [
-    "Former SA Premier Rob Kerin dies aged 72"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Former SA Premier Rob Kerin dies aged 72",
-    "outlet:ABC (Australia)"
-   ],
-   "owners": [
-    "ABC (Australia)"
-   ],
-   "reports": [
-    {
-     "title": "Former SA Premier Rob Kerin dies aged 72",
-     "url": "https://www.abc.net.au/news/2026-12-04/former-sa-premier-rob-kerin-dies/107463882",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-04T06:26:29+00:00"
-    }
-   ],
-   "id": "wk-Q3434193",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-03"
-  }
- ],
- "trend_errors": [
-  "wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 116 people)"
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 814,
+  "headlines": 812,
   "feeds": 30,
   "owners": 21,
   "matched": 31,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 814 headlines from 30 feeds (21 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 812 headlines from 30 feeds (21 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
