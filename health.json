@@ -1,11 +1,12 @@
 {
- "at": "2026-12-04T06:54:22+00:00",
+ "at": "2026-12-04T07:23:12+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 97 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 98 units today",
   "watch: 2 candidates (0 quakes, 16 trending), 0 hazard alerts",
-  "outlets: 801 headlines from 30 feeds (21 owners), 21 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood",
-  "hold wp-2026_Papua_protests: outside the world window",
-  "hold wk-Q979528: outside the world window"
+  "outlets: 805 headlines from 30 feeds (21 owners), 21 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood",
+  "skip wp-2026_Papua_protests: gate: only 2 usable photos of 2026 Papua protests on Wikimedia Commons (want 4)",
+  "skip wk-Q979528: gate: only 2 usable photos of Palhinha on Wikimedia Commons (want 4)",
+  "nothing eligible to publish"
  ]
 }
