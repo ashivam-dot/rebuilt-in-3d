@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T10:28:10+00:00",
+ "at": "2026-12-04T10:56:41+00:00",
  "quakes": [],
  "trending": [
   {
@@ -32,15 +32,18 @@
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 468121,
+   "fame": 593121,
    "views": 468121,
    "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
+   "news": 125000,
+   "news_at": "2026-12-03T21:51:00+00:00",
+   "headlines": [
+    "He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life"
+   ],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-03"
+    "wikipedia-top-2026-12-03",
+    "google-news:He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life"
    ],
    "owners": [],
    "reports": [],
@@ -52,35 +55,18 @@
   {
    "qid": "Q471128",
    "title": "Chi McBride",
-   "fame": 376483,
+   "fame": 351483,
    "views": 351483,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-04T00:48:22+00:00",
-   "headlines": [
-    "'Hawaii Five-O' star Chi McBride dead at 66"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-03",
-    "google-news:'Hawaii Five-O' star Chi McBride dead at 66",
-    "outlet:Fox Corporation"
+    "wikipedia-top-2026-12-03"
    ],
-   "owners": [
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "'Hawaii Five-O' star Chi McBride dead at 66",
-     "url": "https://www.foxnews.com/entertainment/hawaii-five-o-star-chi-mcbride-dead-66",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-04T00:48:22+00:00"
-    }
-   ],
+   "owners": [],
+   "reports": [],
    "id": "wk-Q471128",
    "kind": "death",
    "category": "death",
@@ -89,13 +75,14 @@
   {
    "qid": "Q142379003",
    "title": "2026 Papua protests",
-   "fame": 225000,
+   "fame": 250000,
    "views": 0,
    "traffic": 0,
-   "news": 225000,
-   "news_at": "2026-12-04T09:38:00+00:00",
+   "news": 250000,
+   "news_at": "2026-12-04T10:55:02+00:00",
    "headlines": [
     "Indonesian police report at least 62 people killed in Papua unrest",
+    "Dozens killed and thousands displaced as riots sweep Indonesia's Papua region",
     "Indonesia: Over 60 killed in riots over Papua independence",
     "Riots linked to Papua independence movement kill at least 62 in Indonesia",
     "At least 62 killed in riots in Indonesia's Papua region"
@@ -103,20 +90,32 @@
    "region": "world",
    "via": [
     "google-news:Indonesian police report at least 62 people killed in Papua unrest",
+    "google-news:Dozens killed and thousands displaced as riots sweep Indonesia's Papua region",
     "google-news:Indonesia: Over 60 killed in riots over Papua independence",
-    "google-news:Riots linked to Papua independence movement kill at least 62 in Indonesia",
+    "outlet:France Médias Monde",
     "outlet:Deutsche Welle",
     "outlet:Al Jazeera Media Network",
     "outlet:Guardian Media Group",
     "outlet:ABC (Australia)"
    ],
    "owners": [
+    "France Médias Monde",
     "Deutsche Welle",
     "Al Jazeera Media Network",
     "Guardian Media Group",
     "ABC (Australia)"
    ],
    "reports": [
+    {
+     "title": "Dozens killed and thousands displaced as riots sweep Indonesia's Papua region",
+     "url": "https://www.france24.com/en/asia-pacific/20261204-dozens-killed-and-thousands-displaced-as-riots-sweep-indonesia-s-papua-region",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-04T10:55:02+00:00"
+    },
     {
      "title": "Indonesia: Over 60 killed in riots over Papua independence",
      "url": "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282?maca=en-rss-en-all-1573-rdf",
