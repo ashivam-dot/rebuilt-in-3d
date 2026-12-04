@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T09:25:21+00:00",
+ "at": "2026-12-04T09:55:18+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,7 +9,7 @@
    "views": 392694,
    "traffic": 0,
    "news": 250000,
-   "news_at": "2026-12-04T05:00:00+00:00",
+   "news_at": "2026-12-04T08:47:00+00:00",
    "headlines": [
     "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive)",
     "‘He could make those eyelids sweat’: Jude Law, Nicolas Cage, Jane Horrocks and more remember Michael Caine"
@@ -50,9 +50,9 @@
   {
    "qid": "Q471128",
    "title": "Chi McBride",
-   "fame": 379483,
+   "fame": 377483,
    "views": 351483,
-   "traffic": 3000,
+   "traffic": 1000,
    "news": 25000,
    "news_at": "2026-12-04T00:48:22+00:00",
    "headlines": [
@@ -61,7 +61,6 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-03",
-    "google-trends-US:star",
     "google-trends-IN:star",
     "google-news:'Hawaii Five-O' star Chi McBride dead at 66",
     "outlet:Fox Corporation"
@@ -89,31 +88,44 @@
   {
    "qid": "Q142379003",
    "title": "2026 Papua protests",
-   "fame": 200000,
+   "fame": 225000,
    "views": 0,
    "traffic": 0,
-   "news": 200000,
-   "news_at": "2026-12-04T08:08:17+00:00",
+   "news": 225000,
+   "news_at": "2026-12-04T09:38:00+00:00",
    "headlines": [
     "Indonesian police report at least 62 people killed in Papua unrest",
+    "Indonesia: Over 60 killed in riots over Papua independence",
     "Riots linked to Papua independence movement kill at least 62 in Indonesia",
     "At least 62 killed in riots in Indonesia's Papua region"
    ],
    "region": "world",
    "via": [
     "google-news:Indonesian police report at least 62 people killed in Papua unrest",
+    "google-news:Indonesia: Over 60 killed in riots over Papua independence",
     "google-news:Riots linked to Papua independence movement kill at least 62 in Indonesia",
-    "google-news:At least 62 killed in riots in Indonesia's Papua region",
+    "outlet:Deutsche Welle",
     "outlet:Al Jazeera Media Network",
     "outlet:Guardian Media Group",
     "outlet:ABC (Australia)"
    ],
    "owners": [
+    "Deutsche Welle",
     "Al Jazeera Media Network",
     "Guardian Media Group",
     "ABC (Australia)"
    ],
    "reports": [
+    {
+     "title": "Indonesia: Over 60 killed in riots over Papua independence",
+     "url": "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-04T09:38:00+00:00"
+    },
     {
      "title": "Indonesian police report at least 62 people killed in Papua unrest",
      "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
@@ -453,95 +465,14 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q142379003",
-   "title": "2026 Papua protests",
-   "fame": 200000,
-   "views": 0,
-   "traffic": 0,
-   "news": 200000,
-   "news_at": "2026-12-04T08:08:17+00:00",
-   "headlines": [
-    "Indonesian police report at least 62 people killed in Papua unrest",
-    "Riots linked to Papua independence movement kill at least 62 in Indonesia",
-    "At least 62 killed in riots in Indonesia's Papua region"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Indonesian police report at least 62 people killed in Papua unrest",
-    "google-news:Riots linked to Papua independence movement kill at least 62 in Indonesia",
-    "google-news:At least 62 killed in riots in Indonesia's Papua region",
-    "outlet:Al Jazeera Media Network",
-    "outlet:Guardian Media Group",
-    "outlet:ABC (Australia)"
-   ],
-   "owners": [
-    "Al Jazeera Media Network",
-    "Guardian Media Group",
-    "ABC (Australia)"
-   ],
-   "reports": [
-    {
-     "title": "Indonesian police report at least 62 people killed in Papua unrest",
-     "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-04T07:57:49+00:00"
-    },
-    {
-     "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
-     "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-04T07:38:20+00:00"
-    },
-    {
-     "title": "At least 62 killed in riots in Indonesia's Papua region",
-     "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-04T06:45:56+00:00"
-    },
-    {
-     "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-     "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-03T13:55:56+00:00"
-    }
-   ],
-   "id": "wk-Q142379003-2026w49",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-04",
-   "coords": null,
-   "has_coords": false
-  }
- ],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f6ac3df5ac"
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 797,
+  "headlines": 807,
   "feeds": 30,
   "owners": 21,
-  "matched": 24,
+  "matched": 26,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 797 headlines from 30 feeds (21 owners), 24 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f6ab3c97ce0>, 'Co"
+ "outlet_note": "outlets: 807 headlines from 30 feeds (21 owners), 26 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
