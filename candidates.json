@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T03:25:04+00:00",
+ "at": "2026-12-04T03:55:12+00:00",
  "quakes": [],
  "trending": [
   {
@@ -30,17 +30,20 @@
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 493121,
+   "fame": 618621,
    "views": 468121,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-03T19:10:45+00:00",
+   "traffic": 500,
+   "news": 150000,
+   "news_at": "2026-12-03T21:51:00+00:00",
    "headlines": [
+    "He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life",
     "School students pay tributes to investment wizard Warren Buffett"
    ],
-   "region": "india",
+   "region": "world",
    "via": [
     "wikipedia-top-2026-12-03",
+    "google-trends-IN:வாரன் பபெட்",
+    "google-news:He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life",
     "google-news:School students pay tributes to investment wizard Warren Buffett",
     "outlet:The Hindu Group"
    ],
@@ -534,14 +537,11 @@
    "has_coords": false
   }
  ],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fa337bfb08"
- ],
  "outlets": {
-  "headlines": 806,
+  "headlines": 805,
   "feeds": 30,
   "owners": 21,
-  "matched": 22,
+  "matched": 24,
   "corroborated": 2
  },
  "emerging": [
@@ -619,6 +619,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 806 headlines from 30 feeds (21 owners), 22 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fa3269df6e0>, 'Co"
+ "outlet_note": "outlets: 805 headlines from 30 feeds (21 owners), 24 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
 }
