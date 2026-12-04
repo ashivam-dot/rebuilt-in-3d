@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T08:23:42+00:00",
+ "at": "2026-12-04T08:56:45+00:00",
  "quakes": [],
  "trending": [
   {
@@ -50,9 +50,9 @@
   {
    "qid": "Q471128",
    "title": "Chi McBride",
-   "fame": 376483,
+   "fame": 378483,
    "views": 351483,
-   "traffic": 0,
+   "traffic": 2000,
    "news": 25000,
    "news_at": "2026-12-04T00:48:22+00:00",
    "headlines": [
@@ -61,6 +61,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-03",
+    "google-trends-US:star",
     "google-news:'Hawaii Five-O' star Chi McBride dead at 66",
     "outlet:Fox Corporation"
    ],
@@ -295,6 +296,42 @@
    "date": "2026-12-01"
   },
   {
+   "qid": "Q3434193",
+   "title": "Rob Kerin",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-04T06:26:29+00:00",
+   "headlines": [
+    "Former SA Premier Rob Kerin dies aged 72"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Former SA Premier Rob Kerin dies aged 72",
+    "outlet:ABC (Australia)"
+   ],
+   "owners": [
+    "ABC (Australia)"
+   ],
+   "reports": [
+    {
+     "title": "Former SA Premier Rob Kerin dies aged 72",
+     "url": "https://www.abc.net.au/news/2026-12-04/former-sa-premier-rob-kerin-dies/107463882",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-04T06:26:29+00:00"
+    }
+   ],
+   "id": "wk-Q3434193",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-03"
+  },
+  {
    "qid": "Q377490",
    "title": "Adrienne Kennedy",
    "fame": 25000,
@@ -488,12 +525,49 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q3434193",
+   "title": "Rob Kerin",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-04T06:26:29+00:00",
+   "headlines": [
+    "Former SA Premier Rob Kerin dies aged 72"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Former SA Premier Rob Kerin dies aged 72",
+    "outlet:ABC (Australia)"
+   ],
+   "owners": [
+    "ABC (Australia)"
+   ],
+   "reports": [
+    {
+     "title": "Former SA Premier Rob Kerin dies aged 72",
+     "url": "https://www.abc.net.au/news/2026-12-04/former-sa-premier-rob-kerin-dies/107463882",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-04T06:26:29+00:00"
+    }
+   ],
+   "id": "wk-Q3434193",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-03"
+  }
+ ],
  "outlets": {
-  "headlines": 800,
+  "headlines": 797,
   "feeds": 30,
   "owners": 21,
-  "matched": 21,
+  "matched": 26,
   "corroborated": 2
  },
  "emerging": [
@@ -571,5 +645,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 800 headlines from 30 feeds (21 owners), 21 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
+ "outlet_note": "outlets: 797 headlines from 30 feeds (21 owners), 26 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
 }
