@@ -1,10 +1,16 @@
 {
- "at": "2026-12-04T13:26:39+00:00",
+ "at": "2026-12-04T13:55:46+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 12 units today",
-  "watch: 0 candidates (0 quakes, 15 trending), 0 hazard alerts",
-  "outlets: 802 headlines from 30 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
-  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f54993f994\"]"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 13 units today",
+  "watch: 12 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 802 headlines from 30 feeds (21 owners), 25 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
+  "quiet day (no Short yet today): 12 tribute candidates: Darren Murray (swimmer), Ragini Upadhyaya, Nahed Yousri, Soheila Jolodarzadeh",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fc7f19f59a\", 'google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
+  "skip wk-Q5225079: gate: no photo on Wikimedia Commons shows Darren Murray's face (a tribute needs one)",
+  "skip wk-Q99010540: gate: only 1 usable photos of Ragini Upadhyaya on Wikimedia Commons (want 4)",
+  "skip wk-Q3183621: gate: only 2 usable photos of Nahed Yousri on Wikimedia Commons (want 4)",
+  "skip wk-Q5712751: gate: no photo on Wikimedia Commons shows Soheila Jolodarzadeh's face (a tribute needs one)",
+  "nothing eligible to publish"
  ]
 }
