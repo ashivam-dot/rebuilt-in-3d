@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T00:24:49+00:00",
+ "at": "2026-12-04T00:54:36+00:00",
  "quakes": [],
  "trending": [
   {
@@ -67,28 +67,38 @@
   {
    "qid": "Q471128",
    "title": "Chi McBride",
-   "fame": 270472,
+   "fame": 150372,
    "views": 100372,
-   "traffic": 20100,
-   "news": 150000,
-   "news_at": "2026-12-03T13:17:33+00:00",
+   "traffic": 0,
+   "news": 50000,
+   "news_at": "2026-12-04T00:48:22+00:00",
    "headlines": [
-    "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
+    "'Hawaii Five-O' star Chi McBride dead at 66",
     "Chi McBride, \"Boston Public\" and \"Hawaii Five-0\" actor, dies at 65"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-02",
-    "google-trends-US:hawaii five o actor dies",
-    "google-trends-IN:0",
-    "google-news:Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
+    "google-news:'Hawaii Five-O' star Chi McBride dead at 66",
     "google-news:Chi McBride, \"Boston Public\" and \"Hawaii Five-0\" actor, dies at 65",
+    "outlet:Fox Corporation",
     "outlet:Paramount (CBS)"
    ],
    "owners": [
+    "Fox Corporation",
     "Paramount (CBS)"
    ],
    "reports": [
+    {
+     "title": "'Hawaii Five-O' star Chi McBride dead at 66",
+     "url": "https://www.foxnews.com/entertainment/hawaii-five-o-star-chi-mcbride-dead-66",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-04T00:48:22+00:00"
+    },
     {
      "title": "Chi McBride, \"Boston Public\" and \"Hawaii Five-0\" actor, dies at 65",
      "url": "https://www.cbsnews.com/news/chi-mcbride-boston-public-hawaii-five-0-actor-dies-age-65/",
@@ -104,43 +114,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-02"
-  },
-  {
-   "qid": "Q5069763",
-   "title": "Jose Chameleone",
-   "fame": 95132,
-   "views": 70132,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-02T12:58:22+00:00",
-   "headlines": [
-    "Ugandan music icon Jose Chameleone dies days before farewell concert"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-02",
-    "google-news:Ugandan music icon Jose Chameleone dies days before farewell concert",
-    "outlet:Disney (ABC News)"
-   ],
-   "owners": [
-    "Disney (ABC News)"
-   ],
-   "reports": [
-    {
-     "title": "Ugandan music icon Jose Chameleone dies days before farewell concert",
-     "url": "https://abcnews.com/International/wireStory/ugandan-music-icon-jose-chameleone-dies-days-farewell-138591103",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-02T12:58:22+00:00"
-    }
-   ],
-   "id": "wk-Q5069763",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-01"
   },
   {
    "qid": "Q1151501",
@@ -234,6 +207,26 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q5069763",
+   "title": "Jose Chameleone",
+   "fame": 70132,
+   "views": 70132,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-02"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5069763",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-01"
   },
   {
    "qid": "Q455018",
@@ -410,15 +403,12 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 128 people)"
- ],
  "outlets": {
-  "headlines": 810,
+  "headlines": 815,
   "feeds": 30,
   "owners": 21,
   "matched": 31,
-  "corroborated": 1
+  "corroborated": 2
  },
  "emerging": [
   {
@@ -495,5 +485,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 810 headlines from 30 feeds (21 owners), 31 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
+ "outlet_note": "outlets: 815 headlines from 30 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
 }
