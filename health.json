@@ -1,9 +1,12 @@
 {
- "at": "2026-12-04T11:25:46+00:00",
+ "at": "2026-12-04T11:55:42+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 8 units today",
-  "watch: 0 candidates (0 quakes, 15 trending), 0 hazard alerts",
-  "outlets: 814 headlines from 30 feeds (21 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 9 units today",
+  "watch: 1 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 814 headlines from 30 feeds (21 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
+  "trend radar errors: ['wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 116 people)']",
+  "skip wk-Q3434193: gate: only 2 usable photos of Rob Kerin on Wikimedia Commons (want 4)",
+  "nothing eligible to publish"
  ]
 }

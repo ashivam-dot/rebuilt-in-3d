@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T11:25:47+00:00",
+ "at": "2026-12-04T11:55:43+00:00",
  "quakes": [],
  "trending": [
   {
@@ -44,18 +44,15 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 517694,
+   "fame": 392694,
    "views": 392694,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-04T05:00:00+00:00",
-   "headlines": [
-    "‘He could make those eyelids sweat’: Jude Law, Nicolas Cage, Jane Horrocks and more remember Michael Caine"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-03",
-    "google-news:‘He could make those eyelids sweat’: Jude Law, Nicolas Cage, Jane Horrocks and more remember Michael Caine"
+    "wikipedia-top-2026-12-03"
    ],
    "owners": [],
    "reports": [],
@@ -440,7 +437,47 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q3434193",
+   "title": "Rob Kerin",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-04T06:26:29+00:00",
+   "headlines": [
+    "Former SA Premier Rob Kerin dies aged 72"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Former SA Premier Rob Kerin dies aged 72",
+    "outlet:ABC (Australia)"
+   ],
+   "owners": [
+    "ABC (Australia)"
+   ],
+   "reports": [
+    {
+     "title": "Former SA Premier Rob Kerin dies aged 72",
+     "url": "https://www.abc.net.au/news/2026-12-04/former-sa-premier-rob-kerin-dies/107463882",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-04T06:26:29+00:00"
+    }
+   ],
+   "id": "wk-Q3434193",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-03"
+  }
+ ],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 116 people)"
+ ],
  "outlets": {
   "headlines": 814,
   "feeds": 30,
