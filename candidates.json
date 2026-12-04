@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T06:26:49+00:00",
+ "at": "2026-12-04T06:54:23+00:00",
  "quakes": [],
  "trending": [
   {
@@ -32,18 +32,15 @@
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 593121,
+   "fame": 468121,
    "views": 468121,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-03T18:01:08+00:00",
-   "headlines": [
-    "Warren Buffett's net worth was $157 billion —here's where his fortune goes now"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-03",
-    "google-news:Warren Buffett's net worth was $157 billion —here's where his fortune goes now"
+    "wikipedia-top-2026-12-03"
    ],
    "owners": [],
    "reports": [],
@@ -92,29 +89,42 @@
   {
    "qid": null,
    "title": "2026 Papua protests",
-   "fame": 175000,
+   "fame": 200000,
    "views": 0,
    "traffic": 0,
-   "news": 175000,
-   "news_at": "2026-12-03T13:55:56+00:00",
+   "news": 200000,
+   "news_at": "2026-12-04T06:45:56+00:00",
    "headlines": [
     "Death toll from Papua riots rises to 10, officials say",
+    "At least 62 killed in riots in Indonesia's Papua region",
     "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
     "Indonesia rights group urges restraint after deadly Papua riots"
    ],
    "region": "world",
    "via": [
     "google-news:Death toll from Papua riots rises to 10, officials say",
+    "google-news:At least 62 killed in riots in Indonesia's Papua region",
     "google-news:At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-    "google-news:Indonesia rights group urges restraint after deadly Papua riots",
+    "outlet:ABC (Australia)",
     "outlet:Guardian Media Group",
     "outlet:SCMP Group"
    ],
    "owners": [
+    "ABC (Australia)",
     "Guardian Media Group",
     "SCMP Group"
    ],
    "reports": [
+    {
+     "title": "At least 62 killed in riots in Indonesia's Papua region",
+     "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-04T06:45:56+00:00"
+    },
     {
      "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
@@ -139,7 +149,7 @@
    "id": "wp-2026_Papua_protests",
    "kind": "incident",
    "category": "protest",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "coords": null,
    "has_coords": false
   },
@@ -474,29 +484,42 @@
   {
    "qid": null,
    "title": "2026 Papua protests",
-   "fame": 175000,
+   "fame": 200000,
    "views": 0,
    "traffic": 0,
-   "news": 175000,
-   "news_at": "2026-12-03T13:55:56+00:00",
+   "news": 200000,
+   "news_at": "2026-12-04T06:45:56+00:00",
    "headlines": [
     "Death toll from Papua riots rises to 10, officials say",
+    "At least 62 killed in riots in Indonesia's Papua region",
     "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
     "Indonesia rights group urges restraint after deadly Papua riots"
    ],
    "region": "world",
    "via": [
     "google-news:Death toll from Papua riots rises to 10, officials say",
+    "google-news:At least 62 killed in riots in Indonesia's Papua region",
     "google-news:At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-    "google-news:Indonesia rights group urges restraint after deadly Papua riots",
+    "outlet:ABC (Australia)",
     "outlet:Guardian Media Group",
     "outlet:SCMP Group"
    ],
    "owners": [
+    "ABC (Australia)",
     "Guardian Media Group",
     "SCMP Group"
    ],
    "reports": [
+    {
+     "title": "At least 62 killed in riots in Indonesia's Papua region",
+     "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-04T06:45:56+00:00"
+    },
     {
      "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
@@ -521,7 +544,7 @@
    "id": "wp-2026_Papua_protests",
    "kind": "incident",
    "category": "protest",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "coords": null,
    "has_coords": false
   },
@@ -547,7 +570,7 @@
   }
  ],
  "outlets": {
-  "headlines": 805,
+  "headlines": 801,
   "feeds": 30,
   "owners": 21,
   "matched": 21,
@@ -628,5 +651,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 805 headlines from 30 feeds (21 owners), 21 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
+ "outlet_note": "outlets: 801 headlines from 30 feeds (21 owners), 21 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261203-august-flood"
 }
