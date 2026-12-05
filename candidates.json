@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T18:45:45+00:00",
+ "at": "2026-12-05T18:59:18+00:00",
  "quakes": [],
  "trending": [
   {
@@ -71,18 +71,35 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 208019,
+   "fame": 233019,
    "views": 208019,
    "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
+   "news": 25000,
+   "news_at": "2026-12-05T18:27:00+00:00",
+   "headlines": [
+    "Michael Caine's £10,511 Rolls-Royce, bought before he could drive, fetches £135k"
+   ],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-04"
+    "wikipedia-top-2026-12-04",
+    "google-news:Michael Caine's £10,511 Rolls-Royce, bought before he could drive, fetches £135k",
+    "outlet:Bennett, Coleman & Co."
    ],
-   "owners": [],
-   "reports": [],
+   "owners": [
+    "Bennett, Coleman & Co."
+   ],
+   "reports": [
+    {
+     "title": "Michael Caine's £10,511 Rolls-Royce, bought before he could drive, fetches £135k",
+     "url": "https://timesofindia.indiatimes.com/world/uk/michael-caine-bought-his-first-car-for-10511-before-he-had-even-learnt-to-drive-55-years-and-an-extensive-restoration-later-the-rare-rolls-royce-fetched-135000-at-a-british-auction-in-2023/articleshow/136420825.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-05T18:27:00+00:00"
+    }
+   ],
    "id": "wk-Q123351",
    "kind": "death",
    "category": "death",
@@ -251,13 +268,16 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "outlet scmp: HTTPError: HTTP 429"
+ ],
  "outlets": {
-  "headlines": 729,
-  "feeds": 29,
-  "owners": 21,
-  "matched": 26,
+  "headlines": 678,
+  "feeds": 28,
+  "owners": 20,
+  "matched": 31,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 729 headlines from 29 feeds (21 owners), 26 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 678 headlines from 28 feeds (20 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
