@@ -1,14 +1,14 @@
 {
- "at": "2026-12-05T07:44:32+00:00",
+ "at": "2026-12-05T08:14:16+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 533979,
+   "fame": 408979,
    "views": 208979,
    "traffic": 0,
-   "news": 325000,
+   "news": 200000,
    "news_at": "2026-12-05T05:56:00+00:00",
    "headlines": [
     "Warren Buffett was buried in a small ceremony, his son tells the AP",
@@ -71,40 +71,26 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 383019,
+   "fame": 358019,
    "views": 208019,
    "traffic": 0,
-   "news": 175000,
-   "news_at": "2026-12-05T07:13:20+00:00",
+   "news": 150000,
+   "news_at": "2026-12-04T22:48:29+00:00",
    "headlines": [
     "Michael Caine Movies Ranked by Tomatometer",
-    "Michael Caine’s £12,000 Rolex sold for £125,250 at a 2022 auction",
     "Remembering Oscar-winning actor Michael Caine"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-04",
     "google-news:Michael Caine Movies Ranked by Tomatometer",
-    "google-news:Michael Caine’s £12,000 Rolex sold for £125,250 at a 2022 auction",
     "google-news:Remembering Oscar-winning actor Michael Caine",
-    "outlet:Bennett, Coleman & Co.",
     "outlet:NPR"
    ],
    "owners": [
-    "Bennett, Coleman & Co.",
     "NPR"
    ],
    "reports": [
-    {
-     "title": "Michael Caine’s £12,000 Rolex sold for £125,250 at a 2022 auction",
-     "url": "https://timesofindia.indiatimes.com/world/uk/michael-caine-wore-a-gold-rolex-for-more-than-four-decades-including-in-one-of-his-best-known-hollywood-comedies-valued-at-up-to-12000-it-sold-for-125250-and-set-an-auction-record-in-2022/articleshow/136439185.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-05T07:13:20+00:00"
-    },
     {
      "title": "Remembering Oscar-winning actor Michael Caine",
      "url": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
@@ -284,13 +270,16 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 110 people)"
+ ],
  "outlets": {
   "headlines": 750,
   "feeds": 30,
   "owners": 21,
-  "matched": 34,
-  "corroborated": 2
+  "matched": 31,
+  "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 750 headlines from 30 feeds (21 owners), 34 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 750 headlines from 30 feeds (21 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
