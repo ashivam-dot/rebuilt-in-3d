@@ -1,13 +1,13 @@
 {
- "at": "2026-12-05T20:00:53+00:00",
+ "at": "2026-12-05T20:31:27+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 384479,
+   "fame": 383979,
    "views": 208979,
-   "traffic": 500,
+   "traffic": 0,
    "news": 175000,
    "news_at": "2026-12-05T12:00:09+00:00",
    "headlines": [
@@ -18,7 +18,6 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-04",
-    "google-trends-US:berkshire hathaway warren buffett",
     "google-news:‘Warren Buffett’s town’: Omaha grieves for its local hero",
     "google-news:Warren Buffett made billions - here's what you can learn from his approach to money",
     "google-news:What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
@@ -112,6 +111,28 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-02"
+  },
+  {
+   "qid": "Q142379003",
+   "title": "2026 Papua riots",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-05T00:00:00+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-04"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142379003-2026w49",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-05",
+   "coords": null,
+   "has_coords": false
   },
   {
    "qid": "Q5069763",
@@ -252,17 +273,80 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-02"
+  },
+  {
+   "qid": "Q6772019",
+   "title": "Marlyne Barrett",
+   "fame": 1000,
+   "views": 0,
+   "traffic": 1000,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "google-trends-US:marlyne barrett"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q6772019",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-05"
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q142379003",
+   "title": "2026 Papua riots",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-05T00:00:00+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-04"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142379003-2026w49",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-05",
+   "coords": null,
+   "has_coords": false
+  },
+  {
+   "qid": "Q6772019",
+   "title": "Marlyne Barrett",
+   "fame": 1000,
+   "views": 0,
+   "traffic": 1000,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "google-trends-US:marlyne barrett"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q6772019",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-05"
+  }
+ ],
  "outlets": {
-  "headlines": 718,
+  "headlines": 721,
   "feeds": 29,
   "owners": 21,
-  "matched": 37,
+  "matched": 39,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 718 headlines from 29 feeds (21 owners), 37 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 721 headlines from 29 feeds (21 owners), 39 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
