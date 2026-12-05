@@ -1,16 +1,17 @@
 {
- "at": "2026-12-05T15:44:23+00:00",
+ "at": "2026-12-05T16:14:55+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 283979,
+   "fame": 408979,
    "views": 208979,
    "traffic": 0,
-   "news": 75000,
-   "news_at": "2026-12-05T01:32:28+00:00",
+   "news": 200000,
+   "news_at": "2026-12-05T12:00:09+00:00",
    "headlines": [
+    "‘Warren Buffett’s town’: Omaha grieves for its local hero",
     "Warren Buffett made billions - here's what you can learn from his approach to money",
     "Warren Buffett has been buried in a small ceremony, his son tells the AP",
     "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan"
@@ -18,9 +19,9 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-04",
+    "google-news:‘Warren Buffett’s town’: Omaha grieves for its local hero",
     "google-news:Warren Buffett made billions - here's what you can learn from his approach to money",
     "google-news:Warren Buffett has been buried in a small ceremony, his son tells the AP",
-    "google-news:What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
     "outlet:BBC",
     "outlet:Independent Digital News",
     "outlet:Guardian Media Group"
@@ -327,19 +328,11 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 138 people)",
-  "google news IN: HTTP 503",
-  "google news IN-nation: HTTP 503",
-  "google news US: HTTP 503",
-  "google news world: HTTP 503",
-  "google news GB: HTTP 503"
- ],
  "outlets": {
-  "headlines": 737,
+  "headlines": 738,
   "feeds": 30,
   "owners": 21,
-  "matched": 19,
+  "matched": 25,
   "corroborated": 2
  },
  "emerging": [
@@ -421,5 +414,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 737 headlines from 30 feeds (21 owners), 19 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261205-hormuz-aviation"
+ "outlet_note": "outlets: 738 headlines from 30 feeds (21 owners), 25 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261205-hormuz-aviation"
 }
