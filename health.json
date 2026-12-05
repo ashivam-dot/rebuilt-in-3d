@@ -1,11 +1,12 @@
 {
- "at": "2026-12-05T22:01:00+00:00",
+ "at": "2026-12-05T22:31:39+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 80 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 81 units today",
   "watch: 2 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 719 headlines from 29 feeds (21 owners), 42 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
-  "hold wk-Q6772019: last Short went out 1.6 h ago",
-  "hold wk-Q142379003-2026w49: last Short went out 1.6 h ago"
+  "outlets: 715 headlines from 29 feeds (21 owners), 45 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
+  "skip wk-Q6772019: gate: no photo on Wikimedia Commons shows Marlyne Barrett's face (a tribute needs one)",
+  "skip wk-Q142379003-2026w49: gate: only 2 usable photos of 2026 Papua riots on Wikimedia Commons (want 4)",
+  "nothing eligible to publish"
  ]
 }
