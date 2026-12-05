@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T05:43:23+00:00",
+ "at": "2026-12-05T06:14:13+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,7 +9,7 @@
    "views": 208979,
    "traffic": 0,
    "news": 200000,
-   "news_at": "2026-12-05T01:32:28+00:00",
+   "news_at": "2026-12-05T05:56:00+00:00",
    "headlines": [
     "Warren Buffett was buried in a small ceremony, his son tells the AP",
     "Warren Buffett made billions - here's what you can learn from his approach to money",
@@ -270,13 +270,17 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f1d26ffe09"
+ ],
  "outlets": {
-  "headlines": 753,
+  "headlines": 755,
   "feeds": 30,
   "owners": 21,
-  "matched": 42,
+  "matched": 40,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 753 headlines from 30 feeds (21 owners), 42 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 755 headlines from 30 feeds (21 owners), 40 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f1d1ec1c1d0>, 'Co"
 }
