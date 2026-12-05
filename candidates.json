@@ -1,30 +1,26 @@
 {
- "at": "2026-12-05T22:31:40+00:00",
+ "at": "2026-12-05T23:00:24+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 258979,
+   "fame": 233979,
    "views": 208979,
    "traffic": 0,
-   "news": 50000,
+   "news": 25000,
    "news_at": "2026-12-05T01:32:28+00:00",
    "headlines": [
-    "Warren Buffett made billions - here's what you can learn from his approach to money",
-    "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan"
+    "Warren Buffett made billions - here's what you can learn from his approach to money"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-04",
     "google-news:Warren Buffett made billions - here's what you can learn from his approach to money",
-    "google-news:What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
-    "outlet:BBC",
-    "outlet:Guardian Media Group"
+    "outlet:BBC"
    ],
    "owners": [
-    "BBC",
-    "Guardian Media Group"
+    "BBC"
    ],
    "reports": [
     {
@@ -36,16 +32,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-05T01:32:28+00:00"
-    },
-    {
-     "title": "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/04/warren-buffett-abortion-taxes",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-04T11:00:42+00:00"
     }
    ],
    "id": "wk-Q47213",
@@ -72,6 +58,28 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
+  },
+  {
+   "qid": "Q6772019",
+   "title": "Marlyne Barrett",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-05T22:41:07+00:00",
+   "headlines": [
+    "Marlyne Barrett, ‘Chicago Med’ Actress, Dies at 48"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Marlyne Barrett, ‘Chicago Med’ Actress, Dies at 48"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q6772019",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-05"
   },
   {
    "qid": "Q471128",
@@ -114,28 +122,6 @@
    "date": "2026-12-05",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "qid": "Q6772019",
-   "title": "Marlyne Barrett",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-05T20:00:00+00:00",
-   "headlines": [
-    "Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q6772019",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-05"
   },
   {
    "qid": "Q5069763",
@@ -279,59 +265,17 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q6772019",
-   "title": "Marlyne Barrett",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-05T20:00:00+00:00",
-   "headlines": [
-    "Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q6772019",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-05"
-  },
-  {
-   "qid": "Q142379003",
-   "title": "2026 Papua riots",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-12-05T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-04"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142379003-2026w49",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-05",
-   "coords": null,
-   "has_coords": false
-  }
+ "candidates": [],
+ "trend_errors": [
+  "outlet scmp: HTTPError: HTTP 429"
  ],
  "outlets": {
-  "headlines": 715,
-  "feeds": 29,
-  "owners": 21,
-  "matched": 45,
-  "corroborated": 1
+  "headlines": 661,
+  "feeds": 28,
+  "owners": 20,
+  "matched": 39,
+  "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 715 headlines from 29 feeds (21 owners), 45 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 661 headlines from 28 feeds (20 owners), 39 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
 }
