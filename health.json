@@ -1,9 +1,13 @@
 {
- "at": "2026-12-05T02:14:45+00:00",
+ "at": "2026-12-05T02:43:12+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 39 units today",
-  "watch: 0 candidates (0 quakes, 13 trending), 0 hazard alerts",
-  "outlets: 782 headlines from 30 feeds (21 owners), 40 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 40 units today",
+  "watch: 2 candidates (0 quakes, 14 trending), 0 hazard alerts",
+  "outlets: 776 headlines from 30 feeds (21 owners), 36 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261205-hormuz-aviation",
+  "trend radar errors: ['wikidata recent deaths: HTTP 502 (used the list from 0.5 h ago, 109 people)']",
+  "skip nw-20261205-hormuz-aviation: gate: faceless: no free photo shows Hormuz or the event itself (only 4 photos of places or things near it)",
+  "skip nw-20261205-hormuz-aviation: gate: faceless: no free photo shows Hormuz or the event itself (only 4 photos of places or things near it)",
+  "nothing eligible to publish"
  ]
 }

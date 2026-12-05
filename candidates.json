@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T02:14:46+00:00",
+ "at": "2026-12-05T02:43:13+00:00",
  "quakes": [],
  "trending": [
   {
@@ -84,9 +84,9 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 417694,
+   "fame": 418194,
    "views": 392694,
-   "traffic": 0,
+   "traffic": 500,
    "news": 25000,
    "news_at": "2026-12-04T15:33:28+00:00",
    "headlines": [
@@ -95,6 +95,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-03",
+    "google-trends-US:jude law",
     "google-news:Remembering Oscar-winning actor Michael Caine",
     "outlet:NPR"
    ],
@@ -137,6 +138,83 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-02"
+  },
+  {
+   "id": "nw-20261205-hormuz-aviation",
+   "qid": null,
+   "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+   "name": "Hormuz",
+   "kind": "incident",
+   "category": "aviation",
+   "date": "2026-12-05",
+   "news_at": "2026-12-05T02:14:48+00:00",
+   "owners": [
+    "Guardian Media Group",
+    "Al Jazeera Media Network",
+    "NDTV"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+    "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+    "'Don't Know What Happened': Trump On US F-16 Jet Crash Over Hormuz"
+   ],
+   "places": [
+    "Trump",
+    "strait",
+    "Know"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-05T02:14:48+00:00"
+    },
+    {
+     "title": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-05T00:11:40+00:00"
+    },
+    {
+     "title": "'Don't Know What Happened': Trump On US F-16 Jet Crash Over Hormuz",
+     "url": "https://www.ndtv.com/world-news/us-f-16-jet-crashes-over-strait-of-hormuz-amid-iran-war-trump-says-dont-know-what-happened-12420051#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-05T01:45:22+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Guardian Media Group",
+    "outlet:Al Jazeera Media Network",
+    "outlet:NDTV"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "qid": "Q1151501",
@@ -340,14 +418,250 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261205-hormuz-aviation",
+   "qid": null,
+   "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+   "name": "Hormuz",
+   "kind": "incident",
+   "category": "aviation",
+   "date": "2026-12-05",
+   "news_at": "2026-12-05T02:14:48+00:00",
+   "owners": [
+    "Guardian Media Group",
+    "Al Jazeera Media Network",
+    "NDTV"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+    "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+    "'Don't Know What Happened': Trump On US F-16 Jet Crash Over Hormuz"
+   ],
+   "places": [
+    "Trump",
+    "strait",
+    "Know"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-05T02:14:48+00:00"
+    },
+    {
+     "title": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-05T00:11:40+00:00"
+    },
+    {
+     "title": "'Don't Know What Happened': Trump On US F-16 Jet Crash Over Hormuz",
+     "url": "https://www.ndtv.com/world-news/us-f-16-jet-crashes-over-strait-of-hormuz-amid-iran-war-trump-says-dont-know-what-happened-12420051#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-05T01:45:22+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Guardian Media Group",
+    "outlet:Al Jazeera Media Network",
+    "outlet:NDTV"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261205-hormuz-aviation",
+   "qid": null,
+   "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+   "name": "Hormuz",
+   "kind": "incident",
+   "category": "aviation",
+   "date": "2026-12-05",
+   "news_at": "2026-12-05T02:14:48+00:00",
+   "owners": [
+    "Guardian Media Group",
+    "Al Jazeera Media Network",
+    "NDTV"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+    "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+    "'Don't Know What Happened': Trump On US F-16 Jet Crash Over Hormuz"
+   ],
+   "places": [
+    "Trump",
+    "strait",
+    "Know"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-05T02:14:48+00:00"
+    },
+    {
+     "title": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-05T00:11:40+00:00"
+    },
+    {
+     "title": "'Don't Know What Happened': Trump On US F-16 Jet Crash Over Hormuz",
+     "url": "https://www.ndtv.com/world-news/us-f-16-jet-crashes-over-strait-of-hormuz-amid-iran-war-trump-says-dont-know-what-happened-12420051#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-05T01:45:22+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Guardian Media Group",
+    "outlet:Al Jazeera Media Network",
+    "outlet:NDTV"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 502 (used the list from 0.5 h ago, 109 people)"
+ ],
  "outlets": {
-  "headlines": 782,
+  "headlines": 776,
   "feeds": 30,
   "owners": 21,
-  "matched": 40,
-  "corroborated": 1
+  "matched": 36,
+  "corroborated": 2
  },
- "emerging": [],
- "outlet_note": "outlets: 782 headlines from 30 feeds (21 owners), 40 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "emerging": [
+  {
+   "id": "nw-20261205-hormuz-aviation",
+   "qid": null,
+   "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+   "name": "Hormuz",
+   "kind": "incident",
+   "category": "aviation",
+   "date": "2026-12-05",
+   "news_at": "2026-12-05T02:14:48+00:00",
+   "owners": [
+    "Guardian Media Group",
+    "Al Jazeera Media Network",
+    "NDTV"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+    "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+    "'Don't Know What Happened': Trump On US F-16 Jet Crash Over Hormuz"
+   ],
+   "places": [
+    "Trump",
+    "strait",
+    "Know"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-05T02:14:48+00:00"
+    },
+    {
+     "title": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-05T00:11:40+00:00"
+    },
+    {
+     "title": "'Don't Know What Happened': Trump On US F-16 Jet Crash Over Hormuz",
+     "url": "https://www.ndtv.com/world-news/us-f-16-jet-crashes-over-strait-of-hormuz-amid-iran-war-trump-says-dont-know-what-happened-12420051#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-05T01:45:22+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Guardian Media Group",
+    "outlet:Al Jazeera Media Network",
+    "outlet:NDTV"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 776 headlines from 30 feeds (21 owners), 36 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261205-hormuz-aviation"
 }
