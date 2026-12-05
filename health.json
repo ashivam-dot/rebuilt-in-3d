@@ -1,9 +1,21 @@
 {
- "at": "2026-12-05T13:45:20+00:00",
+ "at": "2026-12-05T14:14:35+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 12 units today",
-  "watch: 0 candidates (0 quakes, 10 trending), 0 hazard alerts",
-  "outlets: 744 headlines from 30 feeds (21 owners), 33 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
- ]
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 13 units today",
+  "watch: 16 candidates (0 quakes, 11 trending), 0 hazard alerts",
+  "outlets: 742 headlines from 30 feeds (21 owners), 23 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261205-hormuz-aviation",
+  "quiet day (no Short yet today): 16 tribute candidates: Dong Abay, Rob Kerin, Ralph Siegel, Kazimierz Kaczor",
+  "trend radar errors: [\"wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.5 h ago, 130 people)\"]",
+  "skip wk-Q3546717: gate: only 2 usable photos of Dong Abay on Wikimedia Commons (want 4)",
+  "published wk-Q665856: https://www.youtube.com/shorts/_gZOFHRAOBA"
+ ],
+ "published": {
+  "video_id": "_gZOFHRAOBA",
+  "url": "https://www.youtube.com/shorts/_gZOFHRAOBA",
+  "title": "Ralph Siegel, Eurovision Song Contest Producer, Dies at 81",
+  "privacy": "scheduled",
+  "publish_at": "2026-12-05T20:30:00Z",
+  "synthetic_declared": true
+ }
 }
