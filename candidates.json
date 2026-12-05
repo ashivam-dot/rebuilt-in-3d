@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T09:41:55+00:00",
+ "at": "2026-12-05T10:14:05+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,9 +9,9 @@
    "views": 208979,
    "traffic": 0,
    "news": 200000,
-   "news_at": "2026-12-05T05:56:00+00:00",
+   "news_at": "2026-12-05T05:38:00+00:00",
    "headlines": [
-    "Warren Buffett was buried in a small ceremony, his son tells the AP",
+    "Warren Buffett buried in small family ceremony days after his death at 96, his son tells AP",
     "Warren Buffett made billions - here's what you can learn from his approach to money",
     "Warren Buffett has been buried in a small ceremony, his son tells the AP",
     "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan"
@@ -19,7 +19,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-04",
-    "google-news:Warren Buffett was buried in a small ceremony, his son tells the AP",
+    "google-news:Warren Buffett buried in small family ceremony days after his death at 96, his son tells AP",
     "google-news:Warren Buffett made billions - here's what you can learn from his approach to money",
     "google-news:Warren Buffett has been buried in a small ceremony, his son tells the AP",
     "outlet:BBC",
@@ -71,37 +71,21 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 358019,
+   "fame": 333019,
    "views": 208019,
    "traffic": 0,
-   "news": 150000,
+   "news": 125000,
    "news_at": "2026-12-04T22:48:29+00:00",
    "headlines": [
-    "Michael Caine Movies Ranked by Tomatometer",
-    "Remembering Oscar-winning actor Michael Caine"
+    "Michael Caine Movies Ranked by Tomatometer"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-04",
-    "google-news:Michael Caine Movies Ranked by Tomatometer",
-    "google-news:Remembering Oscar-winning actor Michael Caine",
-    "outlet:NPR"
+    "google-news:Michael Caine Movies Ranked by Tomatometer"
    ],
-   "owners": [
-    "NPR"
-   ],
-   "reports": [
-    {
-     "title": "Remembering Oscar-winning actor Michael Caine",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-04T15:33:28+00:00"
-    }
-   ],
+   "owners": [],
+   "reports": [],
    "id": "wk-Q123351",
    "kind": "death",
    "category": "death",
@@ -270,13 +254,17 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fb242ff59a"
+ ],
  "outlets": {
-  "headlines": 741,
+  "headlines": 740,
   "feeds": 30,
   "owners": 21,
-  "matched": 26,
+  "matched": 27,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 741 headlines from 30 feeds (21 owners), 26 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 740 headlines from 30 feeds (21 owners), 27 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fb23ad0c3b0>, 'Co"
 }
