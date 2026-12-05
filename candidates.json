@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T10:14:05+00:00",
+ "at": "2026-12-05T10:39:01+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,9 +9,9 @@
    "views": 208979,
    "traffic": 0,
    "news": 200000,
-   "news_at": "2026-12-05T05:38:00+00:00",
+   "news_at": "2026-12-05T01:32:28+00:00",
    "headlines": [
-    "Warren Buffett buried in small family ceremony days after his death at 96, his son tells AP",
+    "Warren Buffett buried in small family ceremony, AP reports",
     "Warren Buffett made billions - here's what you can learn from his approach to money",
     "Warren Buffett has been buried in a small ceremony, his son tells the AP",
     "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan"
@@ -19,7 +19,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-04",
-    "google-news:Warren Buffett buried in small family ceremony days after his death at 96, his son tells AP",
+    "google-news:Warren Buffett buried in small family ceremony, AP reports",
     "google-news:Warren Buffett made billions - here's what you can learn from his approach to money",
     "google-news:Warren Buffett has been buried in a small ceremony, his son tells the AP",
     "outlet:BBC",
@@ -254,17 +254,13 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fb242ff59a"
- ],
  "outlets": {
-  "headlines": 740,
+  "headlines": 742,
   "feeds": 30,
   "owners": 21,
-  "matched": 27,
+  "matched": 28,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 740 headlines from 30 feeds (21 owners), 27 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fb23ad0c3b0>, 'Co"
+ "outlet_note": "outlets: 742 headlines from 30 feeds (21 owners), 28 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
