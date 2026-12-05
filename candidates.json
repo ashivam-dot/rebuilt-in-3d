@@ -1,19 +1,18 @@
 {
- "at": "2026-12-05T18:59:18+00:00",
+ "at": "2026-12-05T19:30:56+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 408979,
+   "fame": 383979,
    "views": 208979,
    "traffic": 0,
-   "news": 200000,
+   "news": 175000,
    "news_at": "2026-12-05T12:00:09+00:00",
    "headlines": [
     "‘Warren Buffett’s town’: Omaha grieves for its local hero",
     "Warren Buffett made billions - here's what you can learn from his approach to money",
-    "Warren Buffett has been buried in a small ceremony, his son tells the AP",
     "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan"
    ],
    "region": "world",
@@ -21,14 +20,12 @@
     "wikipedia-top-2026-12-04",
     "google-news:‘Warren Buffett’s town’: Omaha grieves for its local hero",
     "google-news:Warren Buffett made billions - here's what you can learn from his approach to money",
-    "google-news:Warren Buffett has been buried in a small ceremony, his son tells the AP",
+    "google-news:What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
     "outlet:BBC",
-    "outlet:Independent Digital News",
     "outlet:Guardian Media Group"
    ],
    "owners": [
     "BBC",
-    "Independent Digital News",
     "Guardian Media Group"
    ],
    "reports": [
@@ -41,16 +38,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-05T01:32:28+00:00"
-    },
-    {
-     "title": "Warren Buffett has been buried in a small ceremony, his son tells the AP",
-     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-omaha-berkshire-hathaway-new-england-b3097101.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-04T19:12:37+00:00"
     },
     {
      "title": "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
@@ -71,9 +58,9 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 233019,
+   "fame": 233519,
    "views": 208019,
-   "traffic": 0,
+   "traffic": 500,
    "news": 25000,
    "news_at": "2026-12-05T18:27:00+00:00",
    "headlines": [
@@ -82,6 +69,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-04",
+    "google-trends-GB:roman kemp",
     "google-news:Michael Caine's £10,511 Rolls-Royce, bought before he could drive, fetches £135k",
     "outlet:Bennett, Coleman & Co."
    ],
@@ -268,16 +256,13 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "outlet scmp: HTTPError: HTTP 429"
- ],
  "outlets": {
-  "headlines": 678,
-  "feeds": 28,
-  "owners": 20,
-  "matched": 31,
+  "headlines": 724,
+  "feeds": 29,
+  "owners": 21,
+  "matched": 36,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 678 headlines from 28 feeds (20 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 724 headlines from 29 feeds (21 owners), 36 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
