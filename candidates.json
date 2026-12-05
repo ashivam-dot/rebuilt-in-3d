@@ -1,30 +1,7 @@
 {
- "at": "2026-12-05T12:42:37+00:00",
+ "at": "2026-12-05T13:13:25+00:00",
  "quakes": [],
  "trending": [
-  {
-   "qid": "Q123351",
-   "title": "Michael Caine",
-   "fame": 333019,
-   "views": 208019,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-04T22:48:29+00:00",
-   "headlines": [
-    "Michael Caine Movies Ranked by Tomatometer"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-04",
-    "google-news:Michael Caine Movies Ranked by Tomatometer"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q123351",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-01"
-  },
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
@@ -86,6 +63,26 @@
     }
    ],
    "id": "wk-Q47213",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-01"
+  },
+  {
+   "qid": "Q123351",
+   "title": "Michael Caine",
+   "fame": 208019,
+   "views": 208019,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-04"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q123351",
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
@@ -254,15 +251,19 @@
  "hazards": [],
  "candidates": [],
  "trend_errors": [
-  "wikidata recent deaths: HTTP 502 (used the list from 0.5 h ago, 110 people)"
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 429"
  ],
  "outlets": {
-  "headlines": 720,
-  "feeds": 29,
-  "owners": 20,
-  "matched": 27,
+  "headlines": 742,
+  "feeds": 30,
+  "owners": 21,
+  "matched": 35,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 720 headlines from 29 feeds (20 owners), 27 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 742 headlines from 30 feeds (21 owners), 35 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
