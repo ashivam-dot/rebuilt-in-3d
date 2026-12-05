@@ -1,17 +1,16 @@
 {
- "at": "2026-12-05T08:14:16+00:00",
+ "at": "2026-12-05T08:43:47+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 408979,
+   "fame": 283979,
    "views": 208979,
    "traffic": 0,
-   "news": 200000,
-   "news_at": "2026-12-05T05:56:00+00:00",
+   "news": 75000,
+   "news_at": "2026-12-05T01:32:28+00:00",
    "headlines": [
-    "Warren Buffett was buried in a small ceremony, his son tells the AP",
     "Warren Buffett made billions - here's what you can learn from his approach to money",
     "Warren Buffett has been buried in a small ceremony, his son tells the AP",
     "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan"
@@ -19,9 +18,9 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-04",
-    "google-news:Warren Buffett was buried in a small ceremony, his son tells the AP",
     "google-news:Warren Buffett made billions - here's what you can learn from his approach to money",
     "google-news:Warren Buffett has been buried in a small ceremony, his son tells the AP",
+    "google-news:What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
     "outlet:BBC",
     "outlet:Independent Digital News",
     "outlet:Guardian Media Group"
@@ -71,19 +70,17 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 358019,
+   "fame": 233019,
    "views": 208019,
    "traffic": 0,
-   "news": 150000,
-   "news_at": "2026-12-04T22:48:29+00:00",
+   "news": 25000,
+   "news_at": "2026-12-04T15:33:28+00:00",
    "headlines": [
-    "Michael Caine Movies Ranked by Tomatometer",
     "Remembering Oscar-winning actor Michael Caine"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-04",
-    "google-news:Michael Caine Movies Ranked by Tomatometer",
     "google-news:Remembering Oscar-winning actor Michael Caine",
     "outlet:NPR"
    ],
@@ -271,15 +268,20 @@
  "hazards": [],
  "candidates": [],
  "trend_errors": [
-  "wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 110 people)"
+  "wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 1.0 h ago, 110 people)",
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
  ],
  "outlets": {
-  "headlines": 750,
+  "headlines": 747,
   "feeds": 30,
   "owners": 21,
-  "matched": 31,
+  "matched": 29,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 750 headlines from 30 feeds (21 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 747 headlines from 30 feeds (21 owners), 29 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
