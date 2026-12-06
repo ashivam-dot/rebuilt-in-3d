@@ -1,14 +1,14 @@
 {
- "at": "2026-12-06T10:45:26+00:00",
+ "at": "2026-12-06T11:17:53+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q6772019",
    "title": "Marlyne Barrett",
-   "fame": 374776,
+   "fame": 249776,
    "views": 99776,
    "traffic": 0,
-   "news": 275000,
+   "news": 150000,
    "news_at": "2026-12-06T07:28:54+00:00",
    "headlines": [
     "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48",
@@ -254,6 +254,26 @@
    "date": "2026-11-28"
   },
   {
+   "qid": "Q4905181",
+   "title": "Big Boss (musician)",
+   "fame": 9181,
+   "views": 9181,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-05"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q4905181",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-05"
+  },
+  {
    "qid": "Q456856",
    "title": "Thomas Noguchi",
    "fame": 8863,
@@ -296,11 +316,14 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f0511dfd73"
+ ],
  "outlets": {
-  "headlines": 663,
+  "headlines": 666,
   "feeds": 28,
   "owners": 20,
-  "matched": 39,
+  "matched": 36,
   "corroborated": 1
  },
  "emerging": [
@@ -380,5 +403,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 663 headlines from 28 feeds (20 owners), 39 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261205-hezbollah-protest"
+ "outlet_note": "outlets: 666 headlines from 28 feeds (20 owners), 36 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261205-hezbollah-protest",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f05091788f0>, 'Co"
 }
