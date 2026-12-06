@@ -1,6 +1,6 @@
 # What this channel's own numbers say
 
-Updated 2026-12-06T10:45:24+00:00. Scored Shorts (views at 24 h): 96. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
+Updated 2026-12-06T13:47:41+00:00. Scored Shorts (views at 24 h): 96. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
 
 Baseline: a typical Short has 288 views at 24 h.
 Retention: a typical Short is watched 56.0% through; a group's retention is blended into its lift at 0.5.
@@ -14,16 +14,16 @@ Retention: a typical Short is watched 56.0% through; a group's retention is blen
 
 | Short | published | kind | category | views now | views at 24 h |
 |---|---|---|---|---|---|
-| wk-Q5145363 | 2026-12-06T03:53 | death | death | 1053 |  |
-| wk-Q665856 | 2026-12-05T20:30 | death | death | 528 |  |
-| wk-Q324405 | 2026-12-03T20:30 | death | death | 916 | 524 |
+| wk-Q5145363 | 2026-12-06T03:53 | death | death | 1062 |  |
+| wk-Q665856 | 2026-12-05T20:30 | death | death | 609 |  |
+| wk-Q324405 | 2026-12-03T20:30 | death | death | 921 | 524 |
 | wk-Q455018 | 2026-12-02T20:30 | death | death | 411 | 380 |
 | wk-Q47213 | 2026-12-01T23:59 | death | death | 638 | 604 |
 | wk-Q123351 | 2026-12-01T20:30 | death | death | 1095 | 948 |
 | wk-Q1151501 | 2026-12-01T08:39 | death | death | 1330 | 1220 |
-| wk-Q1071060 | 2026-11-30T15:37 | death | death | 958 | 932 |
+| wk-Q1071060 | 2026-11-30T15:37 | death | death | 959 | 932 |
 | wk-Q453330 | 2026-11-29T07:55 | death | death | 1131 | 1115 |
-| wk-Q21642629 | 2026-11-28T02:06 | death | death | 39125 | 37007 |
+| wk-Q21642629 | 2026-11-28T02:06 | death | death | 39128 | 37007 |
 | wk-Q4755286 | 2026-11-27T23:14 | death | death | 1078 | 1022 |
 | wk-Q1287886 | 2026-11-27T07:53 | death | death | 565 | 549 |
 | wk-Q743268 | 2026-11-26T15:32 | death | death | 462 | 328 |
@@ -41,6 +41,6 @@ Retention: a typical Short is watched 56.0% through; a group's retention is blen
 | wk-Q321457 | 2026-11-15T15:23 | death | death | 1092 | 1052 |
 | wk-Q2225687 | 2026-11-14T20:30 | death | death | 556 | 108 |
 | wk-Q7308546 | 2026-11-13T04:26 | death | death | 1232 | 1143 |
-| wk-Q951199 | 2026-11-12T20:30 | death | death | 1140 | 979 |
+| wk-Q951199 | 2026-11-12T20:30 | death | death | 1145 | 979 |
 | wk-Q5209002 | 2026-11-11T04:13 | death | death | 509 | 388 |
-| wk-Q2654764 | 2026-11-10T09:33 | death | death | 1341 | 851 |
+| wk-Q2654764 | 2026-11-10T09:33 | death | death | 1343 | 851 |

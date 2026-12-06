@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T13:19:06+00:00",
+ "at": "2026-12-06T13:47:43+00:00",
  "quakes": [],
  "trending": [
   {
@@ -111,6 +111,82 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
+  },
+  {
+   "id": "nw-20261205-hezbollah-protest",
+   "qid": null,
+   "title": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+   "name": "Hezbollah",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-05",
+   "news_at": "2026-12-06T13:08:52+00:00",
+   "owners": [
+    "France Médias Monde",
+    "Euronews",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+    "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+    "‘Existential’ protests continue in Beirut over Hezbollah explosives case"
+   ],
+   "places": [
+    "Lebanese",
+    "Beirut"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+     "url": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-05T19:27:20+00:00"
+    },
+    {
+     "title": "‘Existential’ protests continue in Beirut over Hezbollah explosives case",
+     "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-06T13:08:52+00:00"
+    },
+    {
+     "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+     "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-05T20:24:09+00:00"
+    }
+   ],
+   "via": [
+    "outlet:France Médias Monde",
+    "outlet:Euronews",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "qid": "Q471128",
@@ -256,12 +332,89 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 664,
-  "feeds": 28,
-  "owners": 20,
-  "matched": 30,
-  "corroborated": 1
+  "headlines": 666,
+  "feeds": 29,
+  "owners": 21,
+  "matched": 33,
+  "corroborated": 2
  },
- "emerging": [],
- "outlet_note": "outlets: 664 headlines from 28 feeds (20 owners), 30 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "emerging": [
+  {
+   "id": "nw-20261205-hezbollah-protest",
+   "qid": null,
+   "title": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+   "name": "Hezbollah",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-05",
+   "news_at": "2026-12-06T13:08:52+00:00",
+   "owners": [
+    "France Médias Monde",
+    "Euronews",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+    "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+    "‘Existential’ protests continue in Beirut over Hezbollah explosives case"
+   ],
+   "places": [
+    "Lebanese",
+    "Beirut"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+     "url": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-05T19:27:20+00:00"
+    },
+    {
+     "title": "‘Existential’ protests continue in Beirut over Hezbollah explosives case",
+     "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-06T13:08:52+00:00"
+    },
+    {
+     "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+     "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-05T20:24:09+00:00"
+    }
+   ],
+   "via": [
+    "outlet:France Médias Monde",
+    "outlet:Euronews",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 666 headlines from 29 feeds (21 owners), 33 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261205-hezbollah-protest"
 }
