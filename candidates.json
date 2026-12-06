@@ -1,14 +1,14 @@
 {
- "at": "2026-12-06T08:49:52+00:00",
+ "at": "2026-12-06T09:17:25+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q6772019",
    "title": "Marlyne Barrett",
-   "fame": 374776,
+   "fame": 274776,
    "views": 99776,
    "traffic": 0,
-   "news": 275000,
+   "news": 175000,
    "news_at": "2026-12-06T07:28:54+00:00",
    "headlines": [
     "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48",
@@ -44,30 +44,42 @@
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 309235,
+   "fame": 209235,
    "views": 134235,
    "traffic": 0,
-   "news": 175000,
-   "news_at": "2026-12-06T05:33:38+00:00",
+   "news": 75000,
+   "news_at": "2026-12-06T08:28:00+00:00",
    "headlines": [
-    "Warren Buffett buried in small ceremony, public tribute at next year’s Berkshire Hathaway annual meeting | Hindustan Times",
+    "Doctor gave Warren Buffett $30k, half her family's savings; it grew to $300m",
     "Book Box: Warren Buffett’s letters, a masterclass in voice",
     "Warren Buffett made billions - here's what you can learn from his approach to money"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-05",
-    "google-news:Warren Buffett buried in small ceremony, public tribute at next year’s Berkshire Hathaway annual meeting | Hindustan Times",
+    "google-news:Doctor gave Warren Buffett $30k, half her family's savings; it grew to $300m",
     "google-news:Book Box: Warren Buffett’s letters, a masterclass in voice",
     "google-news:Warren Buffett made billions - here's what you can learn from his approach to money",
+    "outlet:Bennett, Coleman & Co.",
     "outlet:HT Media",
     "outlet:BBC"
    ],
    "owners": [
+    "Bennett, Coleman & Co.",
     "HT Media",
     "BBC"
    ],
    "reports": [
+    {
+     "title": "Doctor gave Warren Buffett $30k, half her family's savings; it grew to $300m",
+     "url": "https://timesofindia.indiatimes.com/world/us/in-1957-a-young-doctor-attended-warren-buffetts-investment-class-and-eventually-entrusted-him-with-30000-half-her-familys-life-savings-by-1998-their-berkshire-hathaway-fortune-was-worth-300-million/articleshow/136495896.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-06T08:28:00+00:00"
+    },
     {
      "title": "Book Box: Warren Buffett’s letters, a masterclass in voice",
      "url": "https://www.hindustantimes.com/india-news/book-box-warren-buffett-s-letters-a-masterclass-in-voice-101796535218812.html",
@@ -358,40 +370,12 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q142392318",
-   "title": "2026 Fujian expressway tunnel fire accident",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-05T01:44:43+00:00",
-   "headlines": [
-    "26 killed in smoke-filled tunnel after truck fire in China’s Fujian province"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:26 killed in smoke-filled tunnel after truck fire in China’s Fujian province"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142392318",
-   "kind": "incident",
-   "category": "disaster",
-   "date": "2026-12-05",
-   "coords": [
-    27.183333333333334,
-    120.24555555555555
-   ],
-   "has_coords": true
-  }
- ],
+ "candidates": [],
  "outlets": {
   "headlines": 671,
   "feeds": 29,
   "owners": 20,
-  "matched": 30,
+  "matched": 32,
   "corroborated": 2
  },
  "emerging": [
@@ -471,5 +455,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 671 headlines from 29 feeds (20 owners), 30 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261205-hezbollah-protest"
+ "outlet_note": "outlets: 671 headlines from 29 feeds (20 owners), 32 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261205-hezbollah-protest"
 }
