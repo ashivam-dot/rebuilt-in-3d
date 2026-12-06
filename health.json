@@ -1,12 +1,14 @@
 {
- "at": "2026-12-06T22:20:01+00:00",
+ "at": "2026-12-06T22:48:18+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 31 units today",
-  "watch: 1 candidates (0 quakes, 11 trending), 0 hazard alerts",
-  "outlets: 684 headlines from 29 feeds (21 owners), 37 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 32 units today",
+  "watch: 3 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 680 headlines from 29 feeds (21 owners), 36 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
   "ad-suitability x0.85 (attack, not breaking): wk-Q142396493",
+  "skip wk-Q1346874: gate: only 3 usable photos of Kevin Godley on Wikimedia Commons (want 4)",
   "skip wk-Q142396493: gate: neither Wikidata nor the infobox gives a date for this event",
+  "skip wk-Q4905181: gate: only 2 usable photos of Big Boss on Wikimedia Commons (want 4)",
   "nothing eligible to publish"
  ]
 }
