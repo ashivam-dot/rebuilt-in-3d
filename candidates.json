@@ -1,30 +1,42 @@
 {
- "at": "2026-12-06T05:30:49+00:00",
+ "at": "2026-12-06T06:00:34+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 284235,
+   "fame": 184235,
    "views": 134235,
    "traffic": 0,
-   "news": 150000,
-   "news_at": "2026-12-05T12:00:09+00:00",
+   "news": 50000,
+   "news_at": "2026-12-06T05:33:38+00:00",
    "headlines": [
-    "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+    "Book Box: Warren Buffett’s letters, a masterclass in voice",
     "Warren Buffett made billions - here's what you can learn from his approach to money"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-05",
-    "google-news:‘Warren Buffett’s town’: Omaha grieves for its local hero",
+    "google-news:Book Box: Warren Buffett’s letters, a masterclass in voice",
     "google-news:Warren Buffett made billions - here's what you can learn from his approach to money",
+    "outlet:HT Media",
     "outlet:BBC"
    ],
    "owners": [
+    "HT Media",
     "BBC"
    ],
    "reports": [
+    {
+     "title": "Book Box: Warren Buffett’s letters, a masterclass in voice",
+     "url": "https://www.hindustantimes.com/india-news/book-box-warren-buffett-s-letters-a-masterclass-in-voice-101796535218812.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-06T05:33:38+00:00"
+    },
     {
      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
@@ -40,29 +52,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
-  },
-  {
-   "qid": "Q6772019",
-   "title": "Marlyne Barrett",
-   "fame": 224776,
-   "views": 99776,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-06T01:37:14+00:00",
-   "headlines": [
-    "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-05",
-    "google-news:Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q6772019",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-05"
   },
   {
    "qid": "Q123351",
@@ -83,6 +72,29 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
+  },
+  {
+   "qid": "Q6772019",
+   "title": "Marlyne Barrett",
+   "fame": 124776,
+   "views": 99776,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-06T01:37:14+00:00",
+   "headlines": [
+    "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-05",
+    "google-news:Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q6772019",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-05"
   },
   {
    "qid": "Q471128",
@@ -165,26 +177,6 @@
    "date": "2026-11-28"
   },
   {
-   "qid": "Q4905181",
-   "title": "Big Boss (musician)",
-   "fame": 9181,
-   "views": 9181,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-05"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q4905181",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-05"
-  },
-  {
    "qid": "Q456856",
    "title": "Thomas Noguchi",
    "fame": 8863,
@@ -226,35 +218,14 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q4905181",
-   "title": "Big Boss (musician)",
-   "fame": 9181,
-   "views": 9181,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-05"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q4905181",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-05"
-  }
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 685,
+  "headlines": 679,
   "feeds": 29,
   "owners": 20,
-  "matched": 25,
-  "corroborated": 0
+  "matched": 28,
+  "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 685 headlines from 29 feeds (20 owners), 25 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 679 headlines from 29 feeds (20 owners), 28 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
