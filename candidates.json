@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T01:32:52+00:00",
+ "at": "2026-12-06T02:02:06+00:00",
  "quakes": [],
  "trending": [
   {
@@ -42,15 +42,16 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 208019,
+   "fame": 210019,
    "views": 208019,
-   "traffic": 0,
+   "traffic": 2000,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-04"
+    "wikipedia-top-2026-12-04",
+    "google-trends-US:jude law"
    ],
    "owners": [],
    "reports": [],
@@ -58,28 +59,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
-  },
-  {
-   "qid": "Q6772019",
-   "title": "Marlyne Barrett",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-05T22:41:07+00:00",
-   "headlines": [
-    "Marlyne Barrett, ‘Chicago Med’ Actress, Dies at 48"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Marlyne Barrett, ‘Chicago Med’ Actress, Dies at 48"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q6772019",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-05"
   },
   {
    "qid": "Q471128",
@@ -224,13 +203,20 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 692,
+  "headlines": 704,
   "feeds": 28,
   "owners": 20,
   "matched": 37,
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 692 headlines from 28 feeds (20 owners), 37 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 704 headlines from 28 feeds (20 owners), 37 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
 }
