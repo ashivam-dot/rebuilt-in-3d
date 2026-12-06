@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T02:02:06+00:00",
+ "at": "2026-12-06T02:33:21+00:00",
  "quakes": [],
  "trending": [
   {
@@ -42,16 +42,15 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 210019,
+   "fame": 208019,
    "views": 208019,
-   "traffic": 2000,
+   "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-04",
-    "google-trends-US:jude law"
+    "wikipedia-top-2026-12-04"
    ],
    "owners": [],
    "reports": [],
@@ -79,6 +78,66 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-02"
+  },
+  {
+   "qid": "Q6772019",
+   "title": "Marlyne Barrett",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-06T01:37:14+00:00",
+   "headlines": [
+    "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q6772019",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-05"
+  },
+  {
+   "qid": "Q142392318",
+   "title": "2026 Fujian highway tunnel fire accident",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-05T01:44:43+00:00",
+   "headlines": [
+    "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
+    "outlet:SCMP Group"
+   ],
+   "owners": [
+    "SCMP Group"
+   ],
+   "reports": [
+    {
+     "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
+     "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-05T01:44:43+00:00"
+    }
+   ],
+   "id": "wk-Q142392318",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-06",
+   "coords": null,
+   "has_coords": false
   },
   {
    "qid": "Q5069763",
@@ -202,21 +261,53 @@
   }
  ],
  "hazards": [],
- "candidates": [],
- "trend_errors": [
-  "google news IN: HTTP 503",
-  "google news IN-nation: HTTP 503",
-  "google news US: HTTP 503",
-  "google news world: HTTP 503",
-  "google news GB: HTTP 503"
+ "candidates": [
+  {
+   "qid": "Q142392318",
+   "title": "2026 Fujian highway tunnel fire accident",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-05T01:44:43+00:00",
+   "headlines": [
+    "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
+    "outlet:SCMP Group"
+   ],
+   "owners": [
+    "SCMP Group"
+   ],
+   "reports": [
+    {
+     "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
+     "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-05T01:44:43+00:00"
+    }
+   ],
+   "id": "wk-Q142392318",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-06",
+   "coords": null,
+   "has_coords": false
+  }
  ],
  "outlets": {
-  "headlines": 704,
+  "headlines": 699,
   "feeds": 28,
   "owners": 20,
   "matched": 37,
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 704 headlines from 28 feeds (20 owners), 37 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 699 headlines from 28 feeds (20 owners), 37 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
 }

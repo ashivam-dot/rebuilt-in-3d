@@ -1,10 +1,11 @@
 {
- "at": "2026-12-06T02:02:05+00:00",
+ "at": "2026-12-06T02:33:20+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 88 units today",
-  "watch: 0 candidates (0 quakes, 9 trending), 0 hazard alerts",
-  "outlets: 704 headlines from 28 feeds (20 owners), 37 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
-  "trend radar errors: ['google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 89 units today",
+  "watch: 1 candidates (0 quakes, 11 trending), 0 hazard alerts",
+  "outlets: 699 headlines from 28 feeds (20 owners), 37 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
+  "wait wk-Q142392318: gate: the article is under 6 hours old; facts may still move (ready in 5.9 h)",
+  "nothing eligible to publish"
  ]
 }
