@@ -1,22 +1,24 @@
 {
- "at": "2026-12-06T16:17:03+00:00",
+ "at": "2026-12-06T16:47:27+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 184235,
+   "fame": 309235,
    "views": 134235,
    "traffic": 0,
-   "news": 50000,
+   "news": 175000,
    "news_at": "2026-12-06T14:46:01+00:00",
    "headlines": [
+    "Warren Buffett Died at Age 96. Here Are 5 of the Oracle of Omaha's Best Investments at Berkshire Hathaway.",
     "Remembering Warren Buffett",
     "Book Box: Warren Buffett’s letters, a masterclass in voice"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-05",
+    "google-news:Warren Buffett Died at Age 96. Here Are 5 of the Oracle of Omaha's Best Investments at Berkshire Hathaway.",
     "google-news:Remembering Warren Buffett",
     "google-news:Book Box: Warren Buffett’s letters, a masterclass in voice",
     "outlet:Paramount (CBS)",
@@ -303,13 +305,16 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.5 h ago, 157 people)"
+ ],
  "outlets": {
-  "headlines": 675,
+  "headlines": 670,
   "feeds": 29,
   "owners": 21,
-  "matched": 33,
+  "matched": 37,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 675 headlines from 29 feeds (21 owners), 33 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 670 headlines from 29 feeds (21 owners), 37 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
