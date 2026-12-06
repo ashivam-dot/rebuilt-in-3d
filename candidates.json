@@ -1,21 +1,23 @@
 {
- "at": "2026-12-06T04:03:11+00:00",
+ "at": "2026-12-06T04:32:13+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 159235,
+   "fame": 284235,
    "views": 134235,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-05T01:32:28+00:00",
+   "news": 150000,
+   "news_at": "2026-12-05T12:00:09+00:00",
    "headlines": [
+    "‘Warren Buffett’s town’: Omaha grieves for its local hero",
     "Warren Buffett made billions - here's what you can learn from his approach to money"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-05",
+    "google-news:‘Warren Buffett’s town’: Omaha grieves for its local hero",
     "google-news:Warren Buffett made billions - here's what you can learn from his approach to money",
     "outlet:BBC"
    ],
@@ -40,6 +42,29 @@
    "date": "2026-12-01"
   },
   {
+   "qid": "Q6772019",
+   "title": "Marlyne Barrett",
+   "fame": 224776,
+   "views": 99776,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-06T01:37:14+00:00",
+   "headlines": [
+    "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-05",
+    "google-news:Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q6772019",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-05"
+  },
+  {
    "qid": "Q123351",
    "title": "Michael Caine",
    "fame": 153230,
@@ -58,29 +83,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
-  },
-  {
-   "qid": "Q6772019",
-   "title": "Marlyne Barrett",
-   "fame": 124776,
-   "views": 99776,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-06T01:37:14+00:00",
-   "headlines": [
-    "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-05",
-    "google-news:Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q6772019",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-05"
   },
   {
    "qid": "Q471128",
@@ -163,6 +165,26 @@
    "date": "2026-11-28"
   },
   {
+   "qid": "Q4905181",
+   "title": "Big Boss (musician)",
+   "fame": 9181,
+   "views": 9181,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-05"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q4905181",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-05"
+  },
+  {
    "qid": "Q456856",
    "title": "Thomas Noguchi",
    "fame": 8863,
@@ -204,14 +226,35 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q4905181",
+   "title": "Big Boss (musician)",
+   "fame": 9181,
+   "views": 9181,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-05"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q4905181",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-05"
+  }
+ ],
  "outlets": {
-  "headlines": 691,
-  "feeds": 28,
+  "headlines": 688,
+  "feeds": 29,
   "owners": 20,
-  "matched": 29,
+  "matched": 26,
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 691 headlines from 28 feeds (20 owners), 29 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 688 headlines from 29 feeds (20 owners), 26 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
 }
