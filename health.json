@@ -1,10 +1,13 @@
 {
- "at": "2026-12-06T07:31:35+00:00",
+ "at": "2026-12-06T08:02:35+00:00",
  "ok": true,
  "steps": [
-  "learn: 96 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 62.0}, 'kind:death': {'n': 59, 'lift': 1.237, 'typical_views_24h': 467, 'n_retention': 58, 'typical_view_pct': 54.3}, 'kind:incident': {'n': 29, 'lift': 0.807, 'typical_views_24h': 170, 'n_retention': 29, 'typical_view_pct': 57.9}, 'category:death': {'n': 58, 'lift': ",
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 151 units today",
-  "watch: 0 candidates (0 quakes, 11 trending), 0 hazard alerts",
-  "outlets: 676 headlines from 29 feeds (20 owners), 27 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 1 units today",
+  "watch: 3 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 679 headlines from 29 feeds (20 owners), 34 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261205-hezbollah-protest",
+  "wait wk-Q142392318: gate: the article is under 6 hours old; facts may still move (ready in 0.4 h)",
+  "skip nw-20261205-hezbollah-protest: gate: faceless: no free photo shows Hezbollah or the event itself (only 5 photos of places or things near it)",
+  "skip nw-20261205-hezbollah-protest: gate: faceless: no free photo shows Hezbollah or the event itself (only 5 photos of places or things near it)",
+  "nothing eligible to publish"
  ]
 }
