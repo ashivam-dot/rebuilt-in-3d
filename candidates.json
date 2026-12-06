@@ -1,17 +1,18 @@
 {
- "at": "2026-12-06T19:49:25+00:00",
+ "at": "2026-12-06T20:19:39+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 309235,
+   "fame": 334235,
    "views": 134235,
    "traffic": 0,
-   "news": 175000,
-   "news_at": "2026-12-06T14:46:01+00:00",
+   "news": 200000,
+   "news_at": "2026-12-06T19:58:42+00:00",
    "headlines": [
     "Warren Buffett Died at Age 96. Here Are 5 of the Oracle of Omaha's Best Investments at Berkshire Hathaway.",
+    "Warren Buffett’s notoriously cheap, unhealthy diet fueled him all the way to 96",
     "Remembering Warren Buffett",
     "Book Box: Warren Buffett’s letters, a masterclass in voice"
    ],
@@ -19,16 +20,28 @@
    "via": [
     "wikipedia-top-2026-12-05",
     "google-news:Warren Buffett Died at Age 96. Here Are 5 of the Oracle of Omaha's Best Investments at Berkshire Hathaway.",
+    "google-news:Warren Buffett’s notoriously cheap, unhealthy diet fueled him all the way to 96",
     "google-news:Remembering Warren Buffett",
-    "google-news:Book Box: Warren Buffett’s letters, a masterclass in voice",
+    "outlet:Fox Corporation",
     "outlet:Paramount (CBS)",
     "outlet:HT Media"
    ],
    "owners": [
+    "Fox Corporation",
     "Paramount (CBS)",
     "HT Media"
    ],
    "reports": [
+    {
+     "title": "Warren Buffett’s notoriously cheap, unhealthy diet fueled him all the way to 96",
+     "url": "https://www.foxnews.com/food-drink/warren-buffetts-notoriously-cheap-unhealthy-diet-fueled-him-all-way-96",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-06T19:58:42+00:00"
+    },
     {
      "title": "Remembering Warren Buffett",
      "url": "https://www.cbsnews.com/video/remembering-warren-buffett/",
@@ -127,6 +140,28 @@
    "date": "2026-12-01"
   },
   {
+   "qid": null,
+   "title": "2026 Reko Diq mine attack",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-06T00:00:00+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-05"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Reko_Diq_mine_attack",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-05",
+   "coords": null,
+   "has_coords": false
+  },
+  {
    "qid": "Q471128",
    "title": "Chi McBride",
    "fame": 37636,
@@ -145,42 +180,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-02"
-  },
-  {
-   "qid": "Q432822",
-   "title": "La Monte Young",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-06T14:46:02+00:00",
-   "headlines": [
-    "La Monte Young, US minimalist composer and conceptual artist, dies aged 91"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:La Monte Young, US minimalist composer and conceptual artist, dies aged 91",
-    "outlet:Guardian Media Group"
-   ],
-   "owners": [
-    "Guardian Media Group"
-   ],
-   "reports": [
-    {
-     "title": "La Monte Young, US minimalist composer and conceptual artist, dies aged 91",
-     "url": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-06T14:46:02+00:00"
-    }
-   ],
-   "id": "wk-Q432822",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-04"
   },
   {
    "qid": "Q5069763",
@@ -304,14 +303,37 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": null,
+   "title": "2026 Reko Diq mine attack",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-06T00:00:00+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-05"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Reko_Diq_mine_attack",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-05",
+   "coords": null,
+   "has_coords": false
+  }
+ ],
  "outlets": {
-  "headlines": 677,
+  "headlines": 684,
   "feeds": 29,
   "owners": 21,
-  "matched": 43,
+  "matched": 49,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 677 headlines from 29 feeds (21 owners), 43 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 684 headlines from 29 feeds (21 owners), 49 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
