@@ -1,21 +1,23 @@
 {
- "at": "2026-12-07T03:49:17+00:00",
+ "at": "2026-12-07T04:19:34+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q6772019",
    "title": "Marlyne Barrett",
-   "fame": 308626,
+   "fame": 433626,
    "views": 283626,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-06T16:12:04+00:00",
+   "news": 150000,
+   "news_at": "2026-12-06T22:53:24+00:00",
    "headlines": [
+    "‘Chicago Med’ cast mourns Marlyne Barrett: ‘Such a truly gifted actor’",
     "Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-06",
+    "google-news:‘Chicago Med’ cast mourns Marlyne Barrett: ‘Such a truly gifted actor’",
     "google-news:Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48",
     "outlet:NBCUniversal"
    ],
@@ -152,29 +154,29 @@
   {
    "id": "nw-20261206-riyadh-strike",
    "qid": null,
-   "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+   "title": "Houthis strike landmark Saudi skyscraper and power plant as conflict escalates",
    "name": "Riyadh",
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-06",
-   "news_at": "2026-12-07T01:05:11+00:00",
+   "news_at": "2026-12-07T01:13:09+00:00",
    "owners": [
-    "Bennett, Coleman & Co.",
     "Al Jazeera Media Network",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "SCMP Group"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Riyadh's iconic Al Faisaliah Tower struck by drone after Houthi threat",
     "Houthi drone strikes iconic Riyadh tower",
-    "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island"
+    "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+    "Houthis strike landmark Saudi skyscraper and power plant as conflict escalates"
    ],
    "places": [
     "Faisaliah",
-    "Tower"
+    "tower"
    ],
    "attackers": [
     "Houthi",
@@ -189,6 +191,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Houthis strike landmark Saudi skyscraper and power plant as conflict escalates",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3377049/houthis-strike-landmark-saudi-skyscraper-power-plant-yemen-conflict-escalates",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-07T01:13:09+00:00"
+    },
     {
      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
@@ -208,22 +220,12 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-06T20:24:16+00:00"
-    },
-    {
-     "title": "Riyadh's iconic Al Faisaliah Tower struck by drone after Houthi threat",
-     "url": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabias-iconic-al-faisaliah-tower-in-riyadh-struck-by-drone-after-houthi-threat/articleshow/136503791.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-06T15:36:39+00:00"
     }
    ],
    "via": [
-    "outlet:Bennett, Coleman & Co.",
     "outlet:Al Jazeera Media Network",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:SCMP Group"
    ],
    "emerging": true,
    "article": null
@@ -336,39 +338,39 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 685,
+  "headlines": 690,
   "feeds": 30,
   "owners": 21,
-  "matched": 32,
+  "matched": 35,
   "corroborated": 2
  },
  "emerging": [
   {
    "id": "nw-20261206-riyadh-strike",
    "qid": null,
-   "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+   "title": "Houthis strike landmark Saudi skyscraper and power plant as conflict escalates",
    "name": "Riyadh",
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-06",
-   "news_at": "2026-12-07T01:05:11+00:00",
+   "news_at": "2026-12-07T01:13:09+00:00",
    "owners": [
-    "Bennett, Coleman & Co.",
     "Al Jazeera Media Network",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "SCMP Group"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Riyadh's iconic Al Faisaliah Tower struck by drone after Houthi threat",
     "Houthi drone strikes iconic Riyadh tower",
-    "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island"
+    "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+    "Houthis strike landmark Saudi skyscraper and power plant as conflict escalates"
    ],
    "places": [
     "Faisaliah",
-    "Tower"
+    "tower"
    ],
    "attackers": [
     "Houthi",
@@ -383,6 +385,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Houthis strike landmark Saudi skyscraper and power plant as conflict escalates",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3377049/houthis-strike-landmark-saudi-skyscraper-power-plant-yemen-conflict-escalates",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-07T01:13:09+00:00"
+    },
     {
      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
@@ -402,26 +414,16 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-06T20:24:16+00:00"
-    },
-    {
-     "title": "Riyadh's iconic Al Faisaliah Tower struck by drone after Houthi threat",
-     "url": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabias-iconic-al-faisaliah-tower-in-riyadh-struck-by-drone-after-houthi-threat/articleshow/136503791.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-06T15:36:39+00:00"
     }
    ],
    "via": [
-    "outlet:Bennett, Coleman & Co.",
     "outlet:Al Jazeera Media Network",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:SCMP Group"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 685 headlines from 30 feeds (21 owners), 32 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261206-riyadh-strike"
+ "outlet_note": "outlets: 690 headlines from 30 feeds (21 owners), 35 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261206-riyadh-strike"
 }
