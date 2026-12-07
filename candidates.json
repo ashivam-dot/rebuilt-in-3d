@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T16:40:55+00:00",
+ "at": "2026-12-07T17:13:02+00:00",
  "quakes": [],
  "trending": [
   {
@@ -23,11 +23,34 @@
    "date": "2026-12-05"
   },
   {
+   "qid": "Q1346874",
+   "title": "Kevin Godley",
+   "fame": 177640,
+   "views": 52640,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-07T13:33:00+00:00",
+   "headlines": [
+    "Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-06",
+    "google-news:Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1346874",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-06"
+  },
+  {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 134287,
+   "fame": 134787,
    "views": 108787,
-   "traffic": 500,
+   "traffic": 1000,
    "news": 25000,
    "news_at": "2026-12-07T16:16:16+00:00",
    "headlines": [
@@ -36,7 +59,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-06",
-    "google-trends-GB:banksy michael caine",
+    "google-trends-GB:banksy",
     "google-news:Banksy tribute to Michael Caine appears in London",
     "outlet:BBC"
    ],
@@ -59,6 +82,30 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
+  },
+  {
+   "qid": "Q142396493",
+   "title": "2026 Reko Diq mine attack",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-07T11:11:22+00:00",
+   "headlines": [
+    "Pakistan accuses India's spy agency of masterminding copper mine attack"
+   ],
+   "region": "india",
+   "via": [
+    "google-news:Pakistan accuses India's spy agency of masterminding copper mine attack"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142396493",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-05",
+   "coords": null,
+   "has_coords": false
   },
   {
    "qid": null,
@@ -160,24 +207,80 @@
    "date": "2026-12-01"
   },
   {
-   "qid": "Q1346874",
-   "title": "Kevin Godley",
-   "fame": 52640,
-   "views": 52640,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-06"
+   "id": "nw-20261206-ecuador-flood",
+   "qid": null,
+   "title": "Heavy rains in Ecuador unleash deadly landslide and floods",
+   "name": "Ecuador",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-06",
+   "news_at": "2026-12-07T15:56:58+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "France Médias Monde",
+    "Euronews"
    ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1346874",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-06"
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "5 children killed as heavy rains in Ecuador unleash landslide and floods",
+    "Heavy rains in Ecuador unleash deadly landslide and floods",
+    "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast"
+   ],
+   "places": [
+    "deadly",
+    "Pacific"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Heavy rains in Ecuador unleash deadly landslide and floods",
+     "url": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-07T15:56:58+00:00"
+    },
+    {
+     "title": "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast",
+     "url": "https://www.euronews.com/video/2026/12/07/ecuador-deadly-floods-leave-hundreds-of-homes-damaged-on-pacific-coast",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-07T10:04:52+00:00"
+    },
+    {
+     "title": "5 children killed as heavy rains in Ecuador unleash landslide and floods",
+     "url": "https://abcnews.com/International/wireStory/5-children-killed-heavy-rains-ecuador-unleash-landslide-138706425",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-06T18:10:52+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:France Médias Monde",
+    "outlet:Euronews"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "qid": "Q471128",
@@ -265,15 +368,18 @@
   {
    "qid": "Q1346874",
    "title": "Kevin Godley",
-   "fame": 52640,
+   "fame": 177640,
    "views": 52640,
    "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
+   "news": 125000,
+   "news_at": "2026-12-07T13:33:00+00:00",
+   "headlines": [
+    "Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81"
+   ],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-06"
+    "wikipedia-top-2026-12-06",
+    "google-news:Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81"
    ],
    "owners": [],
    "reports": [],
@@ -281,15 +387,245 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-06"
+  },
+  {
+   "id": "nw-20261206-ecuador-flood",
+   "qid": null,
+   "title": "Heavy rains in Ecuador unleash deadly landslide and floods",
+   "name": "Ecuador",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-06",
+   "news_at": "2026-12-07T15:56:58+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "France Médias Monde",
+    "Euronews"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "5 children killed as heavy rains in Ecuador unleash landslide and floods",
+    "Heavy rains in Ecuador unleash deadly landslide and floods",
+    "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast"
+   ],
+   "places": [
+    "deadly",
+    "Pacific"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Heavy rains in Ecuador unleash deadly landslide and floods",
+     "url": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-07T15:56:58+00:00"
+    },
+    {
+     "title": "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast",
+     "url": "https://www.euronews.com/video/2026/12/07/ecuador-deadly-floods-leave-hundreds-of-homes-damaged-on-pacific-coast",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-07T10:04:52+00:00"
+    },
+    {
+     "title": "5 children killed as heavy rains in Ecuador unleash landslide and floods",
+     "url": "https://abcnews.com/International/wireStory/5-children-killed-heavy-rains-ecuador-unleash-landslide-138706425",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-06T18:10:52+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:France Médias Monde",
+    "outlet:Euronews"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261206-ecuador-flood",
+   "qid": null,
+   "title": "Heavy rains in Ecuador unleash deadly landslide and floods",
+   "name": "Ecuador",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-06",
+   "news_at": "2026-12-07T15:56:58+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "France Médias Monde",
+    "Euronews"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "5 children killed as heavy rains in Ecuador unleash landslide and floods",
+    "Heavy rains in Ecuador unleash deadly landslide and floods",
+    "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast"
+   ],
+   "places": [
+    "deadly",
+    "Pacific"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Heavy rains in Ecuador unleash deadly landslide and floods",
+     "url": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-07T15:56:58+00:00"
+    },
+    {
+     "title": "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast",
+     "url": "https://www.euronews.com/video/2026/12/07/ecuador-deadly-floods-leave-hundreds-of-homes-damaged-on-pacific-coast",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-07T10:04:52+00:00"
+    },
+    {
+     "title": "5 children killed as heavy rains in Ecuador unleash landslide and floods",
+     "url": "https://abcnews.com/International/wireStory/5-children-killed-heavy-rains-ecuador-unleash-landslide-138706425",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-06T18:10:52+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:France Médias Monde",
+    "outlet:Euronews"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
  "outlets": {
-  "headlines": 756,
+  "headlines": 761,
   "feeds": 29,
   "owners": 21,
-  "matched": 19,
-  "corroborated": 1
+  "matched": 16,
+  "corroborated": 2
  },
- "emerging": [],
- "outlet_note": "outlets: 756 headlines from 29 feeds (21 owners), 19 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "emerging": [
+  {
+   "id": "nw-20261206-ecuador-flood",
+   "qid": null,
+   "title": "Heavy rains in Ecuador unleash deadly landslide and floods",
+   "name": "Ecuador",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-06",
+   "news_at": "2026-12-07T15:56:58+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "France Médias Monde",
+    "Euronews"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "5 children killed as heavy rains in Ecuador unleash landslide and floods",
+    "Heavy rains in Ecuador unleash deadly landslide and floods",
+    "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast"
+   ],
+   "places": [
+    "deadly",
+    "Pacific"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Heavy rains in Ecuador unleash deadly landslide and floods",
+     "url": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-07T15:56:58+00:00"
+    },
+    {
+     "title": "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast",
+     "url": "https://www.euronews.com/video/2026/12/07/ecuador-deadly-floods-leave-hundreds-of-homes-damaged-on-pacific-coast",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-07T10:04:52+00:00"
+    },
+    {
+     "title": "5 children killed as heavy rains in Ecuador unleash landslide and floods",
+     "url": "https://abcnews.com/International/wireStory/5-children-killed-heavy-rains-ecuador-unleash-landslide-138706425",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-06T18:10:52+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:France Médias Monde",
+    "outlet:Euronews"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 761 headlines from 29 feeds (21 owners), 16 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261206-ecuador-flood",
+ "hazards_error": "not well-formed (invalid token): line 1, column 0"
 }
