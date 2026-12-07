@@ -1,39 +1,22 @@
 {
- "at": "2026-12-07T10:37:40+00:00",
+ "at": "2026-12-07T11:04:16+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q6772019",
    "title": "Marlyne Barrett",
-   "fame": 308626,
+   "fame": 283626,
    "views": 283626,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-06T16:12:04+00:00",
-   "headlines": [
-    "Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-06",
-    "google-news:Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48",
-    "outlet:NBCUniversal"
+    "wikipedia-top-2026-12-06"
    ],
-   "owners": [
-    "NBCUniversal"
-   ],
-   "reports": [
-    {
-     "title": "Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48",
-     "url": "https://www.nbcnews.com/news/obituaries/marlyne-barrett-dead-age-48-rcna613079",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-06T16:12:04+00:00"
-    }
-   ],
+   "owners": [],
+   "reports": [],
    "id": "wk-Q6772019",
    "kind": "death",
    "category": "death",
@@ -48,15 +31,13 @@
    "news": 275000,
    "news_at": "2026-12-07T10:27:14+00:00",
    "headlines": [
-    "Pakistan says India's spy agency behind deadly copper mine attack",
-    "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-    "Pakistan accuses India's spy agency of masterminding copper mine attack"
+    "Pakistan accuses India's spy agency of masterminding copper mine attack",
+    "Pakistan accuses Indian spy agency of orchestrating deadly mine attack"
    ],
    "region": "world",
    "via": [
-    "google-news:Pakistan says India's spy agency behind deadly copper mine attack",
-    "google-news:Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
     "google-news:Pakistan accuses India's spy agency of masterminding copper mine attack",
+    "google-news:Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
     "outlet:BBC"
    ],
    "owners": [
@@ -307,9 +288,9 @@
   {
    "qid": "Q4725787",
    "title": "Alice Cook (figure skater)",
-   "fame": 500,
+   "fame": 1000,
    "views": 0,
-   "traffic": 500,
+   "traffic": 1000,
    "news": 0,
    "news_at": null,
    "headlines": [],
@@ -326,87 +307,17 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": null,
-   "title": "2026 Lebanon protests",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 50000,
-   "news_at": "2026-12-07T06:30:03+00:00",
-   "headlines": [
-    "Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
-    "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
-    "google-news:The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
-    "outlet:Euronews",
-    "outlet:Guardian Media Group"
-   ],
-   "owners": [
-    "Euronews",
-    "Guardian Media Group"
-   ],
-   "reports": [
-    {
-     "title": "Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
-     "url": "https://www.euronews.com/2026/12/07/syrias-polio-outbreak-revives-fears-of-cross-border-epidemics-in-northern-lebanon",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-07T06:30:03+00:00"
-    },
-    {
-     "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-06T17:30:00+00:00"
-    }
-   ],
-   "id": "wp-2026_Lebanon_protests",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-07",
-   "coords": null,
-   "has_coords": false
-  },
-  {
-   "qid": "Q4725787",
-   "title": "Alice Cook (figure skater)",
-   "fame": 500,
-   "views": 0,
-   "traffic": 500,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-GB:olympic figure skater alice cook"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q4725787",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-06"
-  }
+ "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.4 h ago, 134 people)"
  ],
  "outlets": {
-  "headlines": 705,
-  "feeds": 30,
+  "headlines": 703,
+  "feeds": 29,
   "owners": 21,
-  "matched": 31,
+  "matched": 32,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 705 headlines from 30 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 703 headlines from 29 feeds (21 owners), 32 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
