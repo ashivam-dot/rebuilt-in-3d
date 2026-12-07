@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T09:05:20+00:00",
+ "at": "2026-12-07T09:35:37+00:00",
  "quakes": [],
  "trending": [
   {
@@ -25,20 +25,18 @@
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 268378,
+   "fame": 143378,
    "views": 93378,
    "traffic": 0,
-   "news": 175000,
+   "news": 50000,
    "news_at": "2026-12-07T07:16:47+00:00",
    "headlines": [
-    "Inside Warren Buffett’s famously cheap fast-food diet that fueled him to 96",
     "Bitcoin nears three-year low: Why Warren Buffett never believed in the crypto giant",
     "Remembering Warren Buffett"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-06",
-    "google-news:Inside Warren Buffett’s famously cheap fast-food diet that fueled him to 96",
     "google-news:Bitcoin nears three-year low: Why Warren Buffett never believed in the crypto giant",
     "google-news:Remembering Warren Buffett",
     "outlet:Bennett, Coleman & Co.",
@@ -74,46 +72,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
-  },
-  {
-   "qid": "Q142396493",
-   "title": "2026 Reko Diq mine attack",
-   "fame": 150000,
-   "views": 0,
-   "traffic": 0,
-   "news": 150000,
-   "news_at": "2026-12-07T07:27:16+00:00",
-   "headlines": [
-    "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-    "Pakistan accuses India's spy agency of masterminding copper mine attack"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-    "google-news:Pakistan accuses India's spy agency of masterminding copper mine attack",
-    "outlet:BBC"
-   ],
-   "owners": [
-    "BBC"
-   ],
-   "reports": [
-    {
-     "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-     "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-07T07:27:16+00:00"
-    }
-   ],
-   "id": "wk-Q142396493",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-05",
-   "coords": null,
-   "has_coords": false
   },
   {
    "qid": "Q123351",
@@ -286,37 +244,24 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-27"
-  },
-  {
-   "qid": "Q7119473",
-   "title": "P. J. Gallagher (comedian)",
-   "fame": 5000,
-   "views": 0,
-   "traffic": 5000,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-GB:rugby union"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q7119473",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-27"
   }
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 691,
+  "headlines": 693,
   "feeds": 30,
   "owners": 21,
-  "matched": 31,
+  "matched": 30,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 691 headlines from 30 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 693 headlines from 30 feeds (21 owners), 30 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
