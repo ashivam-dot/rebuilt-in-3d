@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T16:07:03+00:00",
+ "at": "2026-12-07T16:40:55+00:00",
  "quakes": [],
  "trending": [
   {
@@ -23,17 +23,54 @@
    "date": "2026-12-05"
   },
   {
+   "qid": "Q123351",
+   "title": "Michael Caine",
+   "fame": 134287,
+   "views": 108787,
+   "traffic": 500,
+   "news": 25000,
+   "news_at": "2026-12-07T16:16:16+00:00",
+   "headlines": [
+    "Banksy tribute to Michael Caine appears in London"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-06",
+    "google-trends-GB:banksy michael caine",
+    "google-news:Banksy tribute to Michael Caine appears in London",
+    "outlet:BBC"
+   ],
+   "owners": [
+    "BBC"
+   ],
+   "reports": [
+    {
+     "title": "Banksy tribute to Michael Caine appears in London",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-07T16:16:16+00:00"
+    }
+   ],
+   "id": "wk-Q123351",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-01"
+  },
+  {
    "qid": null,
    "title": "2026 Lebanon protests",
-   "fame": 125000,
+   "fame": 100000,
    "views": 0,
    "traffic": 0,
-   "news": 125000,
+   "news": 100000,
    "news_at": "2026-12-07T13:33:19+00:00",
    "headlines": [
     "Israel’s war and economic crisis worsen food insecurity in Lebanon",
     "Lebanon: Two years after conflict, return is not recovery for displaced families",
-    "Lebanon: Hezbollah supporters block Beirut airport road",
     "Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
     "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial"
    ],
@@ -41,17 +78,15 @@
    "via": [
     "google-news:Israel’s war and economic crisis worsen food insecurity in Lebanon",
     "google-news:Lebanon: Two years after conflict, return is not recovery for displaced families",
-    "google-news:Lebanon: Hezbollah supporters block Beirut airport road",
+    "google-news:Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
     "outlet:Al Jazeera Media Network",
     "outlet:United Nations",
-    "outlet:France Médias Monde",
     "outlet:Euronews",
     "outlet:Guardian Media Group"
    ],
    "owners": [
     "Al Jazeera Media Network",
     "United Nations",
-    "France Médias Monde",
     "Euronews",
     "Guardian Media Group"
    ],
@@ -75,16 +110,6 @@
      "group": "official",
      "lang": "en",
      "at": "2026-12-07T12:00:00+00:00"
-    },
-    {
-     "title": "Lebanon: Hezbollah supporters block Beirut airport road",
-     "url": "https://www.france24.com/en/video/20261207-lebanon-hezbollah-supporters-block-beirut-airport-road",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-07T11:37:55+00:00"
     },
     {
      "title": "Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
@@ -113,26 +138,6 @@
    "date": "2026-12-07",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "qid": "Q123351",
-   "title": "Michael Caine",
-   "fame": 108787,
-   "views": 108787,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-06"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q123351",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-01"
   },
   {
    "qid": "Q47213",
@@ -278,20 +283,13 @@
    "date": "2026-12-06"
   }
  ],
- "trend_errors": [
-  "google news IN: HTTP 503",
-  "google news IN-nation: HTTP 503",
-  "google news US: HTTP 503",
-  "google news world: HTTP 503",
-  "google news GB: HTTP 503"
- ],
  "outlets": {
-  "headlines": 746,
+  "headlines": 756,
   "feeds": 29,
   "owners": 21,
-  "matched": 21,
+  "matched": 19,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 746 headlines from 29 feeds (21 owners), 21 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 756 headlines from 29 feeds (21 owners), 19 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
