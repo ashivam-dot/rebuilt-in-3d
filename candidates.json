@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T00:09:36+00:00",
+ "at": "2026-12-07T00:48:56+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,14 +9,16 @@
    "views": 99776,
    "traffic": 0,
    "news": 175000,
-   "news_at": "2026-12-06T16:12:04+00:00",
+   "news_at": "2026-12-06T18:46:09+00:00",
    "headlines": [
+    "‘Chicago Med’ Stars Pay Tribute to Marlyne Barrett: “A Truly Gifted Actor”",
     "Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48",
     "Chicago Med star Marlyne Barrett dies aged 48"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-05",
+    "google-news:‘Chicago Med’ Stars Pay Tribute to Marlyne Barrett: “A Truly Gifted Actor”",
     "google-news:Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48",
     "google-news:Chicago Med star Marlyne Barrett dies aged 48",
     "outlet:NBCUniversal",
@@ -123,6 +125,46 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-01"
+  },
+  {
+   "qid": null,
+   "title": "2026 Lebanon protests",
+   "fame": 150000,
+   "views": 0,
+   "traffic": 0,
+   "news": 150000,
+   "news_at": "2026-12-06T17:30:00+00:00",
+   "headlines": [
+    "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+    "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+    "google-news:The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+    "outlet:Guardian Media Group"
+   ],
+   "owners": [
+    "Guardian Media Group"
+   ],
+   "reports": [
+    {
+     "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-06T17:30:00+00:00"
+    }
+   ],
+   "id": "wp-2026_Lebanon_protests",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-06",
+   "coords": null,
+   "has_coords": false
   },
   {
    "qid": "Q1346874",
@@ -302,14 +344,58 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": null,
+   "title": "2026 Lebanon protests",
+   "fame": 150000,
+   "views": 0,
+   "traffic": 0,
+   "news": 150000,
+   "news_at": "2026-12-06T17:30:00+00:00",
+   "headlines": [
+    "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+    "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+    "google-news:The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+    "outlet:Guardian Media Group"
+   ],
+   "owners": [
+    "Guardian Media Group"
+   ],
+   "reports": [
+    {
+     "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-06T17:30:00+00:00"
+    }
+   ],
+   "id": "wp-2026_Lebanon_protests",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-06",
+   "coords": null,
+   "has_coords": false
+  }
+ ],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 502 (used the list from 0.7 h ago, 134 people)"
+ ],
  "outlets": {
-  "headlines": 679,
-  "feeds": 29,
+  "headlines": 678,
+  "feeds": 30,
   "owners": 21,
-  "matched": 36,
+  "matched": 41,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 679 headlines from 29 feeds (21 owners), 36 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 678 headlines from 30 feeds (21 owners), 41 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }

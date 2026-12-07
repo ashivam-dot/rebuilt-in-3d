@@ -1,9 +1,12 @@
 {
- "at": "2026-12-07T00:09:35+00:00",
+ "at": "2026-12-07T00:48:55+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 35 units today",
-  "watch: 0 candidates (0 quakes, 11 trending), 0 hazard alerts",
-  "outlets: 679 headlines from 29 feeds (21 owners), 36 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 36 units today",
+  "watch: 1 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 678 headlines from 30 feeds (21 owners), 41 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
+  "trend radar errors: ['wikidata recent deaths: HTTP 502 (used the list from 0.7 h ago, 134 people)']",
+  "wait wp-2026_Lebanon_protests: gate: the article is under 6 hours old; facts may still move (ready in 5.6 h)",
+  "nothing eligible to publish"
  ]
 }
