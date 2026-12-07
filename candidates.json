@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T18:43:57+00:00",
+ "at": "2026-12-07T19:10:47+00:00",
  "quakes": [],
  "trending": [
   {
@@ -82,28 +82,6 @@
    "date": "2026-12-05",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "qid": "Q7119473",
-   "title": "P. J. Gallagher (comedian)",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-07T12:20:00+00:00",
-   "headlines": [
-    "Tributes paid to ‘hero’ PJ Gallagher as hundreds attend comedian’s funeral"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Tributes paid to ‘hero’ PJ Gallagher as hundreds attend comedian’s funeral"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q7119473",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-11-27"
   },
   {
    "qid": "Q47213",
@@ -294,13 +272,16 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 504 (used the list from 0.4 h ago, 134 people)"
+ ],
  "outlets": {
   "headlines": 755,
   "feeds": 29,
   "owners": 21,
-  "matched": 23,
+  "matched": 25,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 755 headlines from 29 feeds (21 owners), 23 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 755 headlines from 29 feeds (21 owners), 25 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
