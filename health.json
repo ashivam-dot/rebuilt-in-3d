@@ -1,13 +1,10 @@
 {
- "at": "2026-12-07T01:50:40+00:00",
+ "at": "2026-12-07T02:18:11+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 38 units today",
-  "watch: 2 candidates (0 quakes, 13 trending), 0 hazard alerts",
-  "outlets: 676 headlines from 30 feeds (21 owners), 36 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261206-riyadh-strike",
-  "ad-suitability x0.85 (attack, not breaking): wk-Q142396493",
-  "skip wk-Q1346874: gate: only 3 usable photos of Kevin Godley on Wikimedia Commons (want 4)",
-  "skip wk-Q142396493: gate: neither Wikidata nor the infobox gives a date for this event",
-  "nothing eligible to publish"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 39 units today",
+  "watch: 0 candidates (0 quakes, 13 trending), 0 hazard alerts",
+  "outlets: 676 headlines from 30 feeds (21 owners), 31 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261206-riyadh-strike",
+  "trend radar errors: ['wikidata recent deaths: HTTP 502 (used the list from 0.5 h ago, 134 people)']"
  ]
 }
