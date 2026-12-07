@@ -1,22 +1,19 @@
 {
- "at": "2026-12-07T08:37:11+00:00",
+ "at": "2026-12-07T09:05:20+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q6772019",
    "title": "Marlyne Barrett",
-   "fame": 408626,
+   "fame": 283626,
    "views": 283626,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-06T22:53:24+00:00",
-   "headlines": [
-    "‘Chicago Med’ cast mourns Marlyne Barrett: ‘Such a truly gifted actor’"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-06",
-    "google-news:‘Chicago Med’ cast mourns Marlyne Barrett: ‘Such a truly gifted actor’"
+    "wikipedia-top-2026-12-06"
    ],
    "owners": [],
    "reports": [],
@@ -24,6 +21,59 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-05"
+  },
+  {
+   "qid": "Q47213",
+   "title": "Warren Buffett",
+   "fame": 268378,
+   "views": 93378,
+   "traffic": 0,
+   "news": 175000,
+   "news_at": "2026-12-07T07:16:47+00:00",
+   "headlines": [
+    "Inside Warren Buffett’s famously cheap fast-food diet that fueled him to 96",
+    "Bitcoin nears three-year low: Why Warren Buffett never believed in the crypto giant",
+    "Remembering Warren Buffett"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-06",
+    "google-news:Inside Warren Buffett’s famously cheap fast-food diet that fueled him to 96",
+    "google-news:Bitcoin nears three-year low: Why Warren Buffett never believed in the crypto giant",
+    "google-news:Remembering Warren Buffett",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Paramount (CBS)"
+   ],
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "Paramount (CBS)"
+   ],
+   "reports": [
+    {
+     "title": "Bitcoin nears three-year low: Why Warren Buffett never believed in the crypto giant",
+     "url": "https://timesofindia.indiatimes.com/business/international-business/bitcoin-sinks-to-near-three-year-low-why-warren-buffett-never-believed-in-the-crypto-giant/articleshow/136518350.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-07T07:16:47+00:00"
+    },
+    {
+     "title": "Remembering Warren Buffett",
+     "url": "https://www.cbsnews.com/video/remembering-warren-buffett/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-06T14:46:01+00:00"
+    }
+   ],
+   "id": "wk-Q47213",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-01"
   },
   {
    "qid": "Q142396493",
@@ -66,57 +116,6 @@
    "has_coords": false
   },
   {
-   "qid": "Q47213",
-   "title": "Warren Buffett",
-   "fame": 143378,
-   "views": 93378,
-   "traffic": 0,
-   "news": 50000,
-   "news_at": "2026-12-07T07:16:47+00:00",
-   "headlines": [
-    "Bitcoin nears three-year low: Why Warren Buffett never believed in the crypto giant",
-    "Remembering Warren Buffett"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-06",
-    "google-news:Bitcoin nears three-year low: Why Warren Buffett never believed in the crypto giant",
-    "google-news:Remembering Warren Buffett",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:Paramount (CBS)"
-   ],
-   "owners": [
-    "Bennett, Coleman & Co.",
-    "Paramount (CBS)"
-   ],
-   "reports": [
-    {
-     "title": "Bitcoin nears three-year low: Why Warren Buffett never believed in the crypto giant",
-     "url": "https://timesofindia.indiatimes.com/business/international-business/bitcoin-sinks-to-near-three-year-low-why-warren-buffett-never-believed-in-the-crypto-giant/articleshow/136518350.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-07T07:16:47+00:00"
-    },
-    {
-     "title": "Remembering Warren Buffett",
-     "url": "https://www.cbsnews.com/video/remembering-warren-buffett/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-06T14:46:01+00:00"
-    }
-   ],
-   "id": "wk-Q47213",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-01"
-  },
-  {
    "qid": "Q123351",
    "title": "Michael Caine",
    "fame": 108787,
@@ -154,7 +153,7 @@
    "id": "wk-Q1346874",
    "kind": "death",
    "category": "death",
-   "date": "2026-12-06"
+   "date": "2026-12-05"
   },
   {
    "qid": null,
@@ -312,12 +311,12 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 689,
+  "headlines": 691,
   "feeds": 30,
   "owners": 21,
-  "matched": 36,
+  "matched": 31,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 689 headlines from 30 feeds (21 owners), 36 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 691 headlines from 30 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
