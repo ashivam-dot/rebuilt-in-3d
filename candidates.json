@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T23:23:14+00:00",
+ "at": "2026-12-07T23:53:23+00:00",
  "quakes": [],
  "trending": [
   {
@@ -21,32 +21,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-05"
-  },
-  {
-   "qid": "Q142396493",
-   "title": "2026 Reko Diq mine attack",
-   "fame": 250000,
-   "views": 0,
-   "traffic": 0,
-   "news": 250000,
-   "news_at": "2026-12-07T11:11:22+00:00",
-   "headlines": [
-    "Pakistan accuses India's spy agency of masterminding copper mine attack",
-    "Pakistan says huge car bomb used in mine attack, blames India"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Pakistan accuses India's spy agency of masterminding copper mine attack",
-    "google-news:Pakistan says huge car bomb used in mine attack, blames India"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142396493",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-05",
-   "coords": null,
-   "has_coords": false
   },
   {
    "qid": "Q123351",
@@ -279,6 +253,26 @@
    "date": "2026-12-04"
   },
   {
+   "qid": "Q142394330",
+   "title": "Nafez Sabih",
+   "fame": 9990,
+   "views": 9990,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-06"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142394330",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-06"
+  },
+  {
    "qid": "Q21642629",
    "title": "Bronson Reed",
    "fame": 8815,
@@ -300,14 +294,94 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q142407801",
+   "title": "2026 Lebanon protests",
+   "fame": 100000,
+   "views": 0,
+   "traffic": 0,
+   "news": 100000,
+   "news_at": "2026-12-07T21:11:38+00:00",
+   "headlines": [
+    "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+    "Lebanon: Two years after conflict, return is not recovery for displaced families",
+    "Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
+    "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+    "google-news:Lebanon: Two years after conflict, return is not recovery for displaced families",
+    "google-news:Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
+    "outlet:Al Jazeera Media Network",
+    "outlet:United Nations",
+    "outlet:Euronews",
+    "outlet:Guardian Media Group"
+   ],
+   "owners": [
+    "Al Jazeera Media Network",
+    "United Nations",
+    "Euronews",
+    "Guardian Media Group"
+   ],
+   "reports": [
+    {
+     "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+     "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-07T21:11:38+00:00"
+    },
+    {
+     "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+     "outlet": "UN News",
+     "outlet_hi": "यूएन न्यूज़",
+     "owner": "United Nations",
+     "group": "official",
+     "lang": "en",
+     "at": "2026-12-07T12:00:00+00:00"
+    },
+    {
+     "title": "Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
+     "url": "https://www.euronews.com/2026/12/07/syrias-polio-outbreak-revives-fears-of-cross-border-epidemics-in-northern-lebanon",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-07T06:30:03+00:00"
+    },
+    {
+     "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-06T17:30:00+00:00"
+    }
+   ],
+   "id": "wk-Q142407801-2026w50",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-07",
+   "coords": null,
+   "has_coords": false
+  }
+ ],
  "outlets": {
-  "headlines": 771,
+  "headlines": 783,
   "feeds": 29,
   "owners": 21,
-  "matched": 40,
+  "matched": 39,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 771 headlines from 29 feeds (21 owners), 40 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 783 headlines from 29 feeds (21 owners), 39 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
