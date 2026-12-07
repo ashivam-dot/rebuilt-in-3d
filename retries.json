@@ -2363,9 +2363,9 @@
   "kind": "incident"
  },
  "wk-Q1346874": {
-  "count": 2,
+  "count": 3,
   "reason": "gate: only 3 usable photos of Kevin Godley on Wikimedia Commons (want 4)",
-  "at": "2026-12-07T01:53:28+00:00",
+  "at": "2026-12-07T18:10:31+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
@@ -2401,5 +2401,13 @@
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
+ },
+ "nw-20261206-ecuador-flood": {
+  "count": 2,
+  "reason": "gate: faceless: no free photo shows Ecuador or the event itself (only 0 photos of places or things near it)",
+  "at": "2026-12-07T18:10:40+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
  }
 }

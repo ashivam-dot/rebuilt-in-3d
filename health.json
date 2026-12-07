@@ -1,12 +1,14 @@
 {
- "at": "2026-12-07T17:44:44+00:00",
+ "at": "2026-12-07T18:07:37+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 70 units today",
-  "watch: 3 candidates (0 quakes, 11 trending), 0 hazard alerts",
-  "outlets: 762 headlines from 29 feeds (21 owners), 20 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261206-ecuador-flood",
-  "hold wk-Q1346874: last Short went out 1.9 h ago",
-  "hold nw-20261206-ecuador-flood: last Short went out 1.9 h ago",
-  "hold nw-20261206-ecuador-flood: last Short went out 1.9 h ago"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 71 units today",
+  "watch: 4 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 761 headlines from 29 feeds (21 owners), 20 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261206-ecuador-flood",
+  "skip wk-Q1346874: gate: only 3 usable photos of Kevin Godley on Wikimedia Commons (want 4)",
+  "skip nw-20261206-ecuador-flood: gate: faceless: no free photo shows Ecuador or the event itself (only 0 photos of places or things near it)",
+  "skip nw-20261206-ecuador-flood: gate: faceless: no free photo shows Ecuador or the event itself (only 0 photos of places or things near it)",
+  "skip wk-Q142394330: gate: no photo on Wikimedia Commons shows Nafez Sabih's face (a tribute needs one)",
+  "nothing eligible to publish"
  ]
 }
