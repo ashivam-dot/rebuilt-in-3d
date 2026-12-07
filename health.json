@@ -1,9 +1,16 @@
 {
- "at": "2026-12-07T13:35:58+00:00",
+ "at": "2026-12-07T14:06:06+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 11 units today",
-  "watch: 0 candidates (0 quakes, 8 trending), 0 hazard alerts",
-  "outlets: 728 headlines from 29 feeds (21 owners), 29 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 12 units today",
+  "watch: 18 candidates (0 quakes, 8 trending), 0 hazard alerts",
+  "outlets: 735 headlines from 29 feeds (21 owners), 27 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
+  "quiet day (no Short yet today): 18 tribute candidates: Sherry Alberoni, Palhinha (footballer, born 1967), Rob Kerin, Paul McCandless",
+  "trend radar errors: ['wikidata recent deaths: HTTP 504 (used the list from 0.5 h ago, 134 people)']",
+  "skip wk-Q330611: gate: only 2 usable photos of Paul McCandless on Wikimedia Commons (want 4)",
+  "skip wk-Q3959420: gate: only 2 usable photos of Sherry Alberoni on Wikimedia Commons (want 4)",
+  "skip wk-Q732252: gate: no photo on Wikimedia Commons shows Laurence Rosenthal's face (a tribute needs one)",
+  "skip wk-Q2661178: gate: no photo on Wikimedia Commons shows Robert Nouzaret's face (a tribute needs one)",
+  "nothing eligible to publish"
  ]
 }
