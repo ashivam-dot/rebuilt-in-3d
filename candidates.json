@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T19:10:47+00:00",
+ "at": "2026-12-07T19:39:03+00:00",
  "quakes": [],
  "trending": [
   {
@@ -25,24 +25,38 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 133787,
+   "fame": 158787,
    "views": 108787,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-07T18:02:07+00:00",
+   "news": 50000,
+   "news_at": "2026-12-07T19:15:22+00:00",
    "headlines": [
+    "Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor",
     "Banksy tribute to Michael Caine appears in London"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-06",
+    "google-news:Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor",
     "google-news:Banksy tribute to Michael Caine appears in London",
+    "outlet:Disney (ABC News)",
     "outlet:BBC"
    ],
    "owners": [
+    "Disney (ABC News)",
     "BBC"
    ],
    "reports": [
+    {
+     "title": "Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor",
+     "url": "https://abcnews.com/International/wireStory/banksy-sees-eyes-michael-caine-security-cameras-tribute-138731410",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-07T19:15:22+00:00"
+    },
     {
      "title": "Banksy tribute to Michael Caine appears in London",
      "url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
@@ -60,28 +74,26 @@
    "date": "2026-12-01"
   },
   {
-   "qid": "Q142396493",
-   "title": "2026 Reko Diq mine attack",
+   "qid": "Q7119473",
+   "title": "P. J. Gallagher (comedian)",
    "fame": 125000,
    "views": 0,
    "traffic": 0,
    "news": 125000,
-   "news_at": "2026-12-07T02:36:35+00:00",
+   "news_at": "2026-12-07T12:20:00+00:00",
    "headlines": [
-    "Pakistan says huge car bomb used in mine attack, blames India"
+    "Tributes paid to ‘hero’ PJ Gallagher as hundreds attend comedian’s funeral"
    ],
-   "region": "india",
+   "region": "world",
    "via": [
-    "google-news:Pakistan says huge car bomb used in mine attack, blames India"
+    "google-news:Tributes paid to ‘hero’ PJ Gallagher as hundreds attend comedian’s funeral"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q142396493",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-05",
-   "coords": null,
-   "has_coords": false
+   "id": "wk-Q7119473",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-11-27"
   },
   {
    "qid": "Q47213",
@@ -190,6 +202,30 @@
    "date": "2026-12-06"
   },
   {
+   "qid": "Q142396493",
+   "title": "2026 Reko Diq mine attack",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-06T18:13:00+00:00",
+   "headlines": [
+    "Pakistan accuses Indian spy agency of orchestrating deadly mine attack"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Pakistan accuses Indian spy agency of orchestrating deadly mine attack"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142396493",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-05",
+   "coords": null,
+   "has_coords": false
+  },
+  {
    "qid": "Q471128",
    "title": "Chi McBride",
    "fame": 23773,
@@ -250,6 +286,26 @@
    "date": "2026-12-04"
   },
   {
+   "qid": "Q142394330",
+   "title": "Nafez Sabih",
+   "fame": 9990,
+   "views": 9990,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-06"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142394330",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-06"
+  },
+  {
    "qid": "Q21642629",
    "title": "Bronson Reed",
    "fame": 8815,
@@ -272,16 +328,13 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "wikidata recent deaths: HTTP 504 (used the list from 0.4 h ago, 134 people)"
- ],
  "outlets": {
-  "headlines": 755,
+  "headlines": 759,
   "feeds": 29,
   "owners": 21,
-  "matched": 25,
-  "corroborated": 1
+  "matched": 29,
+  "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 755 headlines from 29 feeds (21 owners), 25 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 759 headlines from 29 feeds (21 owners), 29 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
