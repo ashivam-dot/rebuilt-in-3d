@@ -1,72 +1,7 @@
 {
- "at": "2026-12-08T03:55:07+00:00",
+ "at": "2026-12-08T04:22:37+00:00",
  "quakes": [],
  "trending": [
-  {
-   "qid": "Q123351",
-   "title": "Michael Caine",
-   "fame": 160481,
-   "views": 85481,
-   "traffic": 0,
-   "news": 75000,
-   "news_at": "2026-12-07T23:57:49+00:00",
-   "headlines": [
-    "New Banksy graffiti pays tribute to Michael Caine",
-    "Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor",
-    "Banksy tribute to Michael Caine appears in London"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-07",
-    "google-news:New Banksy graffiti pays tribute to Michael Caine",
-    "google-news:Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor",
-    "google-news:Banksy tribute to Michael Caine appears in London",
-    "outlet:ABC (Australia)",
-    "outlet:Disney (ABC News)",
-    "outlet:BBC"
-   ],
-   "owners": [
-    "ABC (Australia)",
-    "Disney (ABC News)",
-    "BBC"
-   ],
-   "reports": [
-    {
-     "title": "New Banksy graffiti pays tribute to Michael Caine",
-     "url": "https://www.abc.net.au/news/2026-12-08/bansky-unveils-michael-caine-tribute/107473418",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-07T23:57:49+00:00"
-    },
-    {
-     "title": "Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor",
-     "url": "https://abcnews.com/International/wireStory/banksy-sees-eyes-michael-caine-security-cameras-tribute-138731410",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-07T19:15:22+00:00"
-    },
-    {
-     "title": "Banksy tribute to Michael Caine appears in London",
-     "url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-07T18:02:07+00:00"
-    }
-   ],
-   "id": "wk-Q123351",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-01"
-  },
   {
    "qid": "Q453330",
    "title": "Mike Love",
@@ -104,6 +39,57 @@
    "kind": "death",
    "category": "death",
    "date": "2026-11-28"
+  },
+  {
+   "qid": "Q123351",
+   "title": "Michael Caine",
+   "fame": 135481,
+   "views": 85481,
+   "traffic": 0,
+   "news": 50000,
+   "news_at": "2026-12-07T19:15:22+00:00",
+   "headlines": [
+    "Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor",
+    "Banksy tribute to Michael Caine appears in London"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-07",
+    "google-news:Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor",
+    "google-news:Banksy tribute to Michael Caine appears in London",
+    "outlet:Disney (ABC News)",
+    "outlet:BBC"
+   ],
+   "owners": [
+    "Disney (ABC News)",
+    "BBC"
+   ],
+   "reports": [
+    {
+     "title": "Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor",
+     "url": "https://abcnews.com/International/wireStory/banksy-sees-eyes-michael-caine-security-cameras-tribute-138731410",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-07T19:15:22+00:00"
+    },
+    {
+     "title": "Banksy tribute to Michael Caine appears in London",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-07T18:02:07+00:00"
+    }
+   ],
+   "id": "wk-Q123351",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-01"
   },
   {
    "qid": "Q142396493",
@@ -372,12 +358,12 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 771,
+  "headlines": 768,
   "feeds": 30,
   "owners": 21,
-  "matched": 26,
+  "matched": 28,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 771 headlines from 30 feeds (21 owners), 26 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 768 headlines from 30 feeds (21 owners), 28 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
