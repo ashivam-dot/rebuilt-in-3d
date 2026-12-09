@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T00:29:01+00:00",
+ "at": "2026-12-09T00:58:50+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,35 +9,45 @@
    "views": 0,
    "traffic": 0,
    "news": 400000,
-   "news_at": "2026-12-08T22:25:48+00:00",
+   "news_at": "2026-12-09T00:47:01+00:00",
    "headlines": [
     "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
     "Batman and Daredevil comic book author Frank Miller dies at 69",
+    "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
     "Frank Miller, comic writer of Batman and Daredevil, dies aged 69",
-    "Frank Miller, comics icon behind Sin City, 300, Batman: The Dark Knight Returns, dies at 69",
-    "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69"
+    "Frank Miller, comics icon behind Sin City, 300, Batman: The Dark Knight Returns, dies at 69"
    ],
    "region": "world",
    "via": [
     "google-news:Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
     "google-news:Batman and Daredevil comic book author Frank Miller dies at 69",
-    "google-news:Frank Miller, comic writer of Batman and Daredevil, dies aged 69",
+    "google-news:Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
+    "outlet:Paramount (CBS)",
     "outlet:ABC (Australia)",
     "outlet:SCMP Group",
-    "outlet:Paramount (CBS)",
     "outlet:BBC",
     "outlet:France Médias Monde",
     "outlet:NBCUniversal"
    ],
    "owners": [
+    "Paramount (CBS)",
     "ABC (Australia)",
     "SCMP Group",
-    "Paramount (CBS)",
     "BBC",
     "France Médias Monde",
     "NBCUniversal"
    ],
    "reports": [
+    {
+     "title": "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
+     "url": "https://www.cbsnews.com/news/frank-miller-dies-comic-books-batman-dark-knight-returns-age-69/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-09T00:47:01+00:00"
+    },
     {
      "title": "Frank Miller, comic writer of Batman and Daredevil, dies aged 69",
      "url": "https://www.abc.net.au/news/2026-12-09/comic-book-icon-frank-miller-dies/107477778",
@@ -57,16 +67,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-08T19:31:30+00:00"
-    },
-    {
-     "title": "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
-     "url": "https://www.cbsnews.com/news/frank-miller-dies-comic-books-batman-dark-knight-returns-age-69/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-08T19:21:14+00:00"
     },
     {
      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
@@ -162,6 +162,43 @@
    "date": "2026-12-01"
   },
   {
+   "qid": "Q47213",
+   "title": "Warren Buffett",
+   "fame": 96400,
+   "views": 71400,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-09T00:30:00+00:00",
+   "headlines": [
+    "Warren Buffett's question to boy, 6, shaped his career, friends and fiancée"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-07",
+    "google-news:Warren Buffett's question to boy, 6, shaped his career, friends and fiancée",
+    "outlet:Bennett, Coleman & Co."
+   ],
+   "owners": [
+    "Bennett, Coleman & Co."
+   ],
+   "reports": [
+    {
+     "title": "Warren Buffett's question to boy, 6, shaped his career, friends and fiancée",
+     "url": "https://timesofindia.indiatimes.com/world/us/thomas-kamei-was-six-when-warren-buffett-asked-whether-he-wanted-to-be-a-baseball-player-or-an-investor-three-decades-later-the-new-york-finance-professional-credits-buffett-with-his-career-friendships-and-fiance/articleshow/136557741.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-09T00:30:00+00:00"
+    }
+   ],
+   "id": "wk-Q47213",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-01"
+  },
+  {
    "qid": "Q6772019",
    "title": "Marlyne Barrett",
    "fame": 85371,
@@ -247,26 +284,6 @@
    "date": "2026-12-06"
   },
   {
-   "qid": "Q47213",
-   "title": "Warren Buffett",
-   "fame": 71400,
-   "views": 71400,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-07"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q47213",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-01"
-  },
-  {
    "qid": "Q5069763",
    "title": "Jose Chameleone",
    "fame": 19697,
@@ -350,12 +367,12 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 813,
+  "headlines": 807,
   "feeds": 30,
   "owners": 21,
-  "matched": 38,
+  "matched": 39,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 813 headlines from 30 feeds (21 owners), 38 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 807 headlines from 30 feeds (21 owners), 39 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
