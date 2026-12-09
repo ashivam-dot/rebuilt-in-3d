@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T21:31:36+00:00",
+ "at": "2026-12-09T22:00:07+00:00",
  "quakes": [],
  "trending": [
   {
@@ -38,31 +38,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-06"
-  },
-  {
-   "qid": "Q142379003",
-   "title": "2026 Papua riots",
-   "fame": 175000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-09T21:31:36.202955+00:00",
-   "headlines": [
-    "64 dead, 11,000 displaced: How fake news sparked deadly riots in Indonesia’s Papua"
-   ],
-   "region": "india",
-   "via": [
-    "wikipedia-current-events-2026-12-09",
-    "google-news:64 dead, 11,000 displaced: How fake news sparked deadly riots in Indonesia’s Papua"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142379003-2026w50",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-09",
-   "coords": null,
-   "has_coords": false
   },
   {
    "qid": "Q123351",
@@ -158,6 +133,28 @@
    "has_coords": false
   },
   {
+   "qid": "Q142379003",
+   "title": "2026 Papua riots",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-09T22:00:07.047370+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-09"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142379003-2026w50",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-09",
+   "coords": null,
+   "has_coords": false
+  },
+  {
    "qid": "Q47213",
    "title": "Warren Buffett",
    "fame": 49057,
@@ -216,6 +213,42 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-05"
+  },
+  {
+   "qid": "Q24932627",
+   "title": "Ginette Kolinka",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-09T20:44:30+00:00",
+   "headlines": [
+    "Ginette Kolinka, French Survivor Of Nazi Auschwitz Camp, Dies At 101"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Ginette Kolinka, French Survivor Of Nazi Auschwitz Camp, Dies At 101",
+    "outlet:NDTV"
+   ],
+   "owners": [
+    "NDTV"
+   ],
+   "reports": [
+    {
+     "title": "Ginette Kolinka, French Survivor Of Nazi Auschwitz Camp, Dies At 101",
+     "url": "https://www.ndtv.com/world-news/ginette-kolinka-french-survivor-of-nazi-auschwitz-camp-dies-at-101-12442097#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-09T20:44:30+00:00"
+    }
+   ],
+   "id": "wk-Q24932627",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-09"
   },
   {
    "qid": "Q471128",
@@ -281,6 +314,42 @@
  "hazards": [],
  "candidates": [
   {
+   "qid": "Q24932627",
+   "title": "Ginette Kolinka",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-09T20:44:30+00:00",
+   "headlines": [
+    "Ginette Kolinka, French Survivor Of Nazi Auschwitz Camp, Dies At 101"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Ginette Kolinka, French Survivor Of Nazi Auschwitz Camp, Dies At 101",
+    "outlet:NDTV"
+   ],
+   "owners": [
+    "NDTV"
+   ],
+   "reports": [
+    {
+     "title": "Ginette Kolinka, French Survivor Of Nazi Auschwitz Camp, Dies At 101",
+     "url": "https://www.ndtv.com/world-news/ginette-kolinka-french-survivor-of-nazi-auschwitz-camp-dies-at-101-12442097#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-09T20:44:30+00:00"
+    }
+   ],
+   "id": "wk-Q24932627",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-09"
+  },
+  {
    "qid": "Q142084937",
    "title": "2026 Bangladesh garment workers protests",
    "fame": 50000,
@@ -303,13 +372,16 @@
    "has_coords": false
   }
  ],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 165 people)"
+ ],
  "outlets": {
-  "headlines": 857,
+  "headlines": 856,
   "feeds": 30,
   "owners": 21,
   "matched": 32,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 857 headlines from 30 feeds (21 owners), 32 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 856 headlines from 30 feeds (21 owners), 32 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
