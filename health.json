@@ -1,9 +1,19 @@
 {
- "at": "2026-12-09T11:41:45+00:00",
+ "at": "2026-12-09T12:12:56+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 8 units today",
-  "watch: 0 candidates (0 quakes, 9 trending), 0 hazard alerts",
-  "outlets: 825 headlines from 30 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
- ]
+  "learn: 99 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 62, 'lift': 1.235, 'typical_views_24h': 481, 'n_retention': 61, 'typical_view_pct': 54.0}, 'kind:incident': {'n': 29, 'lift': 0.797, 'typical_views_24h': 170, 'n_retention': 29, 'typical_view_pct': 57.9}, 'category:death': {'n': 61, 'lift': ",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 9 units today",
+  "watch: 1 candidates (0 quakes, 10 trending), 0 hazard alerts",
+  "outlets: 832 headlines from 30 feeds (21 owners), 30 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
+  "published wk-Q1322669: https://www.youtube.com/shorts/2r7tI01dgns"
+ ],
+ "published": {
+  "video_id": "2r7tI01dgns",
+  "url": "https://www.youtube.com/shorts/2r7tI01dgns",
+  "title": "Kevin R. Kregel, Astronaut, Dies at 70",
+  "privacy": "scheduled",
+  "publish_at": "2026-12-09T20:30:00Z",
+  "synthetic_declared": true
+ }
 }
