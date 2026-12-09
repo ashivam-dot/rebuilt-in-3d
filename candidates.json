@@ -1,32 +1,26 @@
 {
- "at": "2026-12-09T17:01:04+00:00",
+ "at": "2026-12-09T17:32:14+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q207676",
    "title": "Frank Miller",
-   "fame": 408380,
+   "fame": 258380,
    "views": 233380,
    "traffic": 0,
-   "news": 175000,
-   "news_at": "2026-12-09T15:33:00+00:00",
+   "news": 25000,
+   "news_at": "2026-12-08T19:15:56+00:00",
    "headlines": [
-    "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
-    "Batman and Daredevil comic book author Frank Miller dies at 69",
-    "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69"
+    "Batman and Daredevil comic book author Frank Miller dies at 69"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-08",
-    "google-news:Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
     "google-news:Batman and Daredevil comic book author Frank Miller dies at 69",
-    "google-news:Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
-    "outlet:BBC",
-    "outlet:NBCUniversal"
+    "outlet:BBC"
    ],
    "owners": [
-    "BBC",
-    "NBCUniversal"
+    "BBC"
    ],
    "reports": [
     {
@@ -38,16 +32,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-08T19:15:56+00:00"
-    },
-    {
-     "title": "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
-     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-08T16:45:34+00:00"
     }
    ],
    "id": "wk-Q207676",
@@ -133,7 +117,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-09T17:01:04.025846+00:00",
+   "news_at": "2026-12-09T17:32:14.316997+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -186,7 +170,7 @@
    "id": "wk-Q1346874",
    "kind": "death",
    "category": "death",
-   "date": "2026-12-06"
+   "date": "2026-12-05"
   },
   {
    "qid": "Q6772019",
@@ -270,37 +254,18 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q142379003",
-   "title": "2026 Papua riots",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-12-09T17:01:04.025846+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-09"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142379003-2026w50",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-09",
-   "coords": null,
-   "has_coords": false
-  }
+ "candidates": [],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f80951fa30"
  ],
  "outlets": {
-  "headlines": 861,
+  "headlines": 864,
   "feeds": 30,
   "owners": 21,
-  "matched": 37,
-  "corroborated": 2
+  "matched": 34,
+  "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 861 headlines from 30 feeds (21 owners), 37 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 864 headlines from 30 feeds (21 owners), 34 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f80828a25d0>, 'Co"
 }
