@@ -1,17 +1,16 @@
 {
- "at": "2026-12-09T12:58:20+00:00",
+ "at": "2026-12-09T13:27:46+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q207676",
    "title": "Frank Miller",
-   "fame": 458380,
+   "fame": 333380,
    "views": 233380,
    "traffic": 0,
-   "news": 225000,
+   "news": 100000,
    "news_at": "2026-12-09T12:55:06+00:00",
    "headlines": [
-    "Frank Miller, creator of Batman ‘Dark Knight Returns’ comics, dies at 69",
     "Rest in peace Frank Miller, the comic book writer who single-handedly made Batman cool again",
     "Comic book icon Frank Miller, creator of 'Sin City' and '300', dies at 69",
     "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
@@ -20,9 +19,9 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-08",
-    "google-news:Frank Miller, creator of Batman ‘Dark Knight Returns’ comics, dies at 69",
     "google-news:Rest in peace Frank Miller, the comic book writer who single-handedly made Batman cool again",
     "google-news:Comic book icon Frank Miller, creator of 'Sin City' and '300', dies at 69",
+    "google-news:Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
     "outlet:Fox Corporation",
     "outlet:France Médias Monde",
     "outlet:Paramount (CBS)",
@@ -80,6 +79,31 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-06"
+  },
+  {
+   "qid": "Q142379003",
+   "title": "2026 Papua riots",
+   "fame": 175000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-09T13:27:46.074375+00:00",
+   "headlines": [
+    "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-09",
+    "google-news:Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142379003-2026w50",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-09",
+   "coords": null,
+   "has_coords": false
   },
   {
    "qid": "Q123351",
@@ -213,6 +237,44 @@
    "date": "2026-12-05"
   },
   {
+   "qid": "Q142396493",
+   "title": "2026 Reko Diq mine attack",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-09T13:04:36+00:00",
+   "headlines": [
+    "Afghanistan says strikes hit Pakistani spy agency facility after deadly mine attack"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Afghanistan says strikes hit Pakistani spy agency facility after deadly mine attack",
+    "outlet:Fox Corporation"
+   ],
+   "owners": [
+    "Fox Corporation"
+   ],
+   "reports": [
+    {
+     "title": "Afghanistan says strikes hit Pakistani spy agency facility after deadly mine attack",
+     "url": "https://www.foxnews.com/world/afghanistan-strikes-hit-pakistani-spy-agency-facility-deadly-mine-attack",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-09T13:04:36+00:00"
+    }
+   ],
+   "id": "wk-Q142396493",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-05",
+   "coords": null,
+   "has_coords": false
+  },
+  {
    "qid": "Q471128",
    "title": "Chi McBride",
    "fame": 23149,
@@ -274,14 +336,40 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q142379003",
+   "title": "2026 Papua riots",
+   "fame": 175000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-09T13:27:46.074375+00:00",
+   "headlines": [
+    "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-09",
+    "google-news:Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142379003-2026w50",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-09",
+   "coords": null,
+   "has_coords": false
+  }
+ ],
  "outlets": {
-  "headlines": 832,
+  "headlines": 838,
   "feeds": 30,
   "owners": 21,
-  "matched": 35,
+  "matched": 40,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 832 headlines from 30 feeds (21 owners), 35 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 838 headlines from 30 feeds (21 owners), 40 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
