@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T00:58:50+00:00",
+ "at": "2026-12-09T01:30:02+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,19 +9,20 @@
    "views": 0,
    "traffic": 0,
    "news": 400000,
-   "news_at": "2026-12-09T00:47:01+00:00",
+   "news_at": "2026-12-09T00:54:28+00:00",
    "headlines": [
     "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
     "Batman and Daredevil comic book author Frank Miller dies at 69",
+    "Batman and Sin City comic book writer Frank Miller dies at 69",
     "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
-    "Frank Miller, comic writer of Batman and Daredevil, dies aged 69",
-    "Frank Miller, comics icon behind Sin City, 300, Batman: The Dark Knight Returns, dies at 69"
+    "Frank Miller, comic writer of Batman and Daredevil, dies aged 69"
    ],
    "region": "world",
    "via": [
     "google-news:Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
     "google-news:Batman and Daredevil comic book author Frank Miller dies at 69",
-    "google-news:Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
+    "google-news:Batman and Sin City comic book writer Frank Miller dies at 69",
+    "outlet:Al Jazeera Media Network",
     "outlet:Paramount (CBS)",
     "outlet:ABC (Australia)",
     "outlet:SCMP Group",
@@ -30,6 +31,7 @@
     "outlet:NBCUniversal"
    ],
    "owners": [
+    "Al Jazeera Media Network",
     "Paramount (CBS)",
     "ABC (Australia)",
     "SCMP Group",
@@ -38,6 +40,16 @@
     "NBCUniversal"
    ],
    "reports": [
+    {
+     "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
+     "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-09T00:54:28+00:00"
+    },
     {
      "title": "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
      "url": "https://www.cbsnews.com/news/frank-miller-dies-comic-books-batman-dark-knight-returns-age-69/",
@@ -284,6 +296,79 @@
    "date": "2026-12-06"
   },
   {
+   "id": "nw-20261208-chatgpt-attack",
+   "qid": null,
+   "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+   "name": "ChatGPT",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-08",
+   "news_at": "2026-12-09T01:16:13+00:00",
+   "owners": [
+    "Independent Digital News",
+    "Guardian Media Group",
+    "Bennett, Coleman & Co."
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "ChatGPT coached teen on how to plan deadly school shooting in Canada, lawsuit alleges",
+    "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+    "Seconds to bypass safeguards: ChatGPT allegedly aided teen behind Canada mass shooting"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-09T00:37:21+00:00"
+    },
+    {
+     "title": "ChatGPT coached teen on how to plan deadly school shooting in Canada, lawsuit alleges",
+     "url": "https://www.independent.co.uk/news/world/americas/chatgpt-school-shooting-canada-tumbler-ridge-b3099182.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-08T22:59:28+00:00"
+    },
+    {
+     "title": "Seconds to bypass safeguards: ChatGPT allegedly aided teen behind Canada mass shooting",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/chatgpt-safeguards-bypassed-in-seconds-canada-mass-shooting-lawsuit-reveals-chilling-exchanges/articleshow/136577067.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-09T01:16:13+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:Guardian Media Group",
+    "outlet:Bennett, Coleman & Co."
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q5069763",
    "title": "Jose Chameleone",
    "fame": 19697,
@@ -365,14 +450,235 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261208-chatgpt-attack",
+   "qid": null,
+   "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+   "name": "ChatGPT",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-08",
+   "news_at": "2026-12-09T01:16:13+00:00",
+   "owners": [
+    "Independent Digital News",
+    "Guardian Media Group",
+    "Bennett, Coleman & Co."
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "ChatGPT coached teen on how to plan deadly school shooting in Canada, lawsuit alleges",
+    "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+    "Seconds to bypass safeguards: ChatGPT allegedly aided teen behind Canada mass shooting"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-09T00:37:21+00:00"
+    },
+    {
+     "title": "ChatGPT coached teen on how to plan deadly school shooting in Canada, lawsuit alleges",
+     "url": "https://www.independent.co.uk/news/world/americas/chatgpt-school-shooting-canada-tumbler-ridge-b3099182.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-08T22:59:28+00:00"
+    },
+    {
+     "title": "Seconds to bypass safeguards: ChatGPT allegedly aided teen behind Canada mass shooting",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/chatgpt-safeguards-bypassed-in-seconds-canada-mass-shooting-lawsuit-reveals-chilling-exchanges/articleshow/136577067.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-09T01:16:13+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:Guardian Media Group",
+    "outlet:Bennett, Coleman & Co."
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261208-chatgpt-attack",
+   "qid": null,
+   "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+   "name": "ChatGPT",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-08",
+   "news_at": "2026-12-09T01:16:13+00:00",
+   "owners": [
+    "Independent Digital News",
+    "Guardian Media Group",
+    "Bennett, Coleman & Co."
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "ChatGPT coached teen on how to plan deadly school shooting in Canada, lawsuit alleges",
+    "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+    "Seconds to bypass safeguards: ChatGPT allegedly aided teen behind Canada mass shooting"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-09T00:37:21+00:00"
+    },
+    {
+     "title": "ChatGPT coached teen on how to plan deadly school shooting in Canada, lawsuit alleges",
+     "url": "https://www.independent.co.uk/news/world/americas/chatgpt-school-shooting-canada-tumbler-ridge-b3099182.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-08T22:59:28+00:00"
+    },
+    {
+     "title": "Seconds to bypass safeguards: ChatGPT allegedly aided teen behind Canada mass shooting",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/chatgpt-safeguards-bypassed-in-seconds-canada-mass-shooting-lawsuit-reveals-chilling-exchanges/articleshow/136577067.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-09T01:16:13+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:Guardian Media Group",
+    "outlet:Bennett, Coleman & Co."
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
  "outlets": {
-  "headlines": 807,
+  "headlines": 811,
   "feeds": 30,
   "owners": 21,
-  "matched": 39,
-  "corroborated": 2
+  "matched": 44,
+  "corroborated": 3
  },
- "emerging": [],
- "outlet_note": "outlets: 807 headlines from 30 feeds (21 owners), 39 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "emerging": [
+  {
+   "id": "nw-20261208-chatgpt-attack",
+   "qid": null,
+   "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+   "name": "ChatGPT",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-08",
+   "news_at": "2026-12-09T01:16:13+00:00",
+   "owners": [
+    "Independent Digital News",
+    "Guardian Media Group",
+    "Bennett, Coleman & Co."
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "ChatGPT coached teen on how to plan deadly school shooting in Canada, lawsuit alleges",
+    "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+    "Seconds to bypass safeguards: ChatGPT allegedly aided teen behind Canada mass shooting"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-09T00:37:21+00:00"
+    },
+    {
+     "title": "ChatGPT coached teen on how to plan deadly school shooting in Canada, lawsuit alleges",
+     "url": "https://www.independent.co.uk/news/world/americas/chatgpt-school-shooting-canada-tumbler-ridge-b3099182.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-08T22:59:28+00:00"
+    },
+    {
+     "title": "Seconds to bypass safeguards: ChatGPT allegedly aided teen behind Canada mass shooting",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/chatgpt-safeguards-bypassed-in-seconds-canada-mass-shooting-lawsuit-reveals-chilling-exchanges/articleshow/136577067.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-09T01:16:13+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:Guardian Media Group",
+    "outlet:Bennett, Coleman & Co."
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 811 headlines from 30 feeds (21 owners), 44 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261208-chatgpt-attack"
 }
