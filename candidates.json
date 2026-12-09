@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T06:12:02+00:00",
+ "at": "2026-12-09T06:42:16+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,20 +9,20 @@
    "views": 233380,
    "traffic": 100,
    "news": 400000,
-   "news_at": "2026-12-09T05:11:41+00:00",
+   "news_at": "2026-12-09T05:54:00+00:00",
    "headlines": [
-    "Batman and Sin City comic book writer Frank Miller dies at 69",
-    "Frank Miller, comic book legend behind Daredevil, Batman and Sin City, dies aged 69",
+    "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69",
+    "Batman and Daredevil comic book author Frank Miller dies at 69",
     "'Batman' And 'Daredevil' Comic Book Writer Frank Miller Dies At 69",
-    "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
-    "Frank Miller, comics icon behind Sin City, 300, Batman: The Dark Knight Returns, dies at 69"
+    "Batman and Sin City comic book writer Frank Miller dies at 69",
+    "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-08",
     "google-trends-GB:sun news",
-    "google-news:Batman and Sin City comic book writer Frank Miller dies at 69",
-    "google-news:Frank Miller, comic book legend behind Daredevil, Batman and Sin City, dies aged 69",
+    "google-news:Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69",
+    "google-news:Batman and Daredevil comic book author Frank Miller dies at 69",
     "google-news:'Batman' And 'Daredevil' Comic Book Writer Frank Miller Dies At 69",
     "outlet:NDTV",
     "outlet:Al Jazeera Media Network",
@@ -119,43 +119,6 @@
    "date": "2026-12-06"
   },
   {
-   "qid": "Q123351",
-   "title": "Michael Caine",
-   "fame": 94508,
-   "views": 69508,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-07T19:15:22+00:00",
-   "headlines": [
-    "Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-08",
-    "google-news:Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor",
-    "outlet:Disney (ABC News)"
-   ],
-   "owners": [
-    "Disney (ABC News)"
-   ],
-   "reports": [
-    {
-     "title": "Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor",
-     "url": "https://abcnews.com/International/wireStory/banksy-sees-eyes-michael-caine-security-cameras-tribute-138731410",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-07T19:15:22+00:00"
-    }
-   ],
-   "id": "wk-Q123351",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-01"
-  },
-  {
    "qid": "Q125517185",
    "title": "Frehiwot Gesese",
    "fame": 92232,
@@ -219,6 +182,26 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-06"
+  },
+  {
+   "qid": "Q123351",
+   "title": "Michael Caine",
+   "fame": 69508,
+   "views": 69508,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-08"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q123351",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-01"
   },
   {
    "qid": "Q47213",
@@ -343,17 +326,13 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f5ebb4fd8b"
- ],
  "outlets": {
   "headlines": 803,
   "feeds": 30,
   "owners": 21,
-  "matched": 33,
+  "matched": 32,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 803 headlines from 30 feeds (21 owners), 33 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f5eb832e240>, 'Co"
+ "outlet_note": "outlets: 803 headlines from 30 feeds (21 owners), 32 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
