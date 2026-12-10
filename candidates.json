@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T05:00:00+00:00",
+ "at": "2026-12-10T05:31:39+00:00",
  "quakes": [],
  "trending": [
   {
@@ -287,14 +287,37 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q142379003",
+   "title": "2026 Papua riots",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-10T00:00:00+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-09"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142379003-2026w50",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-10",
+   "coords": null,
+   "has_coords": false
+  }
+ ],
  "outlets": {
-  "headlines": 827,
+  "headlines": 825,
   "feeds": 30,
   "owners": 21,
-  "matched": 18,
+  "matched": 17,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 827 headlines from 30 feeds (21 owners), 18 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 825 headlines from 30 feeds (21 owners), 17 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
