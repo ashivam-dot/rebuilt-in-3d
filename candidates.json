@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T03:30:47+00:00",
+ "at": "2026-12-10T04:00:34+00:00",
  "quakes": [],
  "trending": [
   {
@@ -42,32 +42,28 @@
   {
    "qid": "Q24932627",
    "title": "Ginette Kolinka",
-   "fame": 125000,
+   "fame": 75000,
    "views": 0,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-09T23:14:56+00:00",
+   "news": 75000,
+   "news_at": "2026-12-09T22:57:35+00:00",
    "headlines": [
-    "Ginette Kolinka, France’s most prominent remaining survivor of Auschwitz, dies at 101 - ABC News",
     "Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
     "Ginette Kolinka: Auschwitz survivor who shared experience of Nazi death camp dies aged 101",
-    "Ginette Kolinka, French Survivor Of Nazi Auschwitz Camp, Dies At 101",
     "🔴 French Holocaust survivor Ginette Kolinka dies at 101, Macron announces"
    ],
    "region": "world",
    "via": [
-    "google-news:Ginette Kolinka, France’s most prominent remaining survivor of Auschwitz, dies at 101 - ABC News",
     "google-news:Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
     "google-news:Ginette Kolinka: Auschwitz survivor who shared experience of Nazi death camp dies aged 101",
+    "google-news:🔴 French Holocaust survivor Ginette Kolinka dies at 101, Macron announces",
     "outlet:Disney (ABC News)",
     "outlet:Independent Digital News",
-    "outlet:NDTV",
     "outlet:France Médias Monde"
    ],
    "owners": [
     "Disney (ABC News)",
     "Independent Digital News",
-    "NDTV",
     "France Médias Monde"
    ],
    "reports": [
@@ -90,16 +86,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-09T22:50:52+00:00"
-    },
-    {
-     "title": "Ginette Kolinka, French Survivor Of Nazi Auschwitz Camp, Dies At 101",
-     "url": "https://www.ndtv.com/world-news/ginette-kolinka-french-survivor-of-nazi-auschwitz-camp-dies-at-101-12442097#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-09T20:44:30+00:00"
     },
     {
      "title": "🔴 French Holocaust survivor Ginette Kolinka dies at 101, Macron announces",
@@ -319,13 +305,16 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "google news IN: HTTP 429"
+ ],
  "outlets": {
-  "headlines": 831,
+  "headlines": 829,
   "feeds": 30,
   "owners": 21,
   "matched": 22,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 831 headlines from 30 feeds (21 owners), 22 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 829 headlines from 30 feeds (21 owners), 22 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
