@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T01:30:23+00:00",
+ "at": "2026-12-10T01:59:15+00:00",
  "quakes": [],
  "trending": [
   {
@@ -239,15 +239,16 @@
   {
    "qid": "Q6772019",
    "title": "Marlyne Barrett",
-   "fame": 27441,
+   "fame": 27941,
    "views": 27441,
-   "traffic": 0,
+   "traffic": 500,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-08"
+    "wikipedia-top-2026-12-08",
+    "google-trends-US:chicago med cast"
    ],
    "owners": [],
    "reports": [],
@@ -318,96 +319,14 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q24932627",
-   "title": "Ginette Kolinka",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-09T23:14:56+00:00",
-   "headlines": [
-    "Ginette Kolinka, France’s most prominent remaining survivor of Auschwitz, dies at 101 - ABC News",
-    "Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
-    "Ginette Kolinka: Auschwitz survivor who shared experience of Nazi death camp dies aged 101",
-    "Ginette Kolinka, French Survivor Of Nazi Auschwitz Camp, Dies At 101",
-    "🔴 French Holocaust survivor Ginette Kolinka dies at 101, Macron announces"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Ginette Kolinka, France’s most prominent remaining survivor of Auschwitz, dies at 101 - ABC News",
-    "google-news:Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
-    "google-news:Ginette Kolinka: Auschwitz survivor who shared experience of Nazi death camp dies aged 101",
-    "outlet:Disney (ABC News)",
-    "outlet:Independent Digital News",
-    "outlet:NDTV",
-    "outlet:France Médias Monde"
-   ],
-   "owners": [
-    "Disney (ABC News)",
-    "Independent Digital News",
-    "NDTV",
-    "France Médias Monde"
-   ],
-   "reports": [
-    {
-     "title": "Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
-     "url": "https://abcnews.com/International/wireStory/ginette-kolinka-frances-prominent-remaining-survivor-auschwitz-dies-138801066",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-09T22:57:35+00:00"
-    },
-    {
-     "title": "Ginette Kolinka: Auschwitz survivor who shared experience of Nazi death camp dies aged 101",
-     "url": "https://www.independent.co.uk/news/world/europe/ginette-kolinka-dead-auschwitz-nazis-b3100007.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-09T22:50:52+00:00"
-    },
-    {
-     "title": "Ginette Kolinka, French Survivor Of Nazi Auschwitz Camp, Dies At 101",
-     "url": "https://www.ndtv.com/world-news/ginette-kolinka-french-survivor-of-nazi-auschwitz-camp-dies-at-101-12442097#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-09T20:44:30+00:00"
-    },
-    {
-     "title": "🔴 French Holocaust survivor Ginette Kolinka dies at 101, Macron announces",
-     "url": "https://www.france24.com/en/europe/20250125-liberation-auschwitz-80-years-on-ginette-kolinka-humour-survive-horror",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-09T19:47:32+00:00"
-    }
-   ],
-   "id": "wk-Q24932627",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-09"
-  }
- ],
- "trend_errors": [
-  "outlet scmp: HTTPError: HTTP 429"
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 795,
-  "feeds": 29,
-  "owners": 20,
-  "matched": 31,
+  "headlines": 838,
+  "feeds": 30,
+  "owners": 21,
+  "matched": 27,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 795 headlines from 29 feeds (20 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 838 headlines from 30 feeds (21 owners), 27 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
