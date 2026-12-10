@@ -1,9 +1,13 @@
 {
- "at": "2026-12-10T02:30:37+00:00",
+ "at": "2026-12-10T03:01:48+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 89 units today",
-  "watch: 0 candidates (0 quakes, 11 trending), 0 hazard alerts",
-  "outlets: 837 headlines from 30 feeds (21 owners), 21 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 90 units today",
+  "watch: 2 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 834 headlines from 30 feeds (21 owners), 22 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261209-colombian-strike",
+  "ad-suitability x0.85 (attack, not breaking): nw-20261209-colombian-strike, nw-20261209-colombian-strike",
+  "skip nw-20261209-colombian-strike: gate: faceless: no free photo shows Colombian or the event itself (only 2 photos of places or things near it)",
+  "skip nw-20261209-colombian-strike: gate: faceless: no free photo shows Colombian or the event itself (only 2 photos of places or things near it)",
+  "nothing eligible to publish"
  ]
 }
