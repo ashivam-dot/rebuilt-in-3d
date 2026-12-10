@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T13:17:21+00:00",
+ "at": "2026-12-10T13:31:38+00:00",
  "quakes": [],
  "trending": [
   {
@@ -25,31 +25,44 @@
   {
    "qid": "Q24932627",
    "title": "Ginette Kolinka",
-   "fame": 75000,
+   "fame": 100000,
    "views": 0,
    "traffic": 0,
-   "news": 75000,
-   "news_at": "2026-12-10T11:11:34+00:00",
+   "news": 100000,
+   "news_at": "2026-12-10T13:25:51+00:00",
    "headlines": [
+    "France's Ginette Kolinka, among last Auschwitz survivors, dies at 101",
     "Auschwitz survivor Ginette Kolinka dies aged 101",
     "Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
     "Ginette Kolinka: Auschwitz survivor who shared experience of Nazi death camp dies aged 101"
    ],
    "region": "world",
    "via": [
+    "google-news:France's Ginette Kolinka, among last Auschwitz survivors, dies at 101",
     "google-news:Auschwitz survivor Ginette Kolinka dies aged 101",
     "google-news:Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
-    "google-news:Ginette Kolinka: Auschwitz survivor who shared experience of Nazi death camp dies aged 101",
+    "outlet:France Médias Monde",
     "outlet:BBC",
     "outlet:Disney (ABC News)",
     "outlet:Independent Digital News"
    ],
    "owners": [
+    "France Médias Monde",
     "BBC",
     "Disney (ABC News)",
     "Independent Digital News"
    ],
    "reports": [
+    {
+     "title": "France's Ginette Kolinka, among last Auschwitz survivors, dies at 101",
+     "url": "https://www.france24.com/en/video/20261210-france-s-ginette-kolinka-among-last-auschwitz-survivors-dies-at-101",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-10T13:25:51+00:00"
+    },
     {
      "title": "Auschwitz survivor Ginette Kolinka dies aged 101",
      "url": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss",
@@ -85,43 +98,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-09"
-  },
-  {
-   "qid": "Q47213",
-   "title": "Warren Buffett",
-   "fame": 60951,
-   "views": 35951,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-10T09:30:02+00:00",
-   "headlines": [
-    "Why Larry Ellison, Musk and billionaires are not happy with Warren Buffett's fund"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-09",
-    "google-news:Why Larry Ellison, Musk and billionaires are not happy with Warren Buffett's fund",
-    "outlet:Bennett, Coleman & Co."
-   ],
-   "owners": [
-    "Bennett, Coleman & Co."
-   ],
-   "reports": [
-    {
-     "title": "Why Larry Ellison, Musk and billionaires are not happy with Warren Buffett's fund",
-     "url": "https://timesofindia.indiatimes.com/technology/tech-news/techies-still-donate-big-but-why-larry-ellison-elon-musk-and-other-billionaires-are-not-happy-with-warren-buffetts-giving-pledge-fund/articleshow/136617556.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-10T09:30:02+00:00"
-    }
-   ],
-   "id": "wk-Q47213",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-01"
   },
   {
    "qid": "Q123351",
@@ -164,6 +140,26 @@
    "date": "2026-12-10",
    "coords": null,
    "has_coords": false
+  },
+  {
+   "qid": "Q47213",
+   "title": "Warren Buffett",
+   "fame": 35951,
+   "views": 35951,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-09"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q47213",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-01"
   },
   {
    "qid": "Q471128",
@@ -307,14 +303,92 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q24932627",
+   "title": "Ginette Kolinka",
+   "fame": 100000,
+   "views": 0,
+   "traffic": 0,
+   "news": 100000,
+   "news_at": "2026-12-10T13:25:51+00:00",
+   "headlines": [
+    "France's Ginette Kolinka, among last Auschwitz survivors, dies at 101",
+    "Auschwitz survivor Ginette Kolinka dies aged 101",
+    "Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
+    "Ginette Kolinka: Auschwitz survivor who shared experience of Nazi death camp dies aged 101"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:France's Ginette Kolinka, among last Auschwitz survivors, dies at 101",
+    "google-news:Auschwitz survivor Ginette Kolinka dies aged 101",
+    "google-news:Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
+    "outlet:France Médias Monde",
+    "outlet:BBC",
+    "outlet:Disney (ABC News)",
+    "outlet:Independent Digital News"
+   ],
+   "owners": [
+    "France Médias Monde",
+    "BBC",
+    "Disney (ABC News)",
+    "Independent Digital News"
+   ],
+   "reports": [
+    {
+     "title": "France's Ginette Kolinka, among last Auschwitz survivors, dies at 101",
+     "url": "https://www.france24.com/en/video/20261210-france-s-ginette-kolinka-among-last-auschwitz-survivors-dies-at-101",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-10T13:25:51+00:00"
+    },
+    {
+     "title": "Auschwitz survivor Ginette Kolinka dies aged 101",
+     "url": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-10T11:11:34+00:00"
+    },
+    {
+     "title": "Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
+     "url": "https://abcnews.com/International/wireStory/ginette-kolinka-frances-prominent-remaining-survivor-auschwitz-dies-138801066",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-09T22:57:35+00:00"
+    },
+    {
+     "title": "Ginette Kolinka: Auschwitz survivor who shared experience of Nazi death camp dies aged 101",
+     "url": "https://www.independent.co.uk/news/world/europe/ginette-kolinka-dead-auschwitz-nazis-b3100007.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-09T22:50:52+00:00"
+    }
+   ],
+   "id": "wk-Q24932627",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-09"
+  }
+ ],
  "outlets": {
-  "headlines": 827,
+  "headlines": 822,
   "feeds": 30,
   "owners": 21,
-  "matched": 25,
+  "matched": 26,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 827 headlines from 30 feeds (21 owners), 25 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 822 headlines from 30 feeds (21 owners), 26 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
