@@ -1,12 +1,14 @@
 {
- "at": "2026-12-11T22:08:27+00:00",
+ "at": "2026-12-11T22:36:27+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 29 units today",
-  "watch: 1 candidates (0 quakes, 15 trending), 0 hazard alerts",
-  "outlets: 804 headlines from 30 feeds (21 owners), 36 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-milwaukee-islamic-attack, nw-20261211-kyiv-explosion",
-  "ad-suitability x0.85 (attack, not breaking): wp-2026_Milwaukee_Islamic_Dawah_Center_shooting",
-  "wait wp-2026_Milwaukee_Islamic_Dawah_Center_shooting: gate: the article is under 6 hours old; facts may still move (ready in 4.9 h)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 30 units today",
+  "watch: 3 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 802 headlines from 30 feeds (21 owners), 43 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261211-milwaukee-attack",
+  "ad-suitability x0.85 (attack, not breaking): nw-20261211-milwaukee-attack, nw-20261211-milwaukee-attack",
+  "wait wp-2026_Islamic_Dawa_Center_shooting: gate: the article is under 6 hours old; facts may still move (ready in 5.3 h)",
+  "skip nw-20261211-milwaukee-attack: gate: faceless: no free photo shows Milwaukee or the event itself (only 1 photos of places or things near it)",
+  "skip nw-20261211-milwaukee-attack: gate: faceless: no free photo shows Milwaukee or the event itself (only 1 photos of places or things near it)",
   "nothing eligible to publish"
  ]
 }
