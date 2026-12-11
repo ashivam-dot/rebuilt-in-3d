@@ -1,12 +1,10 @@
 {
- "at": "2026-12-11T09:34:00+00:00",
+ "at": "2026-12-11T10:06:08+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 4 units today",
-  "watch: 1 candidates (0 quakes, 9 trending), 0 hazard alerts",
-  "outlets: 795 headlines from 30 feeds (21 owners), 23 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
-  "trend radar errors: ['wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 170 people)']",
-  "skip wk-Q132855924: gate: no photo on Wikimedia Commons shows Sarah Chihaya's face (a tribute needs one)",
-  "nothing eligible to publish"
+  "learn: 103 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 66, 'lift': 1.234, 'typical_views_24h': 499, 'n_retention': 62, 'typical_view_pct': 54.2}, 'kind:incident': {'n': 29, 'lift': 0.781, 'typical_views_24h': 170, 'n_retention': 29, 'typical_view_pct': 57.9}, 'category:death': {'n': 65, 'lift':",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 5 units today",
+  "watch: 0 candidates (0 quakes, 9 trending), 0 hazard alerts",
+  "outlets: 801 headlines from 30 feeds (21 owners), 29 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
  ]
 }

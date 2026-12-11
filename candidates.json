@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T09:34:00+00:00",
+ "at": "2026-12-11T10:06:10+00:00",
  "quakes": [],
  "trending": [
   {
@@ -153,32 +153,12 @@
    "date": "2026-12-10"
   },
   {
-   "qid": "Q207676",
-   "title": "Frank Miller",
-   "fame": 65607,
-   "views": 65607,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-10"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q207676",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-06"
-  },
-  {
    "qid": "Q24932627",
    "title": "Ginette Kolinka",
-   "fame": 59968,
+   "fame": 159968,
    "views": 9968,
    "traffic": 0,
-   "news": 50000,
+   "news": 150000,
    "news_at": "2026-12-09T23:19:00+00:00",
    "headlines": [
     "Ginette Kolinka, France’s most prominent remaining survivor of Auschwitz, dies at 101 - ABC News",
@@ -210,6 +190,26 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-09"
+  },
+  {
+   "qid": "Q207676",
+   "title": "Frank Miller",
+   "fame": 65607,
+   "views": 65607,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-10"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q207676",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-06"
   },
   {
    "qid": "Q123351",
@@ -313,38 +313,14 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q132855924",
-   "title": "Sarah Chihaya",
-   "fame": 19216,
-   "views": 19216,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-10"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q132855924",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-10"
-  }
- ],
- "trend_errors": [
-  "wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 170 people)"
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 795,
+  "headlines": 801,
   "feeds": 30,
   "owners": 21,
-  "matched": 23,
+  "matched": 29,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 795 headlines from 30 feeds (21 owners), 23 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 801 headlines from 30 feeds (21 owners), 29 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
