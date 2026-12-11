@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T11:05:46+00:00",
+ "at": "2026-12-11T11:33:07+00:00",
  "quakes": [],
  "trending": [
   {
@@ -44,17 +44,17 @@
   {
    "qid": "Q57339",
    "title": "Don McLean",
-   "fame": 567046,
+   "fame": 542046,
    "views": 192046,
    "traffic": 0,
-   "news": 375000,
+   "news": 350000,
    "news_at": "2026-12-11T10:00:51+00:00",
    "headlines": [
     "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
     "Don McLean, singer and songwriter indelibly linked with the timeless hit American Pie – obituary",
     "Full list of celebrity deaths in 2026, from Dolly Parton to Don McLean",
-    "Singer-songwriter Don McLean dies at 81",
-    "Don McLean, \"American Pie\" singer, dies at 81"
+    "Don McLean, \"American Pie\" singer, dies at 81",
+    "'American Pie' singer-songwriter Don McLean dies at 81"
    ],
    "region": "world",
    "via": [
@@ -63,14 +63,12 @@
     "google-news:Don McLean, singer and songwriter indelibly linked with the timeless hit American Pie – obituary",
     "google-news:Full list of celebrity deaths in 2026, from Dolly Parton to Don McLean",
     "outlet:Independent Digital News",
-    "outlet:NBCUniversal",
     "outlet:Paramount (CBS)",
     "outlet:Deutsche Welle",
     "outlet:BBC"
    ],
    "owners": [
     "Independent Digital News",
-    "NBCUniversal",
     "Paramount (CBS)",
     "Deutsche Welle",
     "BBC"
@@ -85,16 +83,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-11T10:00:51+00:00"
-    },
-    {
-     "title": "Singer-songwriter Don McLean dies at 81",
-     "url": "https://www.nbcnews.com/nightly-news/video/singer-songwriter-don-mclean-dies-at-81-275075141963",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-11T01:15:49+00:00"
     },
     {
      "title": "Don McLean, \"American Pie\" singer, dies at 81",
@@ -295,13 +283,16 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 175 people)"
+ ],
  "outlets": {
-  "headlines": 801,
+  "headlines": 803,
   "feeds": 30,
   "owners": 21,
-  "matched": 32,
+  "matched": 21,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 801 headlines from 30 feeds (21 owners), 32 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 803 headlines from 30 feeds (21 owners), 21 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
