@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T12:05:06+00:00",
+ "at": "2026-12-11T12:34:28+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,7 +9,7 @@
    "views": 490657,
    "traffic": 0,
    "news": 150000,
-   "news_at": "2026-12-11T10:07:10+00:00",
+   "news_at": "2026-12-11T12:14:48+00:00",
    "headlines": [
     "Eamonn Holmes: Tributes continue to pour in for 'national treasure'",
     "Eamonn Holmes death like losing a member of my family, says Hunniford"
@@ -33,7 +33,7 @@
      "owner": "BBC",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-11T10:07:10+00:00"
+     "at": "2026-12-11T12:14:48+00:00"
     }
    ],
    "id": "wk-Q5325563",
@@ -173,6 +173,29 @@
    "date": "2026-12-06"
   },
   {
+   "qid": "Q471128",
+   "title": "Chi McBride",
+   "fame": 36410,
+   "views": 11410,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-11T09:00:39+00:00",
+   "headlines": [
+    "Chi McBride's Former Manager Wants $105K Settlement From His Estate"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-10",
+    "google-news:Chi McBride's Former Manager Wants $105K Settlement From His Estate"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q471128",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-02"
+  },
+  {
    "qid": "Q123351",
    "title": "Michael Caine",
    "fame": 33694,
@@ -195,15 +218,16 @@
   {
    "qid": "Q47213",
    "title": "Warren Buffett",
-   "fame": 24367,
+   "fame": 24567,
    "views": 24367,
-   "traffic": 0,
+   "traffic": 200,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-10"
+    "wikipedia-top-2026-12-10",
+    "google-trends-US:hailee steinfeld josh allen photos"
    ],
    "owners": [],
    "reports": [],
@@ -253,26 +277,6 @@
    "date": "2026-12-10"
   },
   {
-   "qid": "Q471128",
-   "title": "Chi McBride",
-   "fame": 11410,
-   "views": 11410,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-10"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q471128",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-02"
-  },
-  {
    "qid": "Q24932627",
    "title": "Ginette Kolinka",
    "fame": 9968,
@@ -293,27 +297,15 @@
    "date": "2026-12-09"
   }
  ],
- "hazards": [
-  {
-   "id": "gdacs-FL-1104167",
-   "kind": "FL",
-   "level": "Orange",
-   "title": "Green flood alert in Ecuador",
-   "country": "Ecuador",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-   "published": "2026-09-17T10:54:34+00:00",
-   "lat": "-1.4941273",
-   "lon": "-79.5542485"
-  }
- ],
+ "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 806,
+  "headlines": 798,
   "feeds": 30,
   "owners": 21,
   "matched": 20,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 806 headlines from 30 feeds (21 owners), 20 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 798 headlines from 30 feeds (21 owners), 20 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
