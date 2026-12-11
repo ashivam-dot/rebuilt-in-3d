@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T19:06:02+00:00",
+ "at": "2026-12-11T19:38:30+00:00",
  "quakes": [],
  "trending": [
   {
@@ -28,34 +28,30 @@
   {
    "qid": "Q57339",
    "title": "Don McLean",
-   "fame": 542046,
+   "fame": 392046,
    "views": 192046,
    "traffic": 0,
-   "news": 350000,
+   "news": 200000,
    "news_at": "2026-12-11T15:55:42+00:00",
    "headlines": [
     "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
-    "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
     "Bye bye, Mr American Pie: How Don McLean made us love the US",
-    "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-    "Don McLean, \"American Pie\" singer, dies at 81"
+    "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-10",
     "google-news:Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
-    "google-news:God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
     "google-news:Bye bye, Mr American Pie: How Don McLean made us love the US",
+    "google-news:God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
     "outlet:Bennett, Coleman & Co.",
     "outlet:BBC",
-    "outlet:NPR",
-    "outlet:Paramount (CBS)"
+    "outlet:NPR"
    ],
    "owners": [
     "Bennett, Coleman & Co.",
     "BBC",
-    "NPR",
-    "Paramount (CBS)"
+    "NPR"
    ],
    "reports": [
     {
@@ -87,26 +83,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-11T11:39:40+00:00"
-    },
-    {
-     "title": "Don McLean, \"American Pie\" singer, dies at 81",
-     "url": "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-11T01:09:24+00:00"
-    },
-    {
-     "title": "From the archives: Don McLean on \"American Pie\" and what's behind the song (2017)",
-     "url": "https://www.cbsnews.com/video/from-archives-don-mclean-american-pie-whats-behind-song-2017/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-11T01:09:00+00:00"
     }
    ],
    "id": "wk-Q57339",
@@ -230,25 +206,25 @@
   {
    "id": "nw-20261211-kyiv-attack",
    "qid": null,
-   "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+   "title": "'Insane' Russian bus strikes leave 25 dead as general dies in Kyiv bombing",
    "name": "Kyiv",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "news_at": "2026-12-11T15:48:47+00:00",
+   "news_at": "2026-12-11T17:31:46+00:00",
    "owners": [
-    "Al Jazeera Media Network",
     "Bennett, Coleman & Co.",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "ABC (Australia)"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Four killed in suspected car bombing in central Kyiv",
     "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
-    "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing"
+    "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+    "'Insane' Russian bus strikes leave 25 dead as general dies in Kyiv bombing"
    ],
    "places": [],
    "attackers": [
@@ -264,6 +240,16 @@
    "label_hi": null,
    "reports": [
     {
+     "title": "'Insane' Russian bus strikes leave 25 dead as general dies in Kyiv bombing",
+     "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-11T17:31:46+00:00"
+    },
+    {
      "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
      "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
      "outlet": "The Guardian",
@@ -272,16 +258,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-11T15:48:47+00:00"
-    },
-    {
-     "title": "Four killed in suspected car bombing in central Kyiv",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T13:55:20+00:00"
     },
     {
      "title": "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
@@ -295,9 +271,9 @@
     }
    ],
    "via": [
-    "outlet:Al Jazeera Media Network",
     "outlet:Bennett, Coleman & Co.",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:ABC (Australia)"
    ],
    "emerging": true,
    "article": null
@@ -460,6 +436,26 @@
    "date": "2026-12-10"
   },
   {
+   "qid": "Q17495871",
+   "title": "B. S. Saroja",
+   "fame": 11544,
+   "views": 11544,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "india",
+   "via": [
+    "wikipedia-top-2026-12-10"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q17495871",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-09"
+  },
+  {
    "qid": "Q471128",
    "title": "Chi McBride",
    "fame": 11410,
@@ -503,10 +499,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 810,
+  "headlines": 804,
   "feeds": 30,
   "owners": 21,
-  "matched": 39,
+  "matched": 34,
   "corroborated": 3
  },
  "emerging": [
@@ -626,25 +622,25 @@
   {
    "id": "nw-20261211-kyiv-attack",
    "qid": null,
-   "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+   "title": "'Insane' Russian bus strikes leave 25 dead as general dies in Kyiv bombing",
    "name": "Kyiv",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "news_at": "2026-12-11T15:48:47+00:00",
+   "news_at": "2026-12-11T17:31:46+00:00",
    "owners": [
-    "Al Jazeera Media Network",
     "Bennett, Coleman & Co.",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "ABC (Australia)"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Four killed in suspected car bombing in central Kyiv",
     "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
-    "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing"
+    "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+    "'Insane' Russian bus strikes leave 25 dead as general dies in Kyiv bombing"
    ],
    "places": [],
    "attackers": [
@@ -660,6 +656,16 @@
    "label_hi": null,
    "reports": [
     {
+     "title": "'Insane' Russian bus strikes leave 25 dead as general dies in Kyiv bombing",
+     "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-11T17:31:46+00:00"
+    },
+    {
      "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
      "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
      "outlet": "The Guardian",
@@ -668,16 +674,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-11T15:48:47+00:00"
-    },
-    {
-     "title": "Four killed in suspected car bombing in central Kyiv",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T13:55:20+00:00"
     },
     {
      "title": "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
@@ -691,13 +687,13 @@
     }
    ],
    "via": [
-    "outlet:Al Jazeera Media Network",
     "outlet:Bennett, Coleman & Co.",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:ABC (Australia)"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 810 headlines from 30 feeds (21 owners), 39 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261211-kyiv-attack"
+ "outlet_note": "outlets: 804 headlines from 30 feeds (21 owners), 34 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261211-kyiv-attack"
 }
