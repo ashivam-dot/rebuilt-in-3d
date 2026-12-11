@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T14:05:10+00:00",
+ "at": "2026-12-11T14:35:31+00:00",
  "quakes": [],
  "trending": [
   {
@@ -44,33 +44,31 @@
   {
    "qid": "Q57339",
    "title": "Don McLean",
-   "fame": 567046,
+   "fame": 542046,
    "views": 192046,
    "traffic": 0,
-   "news": 375000,
+   "news": 350000,
    "news_at": "2026-12-11T11:39:40+00:00",
    "headlines": [
     "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
     "Don McLean, singer and songwriter indelibly linked with the timeless hit American Pie – obituary",
-    "Full list of celebrity deaths in 2026, from Dolly Parton to Don McLean",
     "Singer-songwriter Don McLean dies at 81",
-    "Don McLean, \"American Pie\" singer, dies at 81"
+    "Don McLean, \"American Pie\" singer, dies at 81",
+    "'American Pie' singer-songwriter Don McLean dies at 81"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-10",
     "google-news:Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
     "google-news:Don McLean, singer and songwriter indelibly linked with the timeless hit American Pie – obituary",
-    "google-news:Full list of celebrity deaths in 2026, from Dolly Parton to Don McLean",
+    "google-news:Singer-songwriter Don McLean dies at 81",
     "outlet:NPR",
-    "outlet:Independent Digital News",
     "outlet:NBCUniversal",
     "outlet:Paramount (CBS)",
     "outlet:Deutsche Welle"
    ],
    "owners": [
     "NPR",
-    "Independent Digital News",
     "NBCUniversal",
     "Paramount (CBS)",
     "Deutsche Welle"
@@ -85,16 +83,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-11T11:39:40+00:00"
-    },
-    {
-     "title": "Full list of celebrity deaths in 2026, from Dolly Parton to Don McLean",
-     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/2026-celebrity-deaths-dolly-parton-b3100945.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T10:00:51+00:00"
     },
     {
      "title": "Singer-songwriter Don McLean dies at 81",
@@ -183,25 +171,30 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-11",
-   "news_at": "2026-12-11T13:02:05+00:00",
+   "news_at": "2026-12-11T14:08:43+00:00",
    "owners": [
     "NBCUniversal",
     "SCMP Group",
+    "Disney (ABC News)",
     "Deutsche Welle",
-    "Euronews"
+    "Euronews",
+    "NDTV"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 150000,
+   "news": 150000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Four dead after car blast and fire in central Kyiv, police say",
-    "Car explosion kills 4 in central Kyiv",
+    "Ukraine says Russia behind Kyiv car blast that killed military officials",
+    "4 killed in car explosion in central Kyiv, Ukraine's police say",
     "Ukraine: Kyiv car explosion kills several",
     "Ukraine: Four killed in car explosion in central Kyiv"
    ],
    "places": [
-    "Four"
+    "Four",
+    "officials",
+    "Among"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -234,7 +227,7 @@
      "at": "2026-12-11T13:02:05+00:00"
     },
     {
-     "title": "Car explosion kills 4 in central Kyiv",
+     "title": "Ukraine says Russia behind Kyiv car blast that killed military officials",
      "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
      "outlet": "South China Morning Post",
      "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
@@ -242,6 +235,16 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-11T10:55:56+00:00"
+    },
+    {
+     "title": "4 killed in car explosion in central Kyiv, Ukraine's police say",
+     "url": "https://abcnews.com/International/4-killed-car-explosion-central-kyiv-ukraines-police/story?id=138842503",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-11T12:04:43+00:00"
     },
     {
      "title": "Four dead after car blast and fire in central Kyiv, police say",
@@ -252,43 +255,53 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-11T10:37:16+00:00"
+    },
+    {
+     "title": "3 Ukrainian Army Officials Among 4 Killed In Kyiv Car Bomb Blast",
+     "url": "https://www.ndtv.com/world-news/3-ukrainian-army-officials-among-4-killed-in-kyiv-car-bomb-blast-12450978#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-11T14:08:43+00:00"
     }
    ],
    "via": [
     "outlet:NBCUniversal",
     "outlet:SCMP Group",
+    "outlet:Disney (ABC News)",
     "outlet:Deutsche Welle",
-    "outlet:Euronews"
+    "outlet:Euronews",
+    "outlet:NDTV"
    ],
    "emerging": true,
    "article": null
   },
   {
-   "id": "nw-20261210-eisenkot-protest",
+   "id": "nw-20261211-kyiv-attack",
    "qid": null,
-   "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
-   "name": "Eisenkot",
+   "title": "Four killed in suspected car bombing in central Kyiv",
+   "name": "Kyiv",
    "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-10",
-   "news_at": "2026-12-11T13:02:54+00:00",
+   "category": "attack",
+   "date": "2026-12-11",
+   "news_at": "2026-12-11T14:05:04+00:00",
    "owners": [
-    "Euronews",
+    "Guardian Media Group",
     "Al Jazeera Media Network",
-    "SCMP Group"
+    "Bennett, Coleman & Co."
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Right-wing protesters rally against Eisenkot's proposed government",
-    "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-    "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests"
+    "Senior Ukrainian general among four killed in Kyiv car bombing",
+    "Four killed in suspected car bombing in central Kyiv",
+    "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'"
    ],
-   "places": [
-    "Netanyahu"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -300,40 +313,40 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T13:02:54+00:00"
-    },
-    {
-     "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-     "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
+     "title": "Four killed in suspected car bombing in central Kyiv",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
      "outlet": "Al Jazeera",
      "outlet_hi": "अल जज़ीरा",
      "owner": "Al Jazeera Media Network",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-11T11:26:09+00:00"
+     "at": "2026-12-11T13:55:20+00:00"
     },
     {
-     "title": "Right-wing protesters rally against Eisenkot's proposed government",
-     "url": "https://www.euronews.com/video/2026/12/10/right-wing-protesters-rally-against-eisenkots-proposed-government",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
+     "title": "Senior Ukrainian general among four killed in Kyiv car bombing",
+     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-10T14:18:54+00:00"
+     "at": "2026-12-11T13:45:37+00:00"
+    },
+    {
+     "title": "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
+     "url": "https://timesofindia.indiatimes.com/world/europe/3-senior-ukrainian-officers-killed-in-car-bombing-kyiv-calls-it-terrorist-act/articleshow/136657558.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-11T14:05:04+00:00"
     }
    ],
    "via": [
-    "outlet:Euronews",
+    "outlet:Guardian Media Group",
     "outlet:Al Jazeera Media Network",
-    "outlet:SCMP Group"
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
@@ -361,18 +374,35 @@
   {
    "qid": "Q123351",
    "title": "Michael Caine",
-   "fame": 33694,
+   "fame": 58694,
    "views": 33694,
    "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
+   "news": 25000,
+   "news_at": "2026-12-11T14:24:26+00:00",
+   "headlines": [
+    "All the celebrities we lost in 2026 – from Dolly Parton to Michael Caine"
+   ],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-10"
+    "wikipedia-top-2026-12-10",
+    "google-news:All the celebrities we lost in 2026 – from Dolly Parton to Michael Caine",
+    "outlet:Independent Digital News"
    ],
-   "owners": [],
-   "reports": [],
+   "owners": [
+    "Independent Digital News"
+   ],
+   "reports": [
+    {
+     "title": "All the celebrities we lost in 2026 – from Dolly Parton to Michael Caine",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/celebrity-deaths-2026-eamonn-holmes-don-mclean-b3101176.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-11T14:24:26+00:00"
+    }
+   ],
    "id": "wk-Q123351",
    "kind": "death",
    "category": "death",
@@ -439,6 +469,26 @@
    "date": "2026-12-10"
   },
   {
+   "qid": "Q17495871",
+   "title": "B. S. Saroja",
+   "fame": 11544,
+   "views": 11544,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "india",
+   "via": [
+    "wikipedia-top-2026-12-10"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q17495871",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-09"
+  },
+  {
    "qid": "Q471128",
    "title": "Chi McBride",
    "fame": 11410,
@@ -480,12 +530,159 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261211-kyiv-attack",
+   "qid": null,
+   "title": "Four killed in suspected car bombing in central Kyiv",
+   "name": "Kyiv",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "news_at": "2026-12-11T14:05:04+00:00",
+   "owners": [
+    "Guardian Media Group",
+    "Al Jazeera Media Network",
+    "Bennett, Coleman & Co."
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Senior Ukrainian general among four killed in Kyiv car bombing",
+    "Four killed in suspected car bombing in central Kyiv",
+    "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Four killed in suspected car bombing in central Kyiv",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-11T13:55:20+00:00"
+    },
+    {
+     "title": "Senior Ukrainian general among four killed in Kyiv car bombing",
+     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-11T13:45:37+00:00"
+    },
+    {
+     "title": "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
+     "url": "https://timesofindia.indiatimes.com/world/europe/3-senior-ukrainian-officers-killed-in-car-bombing-kyiv-calls-it-terrorist-act/articleshow/136657558.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-11T14:05:04+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Guardian Media Group",
+    "outlet:Al Jazeera Media Network",
+    "outlet:Bennett, Coleman & Co."
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261211-kyiv-attack",
+   "qid": null,
+   "title": "Four killed in suspected car bombing in central Kyiv",
+   "name": "Kyiv",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "news_at": "2026-12-11T14:05:04+00:00",
+   "owners": [
+    "Guardian Media Group",
+    "Al Jazeera Media Network",
+    "Bennett, Coleman & Co."
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Senior Ukrainian general among four killed in Kyiv car bombing",
+    "Four killed in suspected car bombing in central Kyiv",
+    "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Four killed in suspected car bombing in central Kyiv",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-11T13:55:20+00:00"
+    },
+    {
+     "title": "Senior Ukrainian general among four killed in Kyiv car bombing",
+     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-11T13:45:37+00:00"
+    },
+    {
+     "title": "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
+     "url": "https://timesofindia.indiatimes.com/world/europe/3-senior-ukrainian-officers-killed-in-car-bombing-kyiv-calls-it-terrorist-act/articleshow/136657558.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-11T14:05:04+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Guardian Media Group",
+    "outlet:Al Jazeera Media Network",
+    "outlet:Bennett, Coleman & Co."
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
  "outlets": {
-  "headlines": 805,
+  "headlines": 810,
   "feeds": 30,
   "owners": 21,
-  "matched": 33,
+  "matched": 27,
   "corroborated": 3
  },
  "emerging": [
@@ -497,25 +694,30 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-11",
-   "news_at": "2026-12-11T13:02:05+00:00",
+   "news_at": "2026-12-11T14:08:43+00:00",
    "owners": [
     "NBCUniversal",
     "SCMP Group",
+    "Disney (ABC News)",
     "Deutsche Welle",
-    "Euronews"
+    "Euronews",
+    "NDTV"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 150000,
+   "news": 150000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Four dead after car blast and fire in central Kyiv, police say",
-    "Car explosion kills 4 in central Kyiv",
+    "Ukraine says Russia behind Kyiv car blast that killed military officials",
+    "4 killed in car explosion in central Kyiv, Ukraine's police say",
     "Ukraine: Kyiv car explosion kills several",
     "Ukraine: Four killed in car explosion in central Kyiv"
    ],
    "places": [
-    "Four"
+    "Four",
+    "officials",
+    "Among"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -548,7 +750,7 @@
      "at": "2026-12-11T13:02:05+00:00"
     },
     {
-     "title": "Car explosion kills 4 in central Kyiv",
+     "title": "Ukraine says Russia behind Kyiv car blast that killed military officials",
      "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
      "outlet": "South China Morning Post",
      "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
@@ -556,6 +758,16 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-11T10:55:56+00:00"
+    },
+    {
+     "title": "4 killed in car explosion in central Kyiv, Ukraine's police say",
+     "url": "https://abcnews.com/International/4-killed-car-explosion-central-kyiv-ukraines-police/story?id=138842503",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-11T12:04:43+00:00"
     },
     {
      "title": "Four dead after car blast and fire in central Kyiv, police say",
@@ -566,43 +778,53 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-11T10:37:16+00:00"
+    },
+    {
+     "title": "3 Ukrainian Army Officials Among 4 Killed In Kyiv Car Bomb Blast",
+     "url": "https://www.ndtv.com/world-news/3-ukrainian-army-officials-among-4-killed-in-kyiv-car-bomb-blast-12450978#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-11T14:08:43+00:00"
     }
    ],
    "via": [
     "outlet:NBCUniversal",
     "outlet:SCMP Group",
+    "outlet:Disney (ABC News)",
     "outlet:Deutsche Welle",
-    "outlet:Euronews"
+    "outlet:Euronews",
+    "outlet:NDTV"
    ],
    "emerging": true,
    "article": null
   },
   {
-   "id": "nw-20261210-eisenkot-protest",
+   "id": "nw-20261211-kyiv-attack",
    "qid": null,
-   "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
-   "name": "Eisenkot",
+   "title": "Four killed in suspected car bombing in central Kyiv",
+   "name": "Kyiv",
    "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-10",
-   "news_at": "2026-12-11T13:02:54+00:00",
+   "category": "attack",
+   "date": "2026-12-11",
+   "news_at": "2026-12-11T14:05:04+00:00",
    "owners": [
-    "Euronews",
+    "Guardian Media Group",
     "Al Jazeera Media Network",
-    "SCMP Group"
+    "Bennett, Coleman & Co."
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Right-wing protesters rally against Eisenkot's proposed government",
-    "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-    "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests"
+    "Senior Ukrainian general among four killed in Kyiv car bombing",
+    "Four killed in suspected car bombing in central Kyiv",
+    "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'"
    ],
-   "places": [
-    "Netanyahu"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -614,44 +836,44 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T13:02:54+00:00"
-    },
-    {
-     "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-     "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
+     "title": "Four killed in suspected car bombing in central Kyiv",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
      "outlet": "Al Jazeera",
      "outlet_hi": "अल जज़ीरा",
      "owner": "Al Jazeera Media Network",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-11T11:26:09+00:00"
+     "at": "2026-12-11T13:55:20+00:00"
     },
     {
-     "title": "Right-wing protesters rally against Eisenkot's proposed government",
-     "url": "https://www.euronews.com/video/2026/12/10/right-wing-protesters-rally-against-eisenkots-proposed-government",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
+     "title": "Senior Ukrainian general among four killed in Kyiv car bombing",
+     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-10T14:18:54+00:00"
+     "at": "2026-12-11T13:45:37+00:00"
+    },
+    {
+     "title": "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
+     "url": "https://timesofindia.indiatimes.com/world/europe/3-senior-ukrainian-officers-killed-in-car-bombing-kyiv-calls-it-terrorist-act/articleshow/136657558.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-11T14:05:04+00:00"
     }
    ],
    "via": [
-    "outlet:Euronews",
+    "outlet:Guardian Media Group",
     "outlet:Al Jazeera Media Network",
-    "outlet:SCMP Group"
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 805 headlines from 30 feeds (21 owners), 33 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261210-eisenkot-protest"
+ "outlet_note": "outlets: 810 headlines from 30 feeds (21 owners), 27 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261211-kyiv-attack"
 }

@@ -1,9 +1,13 @@
 {
- "at": "2026-12-11T14:05:09+00:00",
+ "at": "2026-12-11T14:35:30+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 13 units today",
-  "watch: 0 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 805 headlines from 30 feeds (21 owners), 33 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261210-eisenkot-protest"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 14 units today",
+  "watch: 2 candidates (0 quakes, 13 trending), 0 hazard alerts",
+  "outlets: 810 headlines from 30 feeds (21 owners), 27 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261211-kyiv-attack",
+  "ad-suitability x0.85 (attack, not breaking): nw-20261211-kyiv-attack, nw-20261211-kyiv-attack",
+  "skip nw-20261211-kyiv-attack: gate: faceless: no free photo shows Kyiv or the event itself (only 3 photos of places or things near it)",
+  "skip nw-20261211-kyiv-attack: gate: faceless: no free photo shows Kyiv or the event itself (only 3 photos of places or things near it)",
+  "nothing eligible to publish"
  ]
 }
