@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T15:36:49+00:00",
+ "at": "2026-12-11T16:06:46+00:00",
  "quakes": [],
  "trending": [
   {
@@ -44,36 +44,34 @@
   {
    "qid": "Q57339",
    "title": "Don McLean",
-   "fame": 567046,
+   "fame": 542046,
    "views": 192046,
    "traffic": 0,
-   "news": 375000,
-   "news_at": "2026-12-11T14:55:06+00:00",
+   "news": 350000,
+   "news_at": "2026-12-11T15:06:00+00:00",
    "headlines": [
-    "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
+    "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
     "Don McLean, singer and songwriter indelibly linked with the timeless hit American Pie – obituary",
     "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
-    "Singer-songwriter Don McLean dies at 81",
-    "Don McLean, \"American Pie\" singer, dies at 81"
+    "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
+    "Singer-songwriter Don McLean dies at 81"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-10",
-    "google-news:Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
+    "google-news:Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
     "google-news:Don McLean, singer and songwriter indelibly linked with the timeless hit American Pie – obituary",
     "google-news:God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
     "outlet:BBC",
     "outlet:NPR",
     "outlet:NBCUniversal",
-    "outlet:Paramount (CBS)",
-    "outlet:Deutsche Welle"
+    "outlet:Paramount (CBS)"
    ],
    "owners": [
     "BBC",
     "NPR",
     "NBCUniversal",
-    "Paramount (CBS)",
-    "Deutsche Welle"
+    "Paramount (CBS)"
    ],
    "reports": [
     {
@@ -135,16 +133,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-11T00:49:54+00:00"
-    },
-    {
-     "title": "'American Pie' singer-songwriter Don McLean dies at 81",
-     "url": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-11T00:44:00+00:00"
     }
    ],
    "id": "wk-Q57339",
@@ -178,19 +166,20 @@
   {
    "id": "nw-20261211-kyiv-explosion",
    "qid": null,
-   "title": "Ukraine: Kyiv car explosion kills several",
+   "title": "Deadly Russian strikes across Ukraine as car blast rocks Kyiv",
    "name": "Kyiv",
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-11",
-   "news_at": "2026-12-11T14:52:06+00:00",
+   "news_at": "2026-12-11T15:25:36+00:00",
    "owners": [
     "NBCUniversal",
     "SCMP Group",
     "Deutsche Welle",
     "Euronews",
     "NDTV",
-    "Paramount (CBS)"
+    "Paramount (CBS)",
+    "France Médias Monde"
    ],
    "fame": 150000,
    "news": 150000,
@@ -218,6 +207,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Deadly Russian strikes across Ukraine as car blast rocks Kyiv",
+     "url": "https://www.france24.com/en/video/20261211-deadly-russian-strikes-across-ukraine-as-car-blast-rocks-kyiv",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-11T15:25:36+00:00"
+    },
     {
      "title": "Ukraine: Kyiv car explosion kills several",
      "url": "https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-all-1573-rdf",
@@ -285,7 +284,8 @@
     "outlet:Deutsche Welle",
     "outlet:Euronews",
     "outlet:NDTV",
-    "outlet:Paramount (CBS)"
+    "outlet:Paramount (CBS)",
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
@@ -293,28 +293,30 @@
   {
    "id": "nw-20261211-kyiv-attack",
    "qid": null,
-   "title": "Four killed in suspected car bombing in central Kyiv",
+   "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
    "name": "Kyiv",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "news_at": "2026-12-11T14:05:04+00:00",
+   "news_at": "2026-12-11T15:48:47+00:00",
    "owners": [
-    "Guardian Media Group",
     "Al Jazeera Media Network",
-    "Bennett, Coleman & Co."
+    "Bennett, Coleman & Co.",
+    "Guardian Media Group"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Senior Ukrainian general among four killed in Kyiv car bombing",
     "Four killed in suspected car bombing in central Kyiv",
-    "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'"
+    "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
+    "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing"
    ],
    "places": [],
-   "attackers": [],
+   "attackers": [
+    "Russian"
+   ],
    "hindi_headlines": [],
    "hindi_news": 0,
    "geos": [
@@ -325,6 +327,16 @@
    "label_hi": null,
    "reports": [
     {
+     "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-11T15:48:47+00:00"
+    },
+    {
      "title": "Four killed in suspected car bombing in central Kyiv",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
      "outlet": "Al Jazeera",
@@ -333,16 +345,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-11T13:55:20+00:00"
-    },
-    {
-     "title": "Senior Ukrainian general among four killed in Kyiv car bombing",
-     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T13:45:37+00:00"
     },
     {
      "title": "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
@@ -356,9 +358,9 @@
     }
    ],
    "via": [
-    "outlet:Guardian Media Group",
     "outlet:Al Jazeera Media Network",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
@@ -604,33 +606,31 @@
    "date": "2026-12-08"
   }
  ],
- "trend_errors": [
-  "outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss"
- ],
  "outlets": {
-  "headlines": 787,
-  "feeds": 29,
-  "owners": 20,
-  "matched": 29,
+  "headlines": 814,
+  "feeds": 30,
+  "owners": 21,
+  "matched": 25,
   "corroborated": 3
  },
  "emerging": [
   {
    "id": "nw-20261211-kyiv-explosion",
    "qid": null,
-   "title": "Ukraine: Kyiv car explosion kills several",
+   "title": "Deadly Russian strikes across Ukraine as car blast rocks Kyiv",
    "name": "Kyiv",
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-11",
-   "news_at": "2026-12-11T14:52:06+00:00",
+   "news_at": "2026-12-11T15:25:36+00:00",
    "owners": [
     "NBCUniversal",
     "SCMP Group",
     "Deutsche Welle",
     "Euronews",
     "NDTV",
-    "Paramount (CBS)"
+    "Paramount (CBS)",
+    "France Médias Monde"
    ],
    "fame": 150000,
    "news": 150000,
@@ -658,6 +658,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Deadly Russian strikes across Ukraine as car blast rocks Kyiv",
+     "url": "https://www.france24.com/en/video/20261211-deadly-russian-strikes-across-ukraine-as-car-blast-rocks-kyiv",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-11T15:25:36+00:00"
+    },
     {
      "title": "Ukraine: Kyiv car explosion kills several",
      "url": "https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-all-1573-rdf",
@@ -725,7 +735,8 @@
     "outlet:Deutsche Welle",
     "outlet:Euronews",
     "outlet:NDTV",
-    "outlet:Paramount (CBS)"
+    "outlet:Paramount (CBS)",
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
@@ -733,28 +744,30 @@
   {
    "id": "nw-20261211-kyiv-attack",
    "qid": null,
-   "title": "Four killed in suspected car bombing in central Kyiv",
+   "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
    "name": "Kyiv",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "news_at": "2026-12-11T14:05:04+00:00",
+   "news_at": "2026-12-11T15:48:47+00:00",
    "owners": [
-    "Guardian Media Group",
     "Al Jazeera Media Network",
-    "Bennett, Coleman & Co."
+    "Bennett, Coleman & Co.",
+    "Guardian Media Group"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Senior Ukrainian general among four killed in Kyiv car bombing",
     "Four killed in suspected car bombing in central Kyiv",
-    "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'"
+    "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
+    "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing"
    ],
    "places": [],
-   "attackers": [],
+   "attackers": [
+    "Russian"
+   ],
    "hindi_headlines": [],
    "hindi_news": 0,
    "geos": [
@@ -765,6 +778,16 @@
    "label_hi": null,
    "reports": [
     {
+     "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-11T15:48:47+00:00"
+    },
+    {
      "title": "Four killed in suspected car bombing in central Kyiv",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
      "outlet": "Al Jazeera",
@@ -773,16 +796,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-11T13:55:20+00:00"
-    },
-    {
-     "title": "Senior Ukrainian general among four killed in Kyiv car bombing",
-     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T13:45:37+00:00"
     },
     {
      "title": "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
@@ -796,13 +809,13 @@
     }
    ],
    "via": [
-    "outlet:Guardian Media Group",
     "outlet:Al Jazeera Media Network",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 787 headlines from 29 feeds (20 owners), 29 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261211-kyiv-attack"
+ "outlet_note": "outlets: 814 headlines from 30 feeds (21 owners), 25 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261211-kyiv-attack"
 }
