@@ -1,9 +1,12 @@
 {
- "at": "2026-12-11T15:05:10+00:00",
+ "at": "2026-12-11T15:36:48+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 15 units today",
-  "watch: 0 candidates (0 quakes, 13 trending), 1 hazard alerts",
-  "outlets: 809 headlines from 30 feeds (21 owners), 30 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261211-kyiv-attack"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 16 units today",
+  "watch: 1 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 787 headlines from 29 feeds (20 owners), 29 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261211-kyiv-attack",
+  "trend radar errors: ['outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss']",
+  "skip wk-Q5605495: gate: the article has no infobox to confirm the death",
+  "nothing eligible to publish"
  ]
 }

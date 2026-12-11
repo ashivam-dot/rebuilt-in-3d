@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T15:05:11+00:00",
+ "at": "2026-12-11T15:36:49+00:00",
  "quakes": [],
  "trending": [
   {
@@ -293,32 +293,27 @@
   {
    "id": "nw-20261211-kyiv-attack",
    "qid": null,
-   "title": "Ukraine-Russia war latest: General killed in Kyiv car bombing as Moscow launches dozens of missiles",
+   "title": "Four killed in suspected car bombing in central Kyiv",
    "name": "Kyiv",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "news_at": "2026-12-11T14:28:58+00:00",
+   "news_at": "2026-12-11T14:05:04+00:00",
    "owners": [
     "Guardian Media Group",
     "Al Jazeera Media Network",
-    "Bennett, Coleman & Co.",
-    "Independent Digital News"
+    "Bennett, Coleman & Co."
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Senior Ukrainian general among four killed in Kyiv car bombing",
     "Four killed in suspected car bombing in central Kyiv",
-    "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
-    "Ukraine-Russia war latest: General killed in Kyiv car bombing as Moscow launches dozens of missiles"
+    "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'"
    ],
-   "places": [
-    "general",
-    "Moscow"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -329,16 +324,6 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
-    {
-     "title": "Ukraine-Russia war latest: General killed in Kyiv car bombing as Moscow launches dozens of missiles",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T14:28:58+00:00"
-    },
     {
      "title": "Four killed in suspected car bombing in central Kyiv",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
@@ -373,8 +358,7 @@
    "via": [
     "outlet:Guardian Media Group",
     "outlet:Al Jazeera Media Network",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:Independent Digital News"
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
@@ -477,6 +461,26 @@
    "date": "2026-12-05"
   },
   {
+   "qid": "Q5605495",
+   "title": "Greg Dickerson",
+   "fame": 22873,
+   "views": 22873,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-10"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5605495",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-08"
+  },
+  {
    "qid": "Q132855924",
    "title": "Sarah Chihaya",
    "fame": 19216,
@@ -555,27 +559,59 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-09"
-  }
- ],
- "hazards": [
+  },
   {
-   "id": "gdacs-FL-1104167",
-   "kind": "FL",
-   "level": "Orange",
-   "title": "Green flood alert in Ecuador",
-   "country": "Ecuador",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-   "published": "2026-09-17T10:54:34+00:00",
-   "lat": "-1.4941273",
-   "lon": "-79.5542485"
+   "qid": "Q1346874",
+   "title": "Kevin Godley",
+   "fame": 2000,
+   "views": 0,
+   "traffic": 2000,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "google-trends-GB:paul mccartney"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1346874",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-05"
   }
  ],
- "candidates": [],
+ "hazards": [],
+ "candidates": [
+  {
+   "qid": "Q5605495",
+   "title": "Greg Dickerson",
+   "fame": 22873,
+   "views": 22873,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-10"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5605495",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-08"
+  }
+ ],
+ "trend_errors": [
+  "outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss"
+ ],
  "outlets": {
-  "headlines": 809,
-  "feeds": 30,
-  "owners": 21,
-  "matched": 30,
+  "headlines": 787,
+  "feeds": 29,
+  "owners": 20,
+  "matched": 29,
   "corroborated": 3
  },
  "emerging": [
@@ -697,32 +733,27 @@
   {
    "id": "nw-20261211-kyiv-attack",
    "qid": null,
-   "title": "Ukraine-Russia war latest: General killed in Kyiv car bombing as Moscow launches dozens of missiles",
+   "title": "Four killed in suspected car bombing in central Kyiv",
    "name": "Kyiv",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "news_at": "2026-12-11T14:28:58+00:00",
+   "news_at": "2026-12-11T14:05:04+00:00",
    "owners": [
     "Guardian Media Group",
     "Al Jazeera Media Network",
-    "Bennett, Coleman & Co.",
-    "Independent Digital News"
+    "Bennett, Coleman & Co."
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Senior Ukrainian general among four killed in Kyiv car bombing",
     "Four killed in suspected car bombing in central Kyiv",
-    "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'",
-    "Ukraine-Russia war latest: General killed in Kyiv car bombing as Moscow launches dozens of missiles"
+    "3 senior Ukrainian officers killed in car bombing, Kyiv calls it 'terrorist act'"
    ],
-   "places": [
-    "general",
-    "Moscow"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -733,16 +764,6 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
-    {
-     "title": "Ukraine-Russia war latest: General killed in Kyiv car bombing as Moscow launches dozens of missiles",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T14:28:58+00:00"
-    },
     {
      "title": "Four killed in suspected car bombing in central Kyiv",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
@@ -777,12 +798,11 @@
    "via": [
     "outlet:Guardian Media Group",
     "outlet:Al Jazeera Media Network",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:Independent Digital News"
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 809 headlines from 30 feeds (21 owners), 30 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261211-kyiv-attack"
+ "outlet_note": "outlets: 787 headlines from 29 feeds (20 owners), 29 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261211-kyiv-explosion, nw-20261211-kyiv-attack"
 }
