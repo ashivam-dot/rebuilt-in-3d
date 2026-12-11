@@ -1,21 +1,23 @@
 {
- "at": "2026-12-11T09:03:34+00:00",
+ "at": "2026-12-11T09:34:00+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q5325563",
    "title": "Eamonn Holmes",
-   "fame": 515657,
+   "fame": 640657,
    "views": 490657,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-10T21:08:33+00:00",
+   "news": 150000,
+   "news_at": "2026-12-11T08:15:07+00:00",
    "headlines": [
+    "Tributes continue for 'national treasure' Eamonn Holmes",
     "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-10",
+    "google-news:Tributes continue for 'national treasure' Eamonn Holmes",
     "google-news:Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
     "outlet:BBC"
    ],
@@ -151,21 +153,41 @@
    "date": "2026-12-10"
   },
   {
+   "qid": "Q207676",
+   "title": "Frank Miller",
+   "fame": 65607,
+   "views": 65607,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-10"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q207676",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-06"
+  },
+  {
    "qid": "Q24932627",
    "title": "Ginette Kolinka",
-   "fame": 159968,
+   "fame": 59968,
    "views": 9968,
    "traffic": 0,
-   "news": 150000,
-   "news_at": "2026-12-09T23:55:08+00:00",
+   "news": 50000,
+   "news_at": "2026-12-09T23:19:00+00:00",
    "headlines": [
-    "Auschwitz Survivor Ginette Kolinka Dies At 101",
+    "Ginette Kolinka, France’s most prominent remaining survivor of Auschwitz, dies at 101 - ABC News",
     "Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-10",
-    "google-news:Auschwitz Survivor Ginette Kolinka Dies At 101",
+    "google-news:Ginette Kolinka, France’s most prominent remaining survivor of Auschwitz, dies at 101 - ABC News",
     "google-news:Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
     "outlet:Disney (ABC News)"
    ],
@@ -188,26 +210,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-09"
-  },
-  {
-   "qid": "Q207676",
-   "title": "Frank Miller",
-   "fame": 65607,
-   "views": 65607,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-10"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q207676",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-06"
   },
   {
    "qid": "Q123351",
@@ -270,6 +272,26 @@
    "date": "2026-12-05"
   },
   {
+   "qid": "Q132855924",
+   "title": "Sarah Chihaya",
+   "fame": 19216,
+   "views": 19216,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-10"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q132855924",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-10"
+  },
+  {
    "qid": "Q471128",
    "title": "Chi McBride",
    "fame": 11410,
@@ -291,14 +313,38 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q132855924",
+   "title": "Sarah Chihaya",
+   "fame": 19216,
+   "views": 19216,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-10"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q132855924",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-10"
+  }
+ ],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 170 people)"
+ ],
  "outlets": {
-  "headlines": 800,
+  "headlines": 795,
   "feeds": 30,
   "owners": 21,
-  "matched": 20,
+  "matched": 23,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 800 headlines from 30 feeds (21 owners), 20 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 795 headlines from 30 feeds (21 owners), 23 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
