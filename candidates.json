@@ -1,23 +1,21 @@
 {
- "at": "2026-12-11T06:03:05+00:00",
+ "at": "2026-12-11T06:35:47+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q5325563",
    "title": "Eamonn Holmes",
-   "fame": 640657,
+   "fame": 515657,
    "views": 490657,
    "traffic": 0,
-   "news": 150000,
+   "news": 25000,
    "news_at": "2026-12-10T21:08:33+00:00",
    "headlines": [
-    "Northern Irish broadcaster and presenter Eamonn Holmes dies aged 67",
     "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-10",
-    "google-news:Northern Irish broadcaster and presenter Eamonn Holmes dies aged 67",
     "google-news:Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
     "outlet:BBC"
    ],
@@ -44,24 +42,24 @@
   {
    "qid": "Q57339",
    "title": "Don McLean",
-   "fame": 592046,
+   "fame": 342046,
    "views": 192046,
    "traffic": 0,
-   "news": 400000,
+   "news": 150000,
    "news_at": "2026-12-11T02:32:47+00:00",
    "headlines": [
-    "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
-    "American Pie singer Don McLean dies",
     "Don McLean, Voice Behind Iconic 'American Pie', Dies At 81",
     "Singer-songwriter Don McLean dies at 81",
-    "Don McLean, \"American Pie\" singer, dies at 81"
+    "Don McLean, \"American Pie\" singer, dies at 81",
+    "'American Pie' singer-songwriter Don McLean dies at 81",
+    "Don McLean, US singer-songwriter behind American Pie, dead at 81"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-10",
-    "google-news:Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
-    "google-news:American Pie singer Don McLean dies",
     "google-news:Don McLean, Voice Behind Iconic 'American Pie', Dies At 81",
+    "google-news:Singer-songwriter Don McLean dies at 81",
+    "google-news:Don McLean, \"American Pie\" singer, dies at 81",
     "outlet:NDTV",
     "outlet:NBCUniversal",
     "outlet:Paramount (CBS)",
@@ -141,7 +139,7 @@
      "at": "2026-12-11T00:44:00+00:00"
     },
     {
-     "title": "Don McLean, who wrote the masterpiece eulogy American Pie, dies at 81",
+     "title": "Don McLean, US singer-songwriter behind American Pie, dead at 81",
      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377656/don-mclean-who-wrote-masterpiece-eulogy-american-pie-dies-81",
      "outlet": "South China Morning Post",
      "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
@@ -306,13 +304,20 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 803,
+  "headlines": 799,
   "feeds": 30,
   "owners": 21,
-  "matched": 32,
+  "matched": 29,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 803 headlines from 30 feeds (21 owners), 32 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 799 headlines from 30 feeds (21 owners), 29 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
