@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T03:34:29+00:00",
+ "at": "2026-12-11T04:03:56+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,15 +9,15 @@
    "views": 490657,
    "traffic": 0,
    "news": 150000,
-   "news_at": "2026-12-10T23:28:35+00:00",
+   "news_at": "2026-12-10T21:08:33+00:00",
    "headlines": [
-    "Eamonn Holmes - latest: 'Much-loved' broadcaster has died aged 67",
+    "Eamonn Holmes obituary",
     "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-10",
-    "google-news:Eamonn Holmes - latest: 'Much-loved' broadcaster has died aged 67",
+    "google-news:Eamonn Holmes obituary",
     "google-news:Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
     "outlet:BBC"
    ],
@@ -48,20 +48,21 @@
    "views": 192046,
    "traffic": 0,
    "news": 400000,
-   "news_at": "2026-12-11T01:15:49+00:00",
+   "news_at": "2026-12-11T02:32:47+00:00",
    "headlines": [
     "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
-    "Don McLean, singer of American Pie, dies at 81",
+    "American Pie singer Don McLean dies",
+    "Don McLean, Voice Behind Iconic 'American Pie', Dies At 81",
     "Singer-songwriter Don McLean dies at 81",
-    "Don McLean, \"American Pie\" singer, dies at 81",
-    "'American Pie' singer-songwriter Don McLean dies at 81"
+    "Don McLean, \"American Pie\" singer, dies at 81"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-10",
     "google-news:Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
-    "google-news:Don McLean, singer of American Pie, dies at 81",
-    "google-news:Singer-songwriter Don McLean dies at 81",
+    "google-news:American Pie singer Don McLean dies",
+    "google-news:Don McLean, Voice Behind Iconic 'American Pie', Dies At 81",
+    "outlet:NDTV",
     "outlet:NBCUniversal",
     "outlet:Paramount (CBS)",
     "outlet:BBC",
@@ -70,6 +71,7 @@
     "outlet:Guardian Media Group"
    ],
    "owners": [
+    "NDTV",
     "NBCUniversal",
     "Paramount (CBS)",
     "BBC",
@@ -78,6 +80,16 @@
     "Guardian Media Group"
    ],
    "reports": [
+    {
+     "title": "Don McLean, Voice Behind Iconic 'American Pie', Dies At 81",
+     "url": "https://www.ndtv.com/world-news/singer-songwriter-don-mclean-voice-behind-iconic-american-pie-dies-at-81-12448006#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-11T02:32:47+00:00"
+    },
     {
      "title": "Singer-songwriter Don McLean dies at 81",
      "url": "https://www.nbcnews.com/nightly-news/video/singer-songwriter-don-mclean-dies-at-81-275075141963",
@@ -147,16 +159,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-10T22:38:43+00:00"
-    },
-    {
-     "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
-     "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-10T22:34:31+00:00"
     }
    ],
    "id": "wk-Q57339",
@@ -304,13 +306,16 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: Invalid control character at: line 1216 column 106 (char 32824) (used the list from 0.5 h ago, 169 people)"
+ ],
  "outlets": {
-  "headlines": 809,
+  "headlines": 815,
   "feeds": 30,
   "owners": 21,
-  "matched": 34,
+  "matched": 31,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 809 headlines from 30 feeds (21 owners), 34 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 815 headlines from 30 feeds (21 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
