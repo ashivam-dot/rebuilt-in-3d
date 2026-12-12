@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T15:36:51+00:00",
+ "at": "2026-12-12T16:08:18+00:00",
  "quakes": [],
  "trending": [
   {
@@ -11,12 +11,12 @@
    "news": 125000,
    "news_at": "2026-12-11T19:28:41+00:00",
    "headlines": [
-    "Don McLean’s girlfriend Paris Dylan, 32, speaks out following music icon’s death at 81: ‘I am in such a darkness’"
+    "Don McLean’s girlfriend Paris Dylan speaks out following music icon’s death: ‘I am in such a darkness’"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-11",
-    "google-news:Don McLean’s girlfriend Paris Dylan, 32, speaks out following music icon’s death at 81: ‘I am in such a darkness’"
+    "google-news:Don McLean’s girlfriend Paris Dylan speaks out following music icon’s death: ‘I am in such a darkness’"
    ],
    "owners": [],
    "reports": [],
@@ -24,50 +24,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
-  },
-  {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "fame": 225000,
-   "views": 0,
-   "traffic": 0,
-   "news": 175000,
-   "news_at": "2026-12-12T14:21:38+00:00",
-   "headlines": [
-    "Man killed in Islamic center shooting was a volunteer at the mosque",
-    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-11",
-    "google-news:Man killed in Islamic center shooting was a volunteer at the mosque",
-    "google-news:One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "outlet:BBC"
-   ],
-   "owners": [
-    "BBC"
-   ],
-   "reports": [
-    {
-     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T14:21:38+00:00"
-    }
-   ],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.1103,
-    -87.95
-   ],
-   "has_coords": true
   },
   {
    "qid": "Q5325563",
@@ -112,7 +68,7 @@
    "traffic": 0,
    "headlines": [
     "Mass casualties feared as huge blast rips through Serbian explosives factory",
-    "At least eleven killed, more than 1,600 injured in Serbian factory blast",
+    "At least eleven killed, more than 1,300 injured in Serbian factory blast",
     "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
     "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
     "Blast at Serbian explosives factory kills 11, injures 1,600"
@@ -189,7 +145,7 @@
      "at": "2026-12-12T14:17:52+00:00"
     },
     {
-     "title": "At least eleven killed, more than 1,600 injured in Serbian factory blast",
+     "title": "At least eleven killed, more than 1,300 injured in Serbian factory blast",
      "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
      "outlet": "Euronews",
      "outlet_hi": "यूरोन्यूज़",
@@ -286,35 +242,72 @@
    "date": "2026-12-10"
   },
   {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee Islamic Dawa Center shooting",
+   "fame": 100000,
+   "views": 0,
+   "traffic": 0,
+   "news": 50000,
+   "news_at": "2026-12-12T14:21:38+00:00",
+   "headlines": [
+    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-11",
+    "google-news:One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "outlet:BBC"
+   ],
+   "owners": [
+    "BBC"
+   ],
+   "reports": [
+    {
+     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-12T14:21:38+00:00"
+    }
+   ],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.1103,
+    -87.95
+   ],
+   "has_coords": true
+  },
+  {
    "id": "nw-20261212-serbia-explosion",
    "qid": null,
-   "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "title": "Moment blast rips through Serbia explosives factory",
    "name": "Serbia",
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-12T14:35:28+00:00",
+   "news_at": "2026-12-12T12:52:29+00:00",
    "owners": [
     "SCMP Group",
     "Bennett, Coleman & Co.",
-    "BBC",
-    "Independent Digital News"
+    "BBC"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Blast at Serbia explosives factory kills 11, injures 1,600",
     "‘Like a nuclear blast’: Serbia factory explosion triggers tremor, 700 injured",
-    "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-    "Serbia blast at factory: How series of explosions killed at least 7, injured over 1,000",
-    "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade"
+    "Moment blast rips through Serbia explosives factory",
+    "Serbia blast at factory: How series of explosions kill 11, injure over 1,300"
    ],
-   "places": [
-    "Moment",
-    "Belgrade"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -326,7 +319,7 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+     "title": "Moment blast rips through Serbia explosives factory",
      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
      "outlet": "BBC",
      "outlet_hi": "बीबीसी",
@@ -334,16 +327,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-12T11:33:13+00:00"
-    },
-    {
-     "title": "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-12T14:35:28+00:00"
     },
     {
      "title": "Blast at Serbia explosives factory kills 11, injures 1,600",
@@ -356,7 +339,7 @@
      "at": "2026-12-12T09:12:37+00:00"
     },
     {
-     "title": "Serbia blast at factory: How series of explosions killed at least 7, injured over 1,000",
+     "title": "Serbia blast at factory: How series of explosions kill 11, injure over 1,300",
      "url": "https://timesofindia.indiatimes.com/world/europe/serbia-blast-at-explosives-factory-how-series-of-explosions-killed-at-least-seven-injured-over-1000/articleshow/136680719.cms",
      "outlet": "Times of India",
      "outlet_hi": "टाइम्स ऑफ़ इंडिया",
@@ -379,8 +362,7 @@
    "via": [
     "outlet:SCMP Group",
     "outlet:Bennett, Coleman & Co.",
-    "outlet:BBC",
-    "outlet:Independent Digital News"
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
@@ -393,11 +375,11 @@
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-12",
-   "news_at": "2026-12-12T15:26:45+00:00",
+   "news_at": "2026-12-12T15:31:01+00:00",
    "owners": [
     "Deutsche Welle",
     "Guardian Media Group",
-    "Al Jazeera Media Network"
+    "Bennett, Coleman & Co."
    ],
    "fame": 75000,
    "news": 75000,
@@ -406,10 +388,10 @@
    "headlines": [
     "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
     "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
-    "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?"
+    "Milwaukee mosque shooting: Teen gunman’s neo-Nazi tract sought to spark ‘race war’"
    ],
    "places": [
-    "Did"
+    "Teen"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -442,20 +424,20 @@
      "at": "2026-12-12T15:26:45+00:00"
     },
     {
-     "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
-     "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
+     "title": "Milwaukee mosque shooting: Teen gunman’s neo-Nazi tract sought to spark ‘race war’",
+     "url": "https://timesofindia.indiatimes.com/world/us/milwaukee-mosque-shooting-teen-gunmans-neo-nazi-tract-sought-to-spark-race-war/articleshow/136683980.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
      "lang": "en",
-     "at": "2026-12-12T10:40:43+00:00"
+     "at": "2026-12-12T15:31:01+00:00"
     }
    ],
    "via": [
     "outlet:Deutsche Welle",
     "outlet:Guardian Media Group",
-    "outlet:Al Jazeera Media Network"
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
@@ -467,7 +449,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-12T15:36:51.484057+00:00",
+   "news_at": "2026-12-12T16:08:18.771931+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -609,10 +591,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 730,
+  "headlines": 727,
   "feeds": 30,
   "owners": 21,
-  "matched": 18,
+  "matched": 15,
   "corroborated": 4
  },
  "emerging": [
@@ -639,7 +621,7 @@
    "traffic": 0,
    "headlines": [
     "Mass casualties feared as huge blast rips through Serbian explosives factory",
-    "At least eleven killed, more than 1,600 injured in Serbian factory blast",
+    "At least eleven killed, more than 1,300 injured in Serbian factory blast",
     "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
     "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
     "Blast at Serbian explosives factory kills 11, injures 1,600"
@@ -716,7 +698,7 @@
      "at": "2026-12-12T14:17:52+00:00"
     },
     {
-     "title": "At least eleven killed, more than 1,600 injured in Serbian factory blast",
+     "title": "At least eleven killed, more than 1,300 injured in Serbian factory blast",
      "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
      "outlet": "Euronews",
      "outlet_hi": "यूरोन्यूज़",
@@ -750,33 +732,28 @@
   {
    "id": "nw-20261212-serbia-explosion",
    "qid": null,
-   "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "title": "Moment blast rips through Serbia explosives factory",
    "name": "Serbia",
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-12T14:35:28+00:00",
+   "news_at": "2026-12-12T12:52:29+00:00",
    "owners": [
     "SCMP Group",
     "Bennett, Coleman & Co.",
-    "BBC",
-    "Independent Digital News"
+    "BBC"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Blast at Serbia explosives factory kills 11, injures 1,600",
     "‘Like a nuclear blast’: Serbia factory explosion triggers tremor, 700 injured",
-    "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-    "Serbia blast at factory: How series of explosions killed at least 7, injured over 1,000",
-    "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade"
+    "Moment blast rips through Serbia explosives factory",
+    "Serbia blast at factory: How series of explosions kill 11, injure over 1,300"
    ],
-   "places": [
-    "Moment",
-    "Belgrade"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -788,7 +765,7 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+     "title": "Moment blast rips through Serbia explosives factory",
      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
      "outlet": "BBC",
      "outlet_hi": "बीबीसी",
@@ -796,16 +773,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-12T11:33:13+00:00"
-    },
-    {
-     "title": "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-12T14:35:28+00:00"
     },
     {
      "title": "Blast at Serbia explosives factory kills 11, injures 1,600",
@@ -818,7 +785,7 @@
      "at": "2026-12-12T09:12:37+00:00"
     },
     {
-     "title": "Serbia blast at factory: How series of explosions killed at least 7, injured over 1,000",
+     "title": "Serbia blast at factory: How series of explosions kill 11, injure over 1,300",
      "url": "https://timesofindia.indiatimes.com/world/europe/serbia-blast-at-explosives-factory-how-series-of-explosions-killed-at-least-seven-injured-over-1000/articleshow/136680719.cms",
      "outlet": "Times of India",
      "outlet_hi": "टाइम्स ऑफ़ इंडिया",
@@ -841,8 +808,7 @@
    "via": [
     "outlet:SCMP Group",
     "outlet:Bennett, Coleman & Co.",
-    "outlet:BBC",
-    "outlet:Independent Digital News"
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
@@ -855,11 +821,11 @@
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-12",
-   "news_at": "2026-12-12T15:26:45+00:00",
+   "news_at": "2026-12-12T15:31:01+00:00",
    "owners": [
     "Deutsche Welle",
     "Guardian Media Group",
-    "Al Jazeera Media Network"
+    "Bennett, Coleman & Co."
    ],
    "fame": 75000,
    "news": 75000,
@@ -868,10 +834,10 @@
    "headlines": [
     "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
     "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
-    "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?"
+    "Milwaukee mosque shooting: Teen gunman’s neo-Nazi tract sought to spark ‘race war’"
    ],
    "places": [
-    "Did"
+    "Teen"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -904,24 +870,24 @@
      "at": "2026-12-12T15:26:45+00:00"
     },
     {
-     "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
-     "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
+     "title": "Milwaukee mosque shooting: Teen gunman’s neo-Nazi tract sought to spark ‘race war’",
+     "url": "https://timesofindia.indiatimes.com/world/us/milwaukee-mosque-shooting-teen-gunmans-neo-nazi-tract-sought-to-spark-race-war/articleshow/136683980.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
      "lang": "en",
-     "at": "2026-12-12T10:40:43+00:00"
+     "at": "2026-12-12T15:31:01+00:00"
     }
    ],
    "via": [
     "outlet:Deutsche Welle",
     "outlet:Guardian Media Group",
-    "outlet:Al Jazeera Media Network"
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 730 headlines from 30 feeds (21 owners), 18 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-serbia-explosion, nw-20261212-milwaukee-attack"
+ "outlet_note": "outlets: 727 headlines from 30 feeds (21 owners), 15 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-serbia-explosion, nw-20261212-milwaukee-attack"
 }
