@@ -1,19 +1,22 @@
 {
- "at": "2026-12-12T17:10:19+00:00",
+ "at": "2026-12-12T17:39:09+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q57339",
    "title": "Don McLean",
-   "fame": 393476,
+   "fame": 518476,
    "views": 393476,
    "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
+   "news": 125000,
+   "news_at": "2026-12-11T19:28:41+00:00",
+   "headlines": [
+    "Don McLean’s girlfriend Paris Dylan speaks out following music icon’s death: ‘I am in such a darkness’"
+   ],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-11"
+    "wikipedia-top-2026-12-11",
+    "google-news:Don McLean’s girlfriend Paris Dylan speaks out following music icon’s death: ‘I am in such a darkness’"
    ],
    "owners": [],
    "reports": [],
@@ -21,6 +24,34 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
+  },
+  {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee Islamic Dawa Center shooting",
+   "fame": 175000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-12T14:20:00+00:00",
+   "headlines": [
+    "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-11",
+    "google-news:Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.1103,
+    -87.95
+   ],
+   "has_coords": true
   },
   {
    "qid": "Q5325563",
@@ -50,15 +81,15 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-12T14:28:02+00:00",
+   "news_at": "2026-12-12T17:27:10+00:00",
    "owners": [
     "ABC (Australia)",
     "Euronews",
     "France Médias Monde",
+    "NPR",
     "Disney (ABC News)",
     "Deutsche Welle",
-    "Guardian Media Group",
-    "NBCUniversal"
+    "Guardian Media Group"
    ],
    "fame": 150000,
    "news": 150000,
@@ -69,7 +100,7 @@
     "At least eleven killed, more than 1,700 injured in Serbian factory blast",
     "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
     "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
-    "Blast at Serbian explosives factory kills 11, injures 1,600"
+    "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700"
    ],
    "places": [],
    "attackers": [],
@@ -101,6 +132,16 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-12T12:41:00+00:00"
+    },
+    {
+     "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+     "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-12T09:18:01+00:00"
     },
     {
      "title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
@@ -151,131 +192,41 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-12T08:11:27+00:00"
-    },
-    {
-     "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-     "url": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-12T11:30:21+00:00"
     }
    ],
    "via": [
     "outlet:ABC (Australia)",
     "outlet:Euronews",
     "outlet:France Médias Monde",
+    "outlet:NPR",
     "outlet:Disney (ABC News)",
     "outlet:Deutsche Welle",
-    "outlet:Guardian Media Group",
-    "outlet:NBCUniversal"
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
   },
   {
-   "id": "nw-20261212-serbia-explosion",
-   "qid": null,
-   "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-   "name": "Serbia",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "news_at": "2026-12-12T17:00:19+00:00",
-   "owners": [
-    "BBC",
-    "Bennett, Coleman & Co.",
-    "Independent Digital News",
-    "Disney (ABC News)",
-    "Al Jazeera Media Network"
-   ],
+   "qid": "Q1517888",
+   "title": "Al Leong",
    "fame": 125000,
-   "news": 125000,
    "views": 0,
    "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-12T15:40:26+00:00",
    "headlines": [
-    "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-    "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
-    "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade",
-    "At least 1,600 injured, 11 dead after huge blast at explosives factory in Serbia",
-    "Serbia factory blast: What we know about the disaster and its implications"
-   ],
-   "places": [
-    "Moment",
-    "Belgrade"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
+    "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74"
    ],
    "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-     "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T11:33:13+00:00"
-    },
-    {
-     "title": "Serbia factory blast: What we know about the disaster and its implications",
-     "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-12T16:09:54+00:00"
-    },
-    {
-     "title": "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-12T14:35:28+00:00"
-    },
-    {
-     "title": "At least 1,600 injured, 11 dead after huge blast at explosives factory in Serbia",
-     "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-12T17:00:19+00:00"
-    },
-    {
-     "title": "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
-     "url": "https://timesofindia.indiatimes.com/world/europe/serbia-blast-at-explosives-factory-how-series-of-explosions-killed-at-least-seven-injured-over-1000/articleshow/136680719.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-12T12:52:29+00:00"
-    }
-   ],
    "via": [
-    "outlet:BBC",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:Independent Digital News",
-    "outlet:Disney (ABC News)",
-    "outlet:Al Jazeera Media Network"
+    "google-news:Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74"
    ],
-   "emerging": true,
-   "article": null
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1517888",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-10"
   },
   {
    "qid": "Q124608566",
@@ -418,29 +369,80 @@
    "article": null
   },
   {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "fame": 50000,
+   "id": "nw-20261212-serbia-explosion",
+   "qid": null,
+   "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "news_at": "2026-12-12T14:35:28+00:00",
+   "owners": [
+    "BBC",
+    "Bennett, Coleman & Co.",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
-   "news": 0,
-   "news_at": "2026-12-12T00:00:00+00:00",
-   "headlines": [],
+   "headlines": [
+    "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+    "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
+    "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade"
+   ],
+   "places": [
+    "Moment",
+    "Belgrade"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
    "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+     "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-12T11:33:13+00:00"
+    },
+    {
+     "title": "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-12T14:35:28+00:00"
+    },
+    {
+     "title": "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
+     "url": "https://timesofindia.indiatimes.com/world/europe/serbia-blast-at-explosives-factory-how-series-of-explosions-killed-at-least-seven-injured-over-1000/articleshow/136680719.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-12T12:52:29+00:00"
+    }
+   ],
    "via": [
-    "wikipedia-current-events-2026-12-11"
+    "outlet:BBC",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Independent Digital News"
    ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.1103,
-    -87.95
-   ],
-   "has_coords": true
+   "emerging": true,
+   "article": null
   },
   {
    "qid": "Q142511293",
@@ -449,7 +451,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-12T17:10:19.971151+00:00",
+   "news_at": "2026-12-12T17:39:09.439096+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -589,45 +591,12 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q142511293",
-   "title": "2026 Barič explosion",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-12-12T17:10:19.971151+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-12"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142511293",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "coords": [
-    44.65555556,
-    20.25916667
-   ],
-   "has_coords": true
-  }
- ],
- "trend_errors": [
-  "google news IN: HTTP 503",
-  "google news IN-nation: HTTP 503",
-  "google news US: HTTP 503",
-  "google news world: HTTP 503",
-  "google news GB: HTTP 503"
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 731,
+  "headlines": 729,
   "feeds": 30,
   "owners": 21,
-  "matched": 19,
+  "matched": 24,
   "corroborated": 4
  },
  "emerging": [
@@ -639,15 +608,15 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-12T14:28:02+00:00",
+   "news_at": "2026-12-12T17:27:10+00:00",
    "owners": [
     "ABC (Australia)",
     "Euronews",
     "France Médias Monde",
+    "NPR",
     "Disney (ABC News)",
     "Deutsche Welle",
-    "Guardian Media Group",
-    "NBCUniversal"
+    "Guardian Media Group"
    ],
    "fame": 150000,
    "news": 150000,
@@ -658,7 +627,7 @@
     "At least eleven killed, more than 1,700 injured in Serbian factory blast",
     "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
     "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
-    "Blast at Serbian explosives factory kills 11, injures 1,600"
+    "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700"
    ],
    "places": [],
    "attackers": [],
@@ -690,6 +659,16 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-12T12:41:00+00:00"
+    },
+    {
+     "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+     "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-12T09:18:01+00:00"
     },
     {
      "title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
@@ -740,128 +719,16 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-12T08:11:27+00:00"
-    },
-    {
-     "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-     "url": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-12T11:30:21+00:00"
     }
    ],
    "via": [
     "outlet:ABC (Australia)",
     "outlet:Euronews",
     "outlet:France Médias Monde",
+    "outlet:NPR",
     "outlet:Disney (ABC News)",
     "outlet:Deutsche Welle",
-    "outlet:Guardian Media Group",
-    "outlet:NBCUniversal"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261212-serbia-explosion",
-   "qid": null,
-   "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-   "name": "Serbia",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "news_at": "2026-12-12T17:00:19+00:00",
-   "owners": [
-    "BBC",
-    "Bennett, Coleman & Co.",
-    "Independent Digital News",
-    "Disney (ABC News)",
-    "Al Jazeera Media Network"
-   ],
-   "fame": 125000,
-   "news": 125000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-    "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
-    "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade",
-    "At least 1,600 injured, 11 dead after huge blast at explosives factory in Serbia",
-    "Serbia factory blast: What we know about the disaster and its implications"
-   ],
-   "places": [
-    "Moment",
-    "Belgrade"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-     "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T11:33:13+00:00"
-    },
-    {
-     "title": "Serbia factory blast: What we know about the disaster and its implications",
-     "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-12T16:09:54+00:00"
-    },
-    {
-     "title": "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-12T14:35:28+00:00"
-    },
-    {
-     "title": "At least 1,600 injured, 11 dead after huge blast at explosives factory in Serbia",
-     "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-12T17:00:19+00:00"
-    },
-    {
-     "title": "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
-     "url": "https://timesofindia.indiatimes.com/world/europe/serbia-blast-at-explosives-factory-how-series-of-explosions-killed-at-least-seven-injured-over-1000/articleshow/136680719.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-12T12:52:29+00:00"
-    }
-   ],
-   "via": [
-    "outlet:BBC",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:Independent Digital News",
-    "outlet:Disney (ABC News)",
-    "outlet:Al Jazeera Media Network"
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
@@ -940,7 +807,83 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261212-serbia-explosion",
+   "qid": null,
+   "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "news_at": "2026-12-12T14:35:28+00:00",
+   "owners": [
+    "BBC",
+    "Bennett, Coleman & Co.",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+    "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
+    "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade"
+   ],
+   "places": [
+    "Moment",
+    "Belgrade"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+     "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-12T11:33:13+00:00"
+    },
+    {
+     "title": "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-12T14:35:28+00:00"
+    },
+    {
+     "title": "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
+     "url": "https://timesofindia.indiatimes.com/world/europe/serbia-blast-at-explosives-factory-how-series-of-explosions-killed-at-least-seven-injured-over-1000/articleshow/136680719.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-12T12:52:29+00:00"
+    }
+   ],
+   "via": [
+    "outlet:BBC",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 731 headlines from 30 feeds (21 owners), 19 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-serbia-explosion, nw-20261212-milwaukee-attack"
+ "outlet_note": "outlets: 729 headlines from 30 feeds (21 owners), 24 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-milwaukee-attack, nw-20261212-serbia-explosion"
 }
