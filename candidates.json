@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T05:08:26+00:00",
+ "at": "2026-12-12T05:37:35+00:00",
  "quakes": [],
  "trending": [
   {
@@ -42,38 +42,44 @@
   {
    "qid": "Q142495178",
    "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "fame": 325000,
+   "fame": 275000,
    "views": 0,
    "traffic": 0,
-   "news": 275000,
-   "news_at": "2026-12-12T02:48:22+00:00",
+   "news": 225000,
+   "news_at": "2026-12-12T05:23:26+00:00",
    "headlines": [
-    "Milwaukee Shooting: One Dead and One Wounded at a Mosque",
+    "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center",
     "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "Muslim leaders respond to Milwaukee shooting",
     "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
-    "Deadly shooting at Islamic center was \"targeted attack,\" police say",
-    "At least one killed in shooting at Milwaukee Islamic centre"
+    "Milwaukee Islamic centre shooting: Gunman wearing swastika-marked body armour found unconscious"
    ],
    "region": "world",
    "via": [
     "wikipedia-current-events-2026-12-11",
-    "google-news:Milwaukee Shooting: One Dead and One Wounded at a Mosque",
+    "google-news:Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center",
     "google-news:One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "google-news:One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
-    "outlet:Guardian Media Group",
-    "outlet:Paramount (CBS)",
-    "outlet:BBC",
+    "google-news:Muslim leaders respond to Milwaukee shooting",
     "outlet:Al Jazeera Media Network",
+    "outlet:Guardian Media Group",
     "outlet:Bennett, Coleman & Co."
    ],
    "owners": [
-    "Guardian Media Group",
-    "Paramount (CBS)",
-    "BBC",
     "Al Jazeera Media Network",
+    "Guardian Media Group",
     "Bennett, Coleman & Co."
    ],
    "reports": [
+    {
+     "title": "Muslim leaders respond to Milwaukee shooting",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-12T05:23:26+00:00"
+    },
     {
      "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
      "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
@@ -83,26 +89,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-12T02:48:22+00:00"
-    },
-    {
-     "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
-     "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-12T01:42:29+00:00"
-    },
-    {
-     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T01:25:30+00:00"
     },
     {
      "title": "At least one killed in shooting at Milwaukee Islamic centre",
@@ -125,7 +111,7 @@
      "at": "2026-12-11T21:20:58+00:00"
     },
     {
-     "title": "Two dead, including gunman, in shooting at Milwaukee Islamic centre",
+     "title": "One killed in shooting at Milwaukee Islamic centre in US; suspect shot dead",
      "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
      "outlet": "Al Jazeera",
      "outlet_hi": "अल जज़ीरा",
@@ -471,10 +457,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 768,
+  "headlines": 767,
   "feeds": 30,
   "owners": 21,
-  "matched": 33,
+  "matched": 35,
   "corroborated": 3
  },
  "emerging": [
@@ -594,5 +580,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 768 headlines from 30 feeds (21 owners), 33 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261211-kyiv-explosion"
+ "outlet_note": "outlets: 767 headlines from 30 feeds (21 owners), 35 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261211-kyiv-explosion"
 }
