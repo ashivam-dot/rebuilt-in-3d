@@ -1,11 +1,12 @@
 {
- "at": "2026-12-12T16:38:47+00:00",
+ "at": "2026-12-12T17:10:19+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 70 units today",
-  "watch: 1 candidates (0 quakes, 15 trending), 0 hazard alerts",
-  "outlets: 728 headlines from 30 feeds (21 owners), 13 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-milwaukee-attack, nw-20261212-serbia-explosion",
-  "skip wk-Q1517888: gate: no photo on Wikimedia Commons shows Al Leong's face (a tribute needs one)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 71 units today",
+  "watch: 1 candidates (0 quakes, 14 trending), 0 hazard alerts",
+  "outlets: 731 headlines from 30 feeds (21 owners), 19 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-serbia-explosion, nw-20261212-milwaukee-attack",
+  "trend radar errors: ['google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
+  "skip wk-Q142511293: gate: faceless: no free photo shows 2026 Barič explosion or the event itself (only 9 photos of places or things near it)",
   "nothing eligible to publish"
  ]
 }
