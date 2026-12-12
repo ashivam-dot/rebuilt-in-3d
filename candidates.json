@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T08:37:37+00:00",
+ "at": "2026-12-12T09:08:01+00:00",
  "quakes": [],
  "trending": [
   {
@@ -38,6 +38,36 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
+  },
+  {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee Islamic Dawa Center shooting",
+   "fame": 200000,
+   "views": 0,
+   "traffic": 0,
+   "news": 150000,
+   "news_at": "2026-12-12T06:48:00+00:00",
+   "headlines": [
+    "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center",
+    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-11",
+    "google-news:Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center",
+    "google-news:One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.1103,
+    -87.95
+   ],
+   "has_coords": true
   },
   {
    "qid": "Q124608566",
@@ -79,34 +109,6 @@
    "date": "2026-12-10"
   },
   {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "fame": 175000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-12T06:48:00+00:00",
-   "headlines": [
-    "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-11",
-    "google-news:Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.1103,
-    -87.95
-   ],
-   "has_coords": true
-  },
-  {
    "qid": "Q5325563",
    "title": "Eamonn Holmes",
    "fame": 160008,
@@ -129,19 +131,19 @@
   {
    "id": "nw-20261212-serbian-explosion",
    "qid": null,
-   "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+   "title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
    "name": "Serbian",
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-12T08:36:07+00:00",
+   "news_at": "2026-12-12T08:50:08+00:00",
    "owners": [
     "Al Jazeera Media Network",
     "ABC (Australia)",
-    "France Médias Monde",
     "Guardian Media Group",
     "Disney (ABC News)",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "France Médias Monde"
    ],
    "fame": 150000,
    "news": 150000,
@@ -149,14 +151,12 @@
    "traffic": 0,
    "headlines": [
     "Hundreds injured in explosions at Serbian explosives factory",
-    "Breaking: Mass casualties feared as huge blast rips through Serbian explosives factory",
-    "Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+    "Mass casualties feared as huge blast rips through Serbian explosives factory",
     "Huge blast at Serbian explosives factory injures hundreds and rips through industrial area",
-    "Huge blast at a Serbian explosives factory injures many, forcing evacuations"
+    "Huge blast at a Serbian explosives factory injures many, forcing evacuations",
+    "Several killed, hundreds hurt by blast at Serbian explosives factory"
    ],
-   "places": [
-    "Mass"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -167,6 +167,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+     "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-12T08:50:08+00:00"
+    },
     {
      "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
      "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
@@ -188,17 +198,7 @@
      "at": "2026-12-12T08:30:00+00:00"
     },
     {
-     "title": "Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
-     "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T07:26:13+00:00"
-    },
-    {
-     "title": "Breaking: Mass casualties feared as huge blast rips through Serbian explosives factory",
+     "title": "Mass casualties feared as huge blast rips through Serbian explosives factory",
      "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070",
      "outlet": "ABC News (Australia)",
      "outlet_hi": "एबीसी न्यूज़",
@@ -241,10 +241,10 @@
    "via": [
     "outlet:Al Jazeera Media Network",
     "outlet:ABC (Australia)",
-    "outlet:France Médias Monde",
     "outlet:Guardian Media Group",
     "outlet:Disney (ABC News)",
-    "outlet:Deutsche Welle"
+    "outlet:Deutsche Welle",
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
@@ -426,13 +426,90 @@
    "article": null
   },
   {
+   "id": "nw-20261212-serbia-explosion",
    "qid": null,
+   "title": "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "news_at": "2026-12-12T08:50:20+00:00",
+   "owners": [
+    "NDTV",
+    "Independent Digital News",
+    "Paramount (CBS)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Massive Explosion In Serbia's Belgrade, Residents Told To Evacuate",
+    "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+    "At least 600 injured in explosives factory blast in Serbia"
+   ],
+   "places": [
+    "Belgrade",
+    "Residents",
+    "Told"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-12T08:50:20+00:00"
+    },
+    {
+     "title": "At least 600 injured in explosives factory blast in Serbia",
+     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-12T08:31:39+00:00"
+    },
+    {
+     "title": "Massive Explosion In Serbia's Belgrade, Residents Told To Evacuate",
+     "url": "https://www.ndtv.com/world-news/massive-explosion-in-serbias-belgrade-residents-told-to-evacuate-12453480#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-12T06:50:12+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NDTV",
+    "outlet:Independent Digital News",
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "qid": "Q142511293",
    "title": "2026 Barič explosion",
    "fame": 50000,
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-12T08:37:37.359325+00:00",
+   "news_at": "2026-12-12T09:08:01.777570+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -440,12 +517,15 @@
    ],
    "owners": [],
    "reports": [],
-   "id": "wp-2026_Barič_explosion",
+   "id": "wk-Q142511293",
    "kind": "incident",
-   "category": "explosion",
+   "category": "disaster",
    "date": "2026-12-12",
-   "coords": null,
-   "has_coords": false
+   "coords": [
+    44.655495,
+    20.259326
+   ],
+   "has_coords": true
   },
   {
    "qid": "Q132855924",
@@ -587,89 +667,32 @@
  "hazards": [],
  "candidates": [
   {
-   "qid": "Q5325563",
-   "title": "Eamonn Holmes",
-   "fame": 160008,
-   "views": 160008,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-11"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q5325563",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-10"
-  },
-  {
+   "id": "nw-20261212-serbia-explosion",
    "qid": null,
-   "title": "2026 Barič explosion",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-12-12T08:37:37.359325+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-12"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wp-2026_Barič_explosion",
+   "title": "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+   "name": "Serbia",
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "coords": null,
-   "has_coords": false
-  }
- ],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f79affeb92"
- ],
- "outlets": {
-  "headlines": 752,
-  "feeds": 30,
-  "owners": 21,
-  "matched": 18,
-  "corroborated": 3
- },
- "emerging": [
-  {
-   "id": "nw-20261212-serbian-explosion",
-   "qid": null,
-   "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-   "name": "Serbian",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "news_at": "2026-12-12T08:36:07+00:00",
+   "news_at": "2026-12-12T08:50:20+00:00",
    "owners": [
-    "Al Jazeera Media Network",
-    "ABC (Australia)",
-    "France Médias Monde",
-    "Guardian Media Group",
-    "Disney (ABC News)",
-    "Deutsche Welle"
+    "NDTV",
+    "Independent Digital News",
+    "Paramount (CBS)"
    ],
-   "fame": 150000,
-   "news": 150000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Hundreds injured in explosions at Serbian explosives factory",
-    "Breaking: Mass casualties feared as huge blast rips through Serbian explosives factory",
-    "Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
-    "Huge blast at Serbian explosives factory injures hundreds and rips through industrial area",
-    "Huge blast at a Serbian explosives factory injures many, forcing evacuations"
+    "Massive Explosion In Serbia's Belgrade, Residents Told To Evacuate",
+    "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+    "At least 600 injured in explosives factory blast in Serbia"
    ],
    "places": [
-    "Mass"
+    "Belgrade",
+    "Residents",
+    "Told"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -681,6 +704,205 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-12T08:50:20+00:00"
+    },
+    {
+     "title": "At least 600 injured in explosives factory blast in Serbia",
+     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-12T08:31:39+00:00"
+    },
+    {
+     "title": "Massive Explosion In Serbia's Belgrade, Residents Told To Evacuate",
+     "url": "https://www.ndtv.com/world-news/massive-explosion-in-serbias-belgrade-residents-told-to-evacuate-12453480#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-12T06:50:12+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NDTV",
+    "outlet:Independent Digital News",
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261212-serbia-explosion",
+   "qid": null,
+   "title": "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "news_at": "2026-12-12T08:50:20+00:00",
+   "owners": [
+    "NDTV",
+    "Independent Digital News",
+    "Paramount (CBS)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Massive Explosion In Serbia's Belgrade, Residents Told To Evacuate",
+    "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+    "At least 600 injured in explosives factory blast in Serbia"
+   ],
+   "places": [
+    "Belgrade",
+    "Residents",
+    "Told"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-12T08:50:20+00:00"
+    },
+    {
+     "title": "At least 600 injured in explosives factory blast in Serbia",
+     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-12T08:31:39+00:00"
+    },
+    {
+     "title": "Massive Explosion In Serbia's Belgrade, Residents Told To Evacuate",
+     "url": "https://www.ndtv.com/world-news/massive-explosion-in-serbias-belgrade-residents-told-to-evacuate-12453480#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-12T06:50:12+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NDTV",
+    "outlet:Independent Digital News",
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "qid": "Q142511293",
+   "title": "2026 Barič explosion",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-12T09:08:01.777570+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-12"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142511293",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-12",
+   "coords": [
+    44.655495,
+    20.259326
+   ],
+   "has_coords": true
+  }
+ ],
+ "outlets": {
+  "headlines": 748,
+  "feeds": 30,
+  "owners": 21,
+  "matched": 18,
+  "corroborated": 4
+ },
+ "emerging": [
+  {
+   "id": "nw-20261212-serbian-explosion",
+   "qid": null,
+   "title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+   "name": "Serbian",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "news_at": "2026-12-12T08:50:08+00:00",
+   "owners": [
+    "Al Jazeera Media Network",
+    "ABC (Australia)",
+    "Guardian Media Group",
+    "Disney (ABC News)",
+    "Deutsche Welle",
+    "France Médias Monde"
+   ],
+   "fame": 150000,
+   "news": 150000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Hundreds injured in explosions at Serbian explosives factory",
+    "Mass casualties feared as huge blast rips through Serbian explosives factory",
+    "Huge blast at Serbian explosives factory injures hundreds and rips through industrial area",
+    "Huge blast at a Serbian explosives factory injures many, forcing evacuations",
+    "Several killed, hundreds hurt by blast at Serbian explosives factory"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+     "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-12T08:50:08+00:00"
+    },
     {
      "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
      "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
@@ -702,17 +924,7 @@
      "at": "2026-12-12T08:30:00+00:00"
     },
     {
-     "title": "Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
-     "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T07:26:13+00:00"
-    },
-    {
-     "title": "Breaking: Mass casualties feared as huge blast rips through Serbian explosives factory",
+     "title": "Mass casualties feared as huge blast rips through Serbian explosives factory",
      "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070",
      "outlet": "ABC News (Australia)",
      "outlet_hi": "एबीसी न्यूज़",
@@ -755,10 +967,10 @@
    "via": [
     "outlet:Al Jazeera Media Network",
     "outlet:ABC (Australia)",
-    "outlet:France Médias Monde",
     "outlet:Guardian Media Group",
     "outlet:Disney (ABC News)",
-    "outlet:Deutsche Welle"
+    "outlet:Deutsche Welle",
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
@@ -938,8 +1150,84 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261212-serbia-explosion",
+   "qid": null,
+   "title": "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "news_at": "2026-12-12T08:50:20+00:00",
+   "owners": [
+    "NDTV",
+    "Independent Digital News",
+    "Paramount (CBS)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Massive Explosion In Serbia's Belgrade, Residents Told To Evacuate",
+    "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+    "At least 600 injured in explosives factory blast in Serbia"
+   ],
+   "places": [
+    "Belgrade",
+    "Residents",
+    "Told"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-12T08:50:20+00:00"
+    },
+    {
+     "title": "At least 600 injured in explosives factory blast in Serbia",
+     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-12T08:31:39+00:00"
+    },
+    {
+     "title": "Massive Explosion In Serbia's Belgrade, Residents Told To Evacuate",
+     "url": "https://www.ndtv.com/world-news/massive-explosion-in-serbias-belgrade-residents-told-to-evacuate-12453480#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-12T06:50:12+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NDTV",
+    "outlet:Independent Digital News",
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 752 headlines from 30 feeds (21 owners), 18 matched to articles, 3 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261211-kyiv-explosion, nw-20261212-milwaukee-attack",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f799e795ac0>, 'Co"
+ "outlet_note": "outlets: 748 headlines from 30 feeds (21 owners), 18 matched to articles, 4 candidates with 2+ owners, 4 nw- stories (on): nw-20261212-serbian-explosion, nw-20261211-kyiv-explosion, nw-20261212-milwaukee-attack"
 }
