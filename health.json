@@ -1,12 +1,13 @@
 {
- "at": "2026-12-12T02:37:06+00:00",
+ "at": "2026-12-12T03:07:38+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 38 units today",
-  "watch: 1 candidates (0 quakes, 16 trending), 0 hazard alerts",
-  "outlets: 775 headlines from 30 feeds (21 owners), 36 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261211-milwaukee-islamic-attack, nw-20261211-kyiv-explosion, nw-20261211-milwaukee-attack",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 39 units today",
+  "watch: 1 candidates (0 quakes, 13 trending), 0 hazard alerts",
+  "outlets: 781 headlines from 30 feeds (21 owners), 32 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261211-milwaukee-islamic-attack, nw-20261211-kyiv-explosion, nw-20261211-milwaukee-attack",
+  "trend radar errors: ['google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
   "ad-suitability x0.85 (attack, not breaking): wk-Q142495178",
-  "wait wk-Q142495178: gate: the article is under 6 hours old; facts may still move (ready in 1.3 h)",
+  "wait wk-Q142495178: gate: the article is under 6 hours old; facts may still move (ready in 0.7 h)",
   "nothing eligible to publish"
  ]
 }
