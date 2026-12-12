@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T18:10:16+00:00",
+ "at": "2026-12-12T18:37:54+00:00",
  "quakes": [],
  "trending": [
   {
@@ -25,21 +25,37 @@
   {
    "qid": "Q142495178",
    "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "fame": 175000,
+   "fame": 200000,
    "views": 0,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-12T14:20:00+00:00",
+   "news": 150000,
+   "news_at": "2026-12-12T18:19:39+00:00",
    "headlines": [
-    "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center"
+    "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center",
+    "Deadly shooting at Islamic center was \"targeted attack,\" police say"
    ],
    "region": "world",
    "via": [
     "wikipedia-current-events-2026-12-11",
-    "google-news:Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center"
+    "google-news:Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center",
+    "google-news:Deadly shooting at Islamic center was \"targeted attack,\" police say",
+    "outlet:Paramount (CBS)"
    ],
-   "owners": [],
-   "reports": [],
+   "owners": [
+    "Paramount (CBS)"
+   ],
+   "reports": [
+    {
+     "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
+     "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-12T18:19:39+00:00"
+    }
+   ],
    "id": "wk-Q142495178",
    "kind": "incident",
    "category": "attack",
@@ -78,15 +94,15 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-12T17:27:10+00:00",
+   "news_at": "2026-12-12T18:23:49+00:00",
    "owners": [
     "ABC (Australia)",
     "Euronews",
     "France Médias Monde",
     "NPR",
-    "Disney (ABC News)",
     "Deutsche Welle",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "Disney (ABC News)"
    ],
    "fame": 150000,
    "news": 150000,
@@ -196,9 +212,9 @@
     "outlet:Euronews",
     "outlet:France Médias Monde",
     "outlet:NPR",
-    "outlet:Disney (ABC News)",
     "outlet:Deutsche Welle",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:Disney (ABC News)"
    ],
    "emerging": true,
    "article": null
@@ -385,11 +401,11 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-12T14:35:28+00:00",
+   "news_at": "2026-12-12T16:09:54+00:00",
    "owners": [
     "BBC",
     "Bennett, Coleman & Co.",
-    "Independent Digital News"
+    "Al Jazeera Media Network"
    ],
    "fame": 75000,
    "news": 75000,
@@ -398,11 +414,10 @@
    "headlines": [
     "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
     "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
-    "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade"
+    "Serbia factory blast: What we know about the disaster and its implications"
    ],
    "places": [
-    "Moment",
-    "Belgrade"
+    "Moment"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -425,14 +440,14 @@
      "at": "2026-12-12T11:33:13+00:00"
     },
     {
-     "title": "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
+     "title": "Serbia factory blast: What we know about the disaster and its implications",
+     "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-12T14:35:28+00:00"
+     "at": "2026-12-12T16:09:54+00:00"
     },
     {
      "title": "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
@@ -448,7 +463,7 @@
    "via": [
     "outlet:BBC",
     "outlet:Bennett, Coleman & Co.",
-    "outlet:Independent Digital News"
+    "outlet:Al Jazeera Media Network"
    ],
    "emerging": true,
    "article": null
@@ -460,7 +475,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-12T18:10:16.235741+00:00",
+   "news_at": "2026-12-12T18:37:54.494118+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -600,215 +615,12 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "id": "nw-20261211-milwaukee-attack",
-   "qid": null,
-   "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
-   "name": "Milwaukee",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "news_at": "2026-12-12T15:31:01+00:00",
-   "owners": [
-    "Euronews",
-    "Deutsche Welle",
-    "NPR",
-    "Guardian Media Group",
-    "Bennett, Coleman & Co."
-   ],
-   "fame": 125000,
-   "news": 125000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Two dead, including suspected gunman, in Milwaukee mosque shooting",
-    "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
-    "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
-    "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
-    "Milwaukee mosque shooting: Teen gunman’s neo-Nazi tract sought to spark ‘race war’"
-   ],
-   "places": [
-    "Teen"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
-     "url": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T12:40:44+00:00"
-    },
-    {
-     "title": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
-     "url": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T00:14:00+00:00"
-    },
-    {
-     "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
-     "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-12T15:26:45+00:00"
-    },
-    {
-     "title": "Two dead, including suspected gunman, in Milwaukee mosque shooting",
-     "url": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T20:32:39+00:00"
-    },
-    {
-     "title": "Milwaukee mosque shooting: Teen gunman’s neo-Nazi tract sought to spark ‘race war’",
-     "url": "https://timesofindia.indiatimes.com/world/us/milwaukee-mosque-shooting-teen-gunmans-neo-nazi-tract-sought-to-spark-race-war/articleshow/136683980.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-12T15:31:01+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Euronews",
-    "outlet:Deutsche Welle",
-    "outlet:NPR",
-    "outlet:Guardian Media Group",
-    "outlet:Bennett, Coleman & Co."
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261211-milwaukee-attack",
-   "qid": null,
-   "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
-   "name": "Milwaukee",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "news_at": "2026-12-12T15:31:01+00:00",
-   "owners": [
-    "Euronews",
-    "Deutsche Welle",
-    "NPR",
-    "Guardian Media Group",
-    "Bennett, Coleman & Co."
-   ],
-   "fame": 125000,
-   "news": 125000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Two dead, including suspected gunman, in Milwaukee mosque shooting",
-    "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
-    "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
-    "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
-    "Milwaukee mosque shooting: Teen gunman’s neo-Nazi tract sought to spark ‘race war’"
-   ],
-   "places": [
-    "Teen"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
-     "url": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T12:40:44+00:00"
-    },
-    {
-     "title": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
-     "url": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T00:14:00+00:00"
-    },
-    {
-     "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
-     "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-12T15:26:45+00:00"
-    },
-    {
-     "title": "Two dead, including suspected gunman, in Milwaukee mosque shooting",
-     "url": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T20:32:39+00:00"
-    },
-    {
-     "title": "Milwaukee mosque shooting: Teen gunman’s neo-Nazi tract sought to spark ‘race war’",
-     "url": "https://timesofindia.indiatimes.com/world/us/milwaukee-mosque-shooting-teen-gunmans-neo-nazi-tract-sought-to-spark-race-war/articleshow/136683980.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-12T15:31:01+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Euronews",
-    "outlet:Deutsche Welle",
-    "outlet:NPR",
-    "outlet:Guardian Media Group",
-    "outlet:Bennett, Coleman & Co."
-   ],
-   "emerging": true,
-   "article": null
-  }
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 729,
+  "headlines": 721,
   "feeds": 30,
   "owners": 21,
-  "matched": 24,
+  "matched": 26,
   "corroborated": 4
  },
  "emerging": [
@@ -820,15 +632,15 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-12T17:27:10+00:00",
+   "news_at": "2026-12-12T18:23:49+00:00",
    "owners": [
     "ABC (Australia)",
     "Euronews",
     "France Médias Monde",
     "NPR",
-    "Disney (ABC News)",
     "Deutsche Welle",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "Disney (ABC News)"
    ],
    "fame": 150000,
    "news": 150000,
@@ -938,9 +750,9 @@
     "outlet:Euronews",
     "outlet:France Médias Monde",
     "outlet:NPR",
-    "outlet:Disney (ABC News)",
     "outlet:Deutsche Welle",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:Disney (ABC News)"
    ],
    "emerging": true,
    "article": null
@@ -1054,11 +866,11 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-12T14:35:28+00:00",
+   "news_at": "2026-12-12T16:09:54+00:00",
    "owners": [
     "BBC",
     "Bennett, Coleman & Co.",
-    "Independent Digital News"
+    "Al Jazeera Media Network"
    ],
    "fame": 75000,
    "news": 75000,
@@ -1067,11 +879,10 @@
    "headlines": [
     "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
     "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
-    "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade"
+    "Serbia factory blast: What we know about the disaster and its implications"
    ],
    "places": [
-    "Moment",
-    "Belgrade"
+    "Moment"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -1094,14 +905,14 @@
      "at": "2026-12-12T11:33:13+00:00"
     },
     {
-     "title": "Eleven dead and more than 1,600 injured after massive explosion in Serbia’s capital Belgrade",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
+     "title": "Serbia factory blast: What we know about the disaster and its implications",
+     "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-12T14:35:28+00:00"
+     "at": "2026-12-12T16:09:54+00:00"
     },
     {
      "title": "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
@@ -1117,11 +928,11 @@
    "via": [
     "outlet:BBC",
     "outlet:Bennett, Coleman & Co.",
-    "outlet:Independent Digital News"
+    "outlet:Al Jazeera Media Network"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 729 headlines from 30 feeds (21 owners), 24 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261211-milwaukee-attack, nw-20261212-serbia-explosion"
+ "outlet_note": "outlets: 721 headlines from 30 feeds (21 owners), 26 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261211-milwaukee-attack, nw-20261212-serbia-explosion"
 }
