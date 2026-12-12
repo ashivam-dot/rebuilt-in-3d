@@ -1,18 +1,13 @@
 {
- "at": "2026-12-12T10:07:39+00:00",
+ "at": "2026-12-12T10:38:13+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 5 units today",
-  "watch: 2 candidates (0 quakes, 15 trending), 0 hazard alerts",
-  "outlets: 741 headlines from 30 feeds (21 owners), 18 matched to articles, 3 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-serbia-explosion, nw-20261211-kyiv-explosion",
-  "wait wk-Q142511293: gate: the article is under 6 hours old; facts may still move (ready in 3.6 h)",
-  "published wk-Q5311619: https://www.youtube.com/shorts/VtwBjFKiedI"
- ],
- "published": {
-  "video_id": "VtwBjFKiedI",
-  "url": "https://www.youtube.com/shorts/VtwBjFKiedI",
-  "title": "Ducu Bertzi, Romanian Folk Musician, Dies at 71",
-  "privacy": "public",
-  "synthetic_declared": true
- }
+  "channel jobs (setup+untag): playlists 0 made, 1 videos added; untag finished 2026-10-23T11:24:10+00:00; 58 units today",
+  "watch: 3 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 717 headlines from 29 feeds (20 owners), 16 matched to articles, 4 candidates with 2+ owners, 4 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-serbia-explosion, nw-20261211-kyiv-explosion",
+  "hold wk-Q142511293: last Short went out 0.2 h ago",
+  "hold nw-20261211-milwaukee-attack: last Short went out 0.2 h ago",
+  "hold nw-20261211-milwaukee-attack: last Short went out 0.2 h ago",
+  "ad-suitability x0.85 (attack, not breaking): nw-20261211-milwaukee-attack, nw-20261211-milwaukee-attack"
+ ]
 }
