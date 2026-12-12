@@ -2499,9 +2499,9 @@
   "kind": "incident"
  },
  "wk-Q5325563": {
-  "count": 4,
-  "reason": "gate: the article has no infobox to confirm the death",
-  "at": "2026-12-12T07:41:46+00:00",
+  "count": 5,
+  "reason": "gate: no draft passed the fact checks: narration: 48 words (want 50-200); these names or numbers are not in the sources: TV",
+  "at": "2026-12-12T08:22:42+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
@@ -2566,6 +2566,14 @@
   "count": 2,
   "reason": "gate: faceless: no free photo shows Serbian or the event itself (only 0 photos of places or things near it)",
   "at": "2026-12-12T07:41:58+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
+ },
+ "nw-20261212-milwaukee-attack": {
+  "count": 2,
+  "reason": "gate: faceless: no free photo shows Milwaukee or the event itself (only 1 photos of places or things near it)",
+  "at": "2026-12-12T08:22:55+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"
