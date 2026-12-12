@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T06:07:16+00:00",
+ "at": "2026-12-12T06:36:46+00:00",
  "quakes": [],
  "trending": [
   {
@@ -42,34 +42,40 @@
   {
    "qid": "Q142495178",
    "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "fame": 275000,
+   "fame": 225000,
    "views": 0,
    "traffic": 0,
-   "news": 225000,
-   "news_at": "2026-12-12T05:23:26+00:00",
+   "news": 175000,
+   "news_at": "2026-12-12T05:48:10+00:00",
    "headlines": [
     "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center",
-    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "Muslim leaders respond to Milwaukee shooting",
-    "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
-    "Milwaukee Islamic centre shooting: Gunman wearing swastika-marked body armour found unconscious"
+    "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
+    "Muslim leaders respond to Milwaukee shooting"
    ],
    "region": "world",
    "via": [
     "wikipedia-current-events-2026-12-11",
     "google-news:Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center",
-    "google-news:One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "google-news:1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
     "google-news:Muslim leaders respond to Milwaukee shooting",
-    "outlet:Al Jazeera Media Network",
-    "outlet:Guardian Media Group",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
    ],
    "owners": [
-    "Al Jazeera Media Network",
-    "Guardian Media Group",
-    "Bennett, Coleman & Co."
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
    ],
    "reports": [
+    {
+     "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
+     "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-12T05:48:10+00:00"
+    },
     {
      "title": "Muslim leaders respond to Milwaukee shooting",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
@@ -81,16 +87,6 @@
      "at": "2026-12-12T05:23:26+00:00"
     },
     {
-     "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
-     "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-12T02:48:22+00:00"
-    },
-    {
      "title": "At least one killed in shooting at Milwaukee Islamic centre",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
      "outlet": "Al Jazeera",
@@ -99,16 +95,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-11T23:04:02+00:00"
-    },
-    {
-     "title": "Milwaukee Islamic centre shooting: Gunman wearing swastika-marked body armour found unconscious",
-     "url": "https://timesofindia.indiatimes.com/world/us/shooting-at-milwaukee-islamic-centre-suspected-gunman-found-unconscious-in-tactical-gear-2-dead-watch/articleshow/136666876.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-11T21:20:58+00:00"
     },
     {
      "title": "One killed in shooting at Milwaukee Islamic centre in US; suspect shot dead",
@@ -431,10 +417,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 770,
+  "headlines": 766,
   "feeds": 30,
   "owners": 21,
-  "matched": 30,
+  "matched": 27,
   "corroborated": 2
  },
  "emerging": [
@@ -542,5 +528,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 770 headlines from 30 feeds (21 owners), 30 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261211-kyiv-explosion"
+ "outlet_note": "outlets: 766 headlines from 30 feeds (21 owners), 27 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261211-kyiv-explosion"
 }
