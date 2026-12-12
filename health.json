@@ -1,14 +1,12 @@
 {
- "at": "2026-12-12T01:08:21+00:00",
+ "at": "2026-12-12T01:34:57+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 35 units today",
-  "watch: 3 candidates (0 quakes, 15 trending), 0 hazard alerts",
-  "outlets: 780 headlines from 30 feeds (21 owners), 33 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261211-milwaukee-islamic-attack, nw-20261211-kyiv-explosion, nw-20261211-milwaukee-attack",
-  "ad-suitability x0.85 (attack, not breaking): wp-2026_Milwaukee_Islamic_Dawa_Center_shooting",
-  "skip nw-20261211-kyiv-explosion: gate: faceless: no free photo shows Kyiv or the event itself (only 5 photos of places or things near it)",
-  "skip nw-20261211-kyiv-explosion: gate: faceless: no free photo shows Kyiv or the event itself (only 5 photos of places or things near it)",
-  "wait wp-2026_Milwaukee_Islamic_Dawa_Center_shooting: gate: the article is under 6 hours old; facts may still move (ready in 2.7 h)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 36 units today",
+  "watch: 1 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 778 headlines from 30 feeds (21 owners), 30 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261211-milwaukee-islamic-attack, nw-20261211-kyiv-explosion, nw-20261211-milwaukee-attack",
+  "ad-suitability x0.85 (attack, not breaking): wk-Q142495178",
+  "wait wk-Q142495178: gate: the article is under 6 hours old; facts may still move (ready in 2.3 h)",
   "nothing eligible to publish"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T01:08:22+00:00",
+ "at": "2026-12-12T01:34:58+00:00",
  "quakes": [],
  "trending": [
   {
@@ -76,44 +76,54 @@
    "date": "2026-12-10"
   },
   {
-   "qid": null,
+   "qid": "Q142495178",
    "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "fame": 200000,
+   "fame": 225000,
    "views": 0,
    "traffic": 0,
-   "news": 150000,
-   "news_at": "2026-12-12T00:44:16+00:00",
+   "news": 175000,
+   "news_at": "2026-12-12T01:25:30+00:00",
    "headlines": [
+    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
     "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
     "Deadly shooting at Islamic center was \"targeted attack,\" police say",
     "One killed, another injured in targeted attack on Milwaukee’s Islamic Da’wa Center",
-    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
     "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque"
    ],
    "region": "world",
    "via": [
     "wikipedia-current-events-2026-12-11",
+    "google-news:One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
     "google-news:1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
     "google-news:Deadly shooting at Islamic center was \"targeted attack,\" police say",
-    "google-news:One killed, another injured in targeted attack on Milwaukee’s Islamic Da’wa Center",
+    "outlet:BBC",
     "outlet:Disney (ABC News)",
     "outlet:Paramount (CBS)",
     "outlet:NBCUniversal",
-    "outlet:BBC",
     "outlet:Guardian Media Group",
     "outlet:Al Jazeera Media Network",
     "outlet:Bennett, Coleman & Co."
    ],
    "owners": [
+    "BBC",
     "Disney (ABC News)",
     "Paramount (CBS)",
     "NBCUniversal",
-    "BBC",
     "Guardian Media Group",
     "Al Jazeera Media Network",
     "Bennett, Coleman & Co."
    ],
    "reports": [
+    {
+     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-12T01:25:30+00:00"
+    },
     {
      "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
      "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
@@ -143,16 +153,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-11T23:58:07+00:00"
-    },
-    {
-     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-11T23:53:09+00:00"
     },
     {
      "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
@@ -195,7 +195,7 @@
      "at": "2026-12-11T20:32:00+00:00"
     }
    ],
-   "id": "wp-2026_Milwaukee_Islamic_Dawa_Center_shooting",
+   "id": "wk-Q142495178",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
@@ -210,15 +210,15 @@
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "news_at": "2026-12-11T23:12:29+00:00",
+   "news_at": "2026-12-12T00:52:00+00:00",
    "owners": [
     "Al Jazeera Media Network",
     "Euronews",
     "France Médias Monde",
     "Bennett, Coleman & Co.",
     "NBCUniversal",
-    "NDTV",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "NDTV"
    ],
    "fame": 150000,
    "news": 150000,
@@ -233,8 +233,8 @@
    ],
    "places": [
     "Islamic",
-    "US'",
-    "mosque"
+    "Muslim",
+    "US'"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -324,7 +324,7 @@
      "owner": "NDTV",
      "group": "Indian national",
      "lang": "en",
-     "at": "2026-12-11T23:00:46+00:00"
+     "at": "2026-12-12T00:52:00+00:00"
     }
    ],
    "via": [
@@ -333,8 +333,8 @@
     "outlet:France Médias Monde",
     "outlet:Bennett, Coleman & Co.",
     "outlet:NBCUniversal",
-    "outlet:NDTV",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:NDTV"
    ],
    "emerging": true,
    "article": "2026 Milwaukee Islamic Dawa Center shooting"
@@ -462,21 +462,23 @@
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "news_at": "2026-12-12T00:14:00+00:00",
+   "news_at": "2026-12-12T01:19:27+00:00",
    "owners": [
     "NPR",
     "Al Jazeera Media Network",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "NBCUniversal"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
     "Police swarm scene of Milwaukee mosque shooting",
     "Scene inside mosque moments after Milwaukee shooter stopped",
-    "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque"
+    "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
+    "Investigators probing white nationalist screed attributed to Milwaukee mosque shooter"
    ],
    "places": [],
    "attackers": [],
@@ -528,12 +530,23 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-11T21:15:32+00:00"
+    },
+    {
+     "title": "Investigators probing white nationalist screed attributed to Milwaukee mosque shooter",
+     "url": "https://www.nbcnews.com/news/crime-courts/investigators-probing-white-nationalist-screed-attributed-milwaukee-mo-rcna614158",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-12T01:19:27+00:00"
     }
    ],
    "via": [
     "outlet:NPR",
     "outlet:Al Jazeera Media Network",
-    "outlet:Deutsche Welle"
+    "outlet:Deutsche Welle",
+    "outlet:NBCUniversal"
    ],
    "emerging": true,
    "article": null
@@ -738,274 +751,54 @@
  "hazards": [],
  "candidates": [
   {
-   "id": "nw-20261211-kyiv-explosion",
-   "qid": null,
-   "title": "Ukrainian general among those killed in car blast in Kyiv",
-   "name": "Kyiv",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-11",
-   "news_at": "2026-12-11T20:36:30+00:00",
-   "owners": [
-    "NBCUniversal",
-    "SCMP Group",
-    "Deutsche Welle",
-    "Euronews",
-    "Paramount (CBS)",
-    "Fox Corporation"
-   ],
-   "fame": 150000,
-   "news": 150000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Four dead after car blast and fire in central Kyiv, police say",
-    "Ukraine says Russia behind Kyiv car blast that killed military officials",
-    "Ukrainian general among those killed in car blast in Kyiv",
-    "Ukraine: Four killed in car explosion in central Kyiv",
-    "Ukrainian general among 4 people killed in Kyiv car explosion"
-   ],
-   "places": [
-    "Four",
-    "Fox",
-    "News"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Ukrainian general among those killed in car blast in Kyiv",
-     "url": "https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-11T12:55:00+00:00"
-    },
-    {
-     "title": "Ukraine: Four killed in car explosion in central Kyiv",
-     "url": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T13:02:05+00:00"
-    },
-    {
-     "title": "Ukraine says Russia behind Kyiv car blast that killed military officials",
-     "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T10:55:56+00:00"
-    },
-    {
-     "title": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
-     "url": "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-11T20:36:30+00:00"
-    },
-    {
-     "title": "Ukrainian general among 4 people killed in Kyiv car explosion",
-     "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-11T18:03:00+00:00"
-    },
-    {
-     "title": "Four dead after car blast and fire in central Kyiv, police say",
-     "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-11T10:37:16+00:00"
-    }
-   ],
-   "via": [
-    "outlet:NBCUniversal",
-    "outlet:SCMP Group",
-    "outlet:Deutsche Welle",
-    "outlet:Euronews",
-    "outlet:Paramount (CBS)",
-    "outlet:Fox Corporation"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261211-kyiv-explosion",
-   "qid": null,
-   "title": "Ukrainian general among those killed in car blast in Kyiv",
-   "name": "Kyiv",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-11",
-   "news_at": "2026-12-11T20:36:30+00:00",
-   "owners": [
-    "NBCUniversal",
-    "SCMP Group",
-    "Deutsche Welle",
-    "Euronews",
-    "Paramount (CBS)",
-    "Fox Corporation"
-   ],
-   "fame": 150000,
-   "news": 150000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Four dead after car blast and fire in central Kyiv, police say",
-    "Ukraine says Russia behind Kyiv car blast that killed military officials",
-    "Ukrainian general among those killed in car blast in Kyiv",
-    "Ukraine: Four killed in car explosion in central Kyiv",
-    "Ukrainian general among 4 people killed in Kyiv car explosion"
-   ],
-   "places": [
-    "Four",
-    "Fox",
-    "News"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Ukrainian general among those killed in car blast in Kyiv",
-     "url": "https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-11T12:55:00+00:00"
-    },
-    {
-     "title": "Ukraine: Four killed in car explosion in central Kyiv",
-     "url": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T13:02:05+00:00"
-    },
-    {
-     "title": "Ukraine says Russia behind Kyiv car blast that killed military officials",
-     "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-11T10:55:56+00:00"
-    },
-    {
-     "title": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
-     "url": "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-11T20:36:30+00:00"
-    },
-    {
-     "title": "Ukrainian general among 4 people killed in Kyiv car explosion",
-     "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-11T18:03:00+00:00"
-    },
-    {
-     "title": "Four dead after car blast and fire in central Kyiv, police say",
-     "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-11T10:37:16+00:00"
-    }
-   ],
-   "via": [
-    "outlet:NBCUniversal",
-    "outlet:SCMP Group",
-    "outlet:Deutsche Welle",
-    "outlet:Euronews",
-    "outlet:Paramount (CBS)",
-    "outlet:Fox Corporation"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "qid": null,
+   "qid": "Q142495178",
    "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "fame": 200000,
+   "fame": 225000,
    "views": 0,
    "traffic": 0,
-   "news": 150000,
-   "news_at": "2026-12-12T00:44:16+00:00",
+   "news": 175000,
+   "news_at": "2026-12-12T01:25:30+00:00",
    "headlines": [
+    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
     "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
     "Deadly shooting at Islamic center was \"targeted attack,\" police say",
     "One killed, another injured in targeted attack on Milwaukee’s Islamic Da’wa Center",
-    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
     "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque"
    ],
    "region": "world",
    "via": [
     "wikipedia-current-events-2026-12-11",
+    "google-news:One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
     "google-news:1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
     "google-news:Deadly shooting at Islamic center was \"targeted attack,\" police say",
-    "google-news:One killed, another injured in targeted attack on Milwaukee’s Islamic Da’wa Center",
+    "outlet:BBC",
     "outlet:Disney (ABC News)",
     "outlet:Paramount (CBS)",
     "outlet:NBCUniversal",
-    "outlet:BBC",
     "outlet:Guardian Media Group",
     "outlet:Al Jazeera Media Network",
     "outlet:Bennett, Coleman & Co."
    ],
    "owners": [
+    "BBC",
     "Disney (ABC News)",
     "Paramount (CBS)",
     "NBCUniversal",
-    "BBC",
     "Guardian Media Group",
     "Al Jazeera Media Network",
     "Bennett, Coleman & Co."
    ],
    "reports": [
+    {
+     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-12T01:25:30+00:00"
+    },
     {
      "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
      "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
@@ -1035,16 +828,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-11T23:58:07+00:00"
-    },
-    {
-     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-11T23:53:09+00:00"
     },
     {
      "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
@@ -1087,7 +870,7 @@
      "at": "2026-12-11T20:32:00+00:00"
     }
    ],
-   "id": "wp-2026_Milwaukee_Islamic_Dawa_Center_shooting",
+   "id": "wk-Q142495178",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
@@ -1096,10 +879,10 @@
   }
  ],
  "outlets": {
-  "headlines": 780,
+  "headlines": 778,
   "feeds": 30,
   "owners": 21,
-  "matched": 33,
+  "matched": 30,
   "corroborated": 5
  },
  "emerging": [
@@ -1111,15 +894,15 @@
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "news_at": "2026-12-11T23:12:29+00:00",
+   "news_at": "2026-12-12T00:52:00+00:00",
    "owners": [
     "Al Jazeera Media Network",
     "Euronews",
     "France Médias Monde",
     "Bennett, Coleman & Co.",
     "NBCUniversal",
-    "NDTV",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "NDTV"
    ],
    "fame": 150000,
    "news": 150000,
@@ -1134,8 +917,8 @@
    ],
    "places": [
     "Islamic",
-    "US'",
-    "mosque"
+    "Muslim",
+    "US'"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -1225,7 +1008,7 @@
      "owner": "NDTV",
      "group": "Indian national",
      "lang": "en",
-     "at": "2026-12-11T23:00:46+00:00"
+     "at": "2026-12-12T00:52:00+00:00"
     }
    ],
    "via": [
@@ -1234,8 +1017,8 @@
     "outlet:France Médias Monde",
     "outlet:Bennett, Coleman & Co.",
     "outlet:NBCUniversal",
-    "outlet:NDTV",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:NDTV"
    ],
    "emerging": true,
    "article": "2026 Milwaukee Islamic Dawa Center shooting"
@@ -1363,21 +1146,23 @@
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "news_at": "2026-12-12T00:14:00+00:00",
+   "news_at": "2026-12-12T01:19:27+00:00",
    "owners": [
     "NPR",
     "Al Jazeera Media Network",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "NBCUniversal"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
     "Police swarm scene of Milwaukee mosque shooting",
     "Scene inside mosque moments after Milwaukee shooter stopped",
-    "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque"
+    "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
+    "Investigators probing white nationalist screed attributed to Milwaukee mosque shooter"
    ],
    "places": [],
    "attackers": [],
@@ -1429,16 +1214,27 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-11T21:15:32+00:00"
+    },
+    {
+     "title": "Investigators probing white nationalist screed attributed to Milwaukee mosque shooter",
+     "url": "https://www.nbcnews.com/news/crime-courts/investigators-probing-white-nationalist-screed-attributed-milwaukee-mo-rcna614158",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-12T01:19:27+00:00"
     }
    ],
    "via": [
     "outlet:NPR",
     "outlet:Al Jazeera Media Network",
-    "outlet:Deutsche Welle"
+    "outlet:Deutsche Welle",
+    "outlet:NBCUniversal"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 780 headlines from 30 feeds (21 owners), 33 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261211-milwaukee-islamic-attack, nw-20261211-kyiv-explosion, nw-20261211-milwaukee-attack"
+ "outlet_note": "outlets: 778 headlines from 30 feeds (21 owners), 30 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261211-milwaukee-islamic-attack, nw-20261211-kyiv-explosion, nw-20261211-milwaukee-attack"
 }
