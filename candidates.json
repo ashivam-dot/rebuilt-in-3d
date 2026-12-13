@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T10:42:29+00:00",
+ "at": "2026-12-13T11:10:13+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,18 +9,41 @@
    "views": 65633,
    "traffic": 0,
    "news": 125000,
-   "news_at": "2026-12-12T22:37:02+00:00",
+   "news_at": "2026-12-12T20:10:35+00:00",
    "headlines": [
-    "Ethel Caterham, World’s Oldest Person, Dies at 117"
+    "Ethel Caterham, the world’s oldest person, dies at 117"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-12",
-    "google-news:Ethel Caterham, World’s Oldest Person, Dies at 117"
+    "google-news:Ethel Caterham, the world’s oldest person, dies at 117"
    ],
    "owners": [],
    "reports": [],
    "id": "wk-Q124608566",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-10"
+  },
+  {
+   "qid": "Q1517888",
+   "title": "Al Leong",
+   "fame": 173901,
+   "views": 48901,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-12T20:08:00+00:00",
+   "headlines": [
+    "'Die Hard' actor and martial artist Al Leong dies at 74 due to complications after a stroke"
+   ],
+   "region": "india",
+   "via": [
+    "wikipedia-top-2026-12-12",
+    "google-news:'Die Hard' actor and martial artist Al Leong dies at 74 due to complications after a stroke"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1517888",
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
@@ -32,7 +55,7 @@
    "views": 41858,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-13T10:42:29.746598+00:00",
+   "news_at": "2026-12-13T11:10:13.079500+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -180,31 +203,6 @@
    "article": null
   },
   {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "fame": 79982,
-   "views": 79982,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-12"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.11055556,
-    -87.95
-   ],
-   "has_coords": true
-  },
-  {
    "id": "nw-20261212-serbia-explosion",
    "qid": null,
    "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
@@ -212,20 +210,22 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T10:27:18+00:00",
+   "news_at": "2026-12-13T10:55:17+00:00",
    "owners": [
     "BBC",
     "France Médias Monde",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "Independent Digital News"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
     "Serbia begins three days of national mourning after deadly explosives plant blast",
-    "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates"
+    "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
+    "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people"
    ],
    "places": [
     "Moment"
@@ -271,23 +271,59 @@
      "at": "2026-12-12T11:33:13+00:00"
     },
     {
-     "title": "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates",
+     "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
      "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
      "outlet": "The Guardian",
      "outlet_hi": "द गार्डियन",
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T10:27:18+00:00"
+     "at": "2026-12-13T10:55:17+00:00"
+    },
+    {
+     "title": "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-13T10:12:03+00:00"
     }
    ],
    "via": [
     "outlet:BBC",
     "outlet:France Médias Monde",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:Independent Digital News"
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee Islamic Dawa Center shooting",
+   "fame": 79982,
+   "views": 79982,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-12"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.11055556,
+    -87.95
+   ],
+   "has_coords": true
   },
   {
    "id": "nw-20261212-milwaukee-attack",
@@ -361,26 +397,6 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "qid": "Q1517888",
-   "title": "Al Leong",
-   "fame": 48901,
-   "views": 48901,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-12"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1517888",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-10"
   },
   {
    "qid": "Q5325563",
@@ -486,10 +502,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 639,
+  "headlines": 642,
   "feeds": 30,
   "owners": 21,
-  "matched": 20,
+  "matched": 24,
   "corroborated": 3
  },
  "emerging": [
@@ -608,20 +624,22 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T10:27:18+00:00",
+   "news_at": "2026-12-13T10:55:17+00:00",
    "owners": [
     "BBC",
     "France Médias Monde",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "Independent Digital News"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
     "Serbia begins three days of national mourning after deadly explosives plant blast",
-    "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates"
+    "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
+    "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people"
    ],
    "places": [
     "Moment"
@@ -667,20 +685,31 @@
      "at": "2026-12-12T11:33:13+00:00"
     },
     {
-     "title": "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates",
+     "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
      "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
      "outlet": "The Guardian",
      "outlet_hi": "द गार्डियन",
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T10:27:18+00:00"
+     "at": "2026-12-13T10:55:17+00:00"
+    },
+    {
+     "title": "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-13T10:12:03+00:00"
     }
    ],
    "via": [
     "outlet:BBC",
     "outlet:France Médias Monde",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:Independent Digital News"
    ],
    "emerging": true,
    "article": null
@@ -759,5 +788,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 639 headlines from 30 feeds (21 owners), 20 matched to articles, 3 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-serbia-explosion, nw-20261212-milwaukee-attack"
+ "outlet_note": "outlets: 642 headlines from 30 feeds (21 owners), 24 matched to articles, 3 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-serbia-explosion, nw-20261212-milwaukee-attack"
 }
