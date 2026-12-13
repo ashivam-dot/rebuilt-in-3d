@@ -1,14 +1,14 @@
 {
- "at": "2026-12-13T17:40:18+00:00",
+ "at": "2026-12-13T18:11:24+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q454088",
    "title": "Lee Majors",
-   "fame": 200200,
+   "fame": 300500,
    "views": 0,
-   "traffic": 200,
-   "news": 200000,
+   "traffic": 500,
+   "news": 300000,
    "news_at": "2026-12-13T16:43:12+00:00",
    "headlines": [
     "Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87",
@@ -19,7 +19,7 @@
    ],
    "region": "world",
    "via": [
-    "google-trends-IN:star",
+    "google-trends-IN:lee majors",
     "google-news:Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87",
     "google-news:Lee Majors obituary",
     "google-news:TV actor Lee Majors dies aged 87",
@@ -112,7 +112,7 @@
    "views": 41858,
    "traffic": 0,
    "news": 25000,
-   "news_at": "2026-12-13T17:40:18.899378+00:00",
+   "news_at": "2026-12-13T18:11:24.701221+00:00",
    "headlines": [
     "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800"
    ],
@@ -144,8 +144,8 @@
    "category": "explosion",
    "date": "2026-12-12",
    "coords": [
-    44.65555556,
-    20.25916667
+    44.65694444,
+    20.26194444
    ],
    "has_coords": true
   },
@@ -333,103 +333,6 @@
    "article": null
   },
   {
-   "id": "nw-20261212-serbian-explosion",
-   "qid": null,
-   "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
-   "name": "Serbian",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "news_at": "2026-12-13T11:15:34+00:00",
-   "owners": [
-    "Guardian Media Group",
-    "Deutsche Welle",
-    "France Médias Monde"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "At least eleven killed, more than 1,700 injured in Serbian factory blast",
-    "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-    "Huge blast at Serbian explosives factory kills at least 11 people",
-    "Serbian prosecutors probe deadly blast at explosives factory",
-    "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory"
-   ],
-   "places": [
-    "Hezbollah"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
-     "url": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-13T11:15:34+00:00"
-    },
-    {
-     "title": "Serbian prosecutors probe deadly blast at explosives factory",
-     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-13T08:44:00+00:00"
-    },
-    {
-     "title": "Huge blast at Serbian explosives factory kills at least 11 people",
-     "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-13T01:18:17+00:00"
-    },
-    {
-     "title": "At least eleven killed, more than 1,700 injured in Serbian factory blast",
-     "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-12T08:11:27+00:00"
-    },
-    {
-     "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-     "url": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-12T11:30:21+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Guardian Media Group",
-    "outlet:Deutsche Welle",
-    "outlet:France Médias Monde"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
    "qid": "Q124608566",
    "title": "Ethel Caterham",
    "fame": 65633,
@@ -573,11 +476,11 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 657,
+  "headlines": 665,
   "feeds": 29,
   "owners": 21,
-  "matched": 26,
-  "corroborated": 3
+  "matched": 30,
+  "corroborated": 2
  },
  "emerging": [
   {
@@ -700,104 +603,7 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "id": "nw-20261212-serbian-explosion",
-   "qid": null,
-   "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
-   "name": "Serbian",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "news_at": "2026-12-13T11:15:34+00:00",
-   "owners": [
-    "Guardian Media Group",
-    "Deutsche Welle",
-    "France Médias Monde"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "At least eleven killed, more than 1,700 injured in Serbian factory blast",
-    "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-    "Huge blast at Serbian explosives factory kills at least 11 people",
-    "Serbian prosecutors probe deadly blast at explosives factory",
-    "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory"
-   ],
-   "places": [
-    "Hezbollah"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
-     "url": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-13T11:15:34+00:00"
-    },
-    {
-     "title": "Serbian prosecutors probe deadly blast at explosives factory",
-     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-13T08:44:00+00:00"
-    },
-    {
-     "title": "Huge blast at Serbian explosives factory kills at least 11 people",
-     "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-13T01:18:17+00:00"
-    },
-    {
-     "title": "At least eleven killed, more than 1,700 injured in Serbian factory blast",
-     "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-12T08:11:27+00:00"
-    },
-    {
-     "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-     "url": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-12T11:30:21+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Guardian Media Group",
-    "outlet:Deutsche Welle",
-    "outlet:France Médias Monde"
-   ],
-   "emerging": true,
-   "article": null
   }
  ],
- "outlet_note": "outlets: 657 headlines from 29 feeds (21 owners), 26 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion"
+ "outlet_note": "outlets: 665 headlines from 29 feeds (21 owners), 30 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261212-serbia-explosion"
 }
