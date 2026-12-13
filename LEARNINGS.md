@@ -1,6 +1,6 @@
 # What this channel's own numbers say
 
-Updated 2026-12-13T14:27:10+00:00. Scored Shorts (views at 24 h): 106. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
+Updated 2026-12-13T17:40:16+00:00. Scored Shorts (views at 24 h): 106. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
 
 Baseline: a typical Short has 320 views at 24 h.
 Retention: a typical Short is watched 55.6% through; a group's retention is blended into its lift at 0.5.
@@ -14,8 +14,8 @@ Retention: a typical Short is watched 55.6% through; a group's retention is blen
 
 | Short | published | kind | category | views now | views at 24 h |
 |---|---|---|---|---|---|
-| wk-Q5311619 | 2026-12-12T10:32 | death | death | 1222 | 1219 |
-| wk-Q57339 | 2026-12-11T00:05 | death | death | 1372 | 1303 |
+| wk-Q5311619 | 2026-12-12T10:32 | death | death | 1228 | 1219 |
+| wk-Q57339 | 2026-12-11T00:05 | death | death | 1373 | 1303 |
 | wk-Q4881622 | 2026-12-10T14:26 | death | death | 839 | 529 |
 | wk-Q1322669 | 2026-12-09T20:30 | death | death | 1021 | 983 |
 | wk-Q1346874 | 2026-12-08T22:49 | death | death | 1204 | 1110 |
@@ -31,7 +31,7 @@ Retention: a typical Short is watched 55.6% through; a group's retention is blen
 | wk-Q1151501 | 2026-12-01T08:39 | death | death | 1333 | 1220 |
 | wk-Q1071060 | 2026-11-30T15:37 | death | death | 963 | 932 |
 | wk-Q453330 | 2026-11-29T07:55 | death | death | 1131 | 1115 |
-| wk-Q21642629 | 2026-11-28T02:06 | death | death | 39240 | 37007 |
+| wk-Q21642629 | 2026-11-28T02:06 | death | death | 39242 | 37007 |
 | wk-Q4755286 | 2026-11-27T23:14 | death | death | 1118 | 1022 |
 | wk-Q1287886 | 2026-11-27T07:53 | death | death | 565 | 549 |
 | wk-Q743268 | 2026-11-26T15:32 | death | death | 471 | 328 |
@@ -43,4 +43,4 @@ Retention: a typical Short is watched 55.6% through; a group's retention is blen
 | wk-Q701501 | 2026-11-21T20:30 | death | death | 1082 | 962 |
 | wk-Q303883 | 2026-11-20T20:30 | death | death | 952 | 510 |
 | wk-Q1130103 | 2026-11-19T20:30 | death | death | 635 | 397 |
-| wk-Q7489916 | 2026-11-19T08:00 | death | death | 958 | 925 |
+| wk-Q7489916 | 2026-11-19T08:00 | death | death | 960 | 925 |

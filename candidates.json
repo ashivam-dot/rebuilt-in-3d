@@ -1,27 +1,28 @@
 {
- "at": "2026-12-13T17:12:25+00:00",
+ "at": "2026-12-13T17:40:18+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q454088",
    "title": "Lee Majors",
-   "fame": 175000,
+   "fame": 200200,
    "views": 0,
-   "traffic": 0,
-   "news": 175000,
+   "traffic": 200,
+   "news": 200000,
    "news_at": "2026-12-13T16:43:12+00:00",
    "headlines": [
     "Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87",
+    "Lee Majors obituary",
     "TV actor Lee Majors dies aged 87",
     "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
-    "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87",
-    "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87"
+    "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87"
    ],
    "region": "world",
    "via": [
+    "google-trends-IN:star",
     "google-news:Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87",
+    "google-news:Lee Majors obituary",
     "google-news:TV actor Lee Majors dies aged 87",
-    "google-news:Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
     "outlet:BBC",
     "outlet:Guardian Media Group",
     "outlet:SCMP Group",
@@ -111,7 +112,7 @@
    "views": 41858,
    "traffic": 0,
    "news": 25000,
-   "news_at": "2026-12-13T17:12:25.383998+00:00",
+   "news_at": "2026-12-13T17:40:18.899378+00:00",
    "headlines": [
     "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800"
    ],
@@ -213,7 +214,7 @@
   {
    "id": "nw-20261212-serbia-explosion",
    "qid": null,
-   "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
+   "title": "Serbia: Death toll from factory blast rises to 13",
    "name": "Serbia",
    "kind": "incident",
    "category": "explosion",
@@ -222,8 +223,8 @@
    "owners": [
     "France Médias Monde",
     "SCMP Group",
-    "Guardian Media Group",
-    "Independent Digital News"
+    "NDTV",
+    "Guardian Media Group"
    ],
    "fame": 100000,
    "news": 100000,
@@ -233,11 +234,13 @@
     "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
     "Serbia begins three days of national mourning after deadly explosives plant blast",
     "Death toll in Serbia explosives factory blast rises to 13",
-    "Serbia begins three days of mourning after deadly blast at explosives factory",
-    "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened"
+    "Serbia: Death toll from factory blast rises to 13",
+    "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured"
    ],
    "places": [
-    "Moment"
+    "Death",
+    "Moment",
+    "factory"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -249,6 +252,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Serbia: Death toll from factory blast rises to 13",
+     "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T13:43:09+00:00"
+    },
     {
      "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
      "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
@@ -290,26 +303,6 @@
      "at": "2026-12-13T15:59:39+00:00"
     },
     {
-     "title": "Serbia begins three days of mourning after factory explosion kills 13 and injures over 1,700 people",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-13T15:01:10+00:00"
-    },
-    {
-     "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-     "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-13T12:44:41+00:00"
-    },
-    {
      "title": "Death toll in Serbia explosives factory blast rises to 13",
      "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
      "outlet": "South China Morning Post",
@@ -318,13 +311,23 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-13T11:58:43+00:00"
+    },
+    {
+     "title": "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured",
+     "url": "https://www.ndtv.com/world-news/serbia-factory-blast-death-count-rises-to-13-over-1-800-injured-12458331#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T13:43:29+00:00"
     }
    ],
    "via": [
     "outlet:France Médias Monde",
     "outlet:SCMP Group",
-    "outlet:Guardian Media Group",
-    "outlet:Independent Digital News"
+    "outlet:NDTV",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
@@ -422,83 +425,6 @@
     "outlet:Guardian Media Group",
     "outlet:Deutsche Welle",
     "outlet:France Médias Monde"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261213-serbia-explosion",
-   "qid": null,
-   "title": "Serbia: Death toll from factory blast rises to 13",
-   "name": "Serbia",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-13",
-   "news_at": "2026-12-13T13:43:29+00:00",
-   "owners": [
-    "BBC",
-    "France Médias Monde",
-    "NDTV"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Smoke rises from site of Serbia blast as cause remains unclear",
-    "Serbia: Death toll from factory blast rises to 13",
-    "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured"
-   ],
-   "places": [
-    "Death",
-    "factory",
-    "Count"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Serbia: Death toll from factory blast rises to 13",
-     "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-13T13:43:09+00:00"
-    },
-    {
-     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-     "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-13T10:38:08+00:00"
-    },
-    {
-     "title": "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured",
-     "url": "https://www.ndtv.com/world-news/serbia-factory-blast-death-count-rises-to-13-over-1-800-injured-12458331#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-13T13:43:29+00:00"
-    }
-   ],
-   "via": [
-    "outlet:BBC",
-    "outlet:France Médias Monde",
-    "outlet:NDTV"
    ],
    "emerging": true,
    "article": null
@@ -647,17 +573,17 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 660,
+  "headlines": 657,
   "feeds": 29,
   "owners": 21,
-  "matched": 23,
-  "corroborated": 4
+  "matched": 26,
+  "corroborated": 3
  },
  "emerging": [
   {
    "id": "nw-20261212-serbia-explosion",
    "qid": null,
-   "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
+   "title": "Serbia: Death toll from factory blast rises to 13",
    "name": "Serbia",
    "kind": "incident",
    "category": "explosion",
@@ -666,8 +592,8 @@
    "owners": [
     "France Médias Monde",
     "SCMP Group",
-    "Guardian Media Group",
-    "Independent Digital News"
+    "NDTV",
+    "Guardian Media Group"
    ],
    "fame": 100000,
    "news": 100000,
@@ -677,11 +603,13 @@
     "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
     "Serbia begins three days of national mourning after deadly explosives plant blast",
     "Death toll in Serbia explosives factory blast rises to 13",
-    "Serbia begins three days of mourning after deadly blast at explosives factory",
-    "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened"
+    "Serbia: Death toll from factory blast rises to 13",
+    "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured"
    ],
    "places": [
-    "Moment"
+    "Death",
+    "Moment",
+    "factory"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -693,6 +621,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Serbia: Death toll from factory blast rises to 13",
+     "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T13:43:09+00:00"
+    },
     {
      "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
      "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
@@ -734,26 +672,6 @@
      "at": "2026-12-13T15:59:39+00:00"
     },
     {
-     "title": "Serbia begins three days of mourning after factory explosion kills 13 and injures over 1,700 people",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-13T15:01:10+00:00"
-    },
-    {
-     "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-     "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-13T12:44:41+00:00"
-    },
-    {
      "title": "Death toll in Serbia explosives factory blast rises to 13",
      "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
      "outlet": "South China Morning Post",
@@ -762,13 +680,23 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-13T11:58:43+00:00"
+    },
+    {
+     "title": "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured",
+     "url": "https://www.ndtv.com/world-news/serbia-factory-blast-death-count-rises-to-13-over-1-800-injured-12458331#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T13:43:29+00:00"
     }
    ],
    "via": [
     "outlet:France Médias Monde",
     "outlet:SCMP Group",
-    "outlet:Guardian Media Group",
-    "outlet:Independent Digital News"
+    "outlet:NDTV",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
@@ -869,84 +797,7 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "id": "nw-20261213-serbia-explosion",
-   "qid": null,
-   "title": "Serbia: Death toll from factory blast rises to 13",
-   "name": "Serbia",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-13",
-   "news_at": "2026-12-13T13:43:29+00:00",
-   "owners": [
-    "BBC",
-    "France Médias Monde",
-    "NDTV"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Smoke rises from site of Serbia blast as cause remains unclear",
-    "Serbia: Death toll from factory blast rises to 13",
-    "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured"
-   ],
-   "places": [
-    "Death",
-    "factory",
-    "Count"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Serbia: Death toll from factory blast rises to 13",
-     "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-13T13:43:09+00:00"
-    },
-    {
-     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-     "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-13T10:38:08+00:00"
-    },
-    {
-     "title": "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured",
-     "url": "https://www.ndtv.com/world-news/serbia-factory-blast-death-count-rises-to-13-over-1-800-injured-12458331#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-13T13:43:29+00:00"
-    }
-   ],
-   "via": [
-    "outlet:BBC",
-    "outlet:France Médias Monde",
-    "outlet:NDTV"
-   ],
-   "emerging": true,
-   "article": null
   }
  ],
- "outlet_note": "outlets: 660 headlines from 29 feeds (21 owners), 23 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion, nw-20261213-serbia-explosion"
+ "outlet_note": "outlets: 657 headlines from 29 feeds (21 owners), 26 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion"
 }
