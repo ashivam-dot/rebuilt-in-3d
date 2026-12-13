@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T12:11:19+00:00",
+ "at": "2026-12-13T12:40:07+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,14 +9,14 @@
    "views": 65633,
    "traffic": 0,
    "news": 125000,
-   "news_at": "2026-12-12T22:37:02+00:00",
+   "news_at": "2026-12-12T20:10:35+00:00",
    "headlines": [
-    "Ethel Caterham, World’s Oldest Person, Dies at 117"
+    "Ethel Caterham, the world’s oldest person, dies at 117"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-12",
-    "google-news:Ethel Caterham, World’s Oldest Person, Dies at 117"
+    "google-news:Ethel Caterham, the world’s oldest person, dies at 117"
    ],
    "owners": [],
    "reports": [],
@@ -55,7 +55,7 @@
    "views": 41858,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-13T12:11:19.725697+00:00",
+   "news_at": "2026-12-13T12:40:07.287389+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -76,26 +76,6 @@
    "has_coords": true
   },
   {
-   "qid": "Q57339",
-   "title": "Don McLean",
-   "fame": 101258,
-   "views": 101258,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-12"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q57339",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-10"
-  },
-  {
    "id": "nw-20261212-serbia-explosion",
    "qid": null,
    "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
@@ -103,23 +83,24 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T11:58:43+00:00",
+   "news_at": "2026-12-13T12:30:07+00:00",
    "owners": [
     "France Médias Monde",
-    "Guardian Media Group",
     "SCMP Group",
+    "Al Jazeera Media Network",
+    "Guardian Media Group",
     "Independent Digital News"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
     "Serbia begins three days of national mourning after deadly explosives plant blast",
-    "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
     "Death toll in Serbia explosives factory blast rises to 13",
-    "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people"
+    "Serbia mourns as factory explosions death toll rises to 13",
+    "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates"
    ],
    "places": [
     "Moment"
@@ -165,6 +146,26 @@
      "at": "2026-12-12T11:33:13+00:00"
     },
     {
+     "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
+     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-13T12:30:07+00:00"
+    },
+    {
+     "title": "Serbia mourns as factory explosions death toll rises to 13",
+     "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-13T12:25:50+00:00"
+    },
+    {
      "title": "Death toll in Serbia explosives factory blast rises to 13",
      "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
      "outlet": "South China Morning Post",
@@ -173,16 +174,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-13T11:58:43+00:00"
-    },
-    {
-     "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
-     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-13T11:51:56+00:00"
     },
     {
      "title": "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people",
@@ -197,12 +188,33 @@
    ],
    "via": [
     "outlet:France Médias Monde",
-    "outlet:Guardian Media Group",
     "outlet:SCMP Group",
+    "outlet:Al Jazeera Media Network",
+    "outlet:Guardian Media Group",
     "outlet:Independent Digital News"
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q57339",
+   "title": "Don McLean",
+   "fame": 101258,
+   "views": 101258,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-12"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q57339",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-10"
   },
   {
    "qid": "Q142495178",
@@ -249,10 +261,10 @@
    "traffic": 0,
    "headlines": [
     "At least eleven killed, more than 1,700 injured in Serbian factory blast",
-    "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
     "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
     "Huge blast at Serbian explosives factory kills at least 11 people",
-    "Serbian prosecutors probe deadly blast at explosives factory"
+    "Serbian prosecutors probe deadly blast at explosives factory",
+    "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory"
    ],
    "places": [
     "Hezbollah"
@@ -286,16 +298,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-13T08:44:00+00:00"
-    },
-    {
-     "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-     "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T09:18:01+00:00"
     },
     {
      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
@@ -439,11 +441,14 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 178 people)"
+ ],
  "outlets": {
-  "headlines": 650,
-  "feeds": 30,
+  "headlines": 652,
+  "feeds": 29,
   "owners": 21,
-  "matched": 28,
+  "matched": 32,
   "corroborated": 2
  },
  "emerging": [
@@ -455,23 +460,24 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T11:58:43+00:00",
+   "news_at": "2026-12-13T12:30:07+00:00",
    "owners": [
     "France Médias Monde",
-    "Guardian Media Group",
     "SCMP Group",
+    "Al Jazeera Media Network",
+    "Guardian Media Group",
     "Independent Digital News"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
     "Serbia begins three days of national mourning after deadly explosives plant blast",
-    "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
     "Death toll in Serbia explosives factory blast rises to 13",
-    "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people"
+    "Serbia mourns as factory explosions death toll rises to 13",
+    "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates"
    ],
    "places": [
     "Moment"
@@ -517,6 +523,26 @@
      "at": "2026-12-12T11:33:13+00:00"
     },
     {
+     "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
+     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-13T12:30:07+00:00"
+    },
+    {
+     "title": "Serbia mourns as factory explosions death toll rises to 13",
+     "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-13T12:25:50+00:00"
+    },
+    {
      "title": "Death toll in Serbia explosives factory blast rises to 13",
      "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
      "outlet": "South China Morning Post",
@@ -525,16 +551,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-13T11:58:43+00:00"
-    },
-    {
-     "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
-     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-13T11:51:56+00:00"
     },
     {
      "title": "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people",
@@ -549,8 +565,9 @@
    ],
    "via": [
     "outlet:France Médias Monde",
-    "outlet:Guardian Media Group",
     "outlet:SCMP Group",
+    "outlet:Al Jazeera Media Network",
+    "outlet:Guardian Media Group",
     "outlet:Independent Digital News"
    ],
    "emerging": true,
@@ -576,10 +593,10 @@
    "traffic": 0,
    "headlines": [
     "At least eleven killed, more than 1,700 injured in Serbian factory blast",
-    "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
     "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
     "Huge blast at Serbian explosives factory kills at least 11 people",
-    "Serbian prosecutors probe deadly blast at explosives factory"
+    "Serbian prosecutors probe deadly blast at explosives factory",
+    "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory"
    ],
    "places": [
     "Hezbollah"
@@ -613,16 +630,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-13T08:44:00+00:00"
-    },
-    {
-     "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-     "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T09:18:01+00:00"
     },
     {
      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
@@ -664,5 +671,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 650 headlines from 30 feeds (21 owners), 28 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion"
+ "outlet_note": "outlets: 652 headlines from 29 feeds (21 owners), 32 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion"
 }
