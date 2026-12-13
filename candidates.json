@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T13:12:37+00:00",
+ "at": "2026-12-13T13:41:36+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,14 +9,14 @@
    "views": 79982,
    "traffic": 0,
    "news": 125000,
-   "news_at": "2026-12-12T20:05:43+00:00",
+   "news_at": "2026-12-13T00:15:00+00:00",
    "headlines": [
-    "What we know about the deadly shooting at an Islamic centre in Milwaukee"
+    "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-12",
-    "google-news:What we know about the deadly shooting at an Islamic centre in Milwaukee"
+    "google-news:Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards"
    ],
    "owners": [],
    "reports": [],
@@ -60,7 +60,7 @@
    "views": 41858,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-13T13:12:37.777427+00:00",
+   "news_at": "2026-12-13T13:41:36.714161+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -88,7 +88,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T12:48:26+00:00",
+   "news_at": "2026-12-13T13:19:17+00:00",
    "owners": [
     "France Médias Monde",
     "SCMP Group",
@@ -158,7 +158,7 @@
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T12:48:26+00:00"
+     "at": "2026-12-13T13:19:17+00:00"
     },
     {
      "title": "Serbia mourns as factory explosions death toll rises to 13",
@@ -224,19 +224,20 @@
   {
    "id": "nw-20261212-serbian-explosion",
    "qid": null,
-   "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
+   "title": "Serbian town of Baric shows widespread damage after factory explosion",
    "name": "Serbian",
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T11:15:34+00:00",
+   "news_at": "2026-12-13T12:57:57+00:00",
    "owners": [
     "Guardian Media Group",
     "Deutsche Welle",
-    "France Médias Monde"
+    "France Médias Monde",
+    "BBC"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -247,7 +248,8 @@
     "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory"
    ],
    "places": [
-    "Hezbollah"
+    "Hezbollah",
+    "Baric"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -259,6 +261,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Serbian town of Baric shows widespread damage after factory explosion",
+     "url": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T12:57:57+00:00"
+    },
     {
      "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
      "url": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
@@ -313,7 +325,8 @@
    "via": [
     "outlet:Guardian Media Group",
     "outlet:Deutsche Welle",
-    "outlet:France Médias Monde"
+    "outlet:France Médias Monde",
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
@@ -357,6 +370,42 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
+  },
+  {
+   "qid": "Q454088",
+   "title": "Lee Majors",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-13T13:09:07+00:00",
+   "headlines": [
+    "Lee Majors dead at 87"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Lee Majors dead at 87",
+    "outlet:Fox Corporation"
+   ],
+   "owners": [
+    "Fox Corporation"
+   ],
+   "reports": [
+    {
+     "title": "Lee Majors dead at 87",
+     "url": "https://www.foxnews.com/us/lee-majors-dead-87",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-13T13:09:07+00:00"
+    }
+   ],
+   "id": "wk-Q454088",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-12"
   },
   {
    "qid": "Q132855924",
@@ -440,12 +489,49 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q454088",
+   "title": "Lee Majors",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-13T13:09:07+00:00",
+   "headlines": [
+    "Lee Majors dead at 87"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Lee Majors dead at 87",
+    "outlet:Fox Corporation"
+   ],
+   "owners": [
+    "Fox Corporation"
+   ],
+   "reports": [
+    {
+     "title": "Lee Majors dead at 87",
+     "url": "https://www.foxnews.com/us/lee-majors-dead-87",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-13T13:09:07+00:00"
+    }
+   ],
+   "id": "wk-Q454088",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-12"
+  }
+ ],
  "outlets": {
   "headlines": 647,
   "feeds": 29,
   "owners": 21,
-  "matched": 28,
+  "matched": 27,
   "corroborated": 2
  },
  "emerging": [
@@ -457,7 +543,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T12:48:26+00:00",
+   "news_at": "2026-12-13T13:19:17+00:00",
    "owners": [
     "France Médias Monde",
     "SCMP Group",
@@ -527,7 +613,7 @@
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T12:48:26+00:00"
+     "at": "2026-12-13T13:19:17+00:00"
     },
     {
      "title": "Serbia mourns as factory explosions death toll rises to 13",
@@ -573,19 +659,20 @@
   {
    "id": "nw-20261212-serbian-explosion",
    "qid": null,
-   "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
+   "title": "Serbian town of Baric shows widespread damage after factory explosion",
    "name": "Serbian",
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T11:15:34+00:00",
+   "news_at": "2026-12-13T12:57:57+00:00",
    "owners": [
     "Guardian Media Group",
     "Deutsche Welle",
-    "France Médias Monde"
+    "France Médias Monde",
+    "BBC"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -596,7 +683,8 @@
     "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory"
    ],
    "places": [
-    "Hezbollah"
+    "Hezbollah",
+    "Baric"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -608,6 +696,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Serbian town of Baric shows widespread damage after factory explosion",
+     "url": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T12:57:57+00:00"
+    },
     {
      "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
      "url": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
@@ -662,11 +760,12 @@
    "via": [
     "outlet:Guardian Media Group",
     "outlet:Deutsche Welle",
-    "outlet:France Médias Monde"
+    "outlet:France Médias Monde",
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 647 headlines from 29 feeds (21 owners), 28 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion"
+ "outlet_note": "outlets: 647 headlines from 29 feeds (21 owners), 27 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion"
 }
