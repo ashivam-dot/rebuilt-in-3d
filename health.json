@@ -1,14 +1,10 @@
 {
- "at": "2026-12-13T08:40:37+00:00",
+ "at": "2026-12-13T09:12:06+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 2 units today",
-  "watch: 2 candidates (0 quakes, 13 trending), 0 hazard alerts",
-  "outlets: 653 headlines from 30 feeds (21 owners), 25 matched to articles, 3 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-milwaukee-attack, nw-20261212-c-section-strike",
-  "trend radar errors: ['wikidata recent deaths: HTTP 500 (used the list from 1.0 h ago, 174 people)']",
-  "ad-suitability x0.85 (attack, not breaking): nw-20261212-milwaukee-attack, nw-20261212-milwaukee-attack",
-  "skip nw-20261212-milwaukee-attack: gate: faceless: no free photo shows Milwaukee or the event itself (only 1 photos of places or things near it)",
-  "skip nw-20261212-milwaukee-attack: gate: faceless: no free photo shows Milwaukee or the event itself (only 1 photos of places or things near it)",
-  "nothing eligible to publish"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 3 units today",
+  "watch: 0 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 655 headlines from 30 feeds (21 owners), 26 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-milwaukee-attack",
+  "trend radar errors: ['google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']"
  ]
 }
