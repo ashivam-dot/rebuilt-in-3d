@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T13:41:36+00:00",
+ "at": "2026-12-13T14:27:11+00:00",
  "quakes": [],
  "trending": [
   {
@@ -60,7 +60,7 @@
    "views": 41858,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-13T13:41:36.714161+00:00",
+   "news_at": "2026-12-13T14:27:11.939765+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -88,7 +88,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T13:19:17+00:00",
+   "news_at": "2026-12-13T13:54:03+00:00",
    "owners": [
     "France Médias Monde",
     "SCMP Group",
@@ -158,7 +158,7 @@
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T13:19:17+00:00"
+     "at": "2026-12-13T13:54:03+00:00"
     },
     {
      "title": "Serbia mourns as factory explosions death toll rises to 13",
@@ -332,6 +332,83 @@
    "article": null
   },
   {
+   "id": "nw-20261213-serbia-explosion",
+   "qid": null,
+   "title": "Serbia: Death toll from factory blast rises to 13",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "news_at": "2026-12-13T13:43:29+00:00",
+   "owners": [
+    "BBC",
+    "France Médias Monde",
+    "NDTV"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Smoke rises from site of Serbia blast as cause remains unclear",
+    "Serbia: Death toll from factory blast rises to 13",
+    "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured"
+   ],
+   "places": [
+    "Death",
+    "factory",
+    "Count"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Serbia: Death toll from factory blast rises to 13",
+     "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T13:43:09+00:00"
+    },
+    {
+     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+     "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T10:38:08+00:00"
+    },
+    {
+     "title": "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured",
+     "url": "https://www.ndtv.com/world-news/serbia-factory-blast-death-count-rises-to-13-over-1-800-injured-12458331#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T13:43:29+00:00"
+    }
+   ],
+   "via": [
+    "outlet:BBC",
+    "outlet:France Médias Monde",
+    "outlet:NDTV"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q1517888",
    "title": "Al Leong",
    "fame": 48901,
@@ -491,48 +568,166 @@
  "hazards": [],
  "candidates": [
   {
-   "qid": "Q454088",
-   "title": "Lee Majors",
-   "fame": 25000,
+   "id": "nw-20261213-serbia-explosion",
+   "qid": null,
+   "title": "Serbia: Death toll from factory blast rises to 13",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "news_at": "2026-12-13T13:43:29+00:00",
+   "owners": [
+    "BBC",
+    "France Médias Monde",
+    "NDTV"
+   ],
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-13T13:09:07+00:00",
    "headlines": [
-    "Lee Majors dead at 87"
+    "Smoke rises from site of Serbia blast as cause remains unclear",
+    "Serbia: Death toll from factory blast rises to 13",
+    "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured"
+   ],
+   "places": [
+    "Death",
+    "factory",
+    "Count"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
    ],
    "region": "world",
-   "via": [
-    "google-news:Lee Majors dead at 87",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "Fox Corporation"
-   ],
+   "india_link": false,
+   "label_hi": null,
    "reports": [
     {
-     "title": "Lee Majors dead at 87",
-     "url": "https://www.foxnews.com/us/lee-majors-dead-87",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
+     "title": "Serbia: Death toll from factory blast rises to 13",
+     "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-13T13:09:07+00:00"
+     "at": "2026-12-13T13:43:09+00:00"
+    },
+    {
+     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+     "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T10:38:08+00:00"
+    },
+    {
+     "title": "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured",
+     "url": "https://www.ndtv.com/world-news/serbia-factory-blast-death-count-rises-to-13-over-1-800-injured-12458331#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T13:43:29+00:00"
     }
    ],
-   "id": "wk-Q454088",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-12"
+   "via": [
+    "outlet:BBC",
+    "outlet:France Médias Monde",
+    "outlet:NDTV"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261213-serbia-explosion",
+   "qid": null,
+   "title": "Serbia: Death toll from factory blast rises to 13",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "news_at": "2026-12-13T13:43:29+00:00",
+   "owners": [
+    "BBC",
+    "France Médias Monde",
+    "NDTV"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Smoke rises from site of Serbia blast as cause remains unclear",
+    "Serbia: Death toll from factory blast rises to 13",
+    "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured"
+   ],
+   "places": [
+    "Death",
+    "factory",
+    "Count"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Serbia: Death toll from factory blast rises to 13",
+     "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T13:43:09+00:00"
+    },
+    {
+     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+     "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T10:38:08+00:00"
+    },
+    {
+     "title": "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured",
+     "url": "https://www.ndtv.com/world-news/serbia-factory-blast-death-count-rises-to-13-over-1-800-injured-12458331#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T13:43:29+00:00"
+    }
+   ],
+   "via": [
+    "outlet:BBC",
+    "outlet:France Médias Monde",
+    "outlet:NDTV"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
  "outlets": {
   "headlines": 647,
   "feeds": 29,
   "owners": 21,
-  "matched": 27,
-  "corroborated": 2
+  "matched": 29,
+  "corroborated": 3
  },
  "emerging": [
   {
@@ -543,7 +738,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T13:19:17+00:00",
+   "news_at": "2026-12-13T13:54:03+00:00",
    "owners": [
     "France Médias Monde",
     "SCMP Group",
@@ -613,7 +808,7 @@
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T13:19:17+00:00"
+     "at": "2026-12-13T13:54:03+00:00"
     },
     {
      "title": "Serbia mourns as factory explosions death toll rises to 13",
@@ -765,7 +960,84 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261213-serbia-explosion",
+   "qid": null,
+   "title": "Serbia: Death toll from factory blast rises to 13",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "news_at": "2026-12-13T13:43:29+00:00",
+   "owners": [
+    "BBC",
+    "France Médias Monde",
+    "NDTV"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Smoke rises from site of Serbia blast as cause remains unclear",
+    "Serbia: Death toll from factory blast rises to 13",
+    "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured"
+   ],
+   "places": [
+    "Death",
+    "factory",
+    "Count"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Serbia: Death toll from factory blast rises to 13",
+     "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T13:43:09+00:00"
+    },
+    {
+     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+     "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T10:38:08+00:00"
+    },
+    {
+     "title": "Serbia Factory Blast Death Count Rises To 13, Over 1,800 Injured",
+     "url": "https://www.ndtv.com/world-news/serbia-factory-blast-death-count-rises-to-13-over-1-800-injured-12458331#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T13:43:29+00:00"
+    }
+   ],
+   "via": [
+    "outlet:BBC",
+    "outlet:France Médias Monde",
+    "outlet:NDTV"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 647 headlines from 29 feeds (21 owners), 27 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion"
+ "outlet_note": "outlets: 647 headlines from 29 feeds (21 owners), 29 matched to articles, 3 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion, nw-20261213-serbia-explosion"
 }
