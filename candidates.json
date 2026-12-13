@@ -1,28 +1,72 @@
 {
- "at": "2026-12-13T18:11:24+00:00",
+ "at": "2026-12-13T18:41:30+00:00",
  "quakes": [],
  "trending": [
   {
+   "qid": "Q142511293",
+   "title": "2026 Barič explosions",
+   "fame": 166858,
+   "views": 41858,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-13T18:41:30.380259+00:00",
+   "headlines": [
+    "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-12",
+    "wikipedia-current-events-2026-12-12",
+    "wikipedia-current-events-2026-12-13",
+    "google-news:Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
+    "outlet:Euronews"
+   ],
+   "owners": [
+    "Euronews"
+   ],
+   "reports": [
+    {
+     "title": "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
+     "url": "https://www.euronews.com/video/2026/12/13/serbia-smoke-still-rises-over-baric-a-day-after-blasts-kill-13-and-injure-1800",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-13T14:48:14+00:00"
+    }
+   ],
+   "id": "wk-Q142511293",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "coords": [
+    44.65694444,
+    20.26194444
+   ],
+   "has_coords": true
+  },
+  {
    "qid": "Q454088",
    "title": "Lee Majors",
-   "fame": 300500,
+   "fame": 150500,
    "views": 0,
    "traffic": 500,
-   "news": 300000,
+   "news": 150000,
    "news_at": "2026-12-13T16:43:12+00:00",
    "headlines": [
-    "Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87",
-    "Lee Majors obituary",
     "TV actor Lee Majors dies aged 87",
     "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
-    "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87"
+    "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87",
+    "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
+    "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died"
    ],
    "region": "world",
    "via": [
     "google-trends-IN:lee majors",
-    "google-news:Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87",
-    "google-news:Lee Majors obituary",
     "google-news:TV actor Lee Majors dies aged 87",
+    "google-news:Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
+    "google-news:Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87",
     "outlet:BBC",
     "outlet:Guardian Media Group",
     "outlet:SCMP Group",
@@ -104,50 +148,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-12"
-  },
-  {
-   "qid": "Q142511293",
-   "title": "2026 Barič explosions",
-   "fame": 166858,
-   "views": 41858,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-13T18:11:24.701221+00:00",
-   "headlines": [
-    "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-12",
-    "wikipedia-current-events-2026-12-12",
-    "wikipedia-current-events-2026-12-13",
-    "google-news:Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
-    "outlet:Euronews"
-   ],
-   "owners": [
-    "Euronews"
-   ],
-   "reports": [
-    {
-     "title": "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
-     "url": "https://www.euronews.com/video/2026/12/13/serbia-smoke-still-rises-over-baric-a-day-after-blasts-kill-13-and-injure-1800",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-13T14:48:14+00:00"
-    }
-   ],
-   "id": "wk-Q142511293",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "coords": [
-    44.65694444,
-    20.26194444
-   ],
-   "has_coords": true
   },
   {
    "qid": "Q142495178",
@@ -475,8 +475,17 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.5 h ago, 182 people)",
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f54705f543",
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 665,
+  "headlines": 668,
   "feeds": 29,
   "owners": 21,
   "matched": 30,
@@ -605,5 +614,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 665 headlines from 29 feeds (21 owners), 30 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261212-serbia-explosion"
+ "outlet_note": "outlets: 668 headlines from 29 feeds (21 owners), 30 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261212-serbia-explosion",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f545da3a540>, 'Co"
 }
