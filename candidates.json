@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T14:56:43+00:00",
+ "at": "2026-12-13T15:04:46+00:00",
  "quakes": [],
  "trending": [
   {
@@ -60,7 +60,7 @@
    "views": 41858,
    "traffic": 0,
    "news": 25000,
-   "news_at": "2026-12-13T14:56:43.266480+00:00",
+   "news_at": "2026-12-13T15:04:46.064650+00:00",
    "headlines": [
     "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800"
    ],
@@ -105,7 +105,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T14:42:54+00:00",
+   "news_at": "2026-12-13T15:01:10+00:00",
    "owners": [
     "France Médias Monde",
     "SCMP Group",
@@ -168,14 +168,14 @@
      "at": "2026-12-12T11:33:13+00:00"
     },
     {
-     "title": "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people",
+     "title": "Serbia begins three days of mourning after factory explosion kills 13 and injures over 1,700 people",
      "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
      "outlet": "The Independent",
      "outlet_hi": "द इंडिपेंडेंट",
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T14:42:54+00:00"
+     "at": "2026-12-13T15:01:10+00:00"
     },
     {
      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
@@ -185,7 +185,7 @@
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T14:34:59+00:00"
+     "at": "2026-12-13T14:45:20+00:00"
     },
     {
      "title": "Serbia mourns as factory explosions death toll rises to 13",
@@ -584,11 +584,14 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 500 (used the list from 0.1 h ago, 182 people)"
+ ],
  "outlets": {
-  "headlines": 649,
+  "headlines": 650,
   "feeds": 29,
   "owners": 21,
-  "matched": 30,
+  "matched": 27,
   "corroborated": 3
  },
  "emerging": [
@@ -600,7 +603,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T14:42:54+00:00",
+   "news_at": "2026-12-13T15:01:10+00:00",
    "owners": [
     "France Médias Monde",
     "SCMP Group",
@@ -663,14 +666,14 @@
      "at": "2026-12-12T11:33:13+00:00"
     },
     {
-     "title": "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people",
+     "title": "Serbia begins three days of mourning after factory explosion kills 13 and injures over 1,700 people",
      "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
      "outlet": "The Independent",
      "outlet_hi": "द इंडिपेंडेंट",
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T14:42:54+00:00"
+     "at": "2026-12-13T15:01:10+00:00"
     },
     {
      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
@@ -680,7 +683,7 @@
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T14:34:59+00:00"
+     "at": "2026-12-13T14:45:20+00:00"
     },
     {
      "title": "Serbia mourns as factory explosions death toll rises to 13",
@@ -901,5 +904,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 649 headlines from 29 feeds (21 owners), 30 matched to articles, 3 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion, nw-20261213-serbia-explosion"
+ "outlet_note": "outlets: 650 headlines from 29 feeds (21 owners), 27 matched to articles, 3 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion, nw-20261213-serbia-explosion"
 }
