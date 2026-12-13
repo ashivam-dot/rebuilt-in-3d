@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T09:40:32+00:00",
+ "at": "2026-12-13T10:10:24+00:00",
  "quakes": [],
  "trending": [
   {
@@ -32,7 +32,7 @@
    "views": 41858,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-13T09:40:32.401831+00:00",
+   "news_at": "2026-12-13T10:10:24.480413+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -212,7 +212,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T09:26:58+00:00",
+   "news_at": "2026-12-13T09:54:22+00:00",
    "owners": [
     "BBC",
     "France Médias Monde",
@@ -278,7 +278,7 @@
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T09:26:58+00:00"
+     "at": "2026-12-13T09:54:22+00:00"
     }
    ],
    "via": [
@@ -299,8 +299,8 @@
    "date": "2026-12-12",
    "news_at": "2026-12-13T03:25:20+00:00",
    "owners": [
-    "NPR",
     "Guardian Media Group",
+    "NPR",
     "Al Jazeera Media Network"
    ],
    "fame": 75000,
@@ -308,7 +308,6 @@
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
     "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
     "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
     "Trump says Milwaukee mosque shooting ‘terrible thing’"
@@ -335,16 +334,6 @@
      "at": "2026-12-13T03:02:46+00:00"
     },
     {
-     "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
-     "url": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T12:40:44+00:00"
-    },
-    {
      "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
      "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
      "outlet": "Al Jazeera",
@@ -366,8 +355,8 @@
     }
    ],
    "via": [
-    "outlet:NPR",
     "outlet:Guardian Media Group",
+    "outlet:NPR",
     "outlet:Al Jazeera Media Network"
    ],
    "emerging": true,
@@ -492,18 +481,38 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-05"
+  },
+  {
+   "qid": "Q125517185",
+   "title": "Frehiwot Gesese",
+   "fame": 100,
+   "views": 0,
+   "traffic": 100,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "google-trends-GB:femicide"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q125517185",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-06"
   }
  ],
  "hazards": [],
  "candidates": [],
  "trend_errors": [
-  "wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 175 people)"
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f5cb9001c7"
  ],
  "outlets": {
-  "headlines": 647,
+  "headlines": 645,
   "feeds": 30,
   "owners": 21,
-  "matched": 25,
+  "matched": 21,
   "corroborated": 3
  },
  "emerging": [
@@ -622,7 +631,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T09:26:58+00:00",
+   "news_at": "2026-12-13T09:54:22+00:00",
    "owners": [
     "BBC",
     "France Médias Monde",
@@ -688,7 +697,7 @@
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T09:26:58+00:00"
+     "at": "2026-12-13T09:54:22+00:00"
     }
    ],
    "via": [
@@ -709,8 +718,8 @@
    "date": "2026-12-12",
    "news_at": "2026-12-13T03:25:20+00:00",
    "owners": [
-    "NPR",
     "Guardian Media Group",
+    "NPR",
     "Al Jazeera Media Network"
    ],
    "fame": 75000,
@@ -718,7 +727,6 @@
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
     "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
     "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
     "Trump says Milwaukee mosque shooting ‘terrible thing’"
@@ -745,16 +753,6 @@
      "at": "2026-12-13T03:02:46+00:00"
     },
     {
-     "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
-     "url": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-12T12:40:44+00:00"
-    },
-    {
      "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
      "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
      "outlet": "Al Jazeera",
@@ -776,13 +774,14 @@
     }
    ],
    "via": [
-    "outlet:NPR",
     "outlet:Guardian Media Group",
+    "outlet:NPR",
     "outlet:Al Jazeera Media Network"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 647 headlines from 30 feeds (21 owners), 25 matched to articles, 3 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-serbia-explosion, nw-20261212-milwaukee-attack"
+ "outlet_note": "outlets: 645 headlines from 30 feeds (21 owners), 21 matched to articles, 3 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbian-explosion, nw-20261212-serbia-explosion, nw-20261212-milwaukee-attack",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f5ca6661c70>, 'Co"
 }
