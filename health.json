@@ -1,12 +1,13 @@
 {
- "at": "2026-12-13T21:11:23+00:00",
+ "at": "2026-12-13T21:43:30+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 79 units today",
-  "watch: 2 candidates (0 quakes, 14 trending), 0 hazard alerts",
-  "outlets: 675 headlines from 29 feeds (21 owners), 33 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion",
-  "hold wk-Q2523966: last Short went out 0.7 h ago",
-  "hold wk-Q142495178: last Short went out 0.7 h ago",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 80 units today",
+  "watch: 2 candidates (0 quakes, 13 trending), 0 hazard alerts",
+  "outlets: 674 headlines from 29 feeds (21 owners), 36 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261212-serbia-explosion",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fcd397fd70\"]",
+  "hold wk-Q2523966: last Short went out 1.3 h ago",
+  "hold wk-Q142495178: last Short went out 1.3 h ago",
   "ad-suitability x0.85 (attack, not breaking): wk-Q142495178"
  ]
 }
