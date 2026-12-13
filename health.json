@@ -1,14 +1,19 @@
 {
- "at": "2026-12-13T22:11:16+00:00",
+ "at": "2026-12-13T22:41:04+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 81 units today",
-  "watch: 4 candidates (0 quakes, 15 trending), 0 hazard alerts",
-  "outlets: 677 headlines from 29 feeds (21 owners), 42 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion, nw-20261213-milwaukee-attack",
-  "hold wk-Q2523966: last Short went out 1.7 h ago",
-  "hold nw-20261213-milwaukee-attack: last Short went out 1.7 h ago",
-  "hold nw-20261213-milwaukee-attack: last Short went out 1.7 h ago",
-  "hold wk-Q142495178: last Short went out 1.7 h ago",
-  "ad-suitability x0.85 (attack, not breaking): nw-20261213-milwaukee-attack, nw-20261213-milwaukee-attack, wk-Q142495178"
- ]
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 82 units today",
+  "watch: 3 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 668 headlines from 29 feeds (21 owners), 41 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion",
+  "ad-suitability x0.85 (attack, not breaking): wk-Q142495178",
+  "skip wk-Q2523966: gate: no photo on Wikimedia Commons shows Deen Castronovo's face (a tribute needs one)",
+  "published wk-Q128529: https://www.youtube.com/shorts/ShOXPIFalPE"
+ ],
+ "published": {
+  "video_id": "ShOXPIFalPE",
+  "url": "https://www.youtube.com/shorts/ShOXPIFalPE",
+  "title": "Paul Martin, Former Prime Minister of Canada, Dies at 88",
+  "privacy": "public",
+  "synthetic_declared": true
+ }
 }
