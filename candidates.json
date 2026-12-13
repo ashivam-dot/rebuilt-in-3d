@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T00:09:10+00:00",
+ "at": "2026-12-13T00:40:01+00:00",
  "quakes": [],
  "trending": [
   {
@@ -29,16 +29,16 @@
    "views": 36655,
    "traffic": 0,
    "news": 175000,
-   "news_at": "2026-12-12T22:37:02+00:00",
+   "news_at": "2026-12-12T17:25:37+00:00",
    "headlines": [
-    "Ethel Caterham, World’s Oldest Person, Dies at 117",
+    "Ethel Caterham, the world's oldest person, dies at 117",
     "Ethel Caterham, world's oldest person, dies at 117",
     "World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-11",
-    "google-news:Ethel Caterham, World’s Oldest Person, Dies at 117",
+    "google-news:Ethel Caterham, the world's oldest person, dies at 117",
     "google-news:Ethel Caterham, world's oldest person, dies at 117",
     "google-news:World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
     "outlet:Deutsche Welle",
@@ -94,49 +94,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
-  },
-  {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "fame": 150000,
-   "views": 0,
-   "traffic": 0,
-   "news": 150000,
-   "news_at": "2026-12-12T23:35:36+00:00",
-   "headlines": [
-    "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
-    "Trump condemns Milwaukee mosque shooting"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
-    "google-news:Trump condemns Milwaukee mosque shooting",
-    "outlet:Al Jazeera Media Network"
-   ],
-   "owners": [
-    "Al Jazeera Media Network"
-   ],
-   "reports": [
-    {
-     "title": "Trump condemns Milwaukee mosque shooting",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-12T23:35:36+00:00"
-    }
-   ],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.11055556,
-    -87.95
-   ],
-   "has_coords": true
   },
   {
    "id": "nw-20261212-serbian-explosion",
@@ -270,6 +227,55 @@
    "article": null
   },
   {
+   "qid": "Q1517888",
+   "title": "Al Leong",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-12T17:32:00+00:00",
+   "headlines": [
+    "Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1517888",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-10"
+  },
+  {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee Islamic Dawa Center shooting",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-13T00:15:00+00:00",
+   "headlines": [
+    "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.11055556,
+    -87.95
+   ],
+   "has_coords": true
+  },
+  {
    "id": "nw-20261211-milwaukee-attack",
    "qid": null,
    "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
@@ -277,14 +283,15 @@
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "news_at": "2026-12-12T15:31:01+00:00",
+   "news_at": "2026-12-12T23:35:36+00:00",
    "owners": [
     "NPR",
     "Guardian Media Group",
-    "Bennett, Coleman & Co."
+    "Bennett, Coleman & Co.",
+    "Al Jazeera Media Network"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -328,6 +335,16 @@
      "at": "2026-12-12T00:14:00+00:00"
     },
     {
+     "title": "Trump condemns Milwaukee mosque shooting",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-12T23:35:36+00:00"
+    },
+    {
      "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
      "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
      "outlet": "The Guardian",
@@ -361,7 +378,8 @@
    "via": [
     "outlet:NPR",
     "outlet:Guardian Media Group",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Al Jazeera Media Network"
    ],
    "emerging": true,
    "article": null
@@ -495,10 +513,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 697,
+  "headlines": 700,
   "feeds": 30,
   "owners": 21,
-  "matched": 43,
+  "matched": 38,
   "corroborated": 3
  },
  "emerging": [
@@ -641,14 +659,15 @@
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "news_at": "2026-12-12T15:31:01+00:00",
+   "news_at": "2026-12-12T23:35:36+00:00",
    "owners": [
     "NPR",
     "Guardian Media Group",
-    "Bennett, Coleman & Co."
+    "Bennett, Coleman & Co.",
+    "Al Jazeera Media Network"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -692,6 +711,16 @@
      "at": "2026-12-12T00:14:00+00:00"
     },
     {
+     "title": "Trump condemns Milwaukee mosque shooting",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-12T23:35:36+00:00"
+    },
+    {
      "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
      "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
      "outlet": "The Guardian",
@@ -725,11 +754,12 @@
    "via": [
     "outlet:NPR",
     "outlet:Guardian Media Group",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Al Jazeera Media Network"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 697 headlines from 30 feeds (21 owners), 43 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbian-explosion, nw-20261211-milwaukee-attack"
+ "outlet_note": "outlets: 700 headlines from 30 feeds (21 owners), 38 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbian-explosion, nw-20261211-milwaukee-attack"
 }
