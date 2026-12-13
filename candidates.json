@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T00:40:01+00:00",
+ "at": "2026-12-13T01:09:54+00:00",
  "quakes": [],
  "trending": [
   {
@@ -29,16 +29,16 @@
    "views": 36655,
    "traffic": 0,
    "news": 175000,
-   "news_at": "2026-12-12T17:25:37+00:00",
+   "news_at": "2026-12-12T22:37:02+00:00",
    "headlines": [
-    "Ethel Caterham, the world's oldest person, dies at 117",
+    "Ethel Caterham, World’s Oldest Person, Dies at 117",
     "Ethel Caterham, world's oldest person, dies at 117",
     "World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-11",
-    "google-news:Ethel Caterham, the world's oldest person, dies at 117",
+    "google-news:Ethel Caterham, World’s Oldest Person, Dies at 117",
     "google-news:Ethel Caterham, world's oldest person, dies at 117",
     "google-news:World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
     "outlet:Deutsche Welle",
@@ -233,13 +233,13 @@
    "views": 0,
    "traffic": 0,
    "news": 125000,
-   "news_at": "2026-12-12T17:32:00+00:00",
+   "news_at": "2026-12-12T18:38:00+00:00",
    "headlines": [
-    "Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74"
+    "Al Leong death: Hollywood bad guy and Die Hard star dies aged 74"
    ],
    "region": "world",
    "via": [
-    "google-news:Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74"
+    "google-news:Al Leong death: Hollywood bad guy and Die Hard star dies aged 74"
    ],
    "owners": [],
    "reports": [],
@@ -247,33 +247,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
-  },
-  {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-13T00:15:00+00:00",
-   "headlines": [
-    "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.11055556,
-    -87.95
-   ],
-   "has_coords": true
   },
   {
    "id": "nw-20261211-milwaukee-attack",
@@ -383,6 +356,85 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee Islamic Dawa Center shooting",
+   "fame": 75000,
+   "views": 0,
+   "traffic": 0,
+   "news": 75000,
+   "news_at": "2026-12-13T00:24:14+00:00",
+   "headlines": [
+    "Community honors volunteer security guard killed in attack at Islamic center",
+    "Milwaukee Islamic center comes together after targeted shooting",
+    "What we know about the deadly Milwaukee Islamic Da’wa Center shooting"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Community honors volunteer security guard killed in attack at Islamic center",
+    "google-news:Milwaukee Islamic center comes together after targeted shooting",
+    "google-news:What we know about the deadly Milwaukee Islamic Da’wa Center shooting",
+    "outlet:Disney (ABC News)",
+    "outlet:Paramount (CBS)",
+    "outlet:NBCUniversal"
+   ],
+   "owners": [
+    "Disney (ABC News)",
+    "Paramount (CBS)",
+    "NBCUniversal"
+   ],
+   "reports": [
+    {
+     "title": "Community honors volunteer security guard killed in attack at Islamic center",
+     "url": "https://abcnews.com/US/milwaukee-muslim-community-honors-21-year-volunteer-security/story?id=138876098",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-13T00:24:14+00:00"
+    },
+    {
+     "title": "Milwaukee Islamic center comes together after targeted shooting",
+     "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-12T21:24:00+00:00"
+    },
+    {
+     "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
+     "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-12T18:42:24+00:00"
+    },
+    {
+     "title": "What we know about the deadly Milwaukee Islamic Da’wa Center shooting",
+     "url": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-12T01:57:09+00:00"
+    }
+   ],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.11055556,
+    -87.95
+   ],
+   "has_coords": true
   },
   {
    "qid": "Q142511293",
@@ -512,12 +564,15 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fa8e3df492"
+ ],
  "outlets": {
   "headlines": 700,
   "feeds": 30,
   "owners": 21,
-  "matched": 38,
-  "corroborated": 3
+  "matched": 35,
+  "corroborated": 4
  },
  "emerging": [
   {
@@ -761,5 +816,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 700 headlines from 30 feeds (21 owners), 38 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbian-explosion, nw-20261211-milwaukee-attack"
+ "outlet_note": "outlets: 700 headlines from 30 feeds (21 owners), 35 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbian-explosion, nw-20261211-milwaukee-attack",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fa8d11a5d60>, 'Co"
 }
