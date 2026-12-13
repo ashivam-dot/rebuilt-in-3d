@@ -1,7 +1,35 @@
 {
- "at": "2026-12-13T12:40:07+00:00",
+ "at": "2026-12-13T13:12:37+00:00",
  "quakes": [],
  "trending": [
+  {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee Islamic Dawa Center shooting",
+   "fame": 204982,
+   "views": 79982,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-12T20:05:43+00:00",
+   "headlines": [
+    "What we know about the deadly shooting at an Islamic centre in Milwaukee"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-12",
+    "google-news:What we know about the deadly shooting at an Islamic centre in Milwaukee"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.11055556,
+    -87.95
+   ],
+   "has_coords": true
+  },
   {
    "qid": "Q124608566",
    "title": "Ethel Caterham",
@@ -26,36 +54,13 @@
    "date": "2026-12-10"
   },
   {
-   "qid": "Q1517888",
-   "title": "Al Leong",
-   "fame": 173901,
-   "views": 48901,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-12T20:08:00+00:00",
-   "headlines": [
-    "'Die Hard' actor and martial artist Al Leong dies at 74 due to complications after a stroke"
-   ],
-   "region": "india",
-   "via": [
-    "wikipedia-top-2026-12-12",
-    "google-news:'Die Hard' actor and martial artist Al Leong dies at 74 due to complications after a stroke"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1517888",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-10"
-  },
-  {
    "qid": "Q142511293",
    "title": "2026 Barič explosion",
    "fame": 141858,
    "views": 41858,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-13T12:40:07.287389+00:00",
+   "news_at": "2026-12-13T13:12:37.777427+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -83,7 +88,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T12:30:07+00:00",
+   "news_at": "2026-12-13T12:48:26+00:00",
    "owners": [
     "France Médias Monde",
     "SCMP Group",
@@ -153,7 +158,7 @@
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T12:30:07+00:00"
+     "at": "2026-12-13T12:48:26+00:00"
     },
     {
      "title": "Serbia mourns as factory explosions death toll rises to 13",
@@ -215,31 +220,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
-  },
-  {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "fame": 79982,
-   "views": 79982,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-12"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.11055556,
-    -87.95
-   ],
-   "has_coords": true
   },
   {
    "id": "nw-20261212-serbian-explosion",
@@ -337,6 +317,26 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q1517888",
+   "title": "Al Leong",
+   "fame": 48901,
+   "views": 48901,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-12"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1517888",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-10"
   },
   {
    "qid": "Q5325563",
@@ -441,14 +441,11 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 178 people)"
- ],
  "outlets": {
-  "headlines": 652,
+  "headlines": 647,
   "feeds": 29,
   "owners": 21,
-  "matched": 32,
+  "matched": 28,
   "corroborated": 2
  },
  "emerging": [
@@ -460,7 +457,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-12",
-   "news_at": "2026-12-13T12:30:07+00:00",
+   "news_at": "2026-12-13T12:48:26+00:00",
    "owners": [
     "France Médias Monde",
     "SCMP Group",
@@ -530,7 +527,7 @@
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-13T12:30:07+00:00"
+     "at": "2026-12-13T12:48:26+00:00"
     },
     {
      "title": "Serbia mourns as factory explosions death toll rises to 13",
@@ -671,5 +668,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 652 headlines from 29 feeds (21 owners), 32 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion"
+ "outlet_note": "outlets: 647 headlines from 29 feeds (21 owners), 28 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261212-serbia-explosion, nw-20261212-serbian-explosion"
 }
