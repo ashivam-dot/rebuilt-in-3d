@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T23:15:22+00:00",
+ "at": "2026-12-14T23:23:35+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,16 +9,16 @@
    "views": 735726,
    "traffic": 0,
    "news": 175000,
-   "news_at": "2026-12-14T14:00:00+00:00",
+   "news_at": "2026-12-14T10:32:00+00:00",
    "headlines": [
-    "Lee Majors’s Rustic Ranch Felt Like a Classic Western Film",
+    "‘I’m having a hard time’: Lindsay Wagner’s emotional farewell to Lee Majors",
     "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
     "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-13",
-    "google-news:Lee Majors’s Rustic Ranch Felt Like a Classic Western Film",
+    "google-news:‘I’m having a hard time’: Lindsay Wagner’s emotional farewell to Lee Majors",
     "google-news:Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
     "google-news:Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
     "outlet:Paramount (CBS)",
@@ -132,6 +132,62 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-13"
+  },
+  {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee mosque shooting",
+   "fame": 247442,
+   "views": 72442,
+   "traffic": 0,
+   "news": 175000,
+   "news_at": "2026-12-14T15:13:50+00:00",
+   "headlines": [
+    "MAGA world turns on the 2nd Amendment after armed guard at Milwaukee Islamic center stops Nazi gunman’s rampage",
+    "Milwaukee Islamic center comes together after targeted shooting"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-13",
+    "google-news:MAGA world turns on the 2nd Amendment after armed guard at Milwaukee Islamic center stops Nazi gunman’s rampage",
+    "google-news:Milwaukee Islamic center comes together after targeted shooting",
+    "outlet:Independent Digital News",
+    "outlet:Paramount (CBS)"
+   ],
+   "owners": [
+    "Independent Digital News",
+    "Paramount (CBS)"
+   ],
+   "reports": [
+    {
+     "title": "MAGA world turns on the 2nd Amendment after armed guard at Milwaukee Islamic center stops Nazi gunman’s rampage",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/gun-rights-maga-milwaukee-shooting-b3102357.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-14T15:13:50+00:00"
+    },
+    {
+     "title": "Milwaukee Islamic center comes together after targeted shooting",
+     "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-14T02:20:29+00:00"
+    }
+   ],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.11055556,
+    -87.95
+   ],
+   "has_coords": true
   },
   {
    "qid": "Q2523966",
@@ -314,62 +370,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
-  },
-  {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee mosque shooting",
-   "fame": 122442,
-   "views": 72442,
-   "traffic": 0,
-   "news": 50000,
-   "news_at": "2026-12-14T15:13:50+00:00",
-   "headlines": [
-    "MAGA world turns on the 2nd Amendment after armed guard at Milwaukee Islamic center stops Nazi gunman’s rampage",
-    "Milwaukee Islamic center comes together after targeted shooting"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-13",
-    "google-news:MAGA world turns on the 2nd Amendment after armed guard at Milwaukee Islamic center stops Nazi gunman’s rampage",
-    "google-news:Milwaukee Islamic center comes together after targeted shooting",
-    "outlet:Independent Digital News",
-    "outlet:Paramount (CBS)"
-   ],
-   "owners": [
-    "Independent Digital News",
-    "Paramount (CBS)"
-   ],
-   "reports": [
-    {
-     "title": "MAGA world turns on the 2nd Amendment after armed guard at Milwaukee Islamic center stops Nazi gunman’s rampage",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/gun-rights-maga-milwaukee-shooting-b3102357.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-14T15:13:50+00:00"
-    },
-    {
-     "title": "Milwaukee Islamic center comes together after targeted shooting",
-     "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-14T02:20:29+00:00"
-    }
-   ],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.11055556,
-    -87.95
-   ],
-   "has_coords": true
   },
   {
    "qid": "Q142511293",
@@ -572,12 +572,12 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 772,
+  "headlines": 774,
   "feeds": 29,
   "owners": 21,
-  "matched": 56,
+  "matched": 55,
   "corroborated": 5
  },
  "emerging": [],
- "outlet_note": "outlets: 772 headlines from 29 feeds (21 owners), 56 matched to articles, 5 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 774 headlines from 29 feeds (21 owners), 55 matched to articles, 5 candidates with 2+ owners, 0 nw- stories (on)"
 }
