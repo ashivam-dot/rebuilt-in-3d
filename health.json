@@ -1,10 +1,12 @@
 {
- "at": "2026-12-14T08:15:37+00:00",
+ "at": "2026-12-14T08:42:32+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 1 units today",
-  "watch: 0 candidates (0 quakes, 14 trending), 0 hazard alerts",
-  "outlets: 653 headlines from 29 feeds (20 owners), 44 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261213-bengal-explosion, nw-20261213-serbia-explosion",
-  "trend radar errors: ['outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss']"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 2 units today",
+  "watch: 1 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 652 headlines from 29 feeds (20 owners), 40 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261213-bengal-explosion, nw-20261213-serbia-explosion",
+  "trend radar errors: ['outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss']",
+  "skip wk-Q7173098: gate: only 3 usable photos of Peter Butler on Wikimedia Commons (want 4)",
+  "nothing eligible to publish"
  ]
 }

@@ -1,21 +1,21 @@
 {
- "at": "2026-12-14T08:15:37+00:00",
+ "at": "2026-12-14T08:42:33+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q454088",
    "title": "Lee Majors",
-   "fame": 985726,
+   "fame": 960726,
    "views": 735726,
    "traffic": 0,
-   "news": 250000,
+   "news": 225000,
    "news_at": "2026-12-14T02:20:57+00:00",
    "headlines": [
     "Lee Majors, star of The Six Million Dollar Man, dies aged 87",
     "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
     "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
-    "TV actor Lee Majors dies aged 87",
-    "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87"
+    "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
+    "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died"
    ],
    "region": "world",
    "via": [
@@ -25,14 +25,12 @@
     "google-news:Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
     "outlet:Paramount (CBS)",
     "outlet:NBCUniversal",
-    "outlet:BBC",
     "outlet:Guardian Media Group",
     "outlet:NPR"
    ],
    "owners": [
     "Paramount (CBS)",
     "NBCUniversal",
-    "BBC",
     "Guardian Media Group",
     "NPR"
    ],
@@ -66,16 +64,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-13T22:15:01+00:00"
-    },
-    {
-     "title": "TV actor Lee Majors dies aged 87",
-     "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-13T16:43:12+00:00"
     },
     {
      "title": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
@@ -159,10 +147,10 @@
   {
    "qid": "Q128529",
    "title": "Paul Martin",
-   "fame": 322922,
+   "fame": 222922,
    "views": 47922,
    "traffic": 0,
-   "news": 275000,
+   "news": 175000,
    "news_at": "2026-12-14T07:35:58+00:00",
    "headlines": [
     "Canada's former Prime Minister Paul Martin dies aged 88",
@@ -473,25 +461,27 @@
   {
    "id": "nw-20261213-serbia-explosion",
    "qid": null,
-   "title": "Serbia begins three days of mourning after factory explosion kills 14 and injures over 1,700 people",
+   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
    "name": "Serbia",
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-13",
    "news_at": "2026-12-14T02:01:00+00:00",
    "owners": [
+    "BBC",
     "Guardian Media Group",
-    "Paramount (CBS)",
-    "Independent Digital News"
+    "Paramount (CBS)"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
+    "Smoke rises from site of Serbia blast as cause remains unclear",
+    "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
     "Serbia begins three days of mourning after deadly blast at explosives factory",
-    "Latest developments after deadly factory explosions in Serbia",
-    "Serbia begins three days of mourning after factory explosion kills 14 and injures over 1,700 people"
+    "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "Latest developments after deadly factory explosions in Serbia"
    ],
    "places": [],
    "attackers": [],
@@ -505,14 +495,24 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Serbia begins three days of mourning after factory explosion kills 14 and injures over 1,700 people",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
+     "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-13T18:55:46+00:00"
+     "at": "2026-12-13T20:59:41+00:00"
+    },
+    {
+     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+     "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T10:38:08+00:00"
     },
     {
      "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
@@ -523,6 +523,16 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-13T17:15:15+00:00"
+    },
+    {
+     "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-13T15:59:39+00:00"
     },
     {
      "title": "Latest developments after deadly factory explosions in Serbia",
@@ -536,9 +546,9 @@
     }
    ],
    "via": [
+    "outlet:BBC",
     "outlet:Guardian Media Group",
-    "outlet:Paramount (CBS)",
-    "outlet:Independent Digital News"
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
@@ -646,6 +656,26 @@
    "date": "2026-12-10"
   },
   {
+   "qid": "Q7173098",
+   "title": "Peter Butler (footballer, born 1966)",
+   "fame": 15559,
+   "views": 15559,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-13"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q7173098",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-12"
+  },
+  {
    "qid": "Q132855924",
    "title": "Sarah Chihaya",
    "fame": 13373,
@@ -687,15 +717,36 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q7173098",
+   "title": "Peter Butler (footballer, born 1966)",
+   "fame": 15559,
+   "views": 15559,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-13"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q7173098",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-12"
+  }
+ ],
  "trend_errors": [
   "outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss"
  ],
  "outlets": {
-  "headlines": 653,
+  "headlines": 652,
   "feeds": 29,
   "owners": 20,
-  "matched": 44,
+  "matched": 40,
   "corroborated": 5
  },
  "emerging": [
@@ -814,25 +865,27 @@
   {
    "id": "nw-20261213-serbia-explosion",
    "qid": null,
-   "title": "Serbia begins three days of mourning after factory explosion kills 14 and injures over 1,700 people",
+   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
    "name": "Serbia",
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-13",
    "news_at": "2026-12-14T02:01:00+00:00",
    "owners": [
+    "BBC",
     "Guardian Media Group",
-    "Paramount (CBS)",
-    "Independent Digital News"
+    "Paramount (CBS)"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
+    "Smoke rises from site of Serbia blast as cause remains unclear",
+    "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
     "Serbia begins three days of mourning after deadly blast at explosives factory",
-    "Latest developments after deadly factory explosions in Serbia",
-    "Serbia begins three days of mourning after factory explosion kills 14 and injures over 1,700 people"
+    "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "Latest developments after deadly factory explosions in Serbia"
    ],
    "places": [],
    "attackers": [],
@@ -846,14 +899,24 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Serbia begins three days of mourning after factory explosion kills 14 and injures over 1,700 people",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
+     "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-13T18:55:46+00:00"
+     "at": "2026-12-13T20:59:41+00:00"
+    },
+    {
+     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+     "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-13T10:38:08+00:00"
     },
     {
      "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
@@ -864,6 +927,16 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-13T17:15:15+00:00"
+    },
+    {
+     "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-13T15:59:39+00:00"
     },
     {
      "title": "Latest developments after deadly factory explosions in Serbia",
@@ -877,13 +950,13 @@
     }
    ],
    "via": [
+    "outlet:BBC",
     "outlet:Guardian Media Group",
-    "outlet:Paramount (CBS)",
-    "outlet:Independent Digital News"
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 653 headlines from 29 feeds (20 owners), 44 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261213-bengal-explosion, nw-20261213-serbia-explosion"
+ "outlet_note": "outlets: 652 headlines from 29 feeds (20 owners), 40 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261213-bengal-explosion, nw-20261213-serbia-explosion"
 }
