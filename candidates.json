@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T05:38:23+00:00",
+ "at": "2026-12-14T06:12:03+00:00",
  "quakes": [],
  "trending": [
   {
@@ -12,7 +12,7 @@
    "news_at": "2026-12-14T02:20:57+00:00",
    "headlines": [
     "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87",
-    "Lee Majors obituary",
+    "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
     "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
     "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
     "TV actor Lee Majors dies aged 87"
@@ -21,7 +21,7 @@
    "via": [
     "wikipedia-top-2026-12-13",
     "google-news:Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87",
-    "google-news:Lee Majors obituary",
+    "google-news:Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
     "google-news:Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
     "outlet:Paramount (CBS)",
     "outlet:NBCUniversal",
@@ -169,56 +169,12 @@
    "date": "2026-12-12"
   },
   {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee mosque shooting",
-   "fame": 222442,
-   "views": 72442,
-   "traffic": 0,
-   "news": 150000,
-   "news_at": "2026-12-14T02:20:29+00:00",
-   "headlines": [
-    "Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot",
-    "Milwaukee Islamic center comes together after targeted shooting"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-13",
-    "google-news:Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot",
-    "google-news:Milwaukee Islamic center comes together after targeted shooting",
-    "outlet:Paramount (CBS)"
-   ],
-   "owners": [
-    "Paramount (CBS)"
-   ],
-   "reports": [
-    {
-     "title": "Milwaukee Islamic center comes together after targeted shooting",
-     "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-14T02:20:29+00:00"
-    }
-   ],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.11055556,
-    -87.95
-   ],
-   "has_coords": true
-  },
-  {
    "qid": "Q128529",
    "title": "Paul Martin",
-   "fame": 197922,
+   "fame": 297922,
    "views": 47922,
    "traffic": 0,
-   "news": 150000,
+   "news": 250000,
    "news_at": "2026-12-14T02:54:00+00:00",
    "headlines": [
     "Canada's former Prime Minister Paul Martin dies aged 88",
@@ -302,6 +258,50 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-13"
+  },
+  {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee mosque shooting",
+   "fame": 222442,
+   "views": 72442,
+   "traffic": 0,
+   "news": 150000,
+   "news_at": "2026-12-14T02:20:29+00:00",
+   "headlines": [
+    "Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot",
+    "Milwaukee Islamic center comes together after targeted shooting"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-13",
+    "google-news:Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot",
+    "google-news:Milwaukee Islamic center comes together after targeted shooting",
+    "outlet:Paramount (CBS)"
+   ],
+   "owners": [
+    "Paramount (CBS)"
+   ],
+   "reports": [
+    {
+     "title": "Milwaukee Islamic center comes together after targeted shooting",
+     "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-14T02:20:29+00:00"
+    }
+   ],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.11055556,
+    -87.95
+   ],
+   "has_coords": true
   },
   {
    "qid": "Q142511293",
@@ -912,7 +912,7 @@
   }
  ],
  "outlets": {
-  "headlines": 661,
+  "headlines": 670,
   "feeds": 29,
   "owners": 21,
   "matched": 37,
@@ -1185,5 +1185,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 661 headlines from 29 feeds (21 owners), 37 matched to articles, 6 candidates with 2+ owners, 3 nw- stories (on): nw-20261213-serbia-explosion, nw-20261213-bengal-explosion, nw-20261213-indiana-university-attack"
+ "outlet_note": "outlets: 670 headlines from 29 feeds (21 owners), 37 matched to articles, 6 candidates with 2+ owners, 3 nw- stories (on): nw-20261213-serbia-explosion, nw-20261213-bengal-explosion, nw-20261213-indiana-university-attack"
 }
