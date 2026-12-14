@@ -1,21 +1,12 @@
 {
- "at": "2026-12-14T18:30:16+00:00",
+ "at": "2026-12-14T19:16:38+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 21 units today",
-  "watch: 2 candidates (0 quakes, 14 trending), 0 hazard alerts",
-  "outlets: 712 headlines from 28 feeds (20 owners), 35 matched to articles, 5 candidates with 2+ owners, 1 nw- stories (on): nw-20261213-serbia-explosion",
-  "quiet day (no Short yet today): 2 tribute candidates: Eder Pacheco, Mike Duncan (politician)",
-  "trend radar errors: ['outlet scmp: HTTPError: HTTP 429']",
-  "skip wk-Q5337039: gate: only 1 usable photos of Eder Pacheco on Wikimedia Commons (want 4)",
-  "published wk-Q361250: https://www.youtube.com/shorts/DQZRrKsFTYE"
- ],
- "published": {
-  "video_id": "DQZRrKsFTYE",
-  "url": "https://www.youtube.com/shorts/DQZRrKsFTYE",
-  "title": "Mike Duncan, Former RNC Chairman, Dies at 75",
-  "privacy": "scheduled",
-  "publish_at": "2026-12-14T20:30:00Z",
-  "synthetic_declared": true
- }
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 22 units today",
+  "watch: 3 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 761 headlines from 29 feeds (21 owners), 34 matched to articles, 5 candidates with 2+ owners, 1 nw- stories (on): nw-20261214-serbia-explosion",
+  "hold nw-20261214-serbia-explosion: a scheduled Short goes out in 1.2 h",
+  "hold nw-20261214-serbia-explosion: a scheduled Short goes out in 1.2 h",
+  "hold wk-Q1797414: a scheduled Short goes out in 1.2 h"
+ ]
 }
