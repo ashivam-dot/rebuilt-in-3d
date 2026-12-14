@@ -1,9 +1,12 @@
 {
- "at": "2026-12-14T05:12:50+00:00",
+ "at": "2026-12-14T05:38:22+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 146 units today",
-  "watch: 0 candidates (0 quakes, 14 trending), 0 hazard alerts",
-  "outlets: 660 headlines from 29 feeds (21 owners), 38 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261213-serbia-explosion, nw-20261213-bengal-explosion"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 147 units today",
+  "watch: 2 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 661 headlines from 29 feeds (21 owners), 37 matched to articles, 6 candidates with 2+ owners, 3 nw- stories (on): nw-20261213-serbia-explosion, nw-20261213-bengal-explosion, nw-20261213-indiana-university-attack",
+  "hold nw-20261213-indiana-university-attack: outside the world window",
+  "hold nw-20261213-indiana-university-attack: outside the world window",
+  "ad-suitability x0.85 (attack, not breaking): nw-20261213-indiana-university-attack, nw-20261213-indiana-university-attack"
  ]
 }
