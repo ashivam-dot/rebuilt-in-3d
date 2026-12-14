@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T17:32:01+00:00",
+ "at": "2026-12-14T18:00:15+00:00",
  "quakes": [],
  "trending": [
   {
@@ -66,28 +66,43 @@
   {
    "qid": "Q2523966",
    "title": "Deen Castronovo",
-   "fame": 325053,
+   "fame": 350053,
    "views": 150053,
    "traffic": 0,
-   "news": 175000,
-   "news_at": "2026-12-14T14:03:13+00:00",
+   "news": 200000,
+   "news_at": "2026-12-14T17:33:51+00:00",
    "headlines": [
+    "Journey drummer Deen Castronovo suffered 'cardiac arrest' before sudden death at 62",
+    "Deen Castronovo, drummer for Journey, dies at 62",
     "Journey drummer Deen Castronovo, 62, dies after performance in Arizona",
     "Journey drummer Deen Castronovo dies following medical emergency"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-13",
+    "google-news:Journey drummer Deen Castronovo suffered 'cardiac arrest' before sudden death at 62",
+    "google-news:Deen Castronovo, drummer for Journey, dies at 62",
     "google-news:Journey drummer Deen Castronovo, 62, dies after performance in Arizona",
-    "google-news:Journey drummer Deen Castronovo dies following medical emergency",
+    "outlet:NBCUniversal",
     "outlet:Guardian Media Group",
     "outlet:Independent Digital News"
    ],
    "owners": [
+    "NBCUniversal",
     "Guardian Media Group",
     "Independent Digital News"
    ],
    "reports": [
+    {
+     "title": "Deen Castronovo, drummer for Journey, dies at 62",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/deen-castronovo-drummer-journey-dies-62-rcna614505",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-14T17:33:51+00:00"
+    },
     {
      "title": "Journey drummer Deen Castronovo, 62, dies after performance in Arizona",
      "url": "https://www.theguardian.com/us-news/2026/dec/14/journey-drummer-deen-castronovo-dies",
@@ -117,10 +132,10 @@
   {
    "qid": "Q128529",
    "title": "Paul Martin",
-   "fame": 172922,
+   "fame": 272922,
    "views": 47922,
    "traffic": 0,
-   "news": 125000,
+   "news": 225000,
    "news_at": "2026-12-14T08:50:14+00:00",
    "headlines": [
     "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
@@ -335,9 +350,9 @@
   {
    "qid": "Q142495178",
    "title": "2026 Milwaukee mosque shooting",
-   "fame": 122642,
+   "fame": 122942,
    "views": 72442,
-   "traffic": 200,
+   "traffic": 500,
    "news": 50000,
    "news_at": "2026-12-14T15:13:50+00:00",
    "headlines": [
@@ -463,7 +478,7 @@
   },
   {
    "qid": "Q142564030",
-   "title": "2026 Huining earthquake",
+   "title": "2026 Xiji earthquake",
    "fame": 50000,
    "views": 0,
    "traffic": 0,
@@ -481,8 +496,8 @@
    "category": "earthquake",
    "date": "2026-12-14",
    "coords": [
-    35.899,
-    105.405
+    35.844,
+    105.368
    ],
    "has_coords": true
   },
@@ -590,10 +605,10 @@
  "hazards": [],
  "candidates": [
   {
-   "qid": "Q1355411",
-   "title": "Sture Bergwall",
-   "fame": 6448,
-   "views": 6448,
+   "qid": "Q742010",
+   "title": "Erzsi Pásztor",
+   "fame": 2758,
+   "views": 2758,
    "traffic": 0,
    "news": 0,
    "news_at": null,
@@ -604,17 +619,60 @@
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q1355411",
+   "id": "wk-Q742010",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-12"
+  },
+  {
+   "qid": "Q118185738",
+   "title": "Serhiy Sirchenko",
+   "fame": 2048,
+   "views": 2048,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q118185738",
    "kind": "death",
    "category": "death",
    "date": "2026-12-11"
+  },
+  {
+   "qid": "Q361250",
+   "title": "Mike Duncan (politician)",
+   "fame": 1790,
+   "views": 1790,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q361250",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-09"
   }
  ],
+ "trend_errors": [
+  "outlet scmp: HTTPError: HTTP 429"
+ ],
  "outlets": {
-  "headlines": 755,
-  "feeds": 29,
-  "owners": 21,
-  "matched": 38,
+  "headlines": 707,
+  "feeds": 28,
+  "owners": 20,
+  "matched": 36,
   "corroborated": 5
  },
  "emerging": [
@@ -720,6 +778,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 755 headlines from 29 feeds (21 owners), 38 matched to articles, 5 candidates with 2+ owners, 1 nw- stories (on): nw-20261213-serbia-explosion",
- "quiet_note": "quiet day (no Short yet today): 1 tribute candidates: Sture Bergwall"
+ "outlet_note": "outlets: 707 headlines from 28 feeds (20 owners), 36 matched to articles, 5 candidates with 2+ owners, 1 nw- stories (on): nw-20261213-serbia-explosion",
+ "quiet_note": "quiet day (no Short yet today): 3 tribute candidates: Erzsi Pásztor, Serhiy Sirchenko, Mike Duncan (politician)"
 }
