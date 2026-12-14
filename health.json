@@ -1,12 +1,12 @@
 {
- "at": "2026-12-14T01:13:49+00:00",
+ "at": "2026-12-14T01:41:20+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 138 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 139 units today",
   "watch: 1 candidates (0 quakes, 14 trending), 0 hazard alerts",
-  "outlets: 660 headlines from 29 feeds (21 owners), 49 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261213-serbia-explosion",
-  "trend radar errors: ['google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
-  "hold wk-Q142495178: last Short went out 1.7 h ago",
-  "ad-suitability x0.85 (attack, not breaking): wk-Q142495178"
+  "outlets: 661 headlines from 29 feeds (21 owners), 44 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261213-serbia-explosion",
+  "ad-suitability x0.85 (attack, not breaking): wk-Q142495178",
+  "skip wk-Q142495178: gate: only 0 usable photos of 2026 Milwaukee Islamic Dawa Center shooting on Wikimedia Commons (want 4)",
+  "nothing eligible to publish"
  ]
 }
