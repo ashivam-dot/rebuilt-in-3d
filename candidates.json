@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T12:42:32+00:00",
+ "at": "2026-12-14T13:12:18+00:00",
  "quakes": [],
  "trending": [
   {
@@ -213,20 +213,21 @@
   {
    "qid": "Q5325563",
    "title": "Eamonn Holmes",
-   "fame": 171778,
+   "fame": 173778,
    "views": 21778,
-   "traffic": 0,
+   "traffic": 2000,
    "news": 150000,
-   "news_at": "2026-12-14T12:39:41+00:00",
+   "news_at": "2026-12-14T13:02:35+00:00",
    "headlines": [
     "Eamonn Holmes funeral taking place in Belfast",
-    "Eamonn Holmes funeral about 'coming home' to Belfast, mourners told"
+    "Eamonn Holmes 'never lost his connection to Belfast', priest tells mourners"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-13",
+    "google-trends-GB:eamonn holmes service belfast",
     "google-news:Eamonn Holmes funeral taking place in Belfast",
-    "google-news:Eamonn Holmes funeral about 'coming home' to Belfast, mourners told",
+    "google-news:Eamonn Holmes 'never lost his connection to Belfast', priest tells mourners",
     "outlet:BBC"
    ],
    "owners": [
@@ -234,14 +235,14 @@
    ],
    "reports": [
     {
-     "title": "Eamonn Holmes funeral about 'coming home' to Belfast, mourners told",
+     "title": "Eamonn Holmes 'never lost his connection to Belfast', priest tells mourners",
      "url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
      "outlet": "BBC",
      "outlet_hi": "बीबीसी",
      "owner": "BBC",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-14T12:39:41+00:00"
+     "at": "2026-12-14T13:02:35+00:00"
     }
    ],
    "id": "wk-Q5325563",
@@ -257,22 +258,24 @@
    "kind": "incident",
    "category": "cyberattack",
    "date": "2026-12-14",
-   "news_at": "2026-12-14T09:54:45+00:00",
+   "news_at": "2026-12-14T12:44:34+00:00",
    "owners": [
     "Guardian Media Group",
     "France Médias Monde",
     "SCMP Group",
-    "Al Jazeera Media Network"
+    "Al Jazeera Media Network",
+    "Paramount (CBS)"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "UK accuses Russia of launching major cyber-attack on energy sector",
     "UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations 'groundless'",
     "British leader accuses Russia of cyberattack on energy sector",
-    "UK accuses Russia of cyberattack on energy sector this summer"
+    "UK accuses Russia of cyberattack on energy sector this summer",
+    "U.K. accuses Russia of energy sector cyberattack"
    ],
    "places": [],
    "attackers": [],
@@ -324,13 +327,24 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-14T08:05:06+00:00"
+    },
+    {
+     "title": "U.K. accuses Russia of energy sector cyberattack",
+     "url": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-14T12:44:34+00:00"
     }
    ],
    "via": [
     "outlet:Guardian Media Group",
     "outlet:France Médias Monde",
     "outlet:SCMP Group",
-    "outlet:Al Jazeera Media Network"
+    "outlet:Al Jazeera Media Network",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
@@ -457,20 +471,30 @@
    "views": 39385,
    "traffic": 0,
    "news": 25000,
-   "news_at": "2026-12-13T14:48:14+00:00",
+   "news_at": "2026-12-14T13:11:36+00:00",
    "headlines": [
-    "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800"
+    "Serbia: Scenes of devastation as residents return to blast-hit Barič"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-13",
-    "google-news:Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
+    "google-news:Serbia: Scenes of devastation as residents return to blast-hit Barič",
     "outlet:Euronews"
    ],
    "owners": [
     "Euronews"
    ],
    "reports": [
+    {
+     "title": "Serbia: Scenes of devastation as residents return to blast-hit Barič",
+     "url": "https://www.euronews.com/video/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-14T13:11:36+00:00"
+    },
     {
      "title": "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
      "url": "https://www.euronews.com/video/2026/12/13/serbia-smoke-still-rises-over-baric-a-day-after-blasts-kill-13-and-injure-1800",
@@ -531,8 +555,11 @@
    "kind": "incident",
    "category": "earthquake",
    "date": "2026-12-14",
-   "coords": null,
-   "has_coords": false
+   "coords": [
+    35.899,
+    105.405
+   ],
+   "has_coords": true
   },
   {
    "qid": "Q1517888",
@@ -637,11 +664,14 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 502 (used the list from 0.5 h ago, 182 people)"
+ ],
  "outlets": {
-  "headlines": 710,
+  "headlines": 717,
   "feeds": 30,
   "owners": 21,
-  "matched": 39,
+  "matched": 40,
   "corroborated": 5
  },
  "emerging": [
@@ -653,22 +683,24 @@
    "kind": "incident",
    "category": "cyberattack",
    "date": "2026-12-14",
-   "news_at": "2026-12-14T09:54:45+00:00",
+   "news_at": "2026-12-14T12:44:34+00:00",
    "owners": [
     "Guardian Media Group",
     "France Médias Monde",
     "SCMP Group",
-    "Al Jazeera Media Network"
+    "Al Jazeera Media Network",
+    "Paramount (CBS)"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "UK accuses Russia of launching major cyber-attack on energy sector",
     "UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations 'groundless'",
     "British leader accuses Russia of cyberattack on energy sector",
-    "UK accuses Russia of cyberattack on energy sector this summer"
+    "UK accuses Russia of cyberattack on energy sector this summer",
+    "U.K. accuses Russia of energy sector cyberattack"
    ],
    "places": [],
    "attackers": [],
@@ -720,13 +752,24 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-14T08:05:06+00:00"
+    },
+    {
+     "title": "U.K. accuses Russia of energy sector cyberattack",
+     "url": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-14T12:44:34+00:00"
     }
    ],
    "via": [
     "outlet:Guardian Media Group",
     "outlet:France Médias Monde",
     "outlet:SCMP Group",
-    "outlet:Al Jazeera Media Network"
+    "outlet:Al Jazeera Media Network",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
@@ -805,5 +848,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 710 headlines from 30 feeds (21 owners), 39 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261214-kremlin-cyberattack, nw-20261213-serbia-explosion"
+ "outlet_note": "outlets: 717 headlines from 30 feeds (21 owners), 40 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261214-kremlin-cyberattack, nw-20261213-serbia-explosion"
 }
