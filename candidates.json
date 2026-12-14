@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T03:12:35+00:00",
+ "at": "2026-12-14T03:43:54+00:00",
  "quakes": [],
  "trending": [
   {
@@ -336,7 +336,7 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-14T02:04:18+00:00"
+     "at": "2026-12-14T02:04:00+00:00"
     }
    ],
    "id": "wk-Q142495178",
@@ -493,6 +493,108 @@
    "article": null
   },
   {
+   "id": "nw-20261213-bengal-explosion",
+   "qid": null,
+   "title": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
+   "name": "Bengal",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "news_at": "2026-12-14T03:43:38+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "HT Media",
+    "NDTV",
+    "SCMP Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Bengal coal mine blast: At least 2 killed, 48 workers feared trapped",
+    "One dead, several feared trapped after explosion in coal mine in West Bengal",
+    "Worker Killed, 60 Others Feared Trapped After Coal Mine Blast In Bengal",
+    "Nearly 50 still trapped after explosion at West Bengal coal mine; NDRF teams battle toxic gas to reach workers",
+    "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers"
+   ],
+   "places": [
+    "Others",
+    "feared",
+    "trapped"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-14T03:43:38+00:00"
+    },
+    {
+     "title": "Nearly 50 still trapped after explosion at West Bengal coal mine; NDRF teams battle toxic gas to reach workers",
+     "url": "https://www.hindustantimes.com/india-news/nearly-50-still-trapped-after-explosion-at-west-bengal-coal-mine-death-toll-ndrf-teams-battle-toxic-gas-to-reach-trapped-workers-101797214100116.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-14T02:35:18+00:00"
+    },
+    {
+     "title": "Worker Killed, 60 Others Feared Trapped After Coal Mine Blast In Bengal",
+     "url": "https://www.ndtv.com/india-news/at-least-60-workers-feared-trapped-after-blast-in-coal-mine-in-bengals-asansol-12458848#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T18:47:01+00:00"
+    },
+    {
+     "title": "One dead, several feared trapped after explosion in coal mine in West Bengal",
+     "url": "https://www.hindustantimes.com/india-news/coal-mine-blast-in-asansol-west-bengal-several-feared-trapped-deaths-latest-updates-101797180164177.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T16:45:15+00:00"
+    },
+    {
+     "title": "Bengal coal mine blast: At least 2 killed, 48 workers feared trapped",
+     "url": "https://timesofindia.indiatimes.com/city/kolkata/several-feared-trapped-after-blast-in-bengals-west-burdwan-ecl-colliery-mine/articleshow/136705487.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T16:40:51+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:HT Media",
+    "outlet:NDTV",
+    "outlet:SCMP Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q57339",
    "title": "Don McLean",
    "fame": 54149,
@@ -513,7 +615,7 @@
    "date": "2026-12-10"
   },
   {
-   "qid": null,
+   "qid": "Q142564030",
    "title": "2026 Xiji earthquake",
    "fame": 50000,
    "views": 0,
@@ -527,7 +629,7 @@
    ],
    "owners": [],
    "reports": [],
-   "id": "wp-2026_Xiji_earthquake",
+   "id": "wk-Q142564030",
    "kind": "incident",
    "category": "earthquake",
    "date": "2026-12-14",
@@ -636,16 +738,218 @@
   }
  ],
  "hazards": [],
- "candidates": [],
- "trend_errors": [
-  "wikidata recent deaths: HTTP 502 (used the list from 0.5 h ago, 172 people)"
+ "candidates": [
+  {
+   "id": "nw-20261213-bengal-explosion",
+   "qid": null,
+   "title": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
+   "name": "Bengal",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "news_at": "2026-12-14T03:43:38+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "HT Media",
+    "NDTV",
+    "SCMP Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Bengal coal mine blast: At least 2 killed, 48 workers feared trapped",
+    "One dead, several feared trapped after explosion in coal mine in West Bengal",
+    "Worker Killed, 60 Others Feared Trapped After Coal Mine Blast In Bengal",
+    "Nearly 50 still trapped after explosion at West Bengal coal mine; NDRF teams battle toxic gas to reach workers",
+    "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers"
+   ],
+   "places": [
+    "Others",
+    "feared",
+    "trapped"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-14T03:43:38+00:00"
+    },
+    {
+     "title": "Nearly 50 still trapped after explosion at West Bengal coal mine; NDRF teams battle toxic gas to reach workers",
+     "url": "https://www.hindustantimes.com/india-news/nearly-50-still-trapped-after-explosion-at-west-bengal-coal-mine-death-toll-ndrf-teams-battle-toxic-gas-to-reach-trapped-workers-101797214100116.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-14T02:35:18+00:00"
+    },
+    {
+     "title": "Worker Killed, 60 Others Feared Trapped After Coal Mine Blast In Bengal",
+     "url": "https://www.ndtv.com/india-news/at-least-60-workers-feared-trapped-after-blast-in-coal-mine-in-bengals-asansol-12458848#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T18:47:01+00:00"
+    },
+    {
+     "title": "One dead, several feared trapped after explosion in coal mine in West Bengal",
+     "url": "https://www.hindustantimes.com/india-news/coal-mine-blast-in-asansol-west-bengal-several-feared-trapped-deaths-latest-updates-101797180164177.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T16:45:15+00:00"
+    },
+    {
+     "title": "Bengal coal mine blast: At least 2 killed, 48 workers feared trapped",
+     "url": "https://timesofindia.indiatimes.com/city/kolkata/several-feared-trapped-after-blast-in-bengals-west-burdwan-ecl-colliery-mine/articleshow/136705487.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T16:40:51+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:HT Media",
+    "outlet:NDTV",
+    "outlet:SCMP Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261213-bengal-explosion",
+   "qid": null,
+   "title": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
+   "name": "Bengal",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "news_at": "2026-12-14T03:43:38+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "HT Media",
+    "NDTV",
+    "SCMP Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Bengal coal mine blast: At least 2 killed, 48 workers feared trapped",
+    "One dead, several feared trapped after explosion in coal mine in West Bengal",
+    "Worker Killed, 60 Others Feared Trapped After Coal Mine Blast In Bengal",
+    "Nearly 50 still trapped after explosion at West Bengal coal mine; NDRF teams battle toxic gas to reach workers",
+    "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers"
+   ],
+   "places": [
+    "Others",
+    "feared",
+    "trapped"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-14T03:43:38+00:00"
+    },
+    {
+     "title": "Nearly 50 still trapped after explosion at West Bengal coal mine; NDRF teams battle toxic gas to reach workers",
+     "url": "https://www.hindustantimes.com/india-news/nearly-50-still-trapped-after-explosion-at-west-bengal-coal-mine-death-toll-ndrf-teams-battle-toxic-gas-to-reach-trapped-workers-101797214100116.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-14T02:35:18+00:00"
+    },
+    {
+     "title": "Worker Killed, 60 Others Feared Trapped After Coal Mine Blast In Bengal",
+     "url": "https://www.ndtv.com/india-news/at-least-60-workers-feared-trapped-after-blast-in-coal-mine-in-bengals-asansol-12458848#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T18:47:01+00:00"
+    },
+    {
+     "title": "One dead, several feared trapped after explosion in coal mine in West Bengal",
+     "url": "https://www.hindustantimes.com/india-news/coal-mine-blast-in-asansol-west-bengal-several-feared-trapped-deaths-latest-updates-101797180164177.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T16:45:15+00:00"
+    },
+    {
+     "title": "Bengal coal mine blast: At least 2 killed, 48 workers feared trapped",
+     "url": "https://timesofindia.indiatimes.com/city/kolkata/several-feared-trapped-after-blast-in-bengals-west-burdwan-ecl-colliery-mine/articleshow/136705487.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T16:40:51+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:HT Media",
+    "outlet:NDTV",
+    "outlet:SCMP Group"
+   ],
+   "emerging": true,
+   "article": null
+  }
  ],
  "outlets": {
   "headlines": 654,
   "feeds": 29,
   "owners": 21,
-  "matched": 43,
-  "corroborated": 4
+  "matched": 41,
+  "corroborated": 5
  },
  "emerging": [
   {
@@ -747,7 +1051,109 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261213-bengal-explosion",
+   "qid": null,
+   "title": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
+   "name": "Bengal",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "news_at": "2026-12-14T03:43:38+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "HT Media",
+    "NDTV",
+    "SCMP Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Bengal coal mine blast: At least 2 killed, 48 workers feared trapped",
+    "One dead, several feared trapped after explosion in coal mine in West Bengal",
+    "Worker Killed, 60 Others Feared Trapped After Coal Mine Blast In Bengal",
+    "Nearly 50 still trapped after explosion at West Bengal coal mine; NDRF teams battle toxic gas to reach workers",
+    "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers"
+   ],
+   "places": [
+    "Others",
+    "feared",
+    "trapped"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-14T03:43:38+00:00"
+    },
+    {
+     "title": "Nearly 50 still trapped after explosion at West Bengal coal mine; NDRF teams battle toxic gas to reach workers",
+     "url": "https://www.hindustantimes.com/india-news/nearly-50-still-trapped-after-explosion-at-west-bengal-coal-mine-death-toll-ndrf-teams-battle-toxic-gas-to-reach-trapped-workers-101797214100116.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-14T02:35:18+00:00"
+    },
+    {
+     "title": "Worker Killed, 60 Others Feared Trapped After Coal Mine Blast In Bengal",
+     "url": "https://www.ndtv.com/india-news/at-least-60-workers-feared-trapped-after-blast-in-coal-mine-in-bengals-asansol-12458848#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T18:47:01+00:00"
+    },
+    {
+     "title": "One dead, several feared trapped after explosion in coal mine in West Bengal",
+     "url": "https://www.hindustantimes.com/india-news/coal-mine-blast-in-asansol-west-bengal-several-feared-trapped-deaths-latest-updates-101797180164177.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T16:45:15+00:00"
+    },
+    {
+     "title": "Bengal coal mine blast: At least 2 killed, 48 workers feared trapped",
+     "url": "https://timesofindia.indiatimes.com/city/kolkata/several-feared-trapped-after-blast-in-bengals-west-burdwan-ecl-colliery-mine/articleshow/136705487.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-13T16:40:51+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:HT Media",
+    "outlet:NDTV",
+    "outlet:SCMP Group"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 654 headlines from 29 feeds (21 owners), 43 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261213-serbia-explosion"
+ "outlet_note": "outlets: 654 headlines from 29 feeds (21 owners), 41 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261213-serbia-explosion, nw-20261213-bengal-explosion"
 }
