@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T06:12:03+00:00",
+ "at": "2026-12-14T06:42:36+00:00",
  "quakes": [],
  "trending": [
   {
@@ -171,11 +171,11 @@
   {
    "qid": "Q128529",
    "title": "Paul Martin",
-   "fame": 297922,
+   "fame": 322922,
    "views": 47922,
    "traffic": 0,
-   "news": 250000,
-   "news_at": "2026-12-14T02:54:00+00:00",
+   "news": 275000,
+   "news_at": "2026-12-14T06:41:04+00:00",
    "headlines": [
     "Canada's former Prime Minister Paul Martin dies aged 88",
     "Former Canadian Prime Minister Paul Martin dies at 88",
@@ -189,6 +189,7 @@
     "google-news:Canada's former Prime Minister Paul Martin dies aged 88",
     "google-news:Former Canadian Prime Minister Paul Martin dies at 88",
     "google-news:Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
+    "outlet:Disney (ABC News)",
     "outlet:Deutsche Welle",
     "outlet:Al Jazeera Media Network",
     "outlet:Guardian Media Group",
@@ -196,6 +197,7 @@
     "outlet:SCMP Group"
    ],
    "owners": [
+    "Disney (ABC News)",
     "Deutsche Welle",
     "Al Jazeera Media Network",
     "Guardian Media Group",
@@ -203,6 +205,16 @@
     "SCMP Group"
    ],
    "reports": [
+    {
+     "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+     "url": "https://abcnews.com/International/wireStory/former-canadian-prime-minister-paul-martin-dies-88-138891988",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-14T06:41:04+00:00"
+    },
     {
      "title": "Former Canadian Prime Minister Paul Martin dies at 88",
      "url": "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf",
@@ -453,7 +465,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-13",
-   "news_at": "2026-12-14T03:49:10+00:00",
+   "news_at": "2026-12-14T06:15:33+00:00",
    "owners": [
     "HT Media",
     "SCMP Group",
@@ -467,12 +479,13 @@
     "One dead, several feared trapped after explosion in coal mine in West Bengal",
     "Nearly 50 still trapped after explosion at West Bengal coal mine; NDRF teams battle toxic gas to reach workers",
     "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
-    "Bengal mine blast: Over 50 workers trapped; IAF joins rescue op amid toxic gas scare"
+    "Bengal mine blast: Over 50 workers trapped; IAF joins rescue op amid toxic gas scare",
+    "Chinakuri mine blast: Centre deploys IAF, NDRF for rescue; West Bengal taps in its own agencies"
    ],
    "places": [
     "NDRF",
-    "Force",
-    "IAF"
+    "IAF",
+    "Force"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -494,6 +507,16 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-14T03:43:38+00:00"
+    },
+    {
+     "title": "Chinakuri mine blast: Centre deploys IAF, NDRF for rescue; West Bengal taps in its own agencies",
+     "url": "https://www.hindustantimes.com/india-news/chinakuri-mine-blast-centre-deploys-iaf-ndrf-for-rescue-west-bengal-taps-in-its-own-agencies-101797228007967.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-14T06:15:33+00:00"
     },
     {
      "title": "Bengal mine blast: Over 50 workers trapped; IAF joins rescue op amid toxic gas scare",
@@ -535,32 +558,30 @@
    "article": null
   },
   {
-   "id": "nw-20261213-indiana-university-attack",
+   "id": "nw-20261214-gansu-earthquake",
    "qid": null,
-   "title": "One person killed in shooting at Indiana mall, with suspect still at large",
-   "name": "Indiana University",
+   "title": "🔴 More than 60 people dead in 5.4 magnitude earthquake in northwestern China",
+   "name": "Gansu",
    "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-13",
-   "news_at": "2026-12-14T04:15:47+00:00",
+   "category": "earthquake",
+   "date": "2026-12-14",
+   "news_at": "2026-12-14T06:15:21+00:00",
    "owners": [
-    "Fox Corporation",
-    "Guardian Media Group",
-    "NDTV"
+    "Euronews",
+    "NDTV",
+    "France Médias Monde"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
-    "One person killed in shooting at Indiana mall, with suspect still at large",
-    "Teen Killed In Shooting Near Indiana University In US, Lockdown Ordered"
+    "Powerful 5.8 magnitude earthquake kills at least 61 people in China's northwestern Gansu province",
+    "61 Killed After 5.8-Magnitude Earthquake Hits China's Gansu",
+    "🔴 More than 60 people dead in 5.4 magnitude earthquake in northwestern China"
    ],
    "places": [
-    "University",
-    "Lockdown",
-    "Ordered"
+    "magnitude"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -573,40 +594,40 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "One person killed in shooting at Indiana mall, with suspect still at large",
-     "url": "https://www.theguardian.com/us-news/2026/dec/13/bloomington-indiana-shooting-report-mall-police",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
+     "title": "🔴 More than 60 people dead in 5.4 magnitude earthquake in northwestern China",
+     "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-14T06:15:21+00:00"
+    },
+    {
+     "title": "Powerful 5.8 magnitude earthquake kills at least 61 people in China's northwestern Gansu province",
+     "url": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-14T01:30:34+00:00"
+     "at": "2026-12-14T04:03:18+00:00"
     },
     {
-     "title": "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
-     "url": "https://www.foxnews.com/us/man-19-killed-mall-shooting-triggered-indiana-university-emergency-alert",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-13T22:43:47+00:00"
-    },
-    {
-     "title": "Teen Killed In Shooting Near Indiana University In US, Lockdown Ordered",
-     "url": "https://www.ndtv.com/world-news/teen-killed-in-shooting-bloomington-mall-near-indiana-university-in-us-lockdown-ordered-12459657#publisher=newsstand",
+     "title": "61 Killed After 5.8-Magnitude Earthquake Hits China's Gansu",
+     "url": "https://www.ndtv.com/world-news/5-8-magnitude-earthquake-hits-northwest-china-14-killed-report-12459678#publisher=newsstand",
      "outlet": "NDTV",
      "outlet_hi": "एनडीटीवी",
      "owner": "NDTV",
      "group": "Indian national",
      "lang": "en",
-     "at": "2026-12-14T04:15:47+00:00"
+     "at": "2026-12-14T05:45:02+00:00"
     }
    ],
    "via": [
-    "outlet:Fox Corporation",
-    "outlet:Guardian Media Group",
-    "outlet:NDTV"
+    "outlet:Euronews",
+    "outlet:NDTV",
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
@@ -755,167 +776,12 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "id": "nw-20261213-indiana-university-attack",
-   "qid": null,
-   "title": "One person killed in shooting at Indiana mall, with suspect still at large",
-   "name": "Indiana University",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-13",
-   "news_at": "2026-12-14T04:15:47+00:00",
-   "owners": [
-    "Fox Corporation",
-    "Guardian Media Group",
-    "NDTV"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
-    "One person killed in shooting at Indiana mall, with suspect still at large",
-    "Teen Killed In Shooting Near Indiana University In US, Lockdown Ordered"
-   ],
-   "places": [
-    "University",
-    "Lockdown",
-    "Ordered"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "One person killed in shooting at Indiana mall, with suspect still at large",
-     "url": "https://www.theguardian.com/us-news/2026/dec/13/bloomington-indiana-shooting-report-mall-police",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-14T01:30:34+00:00"
-    },
-    {
-     "title": "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
-     "url": "https://www.foxnews.com/us/man-19-killed-mall-shooting-triggered-indiana-university-emergency-alert",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-13T22:43:47+00:00"
-    },
-    {
-     "title": "Teen Killed In Shooting Near Indiana University In US, Lockdown Ordered",
-     "url": "https://www.ndtv.com/world-news/teen-killed-in-shooting-bloomington-mall-near-indiana-university-in-us-lockdown-ordered-12459657#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-14T04:15:47+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Fox Corporation",
-    "outlet:Guardian Media Group",
-    "outlet:NDTV"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261213-indiana-university-attack",
-   "qid": null,
-   "title": "One person killed in shooting at Indiana mall, with suspect still at large",
-   "name": "Indiana University",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-13",
-   "news_at": "2026-12-14T04:15:47+00:00",
-   "owners": [
-    "Fox Corporation",
-    "Guardian Media Group",
-    "NDTV"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
-    "One person killed in shooting at Indiana mall, with suspect still at large",
-    "Teen Killed In Shooting Near Indiana University In US, Lockdown Ordered"
-   ],
-   "places": [
-    "University",
-    "Lockdown",
-    "Ordered"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "One person killed in shooting at Indiana mall, with suspect still at large",
-     "url": "https://www.theguardian.com/us-news/2026/dec/13/bloomington-indiana-shooting-report-mall-police",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-14T01:30:34+00:00"
-    },
-    {
-     "title": "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
-     "url": "https://www.foxnews.com/us/man-19-killed-mall-shooting-triggered-indiana-university-emergency-alert",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-13T22:43:47+00:00"
-    },
-    {
-     "title": "Teen Killed In Shooting Near Indiana University In US, Lockdown Ordered",
-     "url": "https://www.ndtv.com/world-news/teen-killed-in-shooting-bloomington-mall-near-indiana-university-in-us-lockdown-ordered-12459657#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-14T04:15:47+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Fox Corporation",
-    "outlet:Guardian Media Group",
-    "outlet:NDTV"
-   ],
-   "emerging": true,
-   "article": null
-  }
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 670,
+  "headlines": 675,
   "feeds": 29,
   "owners": 21,
-  "matched": 37,
+  "matched": 44,
   "corroborated": 6
  },
  "emerging": [
@@ -1026,7 +892,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-13",
-   "news_at": "2026-12-14T03:49:10+00:00",
+   "news_at": "2026-12-14T06:15:33+00:00",
    "owners": [
     "HT Media",
     "SCMP Group",
@@ -1040,12 +906,13 @@
     "One dead, several feared trapped after explosion in coal mine in West Bengal",
     "Nearly 50 still trapped after explosion at West Bengal coal mine; NDRF teams battle toxic gas to reach workers",
     "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
-    "Bengal mine blast: Over 50 workers trapped; IAF joins rescue op amid toxic gas scare"
+    "Bengal mine blast: Over 50 workers trapped; IAF joins rescue op amid toxic gas scare",
+    "Chinakuri mine blast: Centre deploys IAF, NDRF for rescue; West Bengal taps in its own agencies"
    ],
    "places": [
     "NDRF",
-    "Force",
-    "IAF"
+    "IAF",
+    "Force"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -1067,6 +934,16 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-14T03:43:38+00:00"
+    },
+    {
+     "title": "Chinakuri mine blast: Centre deploys IAF, NDRF for rescue; West Bengal taps in its own agencies",
+     "url": "https://www.hindustantimes.com/india-news/chinakuri-mine-blast-centre-deploys-iaf-ndrf-for-rescue-west-bengal-taps-in-its-own-agencies-101797228007967.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-14T06:15:33+00:00"
     },
     {
      "title": "Bengal mine blast: Over 50 workers trapped; IAF joins rescue op amid toxic gas scare",
@@ -1108,32 +985,30 @@
    "article": null
   },
   {
-   "id": "nw-20261213-indiana-university-attack",
+   "id": "nw-20261214-gansu-earthquake",
    "qid": null,
-   "title": "One person killed in shooting at Indiana mall, with suspect still at large",
-   "name": "Indiana University",
+   "title": "🔴 More than 60 people dead in 5.4 magnitude earthquake in northwestern China",
+   "name": "Gansu",
    "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-13",
-   "news_at": "2026-12-14T04:15:47+00:00",
+   "category": "earthquake",
+   "date": "2026-12-14",
+   "news_at": "2026-12-14T06:15:21+00:00",
    "owners": [
-    "Fox Corporation",
-    "Guardian Media Group",
-    "NDTV"
+    "Euronews",
+    "NDTV",
+    "France Médias Monde"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
-    "One person killed in shooting at Indiana mall, with suspect still at large",
-    "Teen Killed In Shooting Near Indiana University In US, Lockdown Ordered"
+    "Powerful 5.8 magnitude earthquake kills at least 61 people in China's northwestern Gansu province",
+    "61 Killed After 5.8-Magnitude Earthquake Hits China's Gansu",
+    "🔴 More than 60 people dead in 5.4 magnitude earthquake in northwestern China"
    ],
    "places": [
-    "University",
-    "Lockdown",
-    "Ordered"
+    "magnitude"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -1146,44 +1021,44 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "One person killed in shooting at Indiana mall, with suspect still at large",
-     "url": "https://www.theguardian.com/us-news/2026/dec/13/bloomington-indiana-shooting-report-mall-police",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
+     "title": "🔴 More than 60 people dead in 5.4 magnitude earthquake in northwestern China",
+     "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-14T06:15:21+00:00"
+    },
+    {
+     "title": "Powerful 5.8 magnitude earthquake kills at least 61 people in China's northwestern Gansu province",
+     "url": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-14T01:30:34+00:00"
+     "at": "2026-12-14T04:03:18+00:00"
     },
     {
-     "title": "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
-     "url": "https://www.foxnews.com/us/man-19-killed-mall-shooting-triggered-indiana-university-emergency-alert",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-13T22:43:47+00:00"
-    },
-    {
-     "title": "Teen Killed In Shooting Near Indiana University In US, Lockdown Ordered",
-     "url": "https://www.ndtv.com/world-news/teen-killed-in-shooting-bloomington-mall-near-indiana-university-in-us-lockdown-ordered-12459657#publisher=newsstand",
+     "title": "61 Killed After 5.8-Magnitude Earthquake Hits China's Gansu",
+     "url": "https://www.ndtv.com/world-news/5-8-magnitude-earthquake-hits-northwest-china-14-killed-report-12459678#publisher=newsstand",
      "outlet": "NDTV",
      "outlet_hi": "एनडीटीवी",
      "owner": "NDTV",
      "group": "Indian national",
      "lang": "en",
-     "at": "2026-12-14T04:15:47+00:00"
+     "at": "2026-12-14T05:45:02+00:00"
     }
    ],
    "via": [
-    "outlet:Fox Corporation",
-    "outlet:Guardian Media Group",
-    "outlet:NDTV"
+    "outlet:Euronews",
+    "outlet:NDTV",
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 670 headlines from 29 feeds (21 owners), 37 matched to articles, 6 candidates with 2+ owners, 3 nw- stories (on): nw-20261213-serbia-explosion, nw-20261213-bengal-explosion, nw-20261213-indiana-university-attack"
+ "outlet_note": "outlets: 675 headlines from 29 feeds (21 owners), 44 matched to articles, 6 candidates with 2+ owners, 3 nw- stories (on): nw-20261213-serbia-explosion, nw-20261213-bengal-explosion, nw-20261214-gansu-earthquake"
 }
