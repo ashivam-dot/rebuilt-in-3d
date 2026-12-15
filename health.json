@@ -1,10 +1,12 @@
 {
- "at": "2026-12-15T07:31:25+00:00",
+ "at": "2026-12-15T08:01:37+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 99 units today",
-  "watch: 0 candidates (0 quakes, 15 trending), 0 hazard alerts",
-  "outlets: 732 headlines from 29 feeds (20 owners), 30 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
-  "trend radar errors: ['outlet scmp: HTTPError: HTTP 502', 'google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 1 units today",
+  "watch: 2 candidates (0 quakes, 16 trending), 0 hazard alerts",
+  "outlets: 773 headlines from 30 feeds (21 owners), 29 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261214-serbia-explosion",
+  "skip nw-20261214-serbia-explosion: gate: faceless: no free photo shows Serbia or the event itself (only 0 photos of places or things near it)",
+  "skip nw-20261214-serbia-explosion: gate: faceless: no free photo shows Serbia or the event itself (only 0 photos of places or things near it)",
+  "nothing eligible to publish"
  ]
 }
