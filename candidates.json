@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T11:03:16+00:00",
+ "at": "2026-12-15T11:34:39+00:00",
  "quakes": [],
  "trending": [
   {
@@ -158,29 +158,6 @@
    "date": "2026-12-14"
   },
   {
-   "qid": "Q5325563",
-   "title": "Eamonn Holmes",
-   "fame": 190065,
-   "views": 65065,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-15T03:49:57+00:00",
-   "headlines": [
-    "Eamonn Holmes funeral LIVE: Presenter remembered as ‘titan of broadcasting’ in emotional service"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-14",
-    "google-news:Eamonn Holmes funeral LIVE: Presenter remembered as ‘titan of broadcasting’ in emotional service"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q5325563",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-10"
-  },
-  {
    "qid": "Q2523966",
    "title": "Deen Castronovo",
    "fame": 162964,
@@ -208,24 +185,27 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-14",
-   "news_at": "2026-12-15T07:05:03+00:00",
+   "news_at": "2026-12-15T10:59:52+00:00",
    "owners": [
     "United Nations",
     "NBCUniversal",
-    "ABC (Australia)"
+    "ABC (Australia)",
+    "Disney (ABC News)"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Latest developments after deadly factory explosions in Serbia",
     "Serbia: UN official calls for investigation after deadly blast",
     "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
-    "Deadly blast in Serbia sends shock waves through Indonesian migrant workforce"
+    "Deadly blast in Serbia sends shock waves through Indonesian migrant workforce",
+    "EU Commission president to visit Serbia after deadly explosives factory blast"
    ],
    "places": [
-    "Indonesian"
+    "Indonesian",
+    "Commission"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -258,6 +238,16 @@
      "at": "2026-12-15T07:05:03+00:00"
     },
     {
+     "title": "EU Commission president to visit Serbia after deadly explosives factory blast",
+     "url": "https://abcnews.com/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T10:59:52+00:00"
+    },
+    {
      "title": "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
      "url": "https://www.nbcnews.com/video/death-toll-in-serbia-factory-explosion-rises-to-14-with-at-least-1-700-injured-275273285946",
      "outlet": "NBC News",
@@ -281,10 +271,130 @@
    "via": [
     "outlet:United Nations",
     "outlet:NBCUniversal",
-    "outlet:ABC (Australia)"
+    "outlet:ABC (Australia)",
+    "outlet:Disney (ABC News)"
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261215-bengal-explosion",
+   "qid": null,
+   "title": "Massive search operation after mine explosion in West Bengal",
+   "name": "Bengal",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-15",
+   "news_at": "2026-12-15T11:24:15+00:00",
+   "owners": [
+    "HT Media",
+    "The Hindu Group",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
+    "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
+    "Bengal mine explosion: 50+ feared trapped, rescue teams battle toxic gases",
+    "Massive search operation after mine explosion in West Bengal",
+    "Bengal mine blast: Workers' union claims it warned of 'grave danger' days before accident"
+   ],
+   "places": [
+    "Chinakuri",
+    "Workers'"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Massive search operation after mine explosion in West Bengal",
+     "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T11:15:07+00:00"
+    },
+    {
+     "title": "Bengal mine blast: Workers' union claims it warned of 'grave danger' days before accident",
+     "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T11:24:15+00:00"
+    },
+    {
+     "title": "Bengal mine explosion: 50+ feared trapped, rescue teams battle toxic gases",
+     "url": "https://www.thehindu.com/videos/bengal-mine-explosion-50-feared-trapped-rescue-teams-battle-toxic-gases/article71817700.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T10:31:30+00:00"
+    },
+    {
+     "title": "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
+     "url": "https://www.hindustantimes.com/india-news/blast-toxic-gases-53-miners-trapped-36-hour-timeline-of-the-bengal-chinakuri-coal-mine-rescue-operation-101797305205156.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T04:17:28+00:00"
+    },
+    {
+     "title": "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
+     "url": "https://www.hindustantimes.com/india-news/bengal-mine-explosion-5-rescuers-fall-ill-due-to-toxic-fumes-inside-chinakuri-mine-101797306863754.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T03:54:23+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:The Hindu Group",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "qid": "Q5325563",
+   "title": "Eamonn Holmes",
+   "fame": 65065,
+   "views": 65065,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-14"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5325563",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-10"
   },
   {
    "qid": "Q142495178",
@@ -515,13 +625,212 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261215-bengal-explosion",
+   "qid": null,
+   "title": "Massive search operation after mine explosion in West Bengal",
+   "name": "Bengal",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-15",
+   "news_at": "2026-12-15T11:24:15+00:00",
+   "owners": [
+    "HT Media",
+    "The Hindu Group",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
+    "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
+    "Bengal mine explosion: 50+ feared trapped, rescue teams battle toxic gases",
+    "Massive search operation after mine explosion in West Bengal",
+    "Bengal mine blast: Workers' union claims it warned of 'grave danger' days before accident"
+   ],
+   "places": [
+    "Chinakuri",
+    "Workers'"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Massive search operation after mine explosion in West Bengal",
+     "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T11:15:07+00:00"
+    },
+    {
+     "title": "Bengal mine blast: Workers' union claims it warned of 'grave danger' days before accident",
+     "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T11:24:15+00:00"
+    },
+    {
+     "title": "Bengal mine explosion: 50+ feared trapped, rescue teams battle toxic gases",
+     "url": "https://www.thehindu.com/videos/bengal-mine-explosion-50-feared-trapped-rescue-teams-battle-toxic-gases/article71817700.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T10:31:30+00:00"
+    },
+    {
+     "title": "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
+     "url": "https://www.hindustantimes.com/india-news/blast-toxic-gases-53-miners-trapped-36-hour-timeline-of-the-bengal-chinakuri-coal-mine-rescue-operation-101797305205156.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T04:17:28+00:00"
+    },
+    {
+     "title": "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
+     "url": "https://www.hindustantimes.com/india-news/bengal-mine-explosion-5-rescuers-fall-ill-due-to-toxic-fumes-inside-chinakuri-mine-101797306863754.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T03:54:23+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:The Hindu Group",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261215-bengal-explosion",
+   "qid": null,
+   "title": "Massive search operation after mine explosion in West Bengal",
+   "name": "Bengal",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-15",
+   "news_at": "2026-12-15T11:24:15+00:00",
+   "owners": [
+    "HT Media",
+    "The Hindu Group",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
+    "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
+    "Bengal mine explosion: 50+ feared trapped, rescue teams battle toxic gases",
+    "Massive search operation after mine explosion in West Bengal",
+    "Bengal mine blast: Workers' union claims it warned of 'grave danger' days before accident"
+   ],
+   "places": [
+    "Chinakuri",
+    "Workers'"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Massive search operation after mine explosion in West Bengal",
+     "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T11:15:07+00:00"
+    },
+    {
+     "title": "Bengal mine blast: Workers' union claims it warned of 'grave danger' days before accident",
+     "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T11:24:15+00:00"
+    },
+    {
+     "title": "Bengal mine explosion: 50+ feared trapped, rescue teams battle toxic gases",
+     "url": "https://www.thehindu.com/videos/bengal-mine-explosion-50-feared-trapped-rescue-teams-battle-toxic-gases/article71817700.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T10:31:30+00:00"
+    },
+    {
+     "title": "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
+     "url": "https://www.hindustantimes.com/india-news/blast-toxic-gases-53-miners-trapped-36-hour-timeline-of-the-bengal-chinakuri-coal-mine-rescue-operation-101797305205156.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T04:17:28+00:00"
+    },
+    {
+     "title": "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
+     "url": "https://www.hindustantimes.com/india-news/bengal-mine-explosion-5-rescuers-fall-ill-due-to-toxic-fumes-inside-chinakuri-mine-101797306863754.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T03:54:23+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:The Hindu Group",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
  "outlets": {
-  "headlines": 790,
+  "headlines": 792,
   "feeds": 30,
   "owners": 21,
-  "matched": 34,
-  "corroborated": 2
+  "matched": 38,
+  "corroborated": 3
  },
  "emerging": [
   {
@@ -532,24 +841,27 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-14",
-   "news_at": "2026-12-15T07:05:03+00:00",
+   "news_at": "2026-12-15T10:59:52+00:00",
    "owners": [
     "United Nations",
     "NBCUniversal",
-    "ABC (Australia)"
+    "ABC (Australia)",
+    "Disney (ABC News)"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Latest developments after deadly factory explosions in Serbia",
     "Serbia: UN official calls for investigation after deadly blast",
     "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
-    "Deadly blast in Serbia sends shock waves through Indonesian migrant workforce"
+    "Deadly blast in Serbia sends shock waves through Indonesian migrant workforce",
+    "EU Commission president to visit Serbia after deadly explosives factory blast"
    ],
    "places": [
-    "Indonesian"
+    "Indonesian",
+    "Commission"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -582,6 +894,16 @@
      "at": "2026-12-15T07:05:03+00:00"
     },
     {
+     "title": "EU Commission president to visit Serbia after deadly explosives factory blast",
+     "url": "https://abcnews.com/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T10:59:52+00:00"
+    },
+    {
      "title": "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
      "url": "https://www.nbcnews.com/video/death-toll-in-serbia-factory-explosion-rises-to-14-with-at-least-1-700-injured-275273285946",
      "outlet": "NBC News",
@@ -605,11 +927,111 @@
    "via": [
     "outlet:United Nations",
     "outlet:NBCUniversal",
-    "outlet:ABC (Australia)"
+    "outlet:ABC (Australia)",
+    "outlet:Disney (ABC News)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261215-bengal-explosion",
+   "qid": null,
+   "title": "Massive search operation after mine explosion in West Bengal",
+   "name": "Bengal",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-15",
+   "news_at": "2026-12-15T11:24:15+00:00",
+   "owners": [
+    "HT Media",
+    "The Hindu Group",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
+    "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
+    "Bengal mine explosion: 50+ feared trapped, rescue teams battle toxic gases",
+    "Massive search operation after mine explosion in West Bengal",
+    "Bengal mine blast: Workers' union claims it warned of 'grave danger' days before accident"
+   ],
+   "places": [
+    "Chinakuri",
+    "Workers'"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Massive search operation after mine explosion in West Bengal",
+     "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T11:15:07+00:00"
+    },
+    {
+     "title": "Bengal mine blast: Workers' union claims it warned of 'grave danger' days before accident",
+     "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T11:24:15+00:00"
+    },
+    {
+     "title": "Bengal mine explosion: 50+ feared trapped, rescue teams battle toxic gases",
+     "url": "https://www.thehindu.com/videos/bengal-mine-explosion-50-feared-trapped-rescue-teams-battle-toxic-gases/article71817700.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T10:31:30+00:00"
+    },
+    {
+     "title": "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
+     "url": "https://www.hindustantimes.com/india-news/blast-toxic-gases-53-miners-trapped-36-hour-timeline-of-the-bengal-chinakuri-coal-mine-rescue-operation-101797305205156.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T04:17:28+00:00"
+    },
+    {
+     "title": "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
+     "url": "https://www.hindustantimes.com/india-news/bengal-mine-explosion-5-rescuers-fall-ill-due-to-toxic-fumes-inside-chinakuri-mine-101797306863754.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T03:54:23+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:The Hindu Group",
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 790 headlines from 30 feeds (21 owners), 34 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261214-serbia-explosion"
+ "outlet_note": "outlets: 792 headlines from 30 feeds (21 owners), 38 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261214-serbia-explosion, nw-20261215-bengal-explosion"
 }
