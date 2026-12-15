@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T16:46:44+00:00",
+ "at": "2026-12-15T17:03:46+00:00",
  "quakes": [],
  "trending": [
   {
@@ -276,7 +276,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-15T16:46:44.468865+00:00",
+   "news_at": "2026-12-15T17:03:46.602150+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -507,11 +507,14 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f52f4df212"
+ ],
  "outlets": {
-  "headlines": 811,
+  "headlines": 810,
   "feeds": 30,
   "owners": 21,
-  "matched": 34,
+  "matched": 41,
   "corroborated": 2
  },
  "emerging": [
@@ -604,5 +607,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 811 headlines from 30 feeds (21 owners), 34 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261215-bengal-explosion"
+ "outlet_note": "outlets: 810 headlines from 30 feeds (21 owners), 41 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261215-bengal-explosion",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f52f0f64c80>, 'Co"
 }
