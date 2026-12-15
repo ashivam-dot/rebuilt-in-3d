@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T09:33:09+00:00",
+ "at": "2026-12-15T10:01:03+00:00",
  "quakes": [],
  "trending": [
   {
@@ -158,29 +158,6 @@
    "date": "2026-12-14"
   },
   {
-   "qid": "Q5325563",
-   "title": "Eamonn Holmes",
-   "fame": 190065,
-   "views": 65065,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-15T07:29:25+00:00",
-   "headlines": [
-    "Funeral of broadcaster Eamonn Holmes held in church where he was baptised"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-14",
-    "google-news:Funeral of broadcaster Eamonn Holmes held in church where he was baptised"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q5325563",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-10"
-  },
-  {
    "qid": "Q2523966",
    "title": "Deen Castronovo",
    "fame": 162964,
@@ -298,6 +275,26 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q5325563",
+   "title": "Eamonn Holmes",
+   "fame": 65065,
+   "views": 65065,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-14"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5325563",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-10"
   },
   {
    "qid": "Q142495178",
@@ -528,33 +525,15 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q1999525",
-   "title": "Willie Johnston",
-   "fame": 29155,
-   "views": 29155,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-14"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1999525",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-14"
-  }
+ "candidates": [],
+ "trend_errors": [
+  "outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss"
  ],
  "outlets": {
-  "headlines": 784,
-  "feeds": 30,
-  "owners": 21,
-  "matched": 36,
+  "headlines": 759,
+  "feeds": 29,
+  "owners": 20,
+  "matched": 31,
   "corroborated": 2
  },
  "emerging": [
@@ -658,5 +637,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 784 headlines from 30 feeds (21 owners), 36 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261214-serbia-explosion"
+ "outlet_note": "outlets: 759 headlines from 29 feeds (20 owners), 31 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261214-serbia-explosion"
 }
