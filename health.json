@@ -1,13 +1,10 @@
 {
- "at": "2026-12-15T07:02:08+00:00",
+ "at": "2026-12-15T07:31:25+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 98 units today",
-  "watch: 2 candidates (0 quakes, 16 trending), 0 hazard alerts",
-  "outlets: 781 headlines from 30 feeds (21 owners), 37 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
-  "ad-suitability x0.85 (attack, not breaking): wp-2026_Woolworths_cyber_attacks",
-  "skip wk-Q1999525: gate: no draft passed the fact checks: beat 3, 5 name(s) nothing its photo shows (only 61% of the script shows what it says; want 70%): in each, name who or what a photo shows (Willie Johnston, Birmingham City F.C.), or say what an EVENT photo itself shows (the words of its description: the march, the smoke, the police line) without naming someone who has no photo",
-  "skip wp-2026_Woolworths_cyber_attacks: gate: neither Wikidata nor the infobox gives a date for this event",
-  "nothing eligible to publish"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 99 units today",
+  "watch: 0 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 732 headlines from 29 feeds (20 owners), 30 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
+  "trend radar errors: ['outlet scmp: HTTPError: HTTP 502', 'google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']"
  ]
 }
