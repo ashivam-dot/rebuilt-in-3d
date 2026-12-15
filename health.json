@@ -1,9 +1,12 @@
 {
- "at": "2026-12-14T23:23:34+00:00",
+ "at": "2026-12-15T00:00:38+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 83 units today",
-  "watch: 0 candidates (0 quakes, 14 trending), 0 hazard alerts",
-  "outlets: 774 headlines from 29 feeds (21 owners), 55 matched to articles, 5 candidates with 2+ owners, 0 nw- stories (on)"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 84 units today",
+  "watch: 1 candidates (0 quakes, 13 trending), 0 hazard alerts",
+  "outlets: 774 headlines from 29 feeds (21 owners), 48 matched to articles, 4 candidates with 2+ owners, 0 nw- stories (on)",
+  "trend radar errors: ['google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
+  "skip wk-Q7173098: gate: only 3 usable photos of Peter Butler on Wikimedia Commons (want 4)",
+  "nothing eligible to publish"
  ]
 }
