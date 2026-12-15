@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T15:17:18+00:00",
+ "at": "2026-12-15T15:46:39+00:00",
  "quakes": [],
  "trending": [
   {
@@ -119,29 +119,6 @@
    "date": "2026-12-14"
   },
   {
-   "qid": "Q5325563",
-   "title": "Eamonn Holmes",
-   "fame": 190065,
-   "views": 65065,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-15T08:39:00+00:00",
-   "headlines": [
-    "How Eamonn Holmes was remembered at his funeral in Belfast"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-14",
-    "google-news:How Eamonn Holmes was remembered at his funeral in Belfast"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q5325563",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-10"
-  },
-  {
    "qid": "Q2523966",
    "title": "Deen Castronovo",
    "fame": 187964,
@@ -199,37 +176,40 @@
    "date": "2026-12-13"
   },
   {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee mosque shooting",
-   "fame": 62048,
-   "views": 37048,
+   "qid": "Q5325563",
+   "title": "Eamonn Holmes",
+   "fame": 65065,
+   "views": 65065,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-14T15:13:50+00:00",
-   "headlines": [
-    "MAGA world turns on the 2nd Amendment after armed guard at Milwaukee Islamic center stops Nazi gunman’s rampage"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-14",
-    "google-news:MAGA world turns on the 2nd Amendment after armed guard at Milwaukee Islamic center stops Nazi gunman’s rampage",
-    "outlet:Independent Digital News"
+    "wikipedia-top-2026-12-14"
    ],
-   "owners": [
-    "Independent Digital News"
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5325563",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-10"
+  },
+  {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee mosque shooting",
+   "fame": 37048,
+   "views": 37048,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-14"
    ],
-   "reports": [
-    {
-     "title": "MAGA world turns on the 2nd Amendment after armed guard at Milwaukee Islamic center stops Nazi gunman’s rampage",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/gun-rights-maga-milwaukee-shooting-b3102357.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-14T15:13:50+00:00"
-    }
-   ],
+   "owners": [],
+   "reports": [],
    "id": "wk-Q142495178",
    "kind": "incident",
    "category": "attack",
@@ -428,16 +408,13 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss"
- ],
  "outlets": {
-  "headlines": 786,
-  "feeds": 29,
-  "owners": 20,
-  "matched": 31,
+  "headlines": 808,
+  "feeds": 30,
+  "owners": 21,
+  "matched": 26,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 786 headlines from 29 feeds (20 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 808 headlines from 30 feeds (21 owners), 26 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
