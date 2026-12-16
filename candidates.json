@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T16:09:54+00:00",
+ "at": "2026-12-16T16:36:40+00:00",
  "quakes": [],
  "trending": [
   {
@@ -25,35 +25,18 @@
   {
    "qid": "Q1797414",
    "title": "Raoni Metuktire",
-   "fame": 110061,
+   "fame": 85061,
    "views": 85061,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-15T04:14:31+00:00",
-   "headlines": [
-    "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-15",
-    "google-news:'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-    "outlet:BBC"
+    "wikipedia-top-2026-12-15"
    ],
-   "owners": [
-    "BBC"
-   ],
-   "reports": [
-    {
-     "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-     "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-15T04:14:31+00:00"
-    }
-   ],
+   "owners": [],
+   "reports": [],
    "id": "wk-Q1797414",
    "kind": "death",
    "category": "death",
@@ -317,13 +300,17 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f6f7b109a6"
+ ],
  "outlets": {
-  "headlines": 807,
+  "headlines": 806,
   "feeds": 30,
   "owners": 21,
   "matched": 30,
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 807 headlines from 30 feeds (21 owners), 30 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 806 headlines from 30 feeds (21 owners), 30 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f6f7862b050>, 'Co"
 }
