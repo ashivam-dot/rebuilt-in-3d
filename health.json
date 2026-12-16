@@ -1,10 +1,13 @@
 {
- "at": "2026-12-16T06:21:35+00:00",
+ "at": "2026-12-16T06:49:41+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 149 units today",
-  "watch: 4 candidates (0 quakes, 19 trending), 0 hazard alerts",
-  "outlets: 793 headlines from 30 feeds (21 owners), 31 matched to articles, 6 candidates with 2+ owners, 5 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-australia-woolworths-cyberattack, nw-20261215-alex-pretti-attack",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 150 units today",
+  "watch: 6 candidates (0 quakes, 20 trending), 0 hazard alerts",
+  "outlets: 787 headlines from 30 feeds (21 owners), 29 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-australia-woolworths-cyberattack, nw-20261215-alex-pretti-attack",
+  "trend radar errors: ['google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
+  "hold nw-20261216-albanese-cyberattack: outside the world window",
+  "hold nw-20261216-albanese-cyberattack: outside the world window",
   "hold nw-20261216-asansol-explosion: outside the world window",
   "hold nw-20261216-asansol-explosion: outside the world window",
   "hold nw-20261216-zealand-explosion: outside the world window",

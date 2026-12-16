@@ -1,35 +1,30 @@
 {
- "at": "2026-12-16T06:21:36+00:00",
+ "at": "2026-12-16T06:49:42+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q1797414",
    "title": "Raoni Metuktire",
-   "fame": 285061,
+   "fame": 135061,
    "views": 85061,
    "traffic": 0,
-   "news": 200000,
-   "news_at": "2026-12-15T04:57:02+00:00",
+   "news": 50000,
+   "news_at": "2026-12-15T04:14:31+00:00",
    "headlines": [
-    "Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies",
     "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-    "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-    "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94"
+    "Revered Indigenous leader Raoni Metuktire dies in Brazil"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-15",
-    "google-news:Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies",
     "google-news:'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
     "google-news:Revered Indigenous leader Raoni Metuktire dies in Brazil",
     "outlet:BBC",
-    "outlet:Guardian Media Group",
-    "outlet:Disney (ABC News)"
+    "outlet:Guardian Media Group"
    ],
    "owners": [
     "BBC",
-    "Guardian Media Group",
-    "Disney (ABC News)"
+    "Guardian Media Group"
    ],
    "reports": [
     {
@@ -51,16 +46,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-14T20:12:46+00:00"
-    },
-    {
-     "title": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
-     "url": "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-14T18:37:30+00:00"
     }
    ],
    "id": "wk-Q1797414",
@@ -100,24 +85,22 @@
    "owners": [
     "BBC",
     "HT Media",
-    "The Hindu Group",
-    "Bennett, Coleman & Co."
+    "The Hindu Group"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Massive search operation after mine explosion in West Bengal",
     "Chinakuri 1, India’s deepest coal mine, deserted after blast at sister mine in Bengal",
     "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
-    "Bengal coal mine blast: Toll rises to 18, rescue ops on; angry kin stop ambulance",
     "‘Gases terribly toxic’: Silkyara fame Australian rescuer Arnold Dix warns of more explosions in Bengal mine"
    ],
    "places": [
     "HIGHLIGHTS",
     "Asansol",
-    "toll"
+    "Silkyara"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -151,16 +134,6 @@
      "at": "2026-12-16T04:42:03+00:00"
     },
     {
-     "title": "Bengal coal mine blast: Toll rises to 18, rescue ops on; angry kin stop ambulance",
-     "url": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-seven-bodies-recovered-remains-sent-for-identification/articleshow/136774413.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-16T00:43:34+00:00"
-    },
-    {
      "title": "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
      "outlet": "The Hindu",
@@ -184,8 +157,7 @@
    "via": [
     "outlet:BBC",
     "outlet:HT Media",
-    "outlet:The Hindu Group",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:The Hindu Group"
    ],
    "emerging": true,
    "article": null
@@ -482,6 +454,81 @@
     "outlet:The Hindu Group",
     "outlet:HT Media",
     "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261216-albanese-cyberattack",
+   "qid": null,
+   "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+   "name": "Albanese",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-16",
+   "news_at": "2026-12-16T06:40:21+00:00",
+   "owners": [
+    "SCMP Group",
+    "Independent Digital News",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "‘Criminal elements’ behind wave of Australian cyberattacks, Albanese says",
+    "Albanese calls for AI guardrails as Australia investigates criminal links to cyberattacks",
+    "Australia investigates wave of cyberattacks as Albanese urges AI safeguards"
+   ],
+   "places": [
+    "Australian"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+     "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:40:21+00:00"
+    },
+    {
+     "title": "Albanese calls for AI guardrails as Australia investigates criminal links to cyberattacks",
+     "url": "https://www.independent.co.uk/news/world/australasia/australia-cyberattacks-woolworths-anthony-albanese-ai-b3103519.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:10:34+00:00"
+    },
+    {
+     "title": "‘Criminal elements’ behind wave of Australian cyberattacks, Albanese says",
+     "url": "https://www.scmp.com/news/asia/australasia/article/3378232/criminal-elements-behind-wave-australian-cyberattacks-albanese-says",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T01:09:33+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Independent Digital News",
+    "outlet:Al Jazeera Media Network"
    ],
    "emerging": true,
    "article": null
@@ -745,6 +792,156 @@
  "hazards": [],
  "candidates": [
   {
+   "id": "nw-20261216-albanese-cyberattack",
+   "qid": null,
+   "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+   "name": "Albanese",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-16",
+   "news_at": "2026-12-16T06:40:21+00:00",
+   "owners": [
+    "SCMP Group",
+    "Independent Digital News",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "‘Criminal elements’ behind wave of Australian cyberattacks, Albanese says",
+    "Albanese calls for AI guardrails as Australia investigates criminal links to cyberattacks",
+    "Australia investigates wave of cyberattacks as Albanese urges AI safeguards"
+   ],
+   "places": [
+    "Australian"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+     "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:40:21+00:00"
+    },
+    {
+     "title": "Albanese calls for AI guardrails as Australia investigates criminal links to cyberattacks",
+     "url": "https://www.independent.co.uk/news/world/australasia/australia-cyberattacks-woolworths-anthony-albanese-ai-b3103519.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:10:34+00:00"
+    },
+    {
+     "title": "‘Criminal elements’ behind wave of Australian cyberattacks, Albanese says",
+     "url": "https://www.scmp.com/news/asia/australasia/article/3378232/criminal-elements-behind-wave-australian-cyberattacks-albanese-says",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T01:09:33+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Independent Digital News",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261216-albanese-cyberattack",
+   "qid": null,
+   "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+   "name": "Albanese",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-16",
+   "news_at": "2026-12-16T06:40:21+00:00",
+   "owners": [
+    "SCMP Group",
+    "Independent Digital News",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "‘Criminal elements’ behind wave of Australian cyberattacks, Albanese says",
+    "Albanese calls for AI guardrails as Australia investigates criminal links to cyberattacks",
+    "Australia investigates wave of cyberattacks as Albanese urges AI safeguards"
+   ],
+   "places": [
+    "Australian"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+     "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:40:21+00:00"
+    },
+    {
+     "title": "Albanese calls for AI guardrails as Australia investigates criminal links to cyberattacks",
+     "url": "https://www.independent.co.uk/news/world/australasia/australia-cyberattacks-woolworths-anthony-albanese-ai-b3103519.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:10:34+00:00"
+    },
+    {
+     "title": "‘Criminal elements’ behind wave of Australian cyberattacks, Albanese says",
+     "url": "https://www.scmp.com/news/asia/australasia/article/3378232/criminal-elements-behind-wave-australian-cyberattacks-albanese-says",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T01:09:33+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Independent Digital News",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "id": "nw-20261216-asansol-explosion",
    "qid": null,
    "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
@@ -1043,12 +1240,19 @@
    "article": null
   }
  ],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 793,
+  "headlines": 787,
   "feeds": 30,
   "owners": 21,
-  "matched": 31,
-  "corroborated": 6
+  "matched": 29,
+  "corroborated": 7
  },
  "emerging": [
   {
@@ -1063,24 +1267,22 @@
    "owners": [
     "BBC",
     "HT Media",
-    "The Hindu Group",
-    "Bennett, Coleman & Co."
+    "The Hindu Group"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Massive search operation after mine explosion in West Bengal",
     "Chinakuri 1, India’s deepest coal mine, deserted after blast at sister mine in Bengal",
     "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
-    "Bengal coal mine blast: Toll rises to 18, rescue ops on; angry kin stop ambulance",
     "‘Gases terribly toxic’: Silkyara fame Australian rescuer Arnold Dix warns of more explosions in Bengal mine"
    ],
    "places": [
     "HIGHLIGHTS",
     "Asansol",
-    "toll"
+    "Silkyara"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -1114,16 +1316,6 @@
      "at": "2026-12-16T04:42:03+00:00"
     },
     {
-     "title": "Bengal coal mine blast: Toll rises to 18, rescue ops on; angry kin stop ambulance",
-     "url": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-seven-bodies-recovered-remains-sent-for-identification/articleshow/136774413.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-16T00:43:34+00:00"
-    },
-    {
      "title": "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
      "outlet": "The Hindu",
@@ -1147,8 +1339,7 @@
    "via": [
     "outlet:BBC",
     "outlet:HT Media",
-    "outlet:The Hindu Group",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:The Hindu Group"
    ],
    "emerging": true,
    "article": null
@@ -1448,7 +1639,82 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261216-albanese-cyberattack",
+   "qid": null,
+   "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+   "name": "Albanese",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-16",
+   "news_at": "2026-12-16T06:40:21+00:00",
+   "owners": [
+    "SCMP Group",
+    "Independent Digital News",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "‘Criminal elements’ behind wave of Australian cyberattacks, Albanese says",
+    "Albanese calls for AI guardrails as Australia investigates criminal links to cyberattacks",
+    "Australia investigates wave of cyberattacks as Albanese urges AI safeguards"
+   ],
+   "places": [
+    "Australian"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+     "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:40:21+00:00"
+    },
+    {
+     "title": "Albanese calls for AI guardrails as Australia investigates criminal links to cyberattacks",
+     "url": "https://www.independent.co.uk/news/world/australasia/australia-cyberattacks-woolworths-anthony-albanese-ai-b3103519.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:10:34+00:00"
+    },
+    {
+     "title": "‘Criminal elements’ behind wave of Australian cyberattacks, Albanese says",
+     "url": "https://www.scmp.com/news/asia/australasia/article/3378232/criminal-elements-behind-wave-australian-cyberattacks-albanese-says",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T01:09:33+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Independent Digital News",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 793 headlines from 30 feeds (21 owners), 31 matched to articles, 6 candidates with 2+ owners, 5 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-australia-woolworths-cyberattack, nw-20261215-alex-pretti-attack"
+ "outlet_note": "outlets: 787 headlines from 30 feeds (21 owners), 29 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-australia-woolworths-cyberattack, nw-20261215-alex-pretti-attack"
 }
