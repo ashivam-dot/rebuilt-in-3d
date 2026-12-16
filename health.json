@@ -1,10 +1,12 @@
 {
- "at": "2026-12-16T01:33:58+00:00",
+ "at": "2026-12-16T02:03:23+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 88 units today",
-  "watch: 0 candidates (0 quakes, 19 trending), 0 hazard alerts",
-  "outlets: 794 headlines from 30 feeds (21 owners), 49 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-alex-pretti-attack, nw-20261215-australia-woolworths-cyberattack",
-  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fbcb661167\"]"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 89 units today",
+  "watch: 1 candidates (0 quakes, 19 trending), 0 hazard alerts",
+  "outlets: 801 headlines from 30 feeds (21 owners), 45 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-alex-pretti-attack, nw-20261215-australia-woolworths-cyberattack",
+  "ad-suitability x0.85 (attack, not breaking): wk-Q142495178",
+  "skip wk-Q142495178: gate: only 0 usable photos of 2026 Milwaukee mosque shooting on Wikimedia Commons (want 4)",
+  "nothing eligible to publish"
  ]
 }

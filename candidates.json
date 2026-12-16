@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T01:33:59+00:00",
+ "at": "2026-12-16T02:03:24+00:00",
  "quakes": [],
  "trending": [
   {
@@ -25,15 +25,16 @@
   {
    "qid": "Q1797414",
    "title": "Raoni Metuktire",
-   "fame": 184232,
+   "fame": 209232,
    "views": 9232,
    "traffic": 0,
-   "news": 175000,
+   "news": 200000,
    "news_at": "2026-12-15T04:57:02+00:00",
    "headlines": [
     "Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies",
     "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-    "Revered Indigenous leader Raoni Metuktire dies in Brazil"
+    "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+    "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94"
    ],
    "region": "world",
    "via": [
@@ -42,11 +43,13 @@
     "google-news:'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
     "google-news:Revered Indigenous leader Raoni Metuktire dies in Brazil",
     "outlet:BBC",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:Disney (ABC News)"
    ],
    "owners": [
     "BBC",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "Disney (ABC News)"
    ],
    "reports": [
     {
@@ -68,6 +71,16 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-14T20:12:46+00:00"
+    },
+    {
+     "title": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
+     "url": "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-14T18:37:30+00:00"
     }
    ],
    "id": "wk-Q1797414",
@@ -227,9 +240,9 @@
    "date": "2026-12-15",
    "news_at": "2026-12-16T00:07:01+00:00",
    "owners": [
-    "NBCUniversal",
     "NDTV",
     "Euronews",
+    "NBCUniversal",
     "BBC"
    ],
    "fame": 100000,
@@ -237,16 +250,15 @@
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
-    "Minnesota prosecutors charge immigration agent in Alex Pretti shooting",
     "US Immigration Officer Charged With Murder In Alex Pretti's Shooting",
     "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+    "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
     "US immigration agent charged with murder over Alex Pretti shooting"
    ],
    "places": [
     "Pretti",
     "Immigration",
-    "Minneapolis"
+    "Officer"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -279,24 +291,14 @@
      "at": "2026-12-15T21:05:12+00:00"
     },
     {
-     "title": "Minnesota prosecutors charge immigration agent in Alex Pretti shooting",
-     "url": "https://www.nbcnews.com/now/video/minnesota-prosecutors-charge-immigration-agent-in-alex-pretti-shooting-275324485938",
+     "title": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
+     "url": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
      "outlet": "NBC News",
      "outlet_hi": "एनबीसी न्यूज़",
      "owner": "NBCUniversal",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-15T20:16:10+00:00"
-    },
-    {
-     "title": "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
-     "url": "https://www.nbcnews.com/news/us-news/minnesota-prosecutors-charge-immigration-agent-alex-pretti-shooting-rcna614781",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-15T20:00:04+00:00"
+     "at": "2026-12-15T23:45:58+00:00"
     },
     {
      "title": "US Immigration Officer Charged With Murder In Alex Pretti's Shooting",
@@ -310,9 +312,9 @@
     }
    ],
    "via": [
-    "outlet:NBCUniversal",
     "outlet:NDTV",
     "outlet:Euronews",
+    "outlet:NBCUniversal",
     "outlet:BBC"
    ],
    "emerging": true,
@@ -647,15 +649,38 @@
   }
  ],
  "hazards": [],
- "candidates": [],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fbcb661167"
+ "candidates": [
+  {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee mosque shooting",
+   "fame": 37048,
+   "views": 37048,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-14"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.11055556,
+    -87.95
+   ],
+   "has_coords": true
+  }
  ],
  "outlets": {
-  "headlines": 794,
+  "headlines": 801,
   "feeds": 30,
   "owners": 21,
-  "matched": 49,
+  "matched": 45,
   "corroborated": 4
  },
  "emerging": [
@@ -771,9 +796,9 @@
    "date": "2026-12-15",
    "news_at": "2026-12-16T00:07:01+00:00",
    "owners": [
-    "NBCUniversal",
     "NDTV",
     "Euronews",
+    "NBCUniversal",
     "BBC"
    ],
    "fame": 100000,
@@ -781,16 +806,15 @@
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
-    "Minnesota prosecutors charge immigration agent in Alex Pretti shooting",
     "US Immigration Officer Charged With Murder In Alex Pretti's Shooting",
     "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+    "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
     "US immigration agent charged with murder over Alex Pretti shooting"
    ],
    "places": [
     "Pretti",
     "Immigration",
-    "Minneapolis"
+    "Officer"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -823,24 +847,14 @@
      "at": "2026-12-15T21:05:12+00:00"
     },
     {
-     "title": "Minnesota prosecutors charge immigration agent in Alex Pretti shooting",
-     "url": "https://www.nbcnews.com/now/video/minnesota-prosecutors-charge-immigration-agent-in-alex-pretti-shooting-275324485938",
+     "title": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
+     "url": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
      "outlet": "NBC News",
      "outlet_hi": "एनबीसी न्यूज़",
      "owner": "NBCUniversal",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-15T20:16:10+00:00"
-    },
-    {
-     "title": "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
-     "url": "https://www.nbcnews.com/news/us-news/minnesota-prosecutors-charge-immigration-agent-alex-pretti-shooting-rcna614781",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-15T20:00:04+00:00"
+     "at": "2026-12-15T23:45:58+00:00"
     },
     {
      "title": "US Immigration Officer Charged With Murder In Alex Pretti's Shooting",
@@ -854,9 +868,9 @@
     }
    ],
    "via": [
-    "outlet:NBCUniversal",
     "outlet:NDTV",
     "outlet:Euronews",
+    "outlet:NBCUniversal",
     "outlet:BBC"
    ],
    "emerging": true,
@@ -935,6 +949,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 794 headlines from 30 feeds (21 owners), 49 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-alex-pretti-attack, nw-20261215-australia-woolworths-cyberattack",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fbcb4ffa8a0>, 'Co"
+ "outlet_note": "outlets: 801 headlines from 30 feeds (21 owners), 45 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-alex-pretti-attack, nw-20261215-australia-woolworths-cyberattack"
 }
