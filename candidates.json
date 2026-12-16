@@ -1,7 +1,31 @@
 {
- "at": "2026-12-16T16:36:40+00:00",
+ "at": "2026-12-16T17:07:12+00:00",
  "quakes": [],
  "trending": [
+  {
+   "qid": "Q142396493",
+   "title": "2026 Reko Diq mine attack",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-16T06:09:03+00:00",
+   "headlines": [
+    "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142396493",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-04",
+   "coords": null,
+   "has_coords": true
+  },
   {
    "qid": "Q454088",
    "title": "Lee Majors",
@@ -258,6 +282,26 @@
    "date": "2026-12-07"
   },
   {
+   "qid": "Q3814171",
+   "title": "Kazuhisa Kondo",
+   "fame": 8498,
+   "views": 8498,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-15"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3814171",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-11"
+  },
+  {
    "qid": "Q132855924",
    "title": "Sarah Chihaya",
    "fame": 8078,
@@ -300,17 +344,13 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f6f7b109a6"
- ],
  "outlets": {
-  "headlines": 806,
+  "headlines": 804,
   "feeds": 30,
   "owners": 21,
-  "matched": 30,
+  "matched": 37,
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 806 headlines from 30 feeds (21 owners), 30 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f6f7862b050>, 'Co"
+ "outlet_note": "outlets: 804 headlines from 30 feeds (21 owners), 37 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
 }
