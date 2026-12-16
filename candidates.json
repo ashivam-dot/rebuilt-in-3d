@@ -1,30 +1,30 @@
 {
- "at": "2026-12-16T21:53:10+00:00",
+ "at": "2026-12-16T22:22:26+00:00",
  "quakes": [],
  "trending": [
   {
-   "qid": "Q142396493",
-   "title": "2026 Reko Diq mine attack",
+   "qid": null,
+   "title": "2026 Woolworths cyber attacks",
    "fame": 125000,
    "views": 0,
    "traffic": 0,
    "news": 125000,
-   "news_at": "2026-12-16T06:09:03+00:00",
+   "news_at": "2026-12-15T20:33:00+00:00",
    "headlines": [
-    "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack"
+    "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores"
    ],
    "region": "world",
    "via": [
-    "google-news:Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack"
+    "google-news:Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q142396493",
+   "id": "wp-2026_Woolworths_cyber_attacks",
    "kind": "incident",
    "category": "attack",
-   "date": "2026-12-04",
+   "date": "2026-12-11",
    "coords": null,
-   "has_coords": true
+   "has_coords": false
   },
   {
    "qid": "Q454088",
@@ -45,6 +45,30 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-12"
+  },
+  {
+   "qid": "Q142396493",
+   "title": "2026 Reko Diq mine attack",
+   "fame": 100000,
+   "views": 0,
+   "traffic": 0,
+   "news": 100000,
+   "news_at": "2026-12-16T06:09:03+00:00",
+   "headlines": [
+    "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142396493",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-04",
+   "coords": null,
+   "has_coords": true
   },
   {
    "qid": "Q1797414",
@@ -345,13 +369,12 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 819,
+  "headlines": 811,
   "feeds": 30,
   "owners": 21,
-  "matched": 25,
+  "matched": 22,
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 819 headlines from 30 feeds (21 owners), 25 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
- "hazards_error": "not well-formed (invalid token): line 9252, column 10"
+ "outlet_note": "outlets: 811 headlines from 30 feeds (21 owners), 22 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
 }
