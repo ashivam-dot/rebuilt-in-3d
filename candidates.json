@@ -1,81 +1,118 @@
 {
- "at": "2026-12-16T08:04:18+00:00",
+ "at": "2026-12-16T08:34:44+00:00",
  "quakes": [],
  "trending": [
   {
-   "qid": "Q1797414",
-   "title": "Raoni Metuktire",
-   "fame": 135061,
-   "views": 85061,
-   "traffic": 0,
-   "news": 50000,
-   "news_at": "2026-12-15T04:14:31+00:00",
-   "headlines": [
-    "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-    "Revered Indigenous leader Raoni Metuktire dies in Brazil"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-15",
-    "google-news:'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-    "google-news:Revered Indigenous leader Raoni Metuktire dies in Brazil",
-    "outlet:BBC",
-    "outlet:Guardian Media Group"
-   ],
+   "id": "nw-20261216-death-explosion",
+   "qid": null,
+   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+   "name": "Death",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-16",
+   "news_at": "2026-12-16T06:55:11+00:00",
    "owners": [
-    "BBC",
-    "Guardian Media Group"
+    "HT Media",
+    "Deutsche Welle",
+    "Al Jazeera Media Network",
+    "Disney (ABC News)",
+    "Euronews"
    ],
-   "reports": [
-    {
-     "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-     "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-15T04:14:31+00:00"
-    },
-    {
-     "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-     "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-14T20:12:46+00:00"
-    }
-   ],
-   "id": "wk-Q1797414",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-14"
-  },
-  {
-   "qid": "Q142396493",
-   "title": "2026 Reko Diq mine attack",
    "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-15T20:14:51+00:00",
    "headlines": [
-    "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says"
+    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+    "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+    "Death toll from India’s mine blast rises to at least 18",
+    "Death toll climbs after India coal mine blast",
+    "East India mine blast death toll rises to 18, as hopes fade for finding those missing"
+   ],
+   "places": [
+    "Asansol"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
    ],
    "region": "world",
-   "via": [
-    "google-news:Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says"
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-16T05:22:00+00:00"
+    },
+    {
+     "title": "India coal mine blast death toll rises to 18",
+     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:55:11+00:00"
+    },
+    {
+     "title": "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
+     "url": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:36:17+00:00"
+    },
+    {
+     "title": "Death toll from India’s mine blast rises to at least 18",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T05:52:18+00:00"
+    },
+    {
+     "title": "Death toll climbs after India coal mine blast",
+     "url": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-16T06:03:34+00:00"
+    },
+    {
+     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T01:51:09+00:00"
+    }
    ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142396493",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-04",
-   "coords": null,
-   "has_coords": true
+   "via": [
+    "outlet:HT Media",
+    "outlet:Deutsche Welle",
+    "outlet:Al Jazeera Media Network",
+    "outlet:Disney (ABC News)",
+    "outlet:Euronews"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "qid": "Q454088",
@@ -96,6 +133,43 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-12"
+  },
+  {
+   "qid": "Q1797414",
+   "title": "Raoni Metuktire",
+   "fame": 110061,
+   "views": 85061,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-15T04:14:31+00:00",
+   "headlines": [
+    "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-15",
+    "google-news:'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+    "outlet:BBC"
+   ],
+   "owners": [
+    "BBC"
+   ],
+   "reports": [
+    {
+     "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+     "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T04:14:31+00:00"
+    }
+   ],
+   "id": "wk-Q1797414",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-14"
   },
   {
    "id": "nw-20261215-australia-woolworths-cyberattack",
@@ -205,24 +279,22 @@
    "owners": [
     "BBC",
     "HT Media",
-    "The Hindu Group",
     "Bennett, Coleman & Co."
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Massive search operation after mine explosion in West Bengal",
     "Chinakuri 1, India’s deepest coal mine, deserted after blast at sister mine in Bengal",
-    "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
     "'Shoot us': Tempers flare at Bengal mine blast site as victims' families demand answers",
     "‘Gases terribly toxic’: Silkyara fame Australian rescuer Arnold Dix warns of more explosions in Bengal mine"
    ],
    "places": [
-    "HIGHLIGHTS",
-    "Asansol",
-    "Tempers"
+    "Tempers",
+    "Silkyara",
+    "Australian"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -266,16 +338,6 @@
      "at": "2026-12-16T00:43:34+00:00"
     },
     {
-     "title": "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
-     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-15T22:04:31+00:00"
-    },
-    {
      "title": "Chinakuri 1, India’s deepest coal mine, deserted after blast at sister mine in Bengal",
      "url": "https://www.hindustantimes.com/india-news/chinakuri-1-india-s-deepest-coal-mine-deserted-after-blast-at-sister-mine-101797347433637.html",
      "outlet": "Hindustan Times",
@@ -289,39 +351,10 @@
    "via": [
     "outlet:BBC",
     "outlet:HT Media",
-    "outlet:The Hindu Group",
     "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee mosque shooting",
-   "fame": 82969,
-   "views": 57969,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-15T21:44:00+00:00",
-   "headlines": [
-    "Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-15",
-    "google-news:Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.11055556,
-    -87.95
-   ],
-   "has_coords": true
   },
   {
    "id": "nw-20261215-alex-pretti-attack",
@@ -394,82 +427,6 @@
     "outlet:Euronews",
     "outlet:NBCUniversal",
     "outlet:BBC"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261216-asansol-explosion",
-   "qid": null,
-   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-   "name": "Asansol",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-16",
-   "news_at": "2026-12-16T05:22:00+00:00",
-   "owners": [
-    "The Hindu Group",
-    "HT Media",
-    "Deutsche Welle"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Trade unions demand strict action against guilty in Asansol mine blast issue",
-    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
-    "India: Death toll in Asansol coal mine blast at 18, many still trapped"
-   ],
-   "places": [
-    "Death"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "IN",
-    "world"
-   ],
-   "region": "world",
-   "india_link": true,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-16T05:22:00+00:00"
-    },
-    {
-     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
-     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-16T01:51:09+00:00"
-    },
-    {
-     "title": "Trade unions demand strict action against guilty in Asansol mine blast issue",
-     "url": "https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-16T00:57:27+00:00"
-    }
-   ],
-   "via": [
-    "outlet:The Hindu Group",
-    "outlet:HT Media",
-    "outlet:Deutsche Welle"
    ],
    "emerging": true,
    "article": null
@@ -621,6 +578,31 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee mosque shooting",
+   "fame": 57969,
+   "views": 57969,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-15"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.11055556,
+    -87.95
+   ],
+   "has_coords": true
   },
   {
    "qid": "Q142564030",
@@ -856,42 +838,350 @@
  "hazards": [],
  "candidates": [
   {
-   "qid": "Q142511293",
-   "title": "2026 Barič explosions",
-   "fame": 19262,
-   "views": 19262,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-15"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142511293",
+   "id": "nw-20261216-death-explosion",
+   "qid": null,
+   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+   "name": "Death",
    "kind": "incident",
    "category": "explosion",
-   "date": "2026-12-12",
-   "coords": [
-    44.65694444,
-    20.26194444
+   "date": "2026-12-16",
+   "news_at": "2026-12-16T06:55:11+00:00",
+   "owners": [
+    "HT Media",
+    "Deutsche Welle",
+    "Al Jazeera Media Network",
+    "Disney (ABC News)",
+    "Euronews"
    ],
-   "has_coords": true
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+    "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+    "Death toll from India’s mine blast rises to at least 18",
+    "Death toll climbs after India coal mine blast",
+    "East India mine blast death toll rises to 18, as hopes fade for finding those missing"
+   ],
+   "places": [
+    "Asansol"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-16T05:22:00+00:00"
+    },
+    {
+     "title": "India coal mine blast death toll rises to 18",
+     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:55:11+00:00"
+    },
+    {
+     "title": "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
+     "url": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:36:17+00:00"
+    },
+    {
+     "title": "Death toll from India’s mine blast rises to at least 18",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T05:52:18+00:00"
+    },
+    {
+     "title": "Death toll climbs after India coal mine blast",
+     "url": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-16T06:03:34+00:00"
+    },
+    {
+     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T01:51:09+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:Deutsche Welle",
+    "outlet:Al Jazeera Media Network",
+    "outlet:Disney (ABC News)",
+    "outlet:Euronews"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261216-death-explosion",
+   "qid": null,
+   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+   "name": "Death",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-16",
+   "news_at": "2026-12-16T06:55:11+00:00",
+   "owners": [
+    "HT Media",
+    "Deutsche Welle",
+    "Al Jazeera Media Network",
+    "Disney (ABC News)",
+    "Euronews"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+    "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+    "Death toll from India’s mine blast rises to at least 18",
+    "Death toll climbs after India coal mine blast",
+    "East India mine blast death toll rises to 18, as hopes fade for finding those missing"
+   ],
+   "places": [
+    "Asansol"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-16T05:22:00+00:00"
+    },
+    {
+     "title": "India coal mine blast death toll rises to 18",
+     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:55:11+00:00"
+    },
+    {
+     "title": "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
+     "url": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:36:17+00:00"
+    },
+    {
+     "title": "Death toll from India’s mine blast rises to at least 18",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T05:52:18+00:00"
+    },
+    {
+     "title": "Death toll climbs after India coal mine blast",
+     "url": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-16T06:03:34+00:00"
+    },
+    {
+     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T01:51:09+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:Deutsche Welle",
+    "outlet:Al Jazeera Media Network",
+    "outlet:Disney (ABC News)",
+    "outlet:Euronews"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "trend_errors": [
-  "wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.7 h ago, 155 people)"
- ],
  "outlets": {
-  "headlines": 792,
+  "headlines": 782,
   "feeds": 30,
   "owners": 21,
-  "matched": 24,
-  "corroborated": 7
+  "matched": 22,
+  "corroborated": 6
  },
  "emerging": [
+  {
+   "id": "nw-20261216-death-explosion",
+   "qid": null,
+   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+   "name": "Death",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-16",
+   "news_at": "2026-12-16T06:55:11+00:00",
+   "owners": [
+    "HT Media",
+    "Deutsche Welle",
+    "Al Jazeera Media Network",
+    "Disney (ABC News)",
+    "Euronews"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+    "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+    "Death toll from India’s mine blast rises to at least 18",
+    "Death toll climbs after India coal mine blast",
+    "East India mine blast death toll rises to 18, as hopes fade for finding those missing"
+   ],
+   "places": [
+    "Asansol"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-16T05:22:00+00:00"
+    },
+    {
+     "title": "India coal mine blast death toll rises to 18",
+     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:55:11+00:00"
+    },
+    {
+     "title": "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
+     "url": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T06:36:17+00:00"
+    },
+    {
+     "title": "Death toll from India’s mine blast rises to at least 18",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T05:52:18+00:00"
+    },
+    {
+     "title": "Death toll climbs after India coal mine blast",
+     "url": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-16T06:03:34+00:00"
+    },
+    {
+     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T01:51:09+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:Deutsche Welle",
+    "outlet:Al Jazeera Media Network",
+    "outlet:Disney (ABC News)",
+    "outlet:Euronews"
+   ],
+   "emerging": true,
+   "article": null
+  },
   {
    "id": "nw-20261215-australia-woolworths-cyberattack",
    "qid": null,
@@ -1000,24 +1290,22 @@
    "owners": [
     "BBC",
     "HT Media",
-    "The Hindu Group",
     "Bennett, Coleman & Co."
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Massive search operation after mine explosion in West Bengal",
     "Chinakuri 1, India’s deepest coal mine, deserted after blast at sister mine in Bengal",
-    "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
     "'Shoot us': Tempers flare at Bengal mine blast site as victims' families demand answers",
     "‘Gases terribly toxic’: Silkyara fame Australian rescuer Arnold Dix warns of more explosions in Bengal mine"
    ],
    "places": [
-    "HIGHLIGHTS",
-    "Asansol",
-    "Tempers"
+    "Tempers",
+    "Silkyara",
+    "Australian"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -1061,16 +1349,6 @@
      "at": "2026-12-16T00:43:34+00:00"
     },
     {
-     "title": "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
-     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-15T22:04:31+00:00"
-    },
-    {
      "title": "Chinakuri 1, India’s deepest coal mine, deserted after blast at sister mine in Bengal",
      "url": "https://www.hindustantimes.com/india-news/chinakuri-1-india-s-deepest-coal-mine-deserted-after-blast-at-sister-mine-101797347433637.html",
      "outlet": "Hindustan Times",
@@ -1084,7 +1362,6 @@
    "via": [
     "outlet:BBC",
     "outlet:HT Media",
-    "outlet:The Hindu Group",
     "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
@@ -1161,82 +1438,6 @@
     "outlet:Euronews",
     "outlet:NBCUniversal",
     "outlet:BBC"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261216-asansol-explosion",
-   "qid": null,
-   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-   "name": "Asansol",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-16",
-   "news_at": "2026-12-16T05:22:00+00:00",
-   "owners": [
-    "The Hindu Group",
-    "HT Media",
-    "Deutsche Welle"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Trade unions demand strict action against guilty in Asansol mine blast issue",
-    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
-    "India: Death toll in Asansol coal mine blast at 18, many still trapped"
-   ],
-   "places": [
-    "Death"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "IN",
-    "world"
-   ],
-   "region": "world",
-   "india_link": true,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-16T05:22:00+00:00"
-    },
-    {
-     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
-     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-16T01:51:09+00:00"
-    },
-    {
-     "title": "Trade unions demand strict action against guilty in Asansol mine blast issue",
-     "url": "https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-16T00:57:27+00:00"
-    }
-   ],
-   "via": [
-    "outlet:The Hindu Group",
-    "outlet:HT Media",
-    "outlet:Deutsche Welle"
    ],
    "emerging": true,
    "article": null
@@ -1390,5 +1591,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 792 headlines from 30 feeds (21 owners), 24 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261215-australia-woolworths-cyberattack, nw-20261215-bengal-explosion, nw-20261215-alex-pretti-attack"
+ "outlet_note": "outlets: 782 headlines from 30 feeds (21 owners), 22 matched to articles, 6 candidates with 2+ owners, 6 nw- stories (on): nw-20261216-death-explosion, nw-20261215-australia-woolworths-cyberattack, nw-20261215-bengal-explosion"
 }
