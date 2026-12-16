@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T08:34:44+00:00",
+ "at": "2026-12-16T09:07:01+00:00",
  "quakes": [],
  "trending": [
   {
@@ -10,13 +10,13 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-16",
-   "news_at": "2026-12-16T06:55:11+00:00",
+   "news_at": "2026-12-16T08:42:21+00:00",
    "owners": [
     "HT Media",
     "Deutsche Welle",
     "Al Jazeera Media Network",
-    "Disney (ABC News)",
-    "Euronews"
+    "Euronews",
+    "Disney (ABC News)"
    ],
    "fame": 125000,
    "news": 125000,
@@ -26,8 +26,8 @@
     "10 more bodies spotted, toll in Asansol mine blast rises to 18",
     "India: Death toll in Asansol coal mine blast at 18, many still trapped",
     "Death toll from India’s mine blast rises to at least 18",
-    "Death toll climbs after India coal mine blast",
-    "East India mine blast death toll rises to 18, as hopes fade for finding those missing"
+    "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
+    "India coal mine blast death toll rises to 18"
    ],
    "places": [
     "Asansol"
@@ -91,7 +91,7 @@
      "owner": "Disney (ABC News)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-16T06:03:34+00:00"
+     "at": "2026-12-16T08:42:21+00:00"
     },
     {
      "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
@@ -108,8 +108,8 @@
     "outlet:HT Media",
     "outlet:Deutsche Welle",
     "outlet:Al Jazeera Media Network",
-    "outlet:Disney (ABC News)",
-    "outlet:Euronews"
+    "outlet:Euronews",
+    "outlet:Disney (ABC News)"
    ],
    "emerging": true,
    "article": null
@@ -179,22 +179,20 @@
    "kind": "incident",
    "category": "cyberattack",
    "date": "2026-12-15",
-   "news_at": "2026-12-16T07:54:15+00:00",
+   "news_at": "2026-12-16T07:52:41+00:00",
    "owners": [
     "NPR",
     "NBCUniversal",
-    "France Médias Monde",
-    "Guardian Media Group"
+    "France Médias Monde"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
     "Australia’s largest grocery store faces some empty shelves after cyberattack",
-    "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
-    "Woolworths says online shopping won’t return until 2027 after cyber-attacks"
+    "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027"
    ],
    "places": [],
    "attackers": [],
@@ -228,16 +226,6 @@
      "at": "2026-12-15T09:30:15+00:00"
     },
     {
-     "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-     "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T07:54:15+00:00"
-    },
-    {
      "title": "Australia’s largest grocery store faces some empty shelves after cyberattack",
      "url": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
      "outlet": "NBC News",
@@ -261,8 +249,7 @@
    "via": [
     "outlet:NPR",
     "outlet:NBCUniversal",
-    "outlet:France Médias Monde",
-    "outlet:Guardian Media Group"
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
@@ -670,6 +657,44 @@
    "date": "2026-12-10"
   },
   {
+   "qid": null,
+   "title": "2026 Woolworths cyber attacks",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-16T07:54:15+00:00",
+   "headlines": [
+    "Woolworths says online shopping won’t return until 2027 after cyber-attacks"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+    "outlet:Guardian Media Group"
+   ],
+   "owners": [
+    "Guardian Media Group"
+   ],
+   "reports": [
+    {
+     "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+     "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T07:54:15+00:00"
+    }
+   ],
+   "id": "wp-2026_Woolworths_cyber_attacks",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": null,
+   "has_coords": false
+  },
+  {
    "qid": "Q128529",
    "title": "Paul Martin",
    "fame": 20374,
@@ -838,235 +863,49 @@
  "hazards": [],
  "candidates": [
   {
-   "id": "nw-20261216-death-explosion",
    "qid": null,
-   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-   "name": "Death",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-16",
-   "news_at": "2026-12-16T06:55:11+00:00",
-   "owners": [
-    "HT Media",
-    "Deutsche Welle",
-    "Al Jazeera Media Network",
-    "Disney (ABC News)",
-    "Euronews"
-   ],
-   "fame": 125000,
-   "news": 125000,
+   "title": "2026 Woolworths cyber attacks",
+   "fame": 25000,
    "views": 0,
    "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-16T07:54:15+00:00",
    "headlines": [
-    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
-    "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-    "Death toll from India’s mine blast rises to at least 18",
-    "Death toll climbs after India coal mine blast",
-    "East India mine blast death toll rises to 18, as hopes fade for finding those missing"
-   ],
-   "places": [
-    "Asansol"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "IN",
-    "world"
+    "Woolworths says online shopping won’t return until 2027 after cyber-attacks"
    ],
    "region": "world",
-   "india_link": true,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-16T05:22:00+00:00"
-    },
-    {
-     "title": "India coal mine blast death toll rises to 18",
-     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T06:55:11+00:00"
-    },
-    {
-     "title": "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
-     "url": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T06:36:17+00:00"
-    },
-    {
-     "title": "Death toll from India’s mine blast rises to at least 18",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T05:52:18+00:00"
-    },
-    {
-     "title": "Death toll climbs after India coal mine blast",
-     "url": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-16T06:03:34+00:00"
-    },
-    {
-     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
-     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-16T01:51:09+00:00"
-    }
-   ],
    "via": [
-    "outlet:HT Media",
-    "outlet:Deutsche Welle",
-    "outlet:Al Jazeera Media Network",
-    "outlet:Disney (ABC News)",
-    "outlet:Euronews"
+    "google-news:Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+    "outlet:Guardian Media Group"
    ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261216-death-explosion",
-   "qid": null,
-   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-   "name": "Death",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-16",
-   "news_at": "2026-12-16T06:55:11+00:00",
    "owners": [
-    "HT Media",
-    "Deutsche Welle",
-    "Al Jazeera Media Network",
-    "Disney (ABC News)",
-    "Euronews"
+    "Guardian Media Group"
    ],
-   "fame": 125000,
-   "news": 125000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
-    "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-    "Death toll from India’s mine blast rises to at least 18",
-    "Death toll climbs after India coal mine blast",
-    "East India mine blast death toll rises to 18, as hopes fade for finding those missing"
-   ],
-   "places": [
-    "Asansol"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "IN",
-    "world"
-   ],
-   "region": "world",
-   "india_link": true,
-   "label_hi": null,
    "reports": [
     {
-     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-16T05:22:00+00:00"
-    },
-    {
-     "title": "India coal mine blast death toll rises to 18",
-     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
+     "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+     "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-16T06:55:11+00:00"
-    },
-    {
-     "title": "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
-     "url": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T06:36:17+00:00"
-    },
-    {
-     "title": "Death toll from India’s mine blast rises to at least 18",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T05:52:18+00:00"
-    },
-    {
-     "title": "Death toll climbs after India coal mine blast",
-     "url": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-16T06:03:34+00:00"
-    },
-    {
-     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
-     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-16T01:51:09+00:00"
+     "at": "2026-12-16T07:54:15+00:00"
     }
    ],
-   "via": [
-    "outlet:HT Media",
-    "outlet:Deutsche Welle",
-    "outlet:Al Jazeera Media Network",
-    "outlet:Disney (ABC News)",
-    "outlet:Euronews"
-   ],
-   "emerging": true,
-   "article": null
+   "id": "wp-2026_Woolworths_cyber_attacks",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": null,
+   "has_coords": false
   }
  ],
  "outlets": {
-  "headlines": 782,
+  "headlines": 787,
   "feeds": 30,
   "owners": 21,
-  "matched": 22,
+  "matched": 19,
   "corroborated": 6
  },
  "emerging": [
@@ -1078,13 +917,13 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-16",
-   "news_at": "2026-12-16T06:55:11+00:00",
+   "news_at": "2026-12-16T08:42:21+00:00",
    "owners": [
     "HT Media",
     "Deutsche Welle",
     "Al Jazeera Media Network",
-    "Disney (ABC News)",
-    "Euronews"
+    "Euronews",
+    "Disney (ABC News)"
    ],
    "fame": 125000,
    "news": 125000,
@@ -1094,8 +933,8 @@
     "10 more bodies spotted, toll in Asansol mine blast rises to 18",
     "India: Death toll in Asansol coal mine blast at 18, many still trapped",
     "Death toll from India’s mine blast rises to at least 18",
-    "Death toll climbs after India coal mine blast",
-    "East India mine blast death toll rises to 18, as hopes fade for finding those missing"
+    "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
+    "India coal mine blast death toll rises to 18"
    ],
    "places": [
     "Asansol"
@@ -1159,7 +998,7 @@
      "owner": "Disney (ABC News)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-16T06:03:34+00:00"
+     "at": "2026-12-16T08:42:21+00:00"
     },
     {
      "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
@@ -1176,8 +1015,8 @@
     "outlet:HT Media",
     "outlet:Deutsche Welle",
     "outlet:Al Jazeera Media Network",
-    "outlet:Disney (ABC News)",
-    "outlet:Euronews"
+    "outlet:Euronews",
+    "outlet:Disney (ABC News)"
    ],
    "emerging": true,
    "article": null
@@ -1190,22 +1029,20 @@
    "kind": "incident",
    "category": "cyberattack",
    "date": "2026-12-15",
-   "news_at": "2026-12-16T07:54:15+00:00",
+   "news_at": "2026-12-16T07:52:41+00:00",
    "owners": [
     "NPR",
     "NBCUniversal",
-    "France Médias Monde",
-    "Guardian Media Group"
+    "France Médias Monde"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
     "Australia’s largest grocery store faces some empty shelves after cyberattack",
-    "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
-    "Woolworths says online shopping won’t return until 2027 after cyber-attacks"
+    "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027"
    ],
    "places": [],
    "attackers": [],
@@ -1239,16 +1076,6 @@
      "at": "2026-12-15T09:30:15+00:00"
     },
     {
-     "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-     "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T07:54:15+00:00"
-    },
-    {
      "title": "Australia’s largest grocery store faces some empty shelves after cyberattack",
      "url": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
      "outlet": "NBC News",
@@ -1272,8 +1099,7 @@
    "via": [
     "outlet:NPR",
     "outlet:NBCUniversal",
-    "outlet:France Médias Monde",
-    "outlet:Guardian Media Group"
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
@@ -1591,5 +1417,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 782 headlines from 30 feeds (21 owners), 22 matched to articles, 6 candidates with 2+ owners, 6 nw- stories (on): nw-20261216-death-explosion, nw-20261215-australia-woolworths-cyberattack, nw-20261215-bengal-explosion"
+ "outlet_note": "outlets: 787 headlines from 30 feeds (21 owners), 19 matched to articles, 6 candidates with 2+ owners, 6 nw- stories (on): nw-20261216-death-explosion, nw-20261215-australia-woolworths-cyberattack, nw-20261215-bengal-explosion"
 }
