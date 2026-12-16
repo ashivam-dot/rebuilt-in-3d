@@ -445,7 +445,7 @@ def quiet_day_deaths(today: date, wanted, errors: list[str], now: datetime | Non
     """Tribute candidates from the recent-deaths list the radar just read (best known first), for a day with no
     Short. wanted(story_id) says whether the desk may still make a story (not told, skipped or backing off)."""
     cached, _ = cached_deaths(now or datetime.now(timezone.utc), errors)
-    rows = [r for r in cached if r.get("qid") and r.get("title") and wanted(f"wk-{r['qid']}")][:2 * QUIET_LOOK]
+    rows = [r for r in cached if r.get("qid") and r.get("title") and wanted(f"wk-{r['qid']}")]
     if not rows:
         return []
     try:
