@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T23:33:46+00:00",
+ "at": "2026-12-16T00:02:27+00:00",
  "quakes": [],
  "trending": [
   {
@@ -231,114 +231,30 @@
    "article": null
   },
   {
-   "id": "nw-20261214-serbia-explosion",
-   "qid": null,
-   "title": "Serbia: UN official calls for investigation after deadly blast",
-   "name": "Serbia",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-14",
-   "news_at": "2026-12-15T22:00:42+00:00",
-   "owners": [
-    "Disney (ABC News)",
-    "Al Jazeera Media Network",
-    "NBCUniversal"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Serbia: UN official calls for investigation after deadly blast",
-    "EU Commission president to visit Serbia after deadly explosives factory blast",
-    "Residents return to wrecked homes after deadly Serbia factory blast",
-    "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured"
-   ],
-   "places": [
-    "Commission"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Serbia: UN official calls for investigation after deadly blast",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-     "outlet": "UN News",
-     "outlet_hi": "यूएन न्यूज़",
-     "owner": "United Nations",
-     "group": "official",
-     "lang": "en",
-     "at": "2026-12-14T12:00:00+00:00"
-    },
-    {
-     "title": "Residents return to wrecked homes after deadly Serbia factory blast",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-15T22:00:42+00:00"
-    },
-    {
-     "title": "EU Commission president to visit Serbia after deadly explosives factory blast",
-     "url": "https://abcnews.com/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-15T10:59:52+00:00"
-    },
-    {
-     "title": "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
-     "url": "https://www.nbcnews.com/video/death-toll-in-serbia-factory-explosion-rises-to-14-with-at-least-1-700-injured-275273285946",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-15T01:32:51+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Disney (ABC News)",
-    "outlet:Al Jazeera Media Network",
-    "outlet:NBCUniversal"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
    "id": "nw-20261215-alex-pretti-attack",
    "qid": null,
-   "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+   "title": "US immigration agent charged with murder over Alex Pretti shooting",
    "name": "Alex Pretti",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-15",
-   "news_at": "2026-12-15T21:05:12+00:00",
+   "news_at": "2026-12-15T23:35:11+00:00",
    "owners": [
     "NBCUniversal",
     "NDTV",
-    "Euronews"
+    "Euronews",
+    "BBC"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
     "Minnesota prosecutors charge immigration agent in Alex Pretti shooting",
     "US Immigration Officer Charged With Murder In Alex Pretti's Shooting",
-    "US immigration officer charged over fatal shooting of nurse Alex Pretti"
+    "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+    "US immigration agent charged with murder over Alex Pretti shooting"
    ],
    "places": [
     "Pretti",
@@ -355,6 +271,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "US immigration agent charged with murder over Alex Pretti shooting",
+     "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T23:35:11+00:00"
+    },
     {
      "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
      "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
@@ -399,7 +325,83 @@
    "via": [
     "outlet:NBCUniversal",
     "outlet:NDTV",
-    "outlet:Euronews"
+    "outlet:Euronews",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261215-serbia-explosion",
+   "qid": null,
+   "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-15",
+   "news_at": "2026-12-15T22:00:42+00:00",
+   "owners": [
+    "NBCUniversal",
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
+    "EU Commission president to visit Serbia after deadly explosives factory blast",
+    "Residents return to wrecked homes after deadly Serbia factory blast"
+   ],
+   "places": [
+    "Commission"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-15T22:00:42+00:00"
+    },
+    {
+     "title": "EU Commission president to visit Serbia after deadly explosives factory blast",
+     "url": "https://abcnews.com/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T10:59:52+00:00"
+    },
+    {
+     "title": "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
+     "url": "https://www.nbcnews.com/video/death-toll-in-serbia-factory-explosion-rises-to-14-with-at-least-1-700-injured-275273285946",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T01:32:51+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NBCUniversal",
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
    ],
    "emerging": true,
    "article": null
@@ -431,7 +433,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-15T23:33:46.907601+00:00",
+   "news_at": "2026-12-16T00:00:00+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -661,12 +663,367 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261215-bengal-explosion",
+   "qid": null,
+   "title": "Massive search operation after mine explosion in West Bengal",
+   "name": "Bengal",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-15",
+   "news_at": "2026-12-15T22:04:31+00:00",
+   "owners": [
+    "HT Media",
+    "BBC",
+    "Bennett, Coleman & Co.",
+    "The Hindu Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
+    "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
+    "Massive search operation after mine explosion in West Bengal",
+    "Bengal tunnel blast: Rescue teams find 4 more bodies, search on for trapped workers",
+    "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five"
+   ],
+   "places": [
+    "Chinakuri",
+    "rescue",
+    "HIGHLIGHTS"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Massive search operation after mine explosion in West Bengal",
+     "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T11:15:07+00:00"
+    },
+    {
+     "title": "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T22:04:31+00:00"
+    },
+    {
+     "title": "Bengal tunnel blast: Rescue teams find 4 more bodies, search on for trapped workers",
+     "url": "https://timesofindia.indiatimes.com/city/kolkata/46-hours-after-blast-51-trapped-2-dead-bengal-rescuers-inch-through-gas-filled-tunnel-to-save-lives-top-developments/articleshow/136759813.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T13:23:16+00:00"
+    },
+    {
+     "title": "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
+     "url": "https://www.hindustantimes.com/india-news/blast-toxic-gases-53-miners-trapped-36-hour-timeline-of-the-bengal-chinakuri-coal-mine-rescue-operation-101797305205156.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T04:17:28+00:00"
+    },
+    {
+     "title": "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
+     "url": "https://www.hindustantimes.com/india-news/bengal-mine-explosion-5-rescuers-fall-ill-due-to-toxic-fumes-inside-chinakuri-mine-101797306863754.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T03:54:23+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:BBC",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:The Hindu Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261215-bengal-explosion",
+   "qid": null,
+   "title": "Massive search operation after mine explosion in West Bengal",
+   "name": "Bengal",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-15",
+   "news_at": "2026-12-15T22:04:31+00:00",
+   "owners": [
+    "HT Media",
+    "BBC",
+    "Bennett, Coleman & Co.",
+    "The Hindu Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
+    "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
+    "Massive search operation after mine explosion in West Bengal",
+    "Bengal tunnel blast: Rescue teams find 4 more bodies, search on for trapped workers",
+    "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five"
+   ],
+   "places": [
+    "Chinakuri",
+    "rescue",
+    "HIGHLIGHTS"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Massive search operation after mine explosion in West Bengal",
+     "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T11:15:07+00:00"
+    },
+    {
+     "title": "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T22:04:31+00:00"
+    },
+    {
+     "title": "Bengal tunnel blast: Rescue teams find 4 more bodies, search on for trapped workers",
+     "url": "https://timesofindia.indiatimes.com/city/kolkata/46-hours-after-blast-51-trapped-2-dead-bengal-rescuers-inch-through-gas-filled-tunnel-to-save-lives-top-developments/articleshow/136759813.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T13:23:16+00:00"
+    },
+    {
+     "title": "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
+     "url": "https://www.hindustantimes.com/india-news/blast-toxic-gases-53-miners-trapped-36-hour-timeline-of-the-bengal-chinakuri-coal-mine-rescue-operation-101797305205156.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T04:17:28+00:00"
+    },
+    {
+     "title": "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
+     "url": "https://www.hindustantimes.com/india-news/bengal-mine-explosion-5-rescuers-fall-ill-due-to-toxic-fumes-inside-chinakuri-mine-101797306863754.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-15T03:54:23+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:BBC",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:The Hindu Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261215-serbia-explosion",
+   "qid": null,
+   "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-15",
+   "news_at": "2026-12-15T22:00:42+00:00",
+   "owners": [
+    "NBCUniversal",
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
+    "EU Commission president to visit Serbia after deadly explosives factory blast",
+    "Residents return to wrecked homes after deadly Serbia factory blast"
+   ],
+   "places": [
+    "Commission"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-15T22:00:42+00:00"
+    },
+    {
+     "title": "EU Commission president to visit Serbia after deadly explosives factory blast",
+     "url": "https://abcnews.com/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T10:59:52+00:00"
+    },
+    {
+     "title": "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
+     "url": "https://www.nbcnews.com/video/death-toll-in-serbia-factory-explosion-rises-to-14-with-at-least-1-700-injured-275273285946",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T01:32:51+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NBCUniversal",
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261215-serbia-explosion",
+   "qid": null,
+   "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-15",
+   "news_at": "2026-12-15T22:00:42+00:00",
+   "owners": [
+    "NBCUniversal",
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
+    "EU Commission president to visit Serbia after deadly explosives factory blast",
+    "Residents return to wrecked homes after deadly Serbia factory blast"
+   ],
+   "places": [
+    "Commission"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-15T22:00:42+00:00"
+    },
+    {
+     "title": "EU Commission president to visit Serbia after deadly explosives factory blast",
+     "url": "https://abcnews.com/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T10:59:52+00:00"
+    },
+    {
+     "title": "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
+     "url": "https://www.nbcnews.com/video/death-toll-in-serbia-factory-explosion-rises-to-14-with-at-least-1-700-injured-275273285946",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T01:32:51+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NBCUniversal",
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
  "outlets": {
-  "headlines": 803,
+  "headlines": 800,
   "feeds": 30,
   "owners": 21,
-  "matched": 46,
+  "matched": 50,
   "corroborated": 4
  },
  "emerging": [
@@ -773,114 +1130,30 @@
    "article": null
   },
   {
-   "id": "nw-20261214-serbia-explosion",
-   "qid": null,
-   "title": "Serbia: UN official calls for investigation after deadly blast",
-   "name": "Serbia",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-14",
-   "news_at": "2026-12-15T22:00:42+00:00",
-   "owners": [
-    "Disney (ABC News)",
-    "Al Jazeera Media Network",
-    "NBCUniversal"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Serbia: UN official calls for investigation after deadly blast",
-    "EU Commission president to visit Serbia after deadly explosives factory blast",
-    "Residents return to wrecked homes after deadly Serbia factory blast",
-    "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured"
-   ],
-   "places": [
-    "Commission"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Serbia: UN official calls for investigation after deadly blast",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-     "outlet": "UN News",
-     "outlet_hi": "यूएन न्यूज़",
-     "owner": "United Nations",
-     "group": "official",
-     "lang": "en",
-     "at": "2026-12-14T12:00:00+00:00"
-    },
-    {
-     "title": "Residents return to wrecked homes after deadly Serbia factory blast",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-15T22:00:42+00:00"
-    },
-    {
-     "title": "EU Commission president to visit Serbia after deadly explosives factory blast",
-     "url": "https://abcnews.com/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-15T10:59:52+00:00"
-    },
-    {
-     "title": "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
-     "url": "https://www.nbcnews.com/video/death-toll-in-serbia-factory-explosion-rises-to-14-with-at-least-1-700-injured-275273285946",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-15T01:32:51+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Disney (ABC News)",
-    "outlet:Al Jazeera Media Network",
-    "outlet:NBCUniversal"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
    "id": "nw-20261215-alex-pretti-attack",
    "qid": null,
-   "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+   "title": "US immigration agent charged with murder over Alex Pretti shooting",
    "name": "Alex Pretti",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-15",
-   "news_at": "2026-12-15T21:05:12+00:00",
+   "news_at": "2026-12-15T23:35:11+00:00",
    "owners": [
     "NBCUniversal",
     "NDTV",
-    "Euronews"
+    "Euronews",
+    "BBC"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
     "Minnesota prosecutors charge immigration agent in Alex Pretti shooting",
     "US Immigration Officer Charged With Murder In Alex Pretti's Shooting",
-    "US immigration officer charged over fatal shooting of nurse Alex Pretti"
+    "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+    "US immigration agent charged with murder over Alex Pretti shooting"
    ],
    "places": [
     "Pretti",
@@ -897,6 +1170,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "US immigration agent charged with murder over Alex Pretti shooting",
+     "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T23:35:11+00:00"
+    },
     {
      "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
      "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
@@ -941,11 +1224,87 @@
    "via": [
     "outlet:NBCUniversal",
     "outlet:NDTV",
-    "outlet:Euronews"
+    "outlet:Euronews",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261215-serbia-explosion",
+   "qid": null,
+   "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-15",
+   "news_at": "2026-12-15T22:00:42+00:00",
+   "owners": [
+    "NBCUniversal",
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
+    "EU Commission president to visit Serbia after deadly explosives factory blast",
+    "Residents return to wrecked homes after deadly Serbia factory blast"
+   ],
+   "places": [
+    "Commission"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-15T22:00:42+00:00"
+    },
+    {
+     "title": "EU Commission president to visit Serbia after deadly explosives factory blast",
+     "url": "https://abcnews.com/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T10:59:52+00:00"
+    },
+    {
+     "title": "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
+     "url": "https://www.nbcnews.com/video/death-toll-in-serbia-factory-explosion-rises-to-14-with-at-least-1-700-injured-275273285946",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T01:32:51+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NBCUniversal",
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 803 headlines from 30 feeds (21 owners), 46 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261215-bengal-explosion, nw-20261214-serbia-explosion, nw-20261215-alex-pretti-attack"
+ "outlet_note": "outlets: 800 headlines from 30 feeds (21 owners), 50 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-alex-pretti-attack, nw-20261215-serbia-explosion"
 }
