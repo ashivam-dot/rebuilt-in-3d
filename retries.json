@@ -2587,9 +2587,9 @@
   "kind": "incident"
  },
  "wk-Q142511293": {
-  "count": 4,
-  "reason": "gate: faceless: no free photo shows 2026 Barič explosions or the event itself (only 7 photos of places or things near it)",
-  "at": "2026-12-14T07:19:40+00:00",
+  "count": 5,
+  "reason": "voice: beat 6 came out garbled (70% of words heard)",
+  "at": "2026-12-16T07:59:35+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"
@@ -2734,6 +2734,30 @@
   "count": 2,
   "reason": "gate: faceless: no free photo shows Serbia or the event itself (only 0 photos of places or things near it)",
   "at": "2026-12-16T00:05:23+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
+ },
+ "nw-20261216-albanese-cyberattack": {
+  "count": 2,
+  "reason": "gate: faceless: no free photo shows Albanese or the event itself (only 6 photos of places or things near it)",
+  "at": "2026-12-16T07:23:03+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
+ },
+ "nw-20261216-asansol-explosion": {
+  "count": 2,
+  "reason": "gate: faceless: no free photo shows Asansol or the event itself (only 1 photos of places or things near it)",
+  "at": "2026-12-16T07:23:19+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
+ },
+ "nw-20261216-zealand-explosion": {
+  "count": 2,
+  "reason": "gate: faceless: no free photo shows Zealand or the event itself (only 0 photos of places or things near it)",
+  "at": "2026-12-16T07:23:33+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"
