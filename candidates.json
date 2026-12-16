@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T00:33:07+00:00",
+ "at": "2026-12-16T01:04:03+00:00",
  "quakes": [],
  "trending": [
   {
@@ -136,12 +136,12 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-15",
-   "news_at": "2026-12-15T22:04:31+00:00",
+   "news_at": "2026-12-16T00:43:34+00:00",
    "owners": [
     "HT Media",
     "BBC",
-    "Bennett, Coleman & Co.",
-    "The Hindu Group"
+    "The Hindu Group",
+    "Bennett, Coleman & Co."
    ],
    "fame": 100000,
    "news": 100000,
@@ -151,13 +151,13 @@
     "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
     "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
     "Massive search operation after mine explosion in West Bengal",
-    "Bengal tunnel blast: Rescue teams find 4 more bodies, search on for trapped workers",
-    "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five"
+    "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
+    "Bengal coal mine blast: Seven bodies recovered, remains sent for identification"
    ],
    "places": [
     "Chinakuri",
-    "rescue",
-    "HIGHLIGHTS"
+    "HIGHLIGHTS",
+    "Asansol"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -181,6 +181,16 @@
      "at": "2026-12-15T11:15:07+00:00"
     },
     {
+     "title": "Bengal coal mine blast: Seven bodies recovered, remains sent for identification",
+     "url": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-seven-bodies-recovered-remains-sent-for-identification/articleshow/136774413.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T00:43:34+00:00"
+    },
+    {
      "title": "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
      "outlet": "The Hindu",
@@ -189,16 +199,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2026-12-15T22:04:31+00:00"
-    },
-    {
-     "title": "Bengal tunnel blast: Rescue teams find 4 more bodies, search on for trapped workers",
-     "url": "https://timesofindia.indiatimes.com/city/kolkata/46-hours-after-blast-51-trapped-2-dead-bengal-rescuers-inch-through-gas-filled-tunnel-to-save-lives-top-developments/articleshow/136759813.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-15T13:23:16+00:00"
     },
     {
      "title": "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
@@ -224,8 +224,8 @@
    "via": [
     "outlet:HT Media",
     "outlet:BBC",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:The Hindu Group"
+    "outlet:The Hindu Group",
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
@@ -332,18 +332,89 @@
    "article": null
   },
   {
+   "id": "nw-20261215-australia-woolworths-cyberattack",
+   "qid": null,
+   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+   "name": "Australia Woolworths",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-15",
+   "news_at": "2026-12-16T00:41:55+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "NPR",
+    "NBCUniversal"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+    "Australia’s largest grocery store faces some empty shelves after cyberattack"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T09:30:15+00:00"
+    },
+    {
+     "title": "Australia’s largest grocery store faces some empty shelves after cyberattack",
+     "url": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-16T00:41:55+00:00"
+    },
+    {
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "url": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T07:15:48+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:NPR",
+    "outlet:NBCUniversal"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q5325563",
    "title": "Eamonn Holmes",
-   "fame": 65565,
+   "fame": 65065,
    "views": 65065,
-   "traffic": 500,
+   "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-14",
-    "google-trends-US:eamonn holmes"
+    "wikipedia-top-2026-12-14"
    ],
    "owners": [],
    "reports": [],
@@ -591,32 +662,159 @@
  "hazards": [],
  "candidates": [
   {
-   "qid": "Q7173098",
-   "title": "Peter Butler (footballer, born 1966)",
-   "fame": 8761,
-   "views": 8761,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-14"
+   "id": "nw-20261215-australia-woolworths-cyberattack",
+   "qid": null,
+   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+   "name": "Australia Woolworths",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-15",
+   "news_at": "2026-12-16T00:41:55+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "NPR",
+    "NBCUniversal"
    ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q7173098",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-12"
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+    "Australia’s largest grocery store faces some empty shelves after cyberattack"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T09:30:15+00:00"
+    },
+    {
+     "title": "Australia’s largest grocery store faces some empty shelves after cyberattack",
+     "url": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-16T00:41:55+00:00"
+    },
+    {
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "url": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T07:15:48+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:NPR",
+    "outlet:NBCUniversal"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261215-australia-woolworths-cyberattack",
+   "qid": null,
+   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+   "name": "Australia Woolworths",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-15",
+   "news_at": "2026-12-16T00:41:55+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "NPR",
+    "NBCUniversal"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+    "Australia’s largest grocery store faces some empty shelves after cyberattack"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T09:30:15+00:00"
+    },
+    {
+     "title": "Australia’s largest grocery store faces some empty shelves after cyberattack",
+     "url": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-16T00:41:55+00:00"
+    },
+    {
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "url": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T07:15:48+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:NPR",
+    "outlet:NBCUniversal"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f5c909f0fb"
+ ],
  "outlets": {
-  "headlines": 795,
+  "headlines": 799,
   "feeds": 30,
   "owners": 21,
-  "matched": 56,
-  "corroborated": 3
+  "matched": 53,
+  "corroborated": 4
  },
  "emerging": [
   {
@@ -627,12 +825,12 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-15",
-   "news_at": "2026-12-15T22:04:31+00:00",
+   "news_at": "2026-12-16T00:43:34+00:00",
    "owners": [
     "HT Media",
     "BBC",
-    "Bennett, Coleman & Co.",
-    "The Hindu Group"
+    "The Hindu Group",
+    "Bennett, Coleman & Co."
    ],
    "fame": 100000,
    "news": 100000,
@@ -642,13 +840,13 @@
     "Bengal mine explosion: 7 rescuers fall ill due to toxic fumes inside Chinakuri mine",
     "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
     "Massive search operation after mine explosion in West Bengal",
-    "Bengal tunnel blast: Rescue teams find 4 more bodies, search on for trapped workers",
-    "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five"
+    "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
+    "Bengal coal mine blast: Seven bodies recovered, remains sent for identification"
    ],
    "places": [
     "Chinakuri",
-    "rescue",
-    "HIGHLIGHTS"
+    "HIGHLIGHTS",
+    "Asansol"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -672,6 +870,16 @@
      "at": "2026-12-15T11:15:07+00:00"
     },
     {
+     "title": "Bengal coal mine blast: Seven bodies recovered, remains sent for identification",
+     "url": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-seven-bodies-recovered-remains-sent-for-identification/articleshow/136774413.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T00:43:34+00:00"
+    },
+    {
      "title": "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
      "outlet": "The Hindu",
@@ -680,16 +888,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2026-12-15T22:04:31+00:00"
-    },
-    {
-     "title": "Bengal tunnel blast: Rescue teams find 4 more bodies, search on for trapped workers",
-     "url": "https://timesofindia.indiatimes.com/city/kolkata/46-hours-after-blast-51-trapped-2-dead-bengal-rescuers-inch-through-gas-filled-tunnel-to-save-lives-top-developments/articleshow/136759813.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-15T13:23:16+00:00"
     },
     {
      "title": "Blast, toxic gases, 53 miners still trapped: 36-hour timeline of Bengal coal mine rescue operation",
@@ -715,8 +913,8 @@
    "via": [
     "outlet:HT Media",
     "outlet:BBC",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:The Hindu Group"
+    "outlet:The Hindu Group",
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
@@ -821,7 +1019,80 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261215-australia-woolworths-cyberattack",
+   "qid": null,
+   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+   "name": "Australia Woolworths",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-15",
+   "news_at": "2026-12-16T00:41:55+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "NPR",
+    "NBCUniversal"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+    "Australia’s largest grocery store faces some empty shelves after cyberattack"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T09:30:15+00:00"
+    },
+    {
+     "title": "Australia’s largest grocery store faces some empty shelves after cyberattack",
+     "url": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-16T00:41:55+00:00"
+    },
+    {
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "url": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T07:15:48+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:NPR",
+    "outlet:NBCUniversal"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 795 headlines from 30 feeds (21 owners), 56 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-alex-pretti-attack"
+ "outlet_note": "outlets: 799 headlines from 30 feeds (21 owners), 53 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-alex-pretti-attack, nw-20261215-australia-woolworths-cyberattack",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f5c8f0e9fa0>, 'Co"
 }
