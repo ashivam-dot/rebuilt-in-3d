@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T07:20:13+00:00",
+ "at": "2026-12-16T08:04:18+00:00",
  "quakes": [],
  "trending": [
   {
@@ -54,6 +54,30 @@
    "date": "2026-12-14"
   },
   {
+   "qid": "Q142396493",
+   "title": "2026 Reko Diq mine attack",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-15T20:14:51+00:00",
+   "headlines": [
+    "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142396493",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-04",
+   "coords": null,
+   "has_coords": true
+  },
+  {
    "qid": "Q454088",
    "title": "Lee Majors",
    "fame": 121015,
@@ -72,6 +96,102 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-12"
+  },
+  {
+   "id": "nw-20261215-australia-woolworths-cyberattack",
+   "qid": null,
+   "title": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
+   "name": "Australia Woolworths",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-15",
+   "news_at": "2026-12-16T07:54:15+00:00",
+   "owners": [
+    "NPR",
+    "NBCUniversal",
+    "France Médias Monde",
+    "Guardian Media Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+    "Australia’s largest grocery store faces some empty shelves after cyberattack",
+    "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
+    "Woolworths says online shopping won’t return until 2027 after cyber-attacks"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
+     "url": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-16T07:52:41+00:00"
+    },
+    {
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T09:30:15+00:00"
+    },
+    {
+     "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+     "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T07:54:15+00:00"
+    },
+    {
+     "title": "Australia’s largest grocery store faces some empty shelves after cyberattack",
+     "url": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-16T00:41:55+00:00"
+    },
+    {
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "url": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T07:15:48+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NPR",
+    "outlet:NBCUniversal",
+    "outlet:France Médias Monde",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "id": "nw-20261215-bengal-explosion",
@@ -96,13 +216,13 @@
     "Massive search operation after mine explosion in West Bengal",
     "Chinakuri 1, India’s deepest coal mine, deserted after blast at sister mine in Bengal",
     "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
-    "Bengal mine blast: 'Shoot us, we want answers', kin confront cops as toll rises to 18",
+    "'Shoot us': Tempers flare at Bengal mine blast site as victims' families demand answers",
     "‘Gases terribly toxic’: Silkyara fame Australian rescuer Arnold Dix warns of more explosions in Bengal mine"
    ],
    "places": [
     "HIGHLIGHTS",
     "Asansol",
-    "Shoot"
+    "Tempers"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -136,7 +256,7 @@
      "at": "2026-12-16T04:42:03+00:00"
     },
     {
-     "title": "Bengal mine blast: 'Shoot us, we want answers', kin confront cops as toll rises to 18",
+     "title": "'Shoot us': Tempers flare at Bengal mine blast site as victims' families demand answers",
      "url": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-seven-bodies-recovered-remains-sent-for-identification/articleshow/136774413.cms",
      "outlet": "Times of India",
      "outlet_hi": "टाइम्स ऑफ़ इंडिया",
@@ -176,87 +296,32 @@
    "article": null
   },
   {
-   "id": "nw-20261215-australia-woolworths-cyberattack",
-   "qid": null,
-   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-   "name": "Australia Woolworths",
-   "kind": "incident",
-   "category": "cyberattack",
-   "date": "2026-12-15",
-   "news_at": "2026-12-16T06:41:19+00:00",
-   "owners": [
-    "NPR",
-    "NBCUniversal",
-    "Guardian Media Group"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee mosque shooting",
+   "fame": 82969,
+   "views": 57969,
    "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-15T21:44:00+00:00",
    "headlines": [
-    "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-    "Australia’s largest grocery store faces some empty shelves after cyberattack",
-    "Woolworths says online shopping won’t return until 2027 after cyber-attacks"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
+    "Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting"
    ],
    "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-15T09:30:15+00:00"
-    },
-    {
-     "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-     "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T06:41:19+00:00"
-    },
-    {
-     "title": "Australia’s largest grocery store faces some empty shelves after cyberattack",
-     "url": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-16T00:41:55+00:00"
-    },
-    {
-     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-     "url": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-15T07:15:48+00:00"
-    }
-   ],
    "via": [
-    "outlet:NPR",
-    "outlet:NBCUniversal",
-    "outlet:Guardian Media Group"
+    "wikipedia-top-2026-12-15",
+    "google-news:Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting"
    ],
-   "emerging": true,
-   "article": null
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.11055556,
+    -87.95
+   ],
+   "has_coords": true
   },
   {
    "id": "nw-20261215-alex-pretti-attack",
@@ -556,31 +621,6 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee mosque shooting",
-   "fame": 57969,
-   "views": 57969,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-15"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.11055556,
-    -87.95
-   ],
-   "has_coords": true
   },
   {
    "qid": "Q142564030",
@@ -816,454 +856,6 @@
  "hazards": [],
  "candidates": [
   {
-   "id": "nw-20261216-albanese-cyberattack",
-   "qid": null,
-   "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-   "name": "Albanese",
-   "kind": "incident",
-   "category": "cyberattack",
-   "date": "2026-12-16",
-   "news_at": "2026-12-16T06:40:21+00:00",
-   "owners": [
-    "SCMP Group",
-    "Independent Digital News",
-    "Al Jazeera Media Network"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "‘Criminal elements’ behind wave of Australian cyberattacks, Albanese says",
-    "Albanese calls for AI guardrails as Australia investigates criminal links to cyberattacks",
-    "Australia investigates wave of cyberattacks as Albanese urges AI safeguards"
-   ],
-   "places": [
-    "Australian"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-     "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T06:40:21+00:00"
-    },
-    {
-     "title": "Albanese calls for AI guardrails as Australia investigates criminal links to cyberattacks",
-     "url": "https://www.independent.co.uk/news/world/australasia/australia-cyberattacks-woolworths-anthony-albanese-ai-b3103519.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T06:10:34+00:00"
-    },
-    {
-     "title": "‘Criminal elements’ behind wave of Australian cyberattacks, Albanese says",
-     "url": "https://www.scmp.com/news/asia/australasia/article/3378232/criminal-elements-behind-wave-australian-cyberattacks-albanese-says",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T01:09:33+00:00"
-    }
-   ],
-   "via": [
-    "outlet:SCMP Group",
-    "outlet:Independent Digital News",
-    "outlet:Al Jazeera Media Network"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261216-albanese-cyberattack",
-   "qid": null,
-   "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-   "name": "Albanese",
-   "kind": "incident",
-   "category": "cyberattack",
-   "date": "2026-12-16",
-   "news_at": "2026-12-16T06:40:21+00:00",
-   "owners": [
-    "SCMP Group",
-    "Independent Digital News",
-    "Al Jazeera Media Network"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "‘Criminal elements’ behind wave of Australian cyberattacks, Albanese says",
-    "Albanese calls for AI guardrails as Australia investigates criminal links to cyberattacks",
-    "Australia investigates wave of cyberattacks as Albanese urges AI safeguards"
-   ],
-   "places": [
-    "Australian"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-     "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T06:40:21+00:00"
-    },
-    {
-     "title": "Albanese calls for AI guardrails as Australia investigates criminal links to cyberattacks",
-     "url": "https://www.independent.co.uk/news/world/australasia/australia-cyberattacks-woolworths-anthony-albanese-ai-b3103519.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T06:10:34+00:00"
-    },
-    {
-     "title": "‘Criminal elements’ behind wave of Australian cyberattacks, Albanese says",
-     "url": "https://www.scmp.com/news/asia/australasia/article/3378232/criminal-elements-behind-wave-australian-cyberattacks-albanese-says",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T01:09:33+00:00"
-    }
-   ],
-   "via": [
-    "outlet:SCMP Group",
-    "outlet:Independent Digital News",
-    "outlet:Al Jazeera Media Network"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261216-asansol-explosion",
-   "qid": null,
-   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-   "name": "Asansol",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-16",
-   "news_at": "2026-12-16T05:22:00+00:00",
-   "owners": [
-    "The Hindu Group",
-    "HT Media",
-    "Deutsche Welle"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Trade unions demand strict action against guilty in Asansol mine blast issue",
-    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
-    "India: Death toll in Asansol coal mine blast at 18, many still trapped"
-   ],
-   "places": [
-    "Death"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "IN",
-    "world"
-   ],
-   "region": "world",
-   "india_link": true,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-16T05:22:00+00:00"
-    },
-    {
-     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
-     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-16T01:51:09+00:00"
-    },
-    {
-     "title": "Trade unions demand strict action against guilty in Asansol mine blast issue",
-     "url": "https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-16T00:57:27+00:00"
-    }
-   ],
-   "via": [
-    "outlet:The Hindu Group",
-    "outlet:HT Media",
-    "outlet:Deutsche Welle"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261216-asansol-explosion",
-   "qid": null,
-   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-   "name": "Asansol",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-16",
-   "news_at": "2026-12-16T05:22:00+00:00",
-   "owners": [
-    "The Hindu Group",
-    "HT Media",
-    "Deutsche Welle"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Trade unions demand strict action against guilty in Asansol mine blast issue",
-    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
-    "India: Death toll in Asansol coal mine blast at 18, many still trapped"
-   ],
-   "places": [
-    "Death"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "IN",
-    "world"
-   ],
-   "region": "world",
-   "india_link": true,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-16T05:22:00+00:00"
-    },
-    {
-     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
-     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-16T01:51:09+00:00"
-    },
-    {
-     "title": "Trade unions demand strict action against guilty in Asansol mine blast issue",
-     "url": "https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-16T00:57:27+00:00"
-    }
-   ],
-   "via": [
-    "outlet:The Hindu Group",
-    "outlet:HT Media",
-    "outlet:Deutsche Welle"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261216-zealand-explosion",
-   "qid": null,
-   "title": "Man charged with manslaughter over 2010 New Zealand mine explosion arrested overseas",
-   "name": "Zealand",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-16",
-   "news_at": "2026-12-16T04:58:21+00:00",
-   "owners": [
-    "SCMP Group",
-    "Independent Digital News",
-    "Disney (ABC News)"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "In New Zealand, 16-year wait ends as man faces 29 manslaughter charges for mine blast",
-    "Man charged with manslaughter over 2010 New Zealand mine explosion arrested overseas",
-    "Charges filed over 2010 New Zealand mine explosion that killed 29, police say"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Man charged with manslaughter over 2010 New Zealand mine explosion arrested overseas",
-     "url": "https://www.independent.co.uk/news/world/australasia/new-zealand-pike-river-explosion-suspect-arrest-b3103487.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T04:07:13+00:00"
-    },
-    {
-     "title": "In New Zealand, 16-year wait ends as man faces 29 manslaughter charges for mine blast",
-     "url": "https://www.scmp.com/news/asia/australasia/article/3378235/new-zealand-16-year-wait-ends-man-faces-29-manslaughter-charges-mine-blast",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T01:48:05+00:00"
-    },
-    {
-     "title": "Charges filed over 2010 New Zealand mine explosion that killed 29, police say",
-     "url": "https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-16T04:58:21+00:00"
-    }
-   ],
-   "via": [
-    "outlet:SCMP Group",
-    "outlet:Independent Digital News",
-    "outlet:Disney (ABC News)"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261216-zealand-explosion",
-   "qid": null,
-   "title": "Man charged with manslaughter over 2010 New Zealand mine explosion arrested overseas",
-   "name": "Zealand",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-16",
-   "news_at": "2026-12-16T04:58:21+00:00",
-   "owners": [
-    "SCMP Group",
-    "Independent Digital News",
-    "Disney (ABC News)"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "In New Zealand, 16-year wait ends as man faces 29 manslaughter charges for mine blast",
-    "Man charged with manslaughter over 2010 New Zealand mine explosion arrested overseas",
-    "Charges filed over 2010 New Zealand mine explosion that killed 29, police say"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Man charged with manslaughter over 2010 New Zealand mine explosion arrested overseas",
-     "url": "https://www.independent.co.uk/news/world/australasia/new-zealand-pike-river-explosion-suspect-arrest-b3103487.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T04:07:13+00:00"
-    },
-    {
-     "title": "In New Zealand, 16-year wait ends as man faces 29 manslaughter charges for mine blast",
-     "url": "https://www.scmp.com/news/asia/australasia/article/3378235/new-zealand-16-year-wait-ends-man-faces-29-manslaughter-charges-mine-blast",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T01:48:05+00:00"
-    },
-    {
-     "title": "Charges filed over 2010 New Zealand mine explosion that killed 29, police say",
-     "url": "https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-16T04:58:21+00:00"
-    }
-   ],
-   "via": [
-    "outlet:SCMP Group",
-    "outlet:Independent Digital News",
-    "outlet:Disney (ABC News)"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
    "qid": "Q142511293",
    "title": "2026 Barič explosions",
    "fame": 19262,
@@ -1289,14 +881,113 @@
    "has_coords": true
   }
  ],
+ "trend_errors": [
+  "wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.7 h ago, 155 people)"
+ ],
  "outlets": {
-  "headlines": 793,
+  "headlines": 792,
   "feeds": 30,
   "owners": 21,
-  "matched": 29,
+  "matched": 24,
   "corroborated": 7
  },
  "emerging": [
+  {
+   "id": "nw-20261215-australia-woolworths-cyberattack",
+   "qid": null,
+   "title": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
+   "name": "Australia Woolworths",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-15",
+   "news_at": "2026-12-16T07:54:15+00:00",
+   "owners": [
+    "NPR",
+    "NBCUniversal",
+    "France Médias Monde",
+    "Guardian Media Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+    "Australia’s largest grocery store faces some empty shelves after cyberattack",
+    "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
+    "Woolworths says online shopping won’t return until 2027 after cyber-attacks"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
+     "url": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-16T07:52:41+00:00"
+    },
+    {
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-15T09:30:15+00:00"
+    },
+    {
+     "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+     "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-16T07:54:15+00:00"
+    },
+    {
+     "title": "Australia’s largest grocery store faces some empty shelves after cyberattack",
+     "url": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-16T00:41:55+00:00"
+    },
+    {
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "url": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-15T07:15:48+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NPR",
+    "outlet:NBCUniversal",
+    "outlet:France Médias Monde",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
   {
    "id": "nw-20261215-bengal-explosion",
    "qid": null,
@@ -1320,13 +1011,13 @@
     "Massive search operation after mine explosion in West Bengal",
     "Chinakuri 1, India’s deepest coal mine, deserted after blast at sister mine in Bengal",
     "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
-    "Bengal mine blast: 'Shoot us, we want answers', kin confront cops as toll rises to 18",
+    "'Shoot us': Tempers flare at Bengal mine blast site as victims' families demand answers",
     "‘Gases terribly toxic’: Silkyara fame Australian rescuer Arnold Dix warns of more explosions in Bengal mine"
    ],
    "places": [
     "HIGHLIGHTS",
     "Asansol",
-    "Shoot"
+    "Tempers"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -1360,7 +1051,7 @@
      "at": "2026-12-16T04:42:03+00:00"
     },
     {
-     "title": "Bengal mine blast: 'Shoot us, we want answers', kin confront cops as toll rises to 18",
+     "title": "'Shoot us': Tempers flare at Bengal mine blast site as victims' families demand answers",
      "url": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-seven-bodies-recovered-remains-sent-for-identification/articleshow/136774413.cms",
      "outlet": "Times of India",
      "outlet_hi": "टाइम्स ऑफ़ इंडिया",
@@ -1395,89 +1086,6 @@
     "outlet:HT Media",
     "outlet:The Hindu Group",
     "outlet:Bennett, Coleman & Co."
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261215-australia-woolworths-cyberattack",
-   "qid": null,
-   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-   "name": "Australia Woolworths",
-   "kind": "incident",
-   "category": "cyberattack",
-   "date": "2026-12-15",
-   "news_at": "2026-12-16T06:41:19+00:00",
-   "owners": [
-    "NPR",
-    "NBCUniversal",
-    "Guardian Media Group"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-    "Australia’s largest grocery store faces some empty shelves after cyberattack",
-    "Woolworths says online shopping won’t return until 2027 after cyber-attacks"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-15T09:30:15+00:00"
-    },
-    {
-     "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-     "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-16T06:41:19+00:00"
-    },
-    {
-     "title": "Australia’s largest grocery store faces some empty shelves after cyberattack",
-     "url": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-16T00:41:55+00:00"
-    },
-    {
-     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-     "url": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-15T07:15:48+00:00"
-    }
-   ],
-   "via": [
-    "outlet:NPR",
-    "outlet:NBCUniversal",
-    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
@@ -1782,5 +1390,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 793 headlines from 30 feeds (21 owners), 29 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-australia-woolworths-cyberattack, nw-20261215-alex-pretti-attack"
+ "outlet_note": "outlets: 792 headlines from 30 feeds (21 owners), 24 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261215-australia-woolworths-cyberattack, nw-20261215-bengal-explosion, nw-20261215-alex-pretti-attack"
 }
