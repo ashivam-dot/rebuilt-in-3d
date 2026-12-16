@@ -1,19 +1,20 @@
 {
- "at": "2026-12-16T05:18:53+00:00",
+ "at": "2026-12-16T05:49:34+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q1797414",
    "title": "Raoni Metuktire",
-   "fame": 260061,
+   "fame": 285061,
    "views": 85061,
    "traffic": 0,
-   "news": 175000,
+   "news": 200000,
    "news_at": "2026-12-15T04:14:31+00:00",
    "headlines": [
     "Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
     "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-    "Revered Indigenous leader Raoni Metuktire dies in Brazil"
+    "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+    "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94"
    ],
    "region": "world",
    "via": [
@@ -22,11 +23,13 @@
     "google-news:'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
     "google-news:Revered Indigenous leader Raoni Metuktire dies in Brazil",
     "outlet:BBC",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:Disney (ABC News)"
    ],
    "owners": [
     "BBC",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "Disney (ABC News)"
    ],
    "reports": [
     {
@@ -48,6 +51,16 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-14T20:12:46+00:00"
+    },
+    {
+     "title": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
+     "url": "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-14T18:37:30+00:00"
     }
    ],
    "id": "wk-Q1797414",
@@ -398,6 +411,82 @@
    "article": null
   },
   {
+   "id": "nw-20261216-asansol-explosion",
+   "qid": null,
+   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+   "name": "Asansol",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-16",
+   "news_at": "2026-12-16T05:22:00+00:00",
+   "owners": [
+    "The Hindu Group",
+    "HT Media",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Trade unions demand strict action against guilty in Asansol mine blast issue",
+    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+    "India: Death toll in Asansol coal mine blast at 18, many still trapped"
+   ],
+   "places": [
+    "Death"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-16T05:22:00+00:00"
+    },
+    {
+     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T01:51:09+00:00"
+    },
+    {
+     "title": "Trade unions demand strict action against guilty in Asansol mine blast issue",
+     "url": "https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T00:57:27+00:00"
+    }
+   ],
+   "via": [
+    "outlet:The Hindu Group",
+    "outlet:HT Media",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q142495178",
    "title": "2026 Milwaukee mosque shooting",
    "fame": 57969,
@@ -486,30 +575,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
-  },
-  {
-   "qid": "Q142396493",
-   "title": "2026 Reko Diq mine attack",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-15T20:14:51+00:00",
-   "headlines": [
-    "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142396493",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-04",
-   "coords": null,
-   "has_coords": true
   },
   {
    "qid": "Q128529",
@@ -680,6 +745,158 @@
  "hazards": [],
  "candidates": [
   {
+   "id": "nw-20261216-asansol-explosion",
+   "qid": null,
+   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+   "name": "Asansol",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-16",
+   "news_at": "2026-12-16T05:22:00+00:00",
+   "owners": [
+    "The Hindu Group",
+    "HT Media",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Trade unions demand strict action against guilty in Asansol mine blast issue",
+    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+    "India: Death toll in Asansol coal mine blast at 18, many still trapped"
+   ],
+   "places": [
+    "Death"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-16T05:22:00+00:00"
+    },
+    {
+     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T01:51:09+00:00"
+    },
+    {
+     "title": "Trade unions demand strict action against guilty in Asansol mine blast issue",
+     "url": "https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T00:57:27+00:00"
+    }
+   ],
+   "via": [
+    "outlet:The Hindu Group",
+    "outlet:HT Media",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261216-asansol-explosion",
+   "qid": null,
+   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+   "name": "Asansol",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-16",
+   "news_at": "2026-12-16T05:22:00+00:00",
+   "owners": [
+    "The Hindu Group",
+    "HT Media",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Trade unions demand strict action against guilty in Asansol mine blast issue",
+    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+    "India: Death toll in Asansol coal mine blast at 18, many still trapped"
+   ],
+   "places": [
+    "Death"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-16T05:22:00+00:00"
+    },
+    {
+     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T01:51:09+00:00"
+    },
+    {
+     "title": "Trade unions demand strict action against guilty in Asansol mine blast issue",
+     "url": "https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T00:57:27+00:00"
+    }
+   ],
+   "via": [
+    "outlet:The Hindu Group",
+    "outlet:HT Media",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "id": "nw-20261216-zealand-explosion",
    "qid": null,
    "title": "Man charged with manslaughter over 2010 New Zealand mine explosion arrested overseas",
@@ -827,11 +1044,11 @@
   }
  ],
  "outlets": {
-  "headlines": 793,
+  "headlines": 791,
   "feeds": 30,
   "owners": 21,
-  "matched": 34,
-  "corroborated": 5
+  "matched": 29,
+  "corroborated": 6
  },
  "emerging": [
   {
@@ -1155,7 +1372,83 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261216-asansol-explosion",
+   "qid": null,
+   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+   "name": "Asansol",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-16",
+   "news_at": "2026-12-16T05:22:00+00:00",
+   "owners": [
+    "The Hindu Group",
+    "HT Media",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Trade unions demand strict action against guilty in Asansol mine blast issue",
+    "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+    "India: Death toll in Asansol coal mine blast at 18, many still trapped"
+   ],
+   "places": [
+    "Death"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+     "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-16T05:22:00+00:00"
+    },
+    {
+     "title": "10 more bodies spotted, toll in Asansol mine blast rises to 18",
+     "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T01:51:09+00:00"
+    },
+    {
+     "title": "Trade unions demand strict action against guilty in Asansol mine blast issue",
+     "url": "https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-16T00:57:27+00:00"
+    }
+   ],
+   "via": [
+    "outlet:The Hindu Group",
+    "outlet:HT Media",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 793 headlines from 30 feeds (21 owners), 34 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-australia-woolworths-cyberattack, nw-20261215-alex-pretti-attack"
+ "outlet_note": "outlets: 791 headlines from 30 feeds (21 owners), 29 matched to articles, 6 candidates with 2+ owners, 5 nw- stories (on): nw-20261215-bengal-explosion, nw-20261215-australia-woolworths-cyberattack, nw-20261215-alex-pretti-attack"
 }
