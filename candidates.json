@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T18:08:51+00:00",
+ "at": "2026-12-17T18:40:06+00:00",
  "quakes": [],
  "trending": [
   {
@@ -281,17 +281,62 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-13"
+  },
+  {
+   "qid": "Q142645458",
+   "title": "2026 Kulti coal mine disaster",
+   "fame": 500,
+   "views": 0,
+   "traffic": 500,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "india",
+   "via": [
+    "google-trends-IN:asansol coal mine blast"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142645458",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "coords": null,
+   "has_coords": false
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q142645458",
+   "title": "2026 Kulti coal mine disaster",
+   "fame": 500,
+   "views": 0,
+   "traffic": 500,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "india",
+   "via": [
+    "google-trends-IN:asansol coal mine blast"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142645458",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "coords": null,
+   "has_coords": false
+  }
+ ],
  "outlets": {
-  "headlines": 811,
+  "headlines": 814,
   "feeds": 30,
   "owners": 21,
-  "matched": 29,
+  "matched": 35,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 811 headlines from 30 feeds (21 owners), 29 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 814 headlines from 30 feeds (21 owners), 35 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
