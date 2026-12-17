@@ -1,7 +1,57 @@
 {
- "at": "2026-12-17T17:45:44+00:00",
+ "at": "2026-12-17T18:08:51+00:00",
  "quakes": [],
  "trending": [
+  {
+   "qid": "Q24932627",
+   "title": "Ginette Kolinka",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 50000,
+   "news_at": "2026-12-17T17:53:53+00:00",
+   "headlines": [
+    "Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism",
+    "REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism",
+    "google-news:REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka",
+    "outlet:Disney (ABC News)",
+    "outlet:France Médias Monde"
+   ],
+   "owners": [
+    "Disney (ABC News)",
+    "France Médias Monde"
+   ],
+   "reports": [
+    {
+     "title": "Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism",
+     "url": "https://abcnews.com/International/wireStory/macron-honors-holocaust-survivor-ginette-kolinka-urges-france-139005692",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-17T17:53:53+00:00"
+    },
+    {
+     "title": "REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka",
+     "url": "https://www.france24.com/en/video/20261217-replay-france-pays-national-tribute-to-holocaust-survivor-ginette-kolinka",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-17T14:28:15+00:00"
+    }
+   ],
+   "id": "wk-Q24932627",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-09"
+  },
   {
    "qid": "Q1797414",
    "title": "Raoni Metuktire",
@@ -66,42 +116,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-12"
-  },
-  {
-   "qid": "Q24932627",
-   "title": "Ginette Kolinka",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-17T14:28:15+00:00",
-   "headlines": [
-    "REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka",
-    "outlet:France Médias Monde"
-   ],
-   "owners": [
-    "France Médias Monde"
-   ],
-   "reports": [
-    {
-     "title": "REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka",
-     "url": "https://www.france24.com/en/video/20261217-replay-france-pays-national-tribute-to-holocaust-survivor-ginette-kolinka",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-17T14:28:15+00:00"
-    }
-   ],
-   "id": "wk-Q24932627",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-09"
   },
   {
    "qid": "Q2523966",
@@ -272,12 +286,12 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 808,
+  "headlines": 811,
   "feeds": 30,
   "owners": 21,
-  "matched": 24,
-  "corroborated": 0
+  "matched": 29,
+  "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 808 headlines from 30 feeds (21 owners), 24 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 811 headlines from 30 feeds (21 owners), 29 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
