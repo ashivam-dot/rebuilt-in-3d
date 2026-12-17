@@ -1,31 +1,7 @@
 {
- "at": "2026-12-17T06:22:25+00:00",
+ "at": "2026-12-17T06:52:19+00:00",
  "quakes": [],
  "trending": [
-  {
-   "qid": "Q142396493",
-   "title": "2026 Reko Diq mine attack",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-16T06:09:03+00:00",
-   "headlines": [
-    "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142396493",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-04",
-   "coords": null,
-   "has_coords": true
-  },
   {
    "qid": "Q1797414",
    "title": "Raoni Metuktire",
@@ -258,17 +234,35 @@
   }
  ],
  "hazards": [],
- "candidates": [],
- "trend_errors": [
-  "wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 145 people)"
+ "candidates": [
+  {
+   "qid": "Q2121969",
+   "title": "A. M. Naik",
+   "fame": 19589,
+   "views": 19589,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "india",
+   "via": [
+    "wikipedia-top-2026-12-16"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q2121969",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-16"
+  }
  ],
  "outlets": {
-  "headlines": 787,
+  "headlines": 784,
   "feeds": 30,
   "owners": 21,
-  "matched": 26,
+  "matched": 23,
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 787 headlines from 30 feeds (21 owners), 26 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 784 headlines from 30 feeds (21 owners), 23 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
 }
