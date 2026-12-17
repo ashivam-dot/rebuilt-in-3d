@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T09:09:40+00:00",
+ "at": "2026-12-17T09:40:53+00:00",
  "quakes": [],
  "trending": [
   {
@@ -66,42 +66,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-12"
-  },
-  {
-   "qid": "Q24932627",
-   "title": "Ginette Kolinka",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-17T08:27:42+00:00",
-   "headlines": [
-    "Holocaust survivor Ginette Kolinka's grandson to skip tribute over Le Pen party attendance"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Holocaust survivor Ginette Kolinka's grandson to skip tribute over Le Pen party attendance",
-    "outlet:France Médias Monde"
-   ],
-   "owners": [
-    "France Médias Monde"
-   ],
-   "reports": [
-    {
-     "title": "Holocaust survivor Ginette Kolinka's grandson to skip tribute over Le Pen party attendance",
-     "url": "https://www.france24.com/en/france/20261217-holocaust-survivor-ginette-kolinka-s-grandson-to-skip-tribute-over-le-pen-party-attendance",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-17T08:27:42+00:00"
-    }
-   ],
-   "id": "wk-Q24932627",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-09"
   },
   {
    "qid": "Q2523966",
@@ -271,13 +235,18 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f0f7f9f994",
+  "outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss"
+ ],
  "outlets": {
-  "headlines": 781,
-  "feeds": 30,
-  "owners": 21,
-  "matched": 27,
+  "headlines": 761,
+  "feeds": 29,
+  "owners": 20,
+  "matched": 23,
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 781 headlines from 30 feeds (21 owners), 27 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 761 headlines from 29 feeds (20 owners), 23 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f0f7eb32990>, 'Co"
 }

@@ -1,11 +1,10 @@
 {
- "at": "2026-12-17T09:09:38+00:00",
+ "at": "2026-12-17T09:40:52+00:00",
  "ok": true,
  "steps": [
-  "learn: 111 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 74, 'lift': 1.225, 'typical_views_24h': 521, 'n_retention': 71, 'typical_view_pct': 54.2}, 'kind:incident': {'n': 29, 'lift': 0.761, 'typical_views_24h': 170, 'n_retention': 29, 'typical_view_pct': 57.9}, 'category:death': {'n': 73, 'lift':",
-  "analytics: HttpError: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-10-08&endDate=2026-12-17&metrics=views%2CengagedViews%2CaverageViewPercentage&dimensions=video&filters=video%3D%3D-5flM6V5zQs%2C-UYn1scWjrs%2C0A-ThCJIZRk%2C0a0",
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 3 units today",
-  "watch: 0 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 781 headlines from 30 feeds (21 owners), 27 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 4 units today",
+  "watch: 0 candidates (0 quakes, 11 trending), 0 hazard alerts",
+  "outlets: 761 headlines from 29 feeds (20 owners), 23 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f0f7f9f994\", 'outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss']"
  ]
 }
