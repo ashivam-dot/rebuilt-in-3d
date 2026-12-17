@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T16:08:29+00:00",
+ "at": "2026-12-17T16:40:00+00:00",
  "quakes": [],
  "trending": [
   {
@@ -281,6 +281,9 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fa9dc1f1dc"
+ ],
  "outlets": {
   "headlines": 802,
   "feeds": 30,
@@ -289,5 +292,6 @@
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 802 headlines from 30 feeds (21 owners), 36 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 802 headlines from 30 feeds (21 owners), 36 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fa9db2d6e40>, 'Co"
 }
