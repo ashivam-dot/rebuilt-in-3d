@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T18:40:06+00:00",
+ "at": "2026-12-17T19:11:44+00:00",
  "quakes": [],
  "trending": [
   {
@@ -285,9 +285,9 @@
   {
    "qid": "Q142645458",
    "title": "2026 Kulti coal mine disaster",
-   "fame": 500,
+   "fame": 1000,
    "views": 0,
-   "traffic": 500,
+   "traffic": 1000,
    "news": 0,
    "news_at": null,
    "headlines": [],
@@ -303,16 +303,76 @@
    "date": "2026-12-13",
    "coords": null,
    "has_coords": false
+  },
+  {
+   "qid": "Q3312357",
+   "title": "Michael Durrell",
+   "fame": 500,
+   "views": 0,
+   "traffic": 500,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "google-trends-US:michael durrell"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3312357",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-16"
   }
  ],
  "hazards": [],
  "candidates": [
   {
-   "qid": "Q142645458",
-   "title": "2026 Kulti coal mine disaster",
+   "qid": "Q2121969",
+   "title": "A. M. Naik",
+   "fame": 19589,
+   "views": 19589,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "india",
+   "via": [
+    "wikipedia-top-2026-12-16"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q2121969",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-16"
+  },
+  {
+   "qid": "Q3312357",
+   "title": "Michael Durrell",
    "fame": 500,
    "views": 0,
    "traffic": 500,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "google-trends-US:michael durrell"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3312357",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-16"
+  },
+  {
+   "qid": "Q142645458",
+   "title": "2026 Kulti coal mine disaster",
+   "fame": 1000,
+   "views": 0,
+   "traffic": 1000,
    "news": 0,
    "news_at": null,
    "headlines": [],
@@ -330,13 +390,20 @@
    "has_coords": false
   }
  ],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 814,
+  "headlines": 815,
   "feeds": 30,
   "owners": 21,
-  "matched": 35,
+  "matched": 31,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 814 headlines from 30 feeds (21 owners), 35 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 815 headlines from 30 feeds (21 owners), 31 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
