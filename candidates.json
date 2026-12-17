@@ -1,30 +1,34 @@
 {
- "at": "2026-12-17T02:22:11+00:00",
+ "at": "2026-12-17T02:51:25+00:00",
  "quakes": [],
  "trending": [
   {
-   "qid": null,
-   "title": "2026 Woolworths cyber attacks",
-   "fame": 125000,
-   "views": 0,
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee mosque shooting",
+   "fame": 182969,
+   "views": 57969,
    "traffic": 0,
    "news": 125000,
-   "news_at": "2026-12-15T20:33:00+00:00",
+   "news_at": "2026-12-16T19:30:00+00:00",
    "headlines": [
-    "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores"
+    "Congress urged to grill Musk over surge in hate speech on X after mosque attack"
    ],
    "region": "world",
    "via": [
-    "google-news:Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores"
+    "wikipedia-top-2026-12-15",
+    "google-news:Congress urged to grill Musk over surge in hate speech on X after mosque attack"
    ],
    "owners": [],
    "reports": [],
-   "id": "wp-2026_Woolworths_cyber_attacks",
+   "id": "wk-Q142495178",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-11",
-   "coords": null,
-   "has_coords": false
+   "coords": [
+    43.11055556,
+    -87.95
+   ],
+   "has_coords": true
   },
   {
    "qid": "Q454088",
@@ -67,31 +71,6 @@
    "date": "2026-12-14"
   },
   {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee mosque shooting",
-   "fame": 57969,
-   "views": 57969,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-15"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.11055556,
-    -87.95
-   ],
-   "has_coords": true
-  },
-  {
    "qid": "Q2523966",
    "title": "Deen Castronovo",
    "fame": 49198,
@@ -130,6 +109,44 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
+  },
+  {
+   "qid": null,
+   "title": "2026 Woolworths cyber attacks",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-17T02:43:29+00:00",
+   "headlines": [
+    "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
+    "outlet:Guardian Media Group"
+   ],
+   "owners": [
+    "Guardian Media Group"
+   ],
+   "reports": [
+    {
+     "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
+     "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-17T02:43:29+00:00"
+    }
+   ],
+   "id": "wp-2026_Woolworths_cyber_attacks",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": null,
+   "has_coords": false
   },
   {
    "qid": "Q128529",
@@ -319,17 +336,13 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f9a8befeb4"
- ],
  "outlets": {
-  "headlines": 795,
+  "headlines": 791,
   "feeds": 30,
   "owners": 21,
-  "matched": 22,
+  "matched": 20,
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 795 headlines from 30 feeds (21 owners), 22 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f9a7aed4ce0>, 'Co"
+ "outlet_note": "outlets: 791 headlines from 30 feeds (21 owners), 20 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
 }
