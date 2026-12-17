@@ -1,35 +1,7 @@
 {
- "at": "2026-12-17T05:22:04+00:00",
+ "at": "2026-12-17T05:52:43+00:00",
  "quakes": [],
  "trending": [
-  {
-   "qid": "Q142495178",
-   "title": "2026 Milwaukee mosque shooting",
-   "fame": 168085,
-   "views": 43085,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-16T19:30:00+00:00",
-   "headlines": [
-    "Congress urged to grill Musk over surge in hate speech on X after mosque attack"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-16",
-    "google-news:Congress urged to grill Musk over surge in hate speech on X after mosque attack"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142495178",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": [
-    43.11055556,
-    -87.95
-   ],
-   "has_coords": true
-  },
   {
    "qid": "Q142396493",
    "title": "2026 Reko Diq mine attack",
@@ -75,6 +47,31 @@
    "date": "2026-12-14"
   },
   {
+   "qid": "Q142495178",
+   "title": "2026 Milwaukee mosque shooting",
+   "fame": 43085,
+   "views": 43085,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-16"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142495178",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": [
+    43.11055556,
+    -87.95
+   ],
+   "has_coords": true
+  },
+  {
    "qid": "Q454088",
    "title": "Lee Majors",
    "fame": 41417,
@@ -93,44 +90,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-12"
-  },
-  {
-   "qid": null,
-   "title": "2026 Woolworths cyber attacks",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-17T03:12:57+00:00",
-   "headlines": [
-    "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
-    "outlet:Guardian Media Group"
-   ],
-   "owners": [
-    "Guardian Media Group"
-   ],
-   "reports": [
-    {
-     "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
-     "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-17T03:12:57+00:00"
-    }
-   ],
-   "id": "wp-2026_Woolworths_cyber_attacks",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": null,
-   "has_coords": false
   },
   {
    "qid": "Q2523966",
@@ -301,12 +260,12 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 792,
+  "headlines": 788,
   "feeds": 30,
   "owners": 21,
-  "matched": 22,
+  "matched": 24,
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 792 headlines from 30 feeds (21 owners), 22 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 788 headlines from 30 feeds (21 owners), 24 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
 }
