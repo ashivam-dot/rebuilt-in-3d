@@ -1,15 +1,23 @@
 {
- "at": "2026-12-17T14:53:37+00:00",
+ "at": "2026-12-17T15:25:20+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 15 units today",
+  "learn: 111 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 74, 'lift': 1.225, 'typical_views_24h': 521, 'n_retention': 71, 'typical_view_pct': 54.2}, 'kind:incident': {'n': 29, 'lift': 0.761, 'typical_views_24h': 170, 'n_retention': 29, 'typical_view_pct': 57.9}, 'category:death': {'n': 73, 'lift':",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 16 units today",
   "watch: 13 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 792 headlines from 30 feeds (21 owners), 34 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
-  "quiet day (no Short yet today): 13 tribute candidates: Channing Wilroy, Lise Graf, Erzsi Pásztor, Jim Fox (basketball, born 1943)",
-  "skip wk-Q142621447: gate: no photo on Wikimedia Commons shows Lise Graf's face (a tribute needs one)",
+  "outlets: 793 headlines from 30 feeds (21 owners), 27 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
+  "quiet day (no Short yet today): 13 tribute candidates: Ian Bone, Channing Wilroy, Erzsi Pásztor, Jim Fox (basketball, born 1943)",
   "skip wk-Q2956124: gate: the article has no infobox to confirm the death",
   "skip wk-Q4275334: gate: the article has no infobox to confirm the death",
-  "skip wk-Q4443185: gate: no draft passed the fact checks: line 6 (Following a 2007 detention, he was charged with attempted fr): its supporting quote is not in the sources | second look: The LINE states the detention occurred in 2007, but the SOURCE SENTENCES specify the exact date as 15 November 2007. While the year is correct, the LINE implies the charges followed 'a 2007 detention' as a general event, whereas the source clarifies the specific timeline",
-  "nothing eligible to publish"
- ]
+  "skip wk-Q5980950: gate: only 1 usable photos of Ian Bone on Wikimedia Commons (want 4)",
+  "published wk-Q4443185: https://www.youtube.com/shorts/QIcxPIqfi4M"
+ ],
+ "published": {
+  "video_id": "QIcxPIqfi4M",
+  "url": "https://www.youtube.com/shorts/QIcxPIqfi4M",
+  "title": "Sergei Storchak, Deputy Finance Minister, Dies at 72",
+  "privacy": "scheduled",
+  "publish_at": "2026-12-17T20:30:00Z",
+  "synthetic_declared": true
+ }
 }
