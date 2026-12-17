@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T16:40:00+00:00",
+ "at": "2026-12-17T17:08:45+00:00",
  "quakes": [],
  "trending": [
   {
@@ -96,16 +96,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-17T14:28:15+00:00"
-    },
-    {
-     "title": "Ginette Kolinka: Macron leads tribute to Holocaust survivor",
-     "url": "https://www.france24.com/en/video/20261217-ginette-kolinka-macron-leads-tribute-to-holocaust-survivor",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-17T12:35:56+00:00"
     }
    ],
    "id": "wk-Q24932627",
@@ -281,17 +271,13 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fa9dc1f1dc"
- ],
  "outlets": {
-  "headlines": 802,
+  "headlines": 808,
   "feeds": 30,
   "owners": 21,
-  "matched": 36,
+  "matched": 31,
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 802 headlines from 30 feeds (21 owners), 36 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fa9db2d6e40>, 'Co"
+ "outlet_note": "outlets: 808 headlines from 30 feeds (21 owners), 31 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
 }
