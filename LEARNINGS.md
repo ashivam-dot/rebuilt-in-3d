@@ -1,6 +1,6 @@
 # What this channel's own numbers say
 
-Updated 2026-12-17T05:52:41+00:00. Scored Shorts (views at 24 h): 111. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
+Updated 2026-12-17T09:09:39+00:00. Scored Shorts (views at 24 h): 111. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
 
 Baseline: a typical Short has 330 views at 24 h.
 Retention: a typical Short is watched 55.7% through; a group's retention is blended into its lift at 0.5.
@@ -14,9 +14,9 @@ Retention: a typical Short is watched 55.7% through; a group's retention is blen
 
 | Short | published | kind | category | views now | views at 24 h |
 |---|---|---|---|---|---|
-| wk-Q70331 | 2026-12-16T03:32 | death | death | 1004 | 999 |
+| wk-Q70331 | 2026-12-16T03:32 | death | death | 1006 | 999 |
 | wk-Q3988842 | 2026-12-15T20:30 | death | death | 426 | 416 |
-| wk-Q361250 | 2026-12-14T20:30 | death | death | 208 | 178 |
+| wk-Q361250 | 2026-12-14T20:30 | death | death | 210 | 178 |
 | wk-Q128529 | 2026-12-13T23:32 | death | death | 1084 | 1081 |
 | wk-Q454088 | 2026-12-13T20:30 | death | death | 1399 | 1352 |
 | wk-Q5311619 | 2026-12-12T10:32 | death | death | 1335 | 1219 |
