@@ -1,14 +1,11 @@
 {
- "at": "2026-12-18T02:09:31+00:00",
+ "at": "2026-12-18T02:19:45+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 90 units today",
-  "watch: 3 candidates (0 quakes, 14 trending), 0 hazard alerts",
-  "outlets: 809 headlines from 30 feeds (21 owners), 33 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-bondi-attack",
-  "hold wk-Q2121969: outside the india window",
-  "ad-suitability x0.85 (attack, not breaking): nw-20261218-bondi-attack, nw-20261218-bondi-attack",
-  "skip nw-20261218-bondi-attack: gate: faceless: no free photo shows Bondi or the event itself (only 2 photos of places or things near it)",
-  "skip nw-20261218-bondi-attack: gate: faceless: no free photo shows Bondi or the event itself (only 2 photos of places or things near it)",
-  "nothing eligible to publish"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 91 units today",
+  "watch: 1 candidates (0 quakes, 14 trending), 0 hazard alerts",
+  "outlets: 783 headlines from 29 feeds (20 owners), 28 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-bondi-attack",
+  "trend radar errors: ['wikidata recent deaths: HTTP 500 (used the list from 0.2 h ago, 140 people)', 'outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss']",
+  "hold wk-Q2121969: outside the india window"
  ]
 }
