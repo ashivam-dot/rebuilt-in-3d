@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T21:41:23+00:00",
+ "at": "2026-12-18T22:13:10+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,7 +9,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-18T21:41:23.265806+00:00",
+   "news_at": "2026-12-18T22:13:10.475177+00:00",
    "headlines": [],
    "region": "india",
    "via": [
@@ -237,43 +237,6 @@
    "date": "2026-12-14"
   },
   {
-   "qid": "Q24932627",
-   "title": "Ginette Kolinka",
-   "fame": 40299,
-   "views": 15299,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-17T17:53:53+00:00",
-   "headlines": [
-    "Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-17",
-    "google-news:Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism",
-    "outlet:Disney (ABC News)"
-   ],
-   "owners": [
-    "Disney (ABC News)"
-   ],
-   "reports": [
-    {
-     "title": "Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism",
-     "url": "https://abcnews.com/International/wireStory/macron-honors-holocaust-survivor-ginette-kolinka-urges-france-139005692",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-17T17:53:53+00:00"
-    }
-   ],
-   "id": "wk-Q24932627",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-09"
-  },
-  {
    "qid": "Q2121969",
    "title": "A. M. Naik",
    "fame": 32595,
@@ -431,6 +394,26 @@
    "date": "2026-12-16"
   },
   {
+   "qid": "Q24932627",
+   "title": "Ginette Kolinka",
+   "fame": 15299,
+   "views": 15299,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-17"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q24932627",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-09"
+  },
+  {
    "qid": "Q57339",
    "title": "Don McLean",
    "fame": 14011,
@@ -519,6 +502,204 @@
  "hazards": [],
  "candidates": [
   {
+   "id": "nw-20261218-bengal-explosion",
+   "qid": null,
+   "title": "India news: West Bengal coal mine blast toll rises to 42",
+   "name": "Bengal",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-18",
+   "news_at": "2026-12-18T20:51:39+00:00",
+   "owners": [
+    "HT Media",
+    "Deutsche Welle",
+    "The Hindu Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Bengal coal mine blast highlights: Oxygen cylinders reach site; DM says rescue ops ‘running 24/7’",
+    "Rescue op at Bengal mine halfway through, experts warn of possible secondary explosions",
+    "India news: West Bengal coal mine blast toll rises to 42",
+    "Toxic gases, flooding, power failure hamper rescue at Bengal coal mine as blast toll hits 42",
+    "Bengal mine explosion HIGHLIGHTS: 7 teams deployed underground for rescue operation"
+   ],
+   "places": [
+    "Oxygen",
+    "highlights"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India news: West Bengal coal mine blast toll rises to 42",
+     "url": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-18T08:20:00+00:00"
+    },
+    {
+     "title": "Bengal mine explosion HIGHLIGHTS: 7 teams deployed underground for rescue operation",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-18T20:51:39+00:00"
+    },
+    {
+     "title": "Toxic gases, flooding, power failure hamper rescue at Bengal coal mine as blast toll hits 42",
+     "url": "https://www.hindustantimes.com/india-news/toxic-gases-flooding-and-no-power-hamper-rescue-at-west-bengal-coal-mine-as-blast-toll-reaches-asansol-latest-news-101797588412580.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-18T10:11:22+00:00"
+    },
+    {
+     "title": "Rescue op at Bengal mine halfway through, experts warn of possible secondary explosions",
+     "url": "https://www.hindustantimes.com/india-news/rescue-op-at-bengal-mine-halfway-through-experts-warn-of-possible-secondary-explosions-101797569899394.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-18T04:58:18+00:00"
+    },
+    {
+     "title": "Bengal coal mine blast highlights: Oxygen cylinders reach site; DM says rescue ops ‘running 24/7’",
+     "url": "https://www.hindustantimes.com/india-news/asansol-coal-mine-blast-live-updates-death-toll-rescue-operation-west-bengal-cm-suvendu-adhikari-chinakuri-news-today-101797561110531.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-18T03:17:46+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:Deutsche Welle",
+    "outlet:The Hindu Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261218-bengal-explosion",
+   "qid": null,
+   "title": "India news: West Bengal coal mine blast toll rises to 42",
+   "name": "Bengal",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-18",
+   "news_at": "2026-12-18T20:51:39+00:00",
+   "owners": [
+    "HT Media",
+    "Deutsche Welle",
+    "The Hindu Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Bengal coal mine blast highlights: Oxygen cylinders reach site; DM says rescue ops ‘running 24/7’",
+    "Rescue op at Bengal mine halfway through, experts warn of possible secondary explosions",
+    "India news: West Bengal coal mine blast toll rises to 42",
+    "Toxic gases, flooding, power failure hamper rescue at Bengal coal mine as blast toll hits 42",
+    "Bengal mine explosion HIGHLIGHTS: 7 teams deployed underground for rescue operation"
+   ],
+   "places": [
+    "Oxygen",
+    "highlights"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India news: West Bengal coal mine blast toll rises to 42",
+     "url": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-18T08:20:00+00:00"
+    },
+    {
+     "title": "Bengal mine explosion HIGHLIGHTS: 7 teams deployed underground for rescue operation",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-18T20:51:39+00:00"
+    },
+    {
+     "title": "Toxic gases, flooding, power failure hamper rescue at Bengal coal mine as blast toll hits 42",
+     "url": "https://www.hindustantimes.com/india-news/toxic-gases-flooding-and-no-power-hamper-rescue-at-west-bengal-coal-mine-as-blast-toll-reaches-asansol-latest-news-101797588412580.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-18T10:11:22+00:00"
+    },
+    {
+     "title": "Rescue op at Bengal mine halfway through, experts warn of possible secondary explosions",
+     "url": "https://www.hindustantimes.com/india-news/rescue-op-at-bengal-mine-halfway-through-experts-warn-of-possible-secondary-explosions-101797569899394.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-18T04:58:18+00:00"
+    },
+    {
+     "title": "Bengal coal mine blast highlights: Oxygen cylinders reach site; DM says rescue ops ‘running 24/7’",
+     "url": "https://www.hindustantimes.com/india-news/asansol-coal-mine-blast-live-updates-death-toll-rescue-operation-west-bengal-cm-suvendu-adhikari-chinakuri-news-today-101797561110531.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-18T03:17:46+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:Deutsche Welle",
+    "outlet:The Hindu Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q16056606",
    "title": "Nagen Saikia",
    "fame": 25000,
@@ -559,7 +740,7 @@
   "headlines": 806,
   "feeds": 30,
   "owners": 21,
-  "matched": 31,
+  "matched": 34,
   "corroborated": 2
  },
  "emerging": [
@@ -738,5 +919,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 806 headlines from 30 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261218-bengal-explosion, nw-20261218-peruvian-andes-landslide"
+ "outlet_note": "outlets: 806 headlines from 30 feeds (21 owners), 34 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261218-bengal-explosion, nw-20261218-peruvian-andes-landslide"
 }
