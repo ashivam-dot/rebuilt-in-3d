@@ -1,10 +1,10 @@
 {
- "at": "2026-12-18T22:43:18+00:00",
+ "at": "2026-12-18T23:13:00+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 30 units today",
-  "watch: 1 candidates (0 quakes, 15 trending), 0 hazard alerts",
-  "outlets: 802 headlines from 30 feeds (21 owners), 34 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261218-bengal-explosion, nw-20261218-peruvian-andes-landslide",
-  "hold wk-Q16056606: outside the india window"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 31 units today",
+  "watch: 0 candidates (0 quakes, 14 trending), 0 hazard alerts",
+  "outlets: 801 headlines from 30 feeds (21 owners), 36 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261218-bengal-explosion, nw-20261218-peruvian-andes-landslide",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f459d1f224\"]"
  ]
 }
