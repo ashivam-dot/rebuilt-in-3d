@@ -1,6 +1,18 @@
 {
- "at": "2026-12-18T15:28:05+00:00",
- "quakes": [],
+ "at": "2026-12-18T15:58:04+00:00",
+ "quakes": [
+  {
+   "id": "eq-us7000u727",
+   "kind": "quake",
+   "event": "us7000u727",
+   "title": "East of Hokkaido, Japan",
+   "mag": 7.1,
+   "fame": 79700,
+   "age_h": 3.1,
+   "alert": "yellow",
+   "trending": false
+  }
+ ],
  "trending": [
   {
    "qid": "Q142645458",
@@ -9,7 +21,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-18T15:28:05.656615+00:00",
+   "news_at": "2026-12-18T15:58:04.597417+00:00",
    "headlines": [],
    "region": "india",
    "via": [
@@ -347,15 +359,15 @@
   {
    "qid": "Q5325563",
    "title": "Eamonn Holmes",
-   "fame": 2000,
+   "fame": 5000,
    "views": 0,
-   "traffic": 2000,
+   "traffic": 5000,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "google-trends-GB:ruth langsford"
+    "google-trends-GB:ruth langsford tribute mother"
    ],
    "owners": [],
    "reports": [],
@@ -366,16 +378,24 @@
   }
  ],
  "hazards": [],
- "candidates": [],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fec00bf99d",
-  "google news world: HTTP 429"
+ "candidates": [
+  {
+   "id": "eq-us7000u727",
+   "kind": "quake",
+   "event": "us7000u727",
+   "title": "East of Hokkaido, Japan",
+   "mag": 7.1,
+   "fame": 79700,
+   "age_h": 3.1,
+   "alert": "yellow",
+   "trending": false
+  }
  ],
  "outlets": {
-  "headlines": 803,
+  "headlines": 812,
   "feeds": 30,
   "owners": 21,
-  "matched": 17,
+  "matched": 22,
   "corroborated": 1
  },
  "emerging": [
@@ -455,6 +475,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 803 headlines from 30 feeds (21 owners), 17 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-peruvian-andes-landslide",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7febfd64e870>, 'Co"
+ "outlet_note": "outlets: 812 headlines from 30 feeds (21 owners), 22 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-peruvian-andes-landslide"
 }
