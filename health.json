@@ -1,9 +1,15 @@
 {
- "at": "2026-12-18T09:43:29+00:00",
+ "at": "2026-12-18T10:11:18+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 4 units today",
-  "watch: 0 candidates (0 quakes, 11 trending), 0 hazard alerts",
-  "outlets: 782 headlines from 30 feeds (21 owners), 22 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 5 units today",
+  "watch: 4 candidates (0 quakes, 13 trending), 0 hazard alerts",
+  "outlets: 787 headlines from 30 feeds (21 owners), 21 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261218-bengal-explosion, nw-20261218-bondi-hanukkah-attack",
+  "ad-suitability x0.85 (attack, not breaking): nw-20261218-bondi-hanukkah-attack, nw-20261218-bondi-hanukkah-attack",
+  "skip nw-20261218-bengal-explosion: gate: faceless: no free photo shows Bengal or the event itself (only 2 photos of places or things near it)",
+  "skip nw-20261218-bengal-explosion: gate: faceless: no free photo shows Bengal or the event itself (only 2 photos of places or things near it)",
+  "skip nw-20261218-bondi-hanukkah-attack: gate: fewer than 2 independent outlets' articles name Bondi Hanukkah",
+  "skip nw-20261218-bondi-hanukkah-attack: gate: fewer than 2 independent outlets' articles name Bondi Hanukkah",
+  "nothing eligible to publish"
  ]
 }
