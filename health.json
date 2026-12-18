@@ -1,9 +1,12 @@
 {
- "at": "2026-12-18T11:40:41+00:00",
+ "at": "2026-12-18T12:12:52+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 8 units today",
-  "watch: 0 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 795 headlines from 30 feeds (21 owners), 24 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-bengal-explosion"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 9 units today",
+  "watch: 1 candidates (0 quakes, 13 trending), 0 hazard alerts",
+  "outlets: 800 headlines from 30 feeds (21 owners), 27 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261218-bengal-explosion, nw-20261218-bondi-hanukkah-attack",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7ff1b230561\"]",
+  "skip wk-Q142645458: gate: faceless: no free photo shows 2026 Kulti coal mine disaster or the event itself (only 7 photos of places or things near it)",
+  "nothing eligible to publish"
  ]
 }
