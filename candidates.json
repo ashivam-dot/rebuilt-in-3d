@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T23:13:01+00:00",
+ "at": "2026-12-18T23:38:43+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,7 +9,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-18T23:13:01.080892+00:00",
+   "news_at": "2026-12-18T23:38:43.709161+00:00",
    "headlines": [],
    "region": "india",
    "via": [
@@ -237,43 +237,6 @@
    "date": "2026-12-14"
   },
   {
-   "qid": "Q24932627",
-   "title": "Ginette Kolinka",
-   "fame": 40299,
-   "views": 15299,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-17T17:53:53+00:00",
-   "headlines": [
-    "Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-17",
-    "google-news:Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism",
-    "outlet:Disney (ABC News)"
-   ],
-   "owners": [
-    "Disney (ABC News)"
-   ],
-   "reports": [
-    {
-     "title": "Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism",
-     "url": "https://abcnews.com/International/wireStory/macron-honors-holocaust-survivor-ginette-kolinka-urges-france-139005692",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-17T17:53:53+00:00"
-    }
-   ],
-   "id": "wk-Q24932627",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-09"
-  },
-  {
    "qid": "Q2121969",
    "title": "A. M. Naik",
    "fame": 32595,
@@ -355,6 +318,42 @@
    "date": "2026-12-18"
   },
   {
+   "qid": "Q16056606",
+   "title": "Nagen Saikia",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-18T06:31:43+00:00",
+   "headlines": [
+    "Assam litterateur Nagen Saikia dies at 87"
+   ],
+   "region": "india",
+   "via": [
+    "google-news:Assam litterateur Nagen Saikia dies at 87",
+    "outlet:HT Media"
+   ],
+   "owners": [
+    "HT Media"
+   ],
+   "reports": [
+    {
+     "title": "Assam litterateur Nagen Saikia dies at 87",
+     "url": "https://www.hindustantimes.com/india-news/assam-litterateur-nagen-saikia-dies-at-87-101797575504436.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-18T06:31:43+00:00"
+    }
+   ],
+   "id": "wk-Q16056606",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-18"
+  },
+  {
    "qid": "Q454088",
    "title": "Lee Majors",
    "fame": 21929,
@@ -393,6 +392,26 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-16"
+  },
+  {
+   "qid": "Q24932627",
+   "title": "Ginette Kolinka",
+   "fame": 15299,
+   "views": 15299,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-17"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q24932627",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-09"
   },
   {
    "qid": "Q57339",
@@ -481,12 +500,46 @@
   }
  ],
  "hazards": [],
- "candidates": [],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f459d1f224"
+ "candidates": [
+  {
+   "qid": "Q16056606",
+   "title": "Nagen Saikia",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-18T06:31:43+00:00",
+   "headlines": [
+    "Assam litterateur Nagen Saikia dies at 87"
+   ],
+   "region": "india",
+   "via": [
+    "google-news:Assam litterateur Nagen Saikia dies at 87",
+    "outlet:HT Media"
+   ],
+   "owners": [
+    "HT Media"
+   ],
+   "reports": [
+    {
+     "title": "Assam litterateur Nagen Saikia dies at 87",
+     "url": "https://www.hindustantimes.com/india-news/assam-litterateur-nagen-saikia-dies-at-87-101797575504436.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-18T06:31:43+00:00"
+    }
+   ],
+   "id": "wk-Q16056606",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-18"
+  }
  ],
  "outlets": {
-  "headlines": 801,
+  "headlines": 800,
   "feeds": 30,
   "owners": 21,
   "matched": 36,
@@ -668,6 +721,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 801 headlines from 30 feeds (21 owners), 36 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261218-bengal-explosion, nw-20261218-peruvian-andes-landslide",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f459abb5ee0>, 'Co"
+ "outlet_note": "outlets: 800 headlines from 30 feeds (21 owners), 36 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261218-bengal-explosion, nw-20261218-peruvian-andes-landslide"
 }
