@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T12:44:50+00:00",
+ "at": "2026-12-19T13:15:30+00:00",
  "quakes": [],
  "trending": [
   {
@@ -242,6 +242,26 @@
    "date": "2026-12-12"
   },
   {
+   "qid": "Q7648503",
+   "title": "Susan Walsh (swimmer)",
+   "fame": 12224,
+   "views": 12224,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-18"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q7648503",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-17"
+  },
+  {
    "qid": "Q57339",
    "title": "Don McLean",
    "fame": 11338,
@@ -348,12 +368,36 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q7648503",
+   "title": "Susan Walsh (swimmer)",
+   "fame": 12224,
+   "views": 12224,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-18"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q7648503",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-17"
+  }
+ ],
+ "trend_errors": [
+  "wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.5 h ago, 146 people)"
+ ],
  "outlets": {
-  "headlines": 714,
+  "headlines": 717,
   "feeds": 30,
   "owners": 21,
-  "matched": 23,
+  "matched": 16,
   "corroborated": 1
  },
  "emerging": [
@@ -433,5 +477,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 714 headlines from 30 feeds (21 owners), 23 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-ecuador-flood"
+ "outlet_note": "outlets: 717 headlines from 30 feeds (21 owners), 16 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-ecuador-flood"
 }
