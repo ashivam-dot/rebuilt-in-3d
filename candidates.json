@@ -1,7 +1,110 @@
 {
- "at": "2026-12-19T16:31:01+00:00",
+ "at": "2026-12-19T17:01:12+00:00",
  "quakes": [],
  "trending": [
+  {
+   "id": "nw-20261219-black-sea-strike",
+   "qid": null,
+   "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+   "name": "Black Sea",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-19",
+   "news_at": "2026-12-19T16:48:00+00:00",
+   "owners": [
+    "Independent Digital News",
+    "SCMP Group",
+    "Disney (ABC News)",
+    "Deutsche Welle"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
+    "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+    "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+    "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+    "Romania says Russia is targeting ships in Black Sea drone attacks"
+   ],
+   "places": [
+    "Sea",
+    "Romania",
+    "Nato"
+   ],
+   "attackers": [
+    "Russia"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+     "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-19T16:48:00+00:00"
+    },
+    {
+     "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T16:26:26+00:00"
+    },
+    {
+     "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+     "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T15:39:29+00:00"
+    },
+    {
+     "title": "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T15:36:04+00:00"
+    },
+    {
+     "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T16:20:05+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:SCMP Group",
+    "outlet:Disney (ABC News)",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
   {
    "qid": "Q232845",
    "title": "Geneviève Bujold",
@@ -276,17 +379,329 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261219-black-sea-strike",
+   "qid": null,
+   "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+   "name": "Black Sea",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-19",
+   "news_at": "2026-12-19T16:48:00+00:00",
+   "owners": [
+    "Independent Digital News",
+    "SCMP Group",
+    "Disney (ABC News)",
+    "Deutsche Welle"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
+    "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+    "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+    "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+    "Romania says Russia is targeting ships in Black Sea drone attacks"
+   ],
+   "places": [
+    "Sea",
+    "Romania",
+    "Nato"
+   ],
+   "attackers": [
+    "Russia"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+     "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-19T16:48:00+00:00"
+    },
+    {
+     "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T16:26:26+00:00"
+    },
+    {
+     "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+     "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T15:39:29+00:00"
+    },
+    {
+     "title": "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T15:36:04+00:00"
+    },
+    {
+     "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T16:20:05+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:SCMP Group",
+    "outlet:Disney (ABC News)",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261219-black-sea-strike",
+   "qid": null,
+   "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+   "name": "Black Sea",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-19",
+   "news_at": "2026-12-19T16:48:00+00:00",
+   "owners": [
+    "Independent Digital News",
+    "SCMP Group",
+    "Disney (ABC News)",
+    "Deutsche Welle"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
+    "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+    "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+    "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+    "Romania says Russia is targeting ships in Black Sea drone attacks"
+   ],
+   "places": [
+    "Sea",
+    "Romania",
+    "Nato"
+   ],
+   "attackers": [
+    "Russia"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+     "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-19T16:48:00+00:00"
+    },
+    {
+     "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T16:26:26+00:00"
+    },
+    {
+     "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+     "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T15:39:29+00:00"
+    },
+    {
+     "title": "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T15:36:04+00:00"
+    },
+    {
+     "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T16:20:05+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:SCMP Group",
+    "outlet:Disney (ABC News)",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
  "trend_errors": [
-  "outlet scmp: HTTPError: HTTP 429"
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f92567fe24"
  ],
  "outlets": {
-  "headlines": 670,
-  "feeds": 29,
-  "owners": 20,
-  "matched": 19,
-  "corroborated": 0
+  "headlines": 716,
+  "feeds": 30,
+  "owners": 21,
+  "matched": 20,
+  "corroborated": 1
  },
- "emerging": [],
- "outlet_note": "outlets: 670 headlines from 29 feeds (20 owners), 19 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+ "emerging": [
+  {
+   "id": "nw-20261219-black-sea-strike",
+   "qid": null,
+   "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+   "name": "Black Sea",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-19",
+   "news_at": "2026-12-19T16:48:00+00:00",
+   "owners": [
+    "Independent Digital News",
+    "SCMP Group",
+    "Disney (ABC News)",
+    "Deutsche Welle"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
+    "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+    "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+    "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+    "Romania says Russia is targeting ships in Black Sea drone attacks"
+   ],
+   "places": [
+    "Sea",
+    "Romania",
+    "Nato"
+   ],
+   "attackers": [
+    "Russia"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+     "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-19T16:48:00+00:00"
+    },
+    {
+     "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T16:26:26+00:00"
+    },
+    {
+     "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+     "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T15:39:29+00:00"
+    },
+    {
+     "title": "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T15:36:04+00:00"
+    },
+    {
+     "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T16:20:05+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:SCMP Group",
+    "outlet:Disney (ABC News)",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 716 headlines from 30 feeds (21 owners), 20 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f924e438bc0>, 'Co"
 }
