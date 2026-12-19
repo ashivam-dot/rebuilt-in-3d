@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T12:16:09+00:00",
+ "at": "2026-12-19T12:44:50+00:00",
  "quakes": [],
  "trending": [
   {
@@ -133,8 +133,11 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-13",
-   "coords": null,
-   "has_coords": false
+   "coords": [
+    23.68555556,
+    86.86055556
+   ],
+   "has_coords": true
   },
   {
    "qid": "Q1797414",
@@ -347,10 +350,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 722,
+  "headlines": 714,
   "feeds": 30,
   "owners": 21,
-  "matched": 25,
+  "matched": 23,
   "corroborated": 1
  },
  "emerging": [
@@ -430,5 +433,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 722 headlines from 30 feeds (21 owners), 25 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-ecuador-flood"
+ "outlet_note": "outlets: 714 headlines from 30 feeds (21 owners), 23 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-ecuador-flood"
 }
