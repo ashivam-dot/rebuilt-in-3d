@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T06:13:56+00:00",
+ "at": "2026-12-19T06:45:11+00:00",
  "quakes": [],
  "trending": [
   {
@@ -416,14 +416,11 @@
    "date": "2026-12-17"
   }
  ],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f8dd8ff9e2"
- ],
  "outlets": {
-  "headlines": 763,
+  "headlines": 761,
   "feeds": 30,
   "owners": 21,
-  "matched": 16,
+  "matched": 18,
   "corroborated": 1
  },
  "emerging": [
@@ -516,6 +513,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 763 headlines from 30 feeds (21 owners), 16 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-peruvian-andes-landslide",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f8dd4e6d430>, 'Co"
+ "outlet_note": "outlets: 761 headlines from 30 feeds (21 owners), 18 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-peruvian-andes-landslide"
 }
