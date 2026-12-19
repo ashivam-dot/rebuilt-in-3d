@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T22:02:55+00:00",
+ "at": "2026-12-19T22:32:25+00:00",
  "quakes": [],
  "trending": [
   {
@@ -113,34 +113,6 @@
    "date": "2026-12-19",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "qid": "Q142511293",
-   "title": "2026 Barič explosions",
-   "fame": 132796,
-   "views": 7796,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-19T17:12:11+00:00",
-   "headlines": [
-    "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-18",
-    "google-news:U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142511293",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "coords": [
-    44.65694444,
-    20.26194444
-   ],
-   "has_coords": true
   },
   {
    "id": "nw-20261219-black-sea-strike",
@@ -316,6 +288,34 @@
    "coords": [
     23.68555556,
     86.86055556
+   ],
+   "has_coords": true
+  },
+  {
+   "qid": "Q142511293",
+   "title": "2026 Barič explosions",
+   "fame": 32796,
+   "views": 7796,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-19T17:12:11+00:00",
+   "headlines": [
+    "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-18",
+    "google-news:U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142511293",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "coords": [
+    44.65694444,
+    20.26194444
    ],
    "has_coords": true
   },
@@ -656,11 +656,14 @@
    "has_coords": false
   }
  ],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f7b80d01dc"
+ ],
  "outlets": {
-  "headlines": 692,
+  "headlines": 688,
   "feeds": 29,
   "owners": 21,
-  "matched": 27,
+  "matched": 28,
   "corroborated": 2
  },
  "emerging": [
@@ -780,5 +783,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 692 headlines from 29 feeds (21 owners), 27 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike"
+ "outlet_note": "outlets: 688 headlines from 29 feeds (21 owners), 28 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f7b7c241280>, 'Co"
 }

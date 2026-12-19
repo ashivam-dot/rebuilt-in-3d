@@ -1,11 +1,12 @@
 {
- "at": "2026-12-19T22:02:54+00:00",
+ "at": "2026-12-19T22:32:24+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 81 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 82 units today",
   "watch: 1 candidates (0 quakes, 15 trending), 0 hazard alerts",
-  "outlets: 692 headlines from 29 feeds (21 owners), 27 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
-  "wait wp-2026_Israeli_protests: gate: the article is under 6 hours old; facts may still move (ready in 2.2 h)",
+  "outlets: 688 headlines from 29 feeds (21 owners), 28 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f7b80d01dc\"]",
+  "wait wp-2026_Israeli_protests: gate: the article is under 6 hours old; facts may still move (ready in 1.7 h)",
   "nothing eligible to publish"
  ]
 }
