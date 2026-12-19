@@ -1,13 +1,12 @@
 {
- "at": "2026-12-19T17:32:43+00:00",
+ "at": "2026-12-19T18:01:44+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 71 units today",
-  "watch: 2 candidates (0 quakes, 13 trending), 0 hazard alerts",
-  "outlets: 715 headlines from 30 feeds (21 owners), 20 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
-  "ad-suitability x0.85 (attack, not breaking): nw-20261219-black-sea-strike, nw-20261219-black-sea-strike",
-  "skip nw-20261219-black-sea-strike: gate: faceless: no free photo shows Black Sea or the event itself (only 7 photos of places or things near it)",
-  "skip nw-20261219-black-sea-strike: gate: faceless: no free photo shows Black Sea or the event itself (only 7 photos of places or things near it)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 72 units today",
+  "watch: 1 candidates (0 quakes, 14 trending), 0 hazard alerts",
+  "outlets: 707 headlines from 30 feeds (21 owners), 22 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
+  "trend radar errors: ['wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 150 people)']",
+  "wait wp-2026_Israeli_protests: gate: the article is under 6 hours old; facts may still move (ready in 5.6 h)",
   "nothing eligible to publish"
  ]
 }

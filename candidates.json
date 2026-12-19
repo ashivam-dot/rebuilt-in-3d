@@ -1,7 +1,94 @@
 {
- "at": "2026-12-19T17:32:44+00:00",
+ "at": "2026-12-19T18:01:45+00:00",
  "quakes": [],
  "trending": [
+  {
+   "qid": null,
+   "title": "2026 Israeli protests",
+   "fame": 325000,
+   "views": 0,
+   "traffic": 0,
+   "news": 325000,
+   "news_at": "2026-12-19T17:20:20+00:00",
+   "headlines": [
+    "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+    "Gaza family mourns mother and daughter killed in Israeli strike",
+    "Germany clears €7bn Elbit missile deal, largest-ever Israeli defence export contract"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "google-news:Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+    "google-news:Gaza family mourns mother and daughter killed in Israeli strike",
+    "outlet:Al Jazeera Media Network",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Guardian Media Group"
+   ],
+   "owners": [
+    "Al Jazeera Media Network",
+    "Bennett, Coleman & Co.",
+    "Guardian Media Group"
+   ],
+   "reports": [
+    {
+     "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T17:20:20+00:00"
+    },
+    {
+     "title": "Germany clears €7bn Elbit missile deal, largest-ever Israeli defence export contract",
+     "url": "https://timesofindia.indiatimes.com/defence/international/germany-clears-7-billion-elbit-missile-deal-largest-ever-israeli-defence-export-contract-report/articleshow/136881840.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-19T17:10:59+00:00"
+    },
+    {
+     "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+     "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T15:45:05+00:00"
+    },
+    {
+     "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+     "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T12:27:30+00:00"
+    },
+    {
+     "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+     "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-18T17:00:44+00:00"
+    }
+   ],
+   "id": "wp-2026_Israeli_protests",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-19",
+   "coords": null,
+   "has_coords": false
+  },
   {
    "id": "nw-20261219-black-sea-strike",
    "qid": null,
@@ -10,7 +97,7 @@
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-19",
-   "news_at": "2026-12-19T16:48:00+00:00",
+   "news_at": "2026-12-19T17:36:44+00:00",
    "owners": [
     "Independent Digital News",
     "SCMP Group",
@@ -25,8 +112,8 @@
     "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
     "Romania accuses Russia over Black Sea drone attacks on 3 ships",
     "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-    "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
-    "Romania says Russia is targeting ships in Black Sea drone attacks"
+    "Romania says Russia is targeting ships in Black Sea drone attacks",
+    "Romanian president says Russia to blame for Black Sea drone attack after three ships struck"
    ],
    "places": [
     "Sea",
@@ -63,7 +150,7 @@
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-19T16:26:26+00:00"
+     "at": "2026-12-19T17:36:44+00:00"
     },
     {
      "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
@@ -381,218 +468,102 @@
  "hazards": [],
  "candidates": [
   {
-   "id": "nw-20261219-black-sea-strike",
    "qid": null,
-   "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-   "name": "Black Sea",
-   "kind": "incident",
-   "category": "strike",
-   "date": "2026-12-19",
-   "news_at": "2026-12-19T16:48:00+00:00",
-   "owners": [
-    "Independent Digital News",
-    "SCMP Group",
-    "Disney (ABC News)",
-    "Deutsche Welle"
-   ],
-   "fame": 100000,
-   "news": 100000,
+   "title": "2026 Israeli protests",
+   "fame": 325000,
    "views": 0,
    "traffic": 0,
+   "news": 325000,
+   "news_at": "2026-12-19T17:20:20+00:00",
    "headlines": [
-    "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
-    "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-    "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-    "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
-    "Romania says Russia is targeting ships in Black Sea drone attacks"
-   ],
-   "places": [
-    "Sea",
-    "Romania",
-    "Nato"
-   ],
-   "attackers": [
-    "Russia"
-   ],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
+    "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+    "Gaza family mourns mother and daughter killed in Israeli strike",
+    "Germany clears €7bn Elbit missile deal, largest-ever Israeli defence export contract"
    ],
    "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-     "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-19T16:48:00+00:00"
-    },
-    {
-     "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
-     "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-19T16:26:26+00:00"
-    },
-    {
-     "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-     "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-19T15:39:29+00:00"
-    },
-    {
-     "title": "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-19T15:36:04+00:00"
-    },
-    {
-     "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-19T16:20:05+00:00"
-    }
-   ],
    "via": [
-    "outlet:Independent Digital News",
-    "outlet:SCMP Group",
-    "outlet:Disney (ABC News)",
-    "outlet:Deutsche Welle"
+    "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "google-news:Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+    "google-news:Gaza family mourns mother and daughter killed in Israeli strike",
+    "outlet:Al Jazeera Media Network",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Guardian Media Group"
    ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261219-black-sea-strike",
-   "qid": null,
-   "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-   "name": "Black Sea",
-   "kind": "incident",
-   "category": "strike",
-   "date": "2026-12-19",
-   "news_at": "2026-12-19T16:48:00+00:00",
    "owners": [
-    "Independent Digital News",
-    "SCMP Group",
-    "Disney (ABC News)",
-    "Deutsche Welle"
+    "Al Jazeera Media Network",
+    "Bennett, Coleman & Co.",
+    "Guardian Media Group"
    ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
-    "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-    "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-    "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
-    "Romania says Russia is targeting ships in Black Sea drone attacks"
-   ],
-   "places": [
-    "Sea",
-    "Romania",
-    "Nato"
-   ],
-   "attackers": [
-    "Russia"
-   ],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
    "reports": [
     {
-     "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-     "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-19T16:48:00+00:00"
-    },
-    {
-     "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
-     "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
+     "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-19T16:26:26+00:00"
+     "at": "2026-12-19T17:20:20+00:00"
     },
     {
-     "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-     "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
+     "title": "Germany clears €7bn Elbit missile deal, largest-ever Israeli defence export contract",
+     "url": "https://timesofindia.indiatimes.com/defence/international/germany-clears-7-billion-elbit-missile-deal-largest-ever-israeli-defence-export-contract-report/articleshow/136881840.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-19T17:10:59+00:00"
+    },
+    {
+     "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+     "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-19T15:39:29+00:00"
+     "at": "2026-12-19T15:45:05+00:00"
     },
     {
-     "title": "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
+     "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+     "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-19T15:36:04+00:00"
+     "at": "2026-12-19T12:27:30+00:00"
     },
     {
-     "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
+     "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+     "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
      "lang": "en",
-     "at": "2026-12-19T16:20:05+00:00"
+     "at": "2026-12-18T17:00:44+00:00"
     }
    ],
-   "via": [
-    "outlet:Independent Digital News",
-    "outlet:SCMP Group",
-    "outlet:Disney (ABC News)",
-    "outlet:Deutsche Welle"
-   ],
-   "emerging": true,
-   "article": null
+   "id": "wp-2026_Israeli_protests",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-19",
+   "coords": null,
+   "has_coords": false
   }
  ],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 150 people)"
+ ],
  "outlets": {
-  "headlines": 715,
+  "headlines": 707,
   "feeds": 30,
   "owners": 21,
-  "matched": 20,
-  "corroborated": 1
+  "matched": 22,
+  "corroborated": 2
  },
  "emerging": [
   {
@@ -603,7 +574,7 @@
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-19",
-   "news_at": "2026-12-19T16:48:00+00:00",
+   "news_at": "2026-12-19T17:36:44+00:00",
    "owners": [
     "Independent Digital News",
     "SCMP Group",
@@ -618,8 +589,8 @@
     "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
     "Romania accuses Russia over Black Sea drone attacks on 3 ships",
     "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-    "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
-    "Romania says Russia is targeting ships in Black Sea drone attacks"
+    "Romania says Russia is targeting ships in Black Sea drone attacks",
+    "Romanian president says Russia to blame for Black Sea drone attack after three ships struck"
    ],
    "places": [
     "Sea",
@@ -656,7 +627,7 @@
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-19T16:26:26+00:00"
+     "at": "2026-12-19T17:36:44+00:00"
     },
     {
      "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
@@ -699,5 +670,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 715 headlines from 30 feeds (21 owners), 20 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike"
+ "outlet_note": "outlets: 707 headlines from 30 feeds (21 owners), 22 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike"
 }
