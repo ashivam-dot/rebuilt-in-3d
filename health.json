@@ -1,10 +1,11 @@
 {
- "at": "2026-12-19T05:43:49+00:00",
+ "at": "2026-12-19T06:13:55+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 44 units today",
-  "watch: 0 candidates (0 quakes, 13 trending), 0 hazard alerts",
-  "outlets: 711 headlines from 27 feeds (19 owners), 19 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-peruvian-andes-landslide",
-  "trend radar errors: ['outlet abc-us-intl: HTTPError: 403 Client Error: Forbidden for url: https://abcnews.go.com/abcnews/internationalheadlines', 'outlet abc-us-top: HTTPError: 403 Client Error: Forbidden for url: https://abcnews.go.com/abcnews/topstories', 'outlet latimes: HTTPError: 403 Client Error: Forbidden for url: https://www.latimes.com/world-nation/rss2.0.xml']"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 45 units today",
+  "watch: 1 candidates (0 quakes, 13 trending), 0 hazard alerts",
+  "outlets: 763 headlines from 30 feeds (21 owners), 16 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-peruvian-andes-landslide",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f8dd8ff9e2\"]",
+  "hold wk-Q2377502: outside the world window"
  ]
 }

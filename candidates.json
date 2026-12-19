@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T05:43:50+00:00",
+ "at": "2026-12-19T06:13:56+00:00",
  "quakes": [],
  "trending": [
   {
@@ -394,17 +394,36 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q2377502",
+   "title": "William Sheller",
+   "fame": 10304,
+   "views": 10304,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-18"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q2377502",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-17"
+  }
+ ],
  "trend_errors": [
-  "outlet abc-us-intl: HTTPError: 403 Client Error: Forbidden for url: https://abcnews.go.com/abcnews/internationalheadlines",
-  "outlet abc-us-top: HTTPError: 403 Client Error: Forbidden for url: https://abcnews.go.com/abcnews/topstories",
-  "outlet latimes: HTTPError: 403 Client Error: Forbidden for url: https://www.latimes.com/world-nation/rss2.0.xml"
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f8dd8ff9e2"
  ],
  "outlets": {
-  "headlines": 711,
-  "feeds": 27,
-  "owners": 19,
-  "matched": 19,
+  "headlines": 763,
+  "feeds": 30,
+  "owners": 21,
+  "matched": 16,
   "corroborated": 1
  },
  "emerging": [
@@ -497,5 +516,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 711 headlines from 27 feeds (19 owners), 19 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-peruvian-andes-landslide"
+ "outlet_note": "outlets: 763 headlines from 30 feeds (21 owners), 16 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-peruvian-andes-landslide",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f8dd4e6d430>, 'Co"
 }
