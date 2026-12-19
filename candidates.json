@@ -1,9 +1,9 @@
 {
- "at": "2026-12-19T23:01:07+00:00",
+ "at": "2026-12-19T23:30:44+00:00",
  "quakes": [],
  "trending": [
   {
-   "qid": null,
+   "qid": "Q142839271",
    "title": "2026 Israeli protests",
    "fame": 375000,
    "views": 0,
@@ -117,7 +117,7 @@
      "at": "2026-12-18T17:00:44+00:00"
     }
    ],
-   "id": "wp-2026_Israeli_protests",
+   "id": "wk-Q142839271-2026w51",
    "kind": "incident",
    "category": "protest",
    "date": "2026-12-19",
@@ -268,6 +268,81 @@
    "article": null
   },
   {
+   "id": "nw-20261219-tel-aviv-protest",
+   "qid": null,
+   "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+   "name": "Tel Aviv",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-19",
+   "news_at": "2026-12-19T23:09:39+00:00",
+   "owners": [
+    "France Médias Monde",
+    "Guardian Media Group",
+    "Paramount (CBS)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+    "Six police injured during Tel Aviv protests against new Israeli government",
+    "Thousands of anti-government protesters rally in Tel Aviv"
+   ],
+   "places": [
+    "Aviv"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-19T20:17:34+00:00"
+    },
+    {
+     "title": "Six police injured during Tel Aviv protests against new Israeli government",
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T22:46:48+00:00"
+    },
+    {
+     "title": "Thousands of anti-government protesters rally in Tel Aviv",
+     "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T23:09:39+00:00"
+    }
+   ],
+   "via": [
+    "outlet:France Médias Monde",
+    "outlet:Guardian Media Group",
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": "2026 Israeli protests"
+  },
+  {
    "qid": "Q232845",
    "title": "Geneviève Bujold",
    "fame": 71669,
@@ -348,42 +423,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-16"
-  },
-  {
-   "qid": "Q6848386",
-   "title": "Mike Phillips (baseball)",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-19T19:15:10+00:00",
-   "headlines": [
-    "Former NY Mets infielder Mike Phillips, a buddy of Keith Hernandez, passes away at 76"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Former NY Mets infielder Mike Phillips, a buddy of Keith Hernandez, passes away at 76",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "Former NY Mets infielder Mike Phillips, a buddy of Keith Hernandez, passes away at 76",
-     "url": "https://www.foxnews.com/outkick-sports/former-ny-mets-infielder-mike-phillips-buddy-keith-hernandez-passes-away-76",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-19T19:15:10+00:00"
-    }
-   ],
-   "id": "wk-Q6848386",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-18"
   },
   {
    "qid": "Q1797414",
@@ -566,7 +605,7 @@
  ],
  "candidates": [
   {
-   "qid": null,
+   "qid": "Q142839271",
    "title": "2026 Israeli protests",
    "fame": 375000,
    "views": 0,
@@ -680,20 +719,170 @@
      "at": "2026-12-18T17:00:44+00:00"
     }
    ],
-   "id": "wp-2026_Israeli_protests",
+   "id": "wk-Q142839271-2026w51",
    "kind": "incident",
    "category": "protest",
    "date": "2026-12-19",
    "coords": null,
    "has_coords": false
+  },
+  {
+   "id": "nw-20261219-tel-aviv-protest",
+   "qid": null,
+   "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+   "name": "Tel Aviv",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-19",
+   "news_at": "2026-12-19T23:09:39+00:00",
+   "owners": [
+    "France Médias Monde",
+    "Guardian Media Group",
+    "Paramount (CBS)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+    "Six police injured during Tel Aviv protests against new Israeli government",
+    "Thousands of anti-government protesters rally in Tel Aviv"
+   ],
+   "places": [
+    "Aviv"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-19T20:17:34+00:00"
+    },
+    {
+     "title": "Six police injured during Tel Aviv protests against new Israeli government",
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T22:46:48+00:00"
+    },
+    {
+     "title": "Thousands of anti-government protesters rally in Tel Aviv",
+     "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T23:09:39+00:00"
+    }
+   ],
+   "via": [
+    "outlet:France Médias Monde",
+    "outlet:Guardian Media Group",
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": "2026 Israeli protests"
+  },
+  {
+   "id": "nw-20261219-tel-aviv-protest",
+   "qid": null,
+   "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+   "name": "Tel Aviv",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-19",
+   "news_at": "2026-12-19T23:09:39+00:00",
+   "owners": [
+    "France Médias Monde",
+    "Guardian Media Group",
+    "Paramount (CBS)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+    "Six police injured during Tel Aviv protests against new Israeli government",
+    "Thousands of anti-government protesters rally in Tel Aviv"
+   ],
+   "places": [
+    "Aviv"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-19T20:17:34+00:00"
+    },
+    {
+     "title": "Six police injured during Tel Aviv protests against new Israeli government",
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T22:46:48+00:00"
+    },
+    {
+     "title": "Thousands of anti-government protesters rally in Tel Aviv",
+     "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T23:09:39+00:00"
+    }
+   ],
+   "via": [
+    "outlet:France Médias Monde",
+    "outlet:Guardian Media Group",
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": "2026 Israeli protests"
   }
  ],
  "outlets": {
-  "headlines": 683,
+  "headlines": 682,
   "feeds": 29,
   "owners": 21,
-  "matched": 31,
-  "corroborated": 2
+  "matched": 26,
+  "corroborated": 3
  },
  "emerging": [
   {
@@ -810,7 +999,82 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261219-tel-aviv-protest",
+   "qid": null,
+   "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+   "name": "Tel Aviv",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-19",
+   "news_at": "2026-12-19T23:09:39+00:00",
+   "owners": [
+    "France Médias Monde",
+    "Guardian Media Group",
+    "Paramount (CBS)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+    "Six police injured during Tel Aviv protests against new Israeli government",
+    "Thousands of anti-government protesters rally in Tel Aviv"
+   ],
+   "places": [
+    "Aviv"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-19T20:17:34+00:00"
+    },
+    {
+     "title": "Six police injured during Tel Aviv protests against new Israeli government",
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T22:46:48+00:00"
+    },
+    {
+     "title": "Thousands of anti-government protesters rally in Tel Aviv",
+     "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T23:09:39+00:00"
+    }
+   ],
+   "via": [
+    "outlet:France Médias Monde",
+    "outlet:Guardian Media Group",
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": "2026 Israeli protests"
   }
  ],
- "outlet_note": "outlets: 683 headlines from 29 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike"
+ "outlet_note": "outlets: 682 headlines from 29 feeds (21 owners), 26 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-tel-aviv-protest"
 }
