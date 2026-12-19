@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T22:32:25+00:00",
+ "at": "2026-12-19T23:01:07+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,33 +9,43 @@
    "views": 0,
    "traffic": 0,
    "news": 375000,
-   "news_at": "2026-12-19T20:17:34+00:00",
+   "news_at": "2026-12-19T22:46:48+00:00",
    "headlines": [
     "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
     "Eisenkot said planning to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
+    "Six police injured during Tel Aviv protests against new Israeli government",
     "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-    "\"Blatant Disregard\": Hamas Accuses Israeli PM Of Ceasefire Violations In Gaza",
-    "Gaza family mourns mother and daughter killed in Israeli strike"
+    "\"Blatant Disregard\": Hamas Accuses Israeli PM Of Ceasefire Violations In Gaza"
    ],
    "region": "world",
    "via": [
     "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
     "google-news:Eisenkot said planning to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
-    "google-news:Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+    "google-news:Six police injured during Tel Aviv protests against new Israeli government",
+    "outlet:Guardian Media Group",
     "outlet:France Médias Monde",
     "outlet:NDTV",
     "outlet:Al Jazeera Media Network",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:Guardian Media Group"
+    "outlet:Bennett, Coleman & Co."
    ],
    "owners": [
+    "Guardian Media Group",
     "France Médias Monde",
     "NDTV",
     "Al Jazeera Media Network",
-    "Bennett, Coleman & Co.",
-    "Guardian Media Group"
+    "Bennett, Coleman & Co."
    ],
    "reports": [
+    {
+     "title": "Six police injured during Tel Aviv protests against new Israeli government",
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T22:46:48+00:00"
+    },
     {
      "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
      "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
@@ -113,6 +123,34 @@
    "date": "2026-12-19",
    "coords": null,
    "has_coords": false
+  },
+  {
+   "qid": "Q142511293",
+   "title": "2026 Barič explosions",
+   "fame": 132796,
+   "views": 7796,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-19T20:04:12+00:00",
+   "headlines": [
+    "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-18",
+    "google-news:U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142511293",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "coords": [
+    44.65694444,
+    20.26194444
+   ],
+   "has_coords": true
   },
   {
    "id": "nw-20261219-black-sea-strike",
@@ -288,34 +326,6 @@
    "coords": [
     23.68555556,
     86.86055556
-   ],
-   "has_coords": true
-  },
-  {
-   "qid": "Q142511293",
-   "title": "2026 Barič explosions",
-   "fame": 32796,
-   "views": 7796,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-19T17:12:11+00:00",
-   "headlines": [
-    "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-18",
-    "google-news:U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142511293",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "coords": [
-    44.65694444,
-    20.26194444
    ],
    "has_coords": true
   },
@@ -541,7 +551,19 @@
    "date": "2026-12-12"
   }
  ],
- "hazards": [],
+ "hazards": [
+  {
+   "id": "gdacs-EQ-1583419",
+   "kind": "EQ",
+   "level": "Orange",
+   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+   "country": "Turkey",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+   "published": "2026-12-19T21:57:25+00:00",
+   "lat": "38.91",
+   "lon": "43.7259"
+  }
+ ],
  "candidates": [
   {
    "qid": null,
@@ -550,33 +572,43 @@
    "views": 0,
    "traffic": 0,
    "news": 375000,
-   "news_at": "2026-12-19T20:17:34+00:00",
+   "news_at": "2026-12-19T22:46:48+00:00",
    "headlines": [
     "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
     "Eisenkot said planning to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
+    "Six police injured during Tel Aviv protests against new Israeli government",
     "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-    "\"Blatant Disregard\": Hamas Accuses Israeli PM Of Ceasefire Violations In Gaza",
-    "Gaza family mourns mother and daughter killed in Israeli strike"
+    "\"Blatant Disregard\": Hamas Accuses Israeli PM Of Ceasefire Violations In Gaza"
    ],
    "region": "world",
    "via": [
     "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
     "google-news:Eisenkot said planning to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
-    "google-news:Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+    "google-news:Six police injured during Tel Aviv protests against new Israeli government",
+    "outlet:Guardian Media Group",
     "outlet:France Médias Monde",
     "outlet:NDTV",
     "outlet:Al Jazeera Media Network",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:Guardian Media Group"
+    "outlet:Bennett, Coleman & Co."
    ],
    "owners": [
+    "Guardian Media Group",
     "France Médias Monde",
     "NDTV",
     "Al Jazeera Media Network",
-    "Bennett, Coleman & Co.",
-    "Guardian Media Group"
+    "Bennett, Coleman & Co."
    ],
    "reports": [
+    {
+     "title": "Six police injured during Tel Aviv protests against new Israeli government",
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T22:46:48+00:00"
+    },
     {
      "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
      "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
@@ -656,14 +688,11 @@
    "has_coords": false
   }
  ],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f7b80d01dc"
- ],
  "outlets": {
-  "headlines": 688,
+  "headlines": 683,
   "feeds": 29,
   "owners": 21,
-  "matched": 28,
+  "matched": 31,
   "corroborated": 2
  },
  "emerging": [
@@ -783,6 +812,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 688 headlines from 29 feeds (21 owners), 28 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f7b7c241280>, 'Co"
+ "outlet_note": "outlets: 683 headlines from 29 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike"
 }

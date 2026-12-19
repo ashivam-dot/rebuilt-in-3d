@@ -1,6 +1,6 @@
 # What this channel's own numbers say
 
-Updated 2026-12-19T19:45:08+00:00. Scored Shorts (views at 24 h): 113. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
+Updated 2026-12-19T23:01:05+00:00. Scored Shorts (views at 24 h): 113. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
 
 Baseline: a typical Short has 337 views at 24 h.
 Retention: a typical Short is watched 55.4% through; a group's retention is blended into its lift at 0.5.
@@ -14,24 +14,24 @@ Retention: a typical Short is watched 55.4% through; a group's retention is blen
 
 | Short | published | kind | category | views now | views at 24 h |
 |---|---|---|---|---|---|
-| wk-Q2253290 | 2026-12-19T15:17 | death | death | 641 |  |
-| wk-Q2121969 | 2026-12-18T04:25 | death | death | 1143 | 986 |
-| wk-Q4443185 | 2026-12-17T20:30 | death | death | 1120 | 994 |
-| wk-Q70331 | 2026-12-16T03:32 | death | death | 1078 | 999 |
-| wk-Q3988842 | 2026-12-15T20:30 | death | death | 437 | 416 |
-| wk-Q361250 | 2026-12-14T20:30 | death | death | 214 | 178 |
-| wk-Q128529 | 2026-12-13T23:32 | death | death | 1093 | 1081 |
-| wk-Q454088 | 2026-12-13T20:30 | death | death | 1402 | 1352 |
+| wk-Q2253290 | 2026-12-19T15:17 | death | death | 664 |  |
+| wk-Q2121969 | 2026-12-18T04:25 | death | death | 1151 | 986 |
+| wk-Q4443185 | 2026-12-17T20:30 | death | death | 1129 | 994 |
+| wk-Q70331 | 2026-12-16T03:32 | death | death | 1077 | 999 |
+| wk-Q3988842 | 2026-12-15T20:30 | death | death | 439 | 416 |
+| wk-Q361250 | 2026-12-14T20:30 | death | death | 215 | 178 |
+| wk-Q128529 | 2026-12-13T23:32 | death | death | 1094 | 1081 |
+| wk-Q454088 | 2026-12-13T20:30 | death | death | 1403 | 1352 |
 | wk-Q5311619 | 2026-12-12T10:32 | death | death | 1338 | 1219 |
-| wk-Q57339 | 2026-12-11T00:05 | death | death | 1387 | 1303 |
-| wk-Q4881622 | 2026-12-10T14:26 | death | death | 845 | 529 |
-| wk-Q1322669 | 2026-12-09T20:30 | death | death | 1031 | 983 |
-| wk-Q1346874 | 2026-12-08T22:49 | death | death | 1230 | 1110 |
-| wk-Q4353229 | 2026-12-08T20:30 | death | death | 408 | 392 |
-| wk-Q207676 | 2026-12-08T18:29 | death | death | 1432 | 1379 |
-| wk-Q6381184 | 2026-12-07T15:54 | death | death | 1007 | 914 |
-| wk-Q5145363 | 2026-12-06T03:53 | death | death | 1076 | 1061 |
-| wk-Q665856 | 2026-12-05T20:30 | death | death | 887 | 706 |
+| wk-Q57339 | 2026-12-11T00:05 | death | death | 1388 | 1303 |
+| wk-Q4881622 | 2026-12-10T14:26 | death | death | 846 | 529 |
+| wk-Q1322669 | 2026-12-09T20:30 | death | death | 1032 | 983 |
+| wk-Q1346874 | 2026-12-08T22:49 | death | death | 1231 | 1110 |
+| wk-Q4353229 | 2026-12-08T20:30 | death | death | 409 | 392 |
+| wk-Q207676 | 2026-12-08T18:29 | death | death | 1433 | 1379 |
+| wk-Q6381184 | 2026-12-07T15:54 | death | death | 1008 | 914 |
+| wk-Q5145363 | 2026-12-06T03:53 | death | death | 1077 | 1061 |
+| wk-Q665856 | 2026-12-05T20:30 | death | death | 888 | 706 |
 | wk-Q324405 | 2026-12-03T20:30 | death | death | 939 | 524 |
 | wk-Q455018 | 2026-12-02T20:30 | death | death | 414 | 380 |
 | wk-Q47213 | 2026-12-01T23:59 | death | death | 638 | 604 |
