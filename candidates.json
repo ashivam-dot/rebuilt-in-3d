@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T15:29:11+00:00",
+ "at": "2026-12-19T16:00:31+00:00",
  "quakes": [],
  "trending": [
   {
@@ -277,13 +277,16 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "outlet scmp: HTTPError: HTTP 429"
+ ],
  "outlets": {
-  "headlines": 709,
-  "feeds": 30,
-  "owners": 21,
+  "headlines": 663,
+  "feeds": 29,
+  "owners": 20,
   "matched": 18,
   "corroborated": 0
  },
  "emerging": [],
- "outlet_note": "outlets: 709 headlines from 30 feeds (21 owners), 18 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 663 headlines from 29 feeds (20 owners), 18 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)"
 }
