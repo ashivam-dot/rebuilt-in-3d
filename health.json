@@ -1,13 +1,13 @@
 {
- "at": "2026-12-19T17:01:11+00:00",
+ "at": "2026-12-19T17:32:43+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 70 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 71 units today",
   "watch: 2 candidates (0 quakes, 13 trending), 0 hazard alerts",
-  "outlets: 716 headlines from 30 feeds (21 owners), 20 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
-  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f92567fe24\"]",
-  "hold nw-20261219-black-sea-strike: last Short went out 1.9 h ago",
-  "hold nw-20261219-black-sea-strike: last Short went out 1.9 h ago",
-  "ad-suitability x0.85 (attack, not breaking): nw-20261219-black-sea-strike, nw-20261219-black-sea-strike"
+  "outlets: 715 headlines from 30 feeds (21 owners), 20 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
+  "ad-suitability x0.85 (attack, not breaking): nw-20261219-black-sea-strike, nw-20261219-black-sea-strike",
+  "skip nw-20261219-black-sea-strike: gate: faceless: no free photo shows Black Sea or the event itself (only 7 photos of places or things near it)",
+  "skip nw-20261219-black-sea-strike: gate: faceless: no free photo shows Black Sea or the event itself (only 7 photos of places or things near it)",
+  "nothing eligible to publish"
  ]
 }
