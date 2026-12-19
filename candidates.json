@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T05:14:35+00:00",
+ "at": "2026-12-19T05:43:50+00:00",
  "quakes": [],
  "trending": [
   {
@@ -395,11 +395,16 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "outlet abc-us-intl: HTTPError: 403 Client Error: Forbidden for url: https://abcnews.go.com/abcnews/internationalheadlines",
+  "outlet abc-us-top: HTTPError: 403 Client Error: Forbidden for url: https://abcnews.go.com/abcnews/topstories",
+  "outlet latimes: HTTPError: 403 Client Error: Forbidden for url: https://www.latimes.com/world-nation/rss2.0.xml"
+ ],
  "outlets": {
-  "headlines": 759,
-  "feeds": 30,
-  "owners": 21,
-  "matched": 15,
+  "headlines": 711,
+  "feeds": 27,
+  "owners": 19,
+  "matched": 19,
   "corroborated": 1
  },
  "emerging": [
@@ -492,5 +497,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 759 headlines from 30 feeds (21 owners), 15 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-peruvian-andes-landslide"
+ "outlet_note": "outlets: 711 headlines from 27 feeds (19 owners), 19 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261218-peruvian-andes-landslide"
 }
