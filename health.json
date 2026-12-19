@@ -1,16 +1,19 @@
 {
- "at": "2026-12-19T14:15:42+00:00",
+ "at": "2026-12-19T14:38:22+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 13 units today",
-  "watch: 12 candidates (0 quakes, 13 trending), 0 hazard alerts",
-  "outlets: 719 headlines from 30 feeds (21 owners), 17 matched to articles, 1 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-ecuador-flood",
-  "quiet day (no Short yet today): 12 tribute candidates: Hậu Hoàng, Arijana Boras, Robin Dixon, 3rd Baron Glentoran, Abdullah Kiğılı",
-  "trend radar errors: ['wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 147 people)', \"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fc96faf9e2\", 'google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
-  "skip wk-Q335873: gate: no photo on Wikimedia Commons shows Robin Dixon, 3rd Baron Glentoran's face (a tribute needs one)",
-  "skip wk-Q97163706: gate: only 2 usable photos of Hậu Hoàng on Wikimedia Commons (want 4)",
-  "skip wk-Q6894418: gate: no photo on Wikimedia Commons shows Mohsen Kharazi's face (a tribute needs one)",
-  "skip wk-Q4726884: gate: only 3 usable photos of Alireza Marandi on Wikimedia Commons (want 4)",
-  "nothing eligible to publish"
- ]
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 14 units today",
+  "watch: 10 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 716 headlines from 30 feeds (21 owners), 15 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
+  "quiet day (no Short yet today): 10 tribute candidates: Arijana Boras, Channing Wilroy, Abdullah Kiğılı, Dunja Vejzović",
+  "trend radar errors: [\"wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.9 h ago, 147 people)\", \"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f8ce3cfdd3\"]",
+  "published wk-Q2253290: https://www.youtube.com/shorts/xBxk_c439oo"
+ ],
+ "published": {
+  "video_id": "xBxk_c439oo",
+  "url": "https://www.youtube.com/shorts/xBxk_c439oo",
+  "title": "Yair Tzaban, Minister of Immigrant Absorption, Dies at 96",
+  "privacy": "public",
+  "synthetic_declared": true
+ }
 }
