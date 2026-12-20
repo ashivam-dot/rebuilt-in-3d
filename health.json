@@ -1,10 +1,12 @@
 {
- "at": "2026-12-20T01:18:13+00:00",
+ "at": "2026-12-20T01:46:33+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 88 units today",
-  "watch: 0 candidates (0 quakes, 13 trending), 0 hazard alerts",
-  "outlets: 666 headlines from 30 feeds (21 owners), 29 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
-  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fc0dd90922\"]"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 89 units today",
+  "watch: 2 candidates (0 quakes, 14 trending), 1 hazard alerts",
+  "outlets: 672 headlines from 30 feeds (21 owners), 29 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest",
+  "skip nw-20261219-eisenkot-protest: gate: faceless: no free photo shows Eisenkot or the event itself (only 4 photos of places or things near it)",
+  "skip nw-20261219-eisenkot-protest: gate: faceless: no free photo shows Eisenkot or the event itself (only 4 photos of places or things near it)",
+  "nothing eligible to publish"
  ]
 }

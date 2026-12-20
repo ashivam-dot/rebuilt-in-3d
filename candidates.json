@@ -1,27 +1,28 @@
 {
- "at": "2026-12-20T01:18:13+00:00",
+ "at": "2026-12-20T01:46:34+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q142839271",
    "title": "2026 Israeli protests",
-   "fame": 375000,
+   "fame": 500200,
    "views": 0,
-   "traffic": 0,
-   "news": 375000,
+   "traffic": 200,
+   "news": 500000,
    "news_at": "2026-12-19T23:51:49+00:00",
    "headlines": [
+    "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
     "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
     "Eisenkot said planning to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
     "Netanyahu urges toppling of new Israeli government amid violent protests",
-    "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-    "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'"
+    "Twenty-nine police injured during Tel Aviv protests against new Israeli government"
    ],
    "region": "world",
    "via": [
+    "google-trends-US:israel protests netanyahu",
+    "google-news:Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
     "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
     "google-news:Eisenkot said planning to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
-    "google-news:Netanyahu urges toppling of new Israeli government amid violent protests",
     "outlet:ABC (Australia)",
     "outlet:Guardian Media Group",
     "outlet:France Médias Monde",
@@ -213,6 +214,81 @@
     "outlet:Deutsche Welle",
     "outlet:Independent Digital News",
     "outlet:Disney (ABC News)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261219-eisenkot-protest",
+   "qid": null,
+   "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+   "name": "Eisenkot",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-19",
+   "news_at": "2026-12-19T23:39:29+00:00",
+   "owners": [
+    "Independent Digital News",
+    "SCMP Group",
+    "NBCUniversal"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+    "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+    "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office"
+   ],
+   "places": [
+    "Netanyahu"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T22:07:15+00:00"
+    },
+    {
+     "title": "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protest-eisenkot-netanyahu-tel-aviv-b3105805.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T21:44:51+00:00"
+    },
+    {
+     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T23:39:29+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:SCMP Group",
+    "outlet:NBCUniversal"
    ],
    "emerging": true,
    "article": null
@@ -465,17 +541,177 @@
    "date": "2026-12-12"
   }
  ],
- "hazards": [],
- "candidates": [],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fc0dd90922"
+ "hazards": [
+  {
+   "id": "gdacs-EQ-1583419",
+   "kind": "EQ",
+   "level": "Orange",
+   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+   "country": "Turkey",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+   "published": "2026-12-19T21:57:25+00:00",
+   "lat": "38.91",
+   "lon": "43.7259"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "nw-20261219-eisenkot-protest",
+   "qid": null,
+   "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+   "name": "Eisenkot",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-19",
+   "news_at": "2026-12-19T23:39:29+00:00",
+   "owners": [
+    "Independent Digital News",
+    "SCMP Group",
+    "NBCUniversal"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+    "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+    "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office"
+   ],
+   "places": [
+    "Netanyahu"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T22:07:15+00:00"
+    },
+    {
+     "title": "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protest-eisenkot-netanyahu-tel-aviv-b3105805.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T21:44:51+00:00"
+    },
+    {
+     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T23:39:29+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:SCMP Group",
+    "outlet:NBCUniversal"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261219-eisenkot-protest",
+   "qid": null,
+   "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+   "name": "Eisenkot",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-19",
+   "news_at": "2026-12-19T23:39:29+00:00",
+   "owners": [
+    "Independent Digital News",
+    "SCMP Group",
+    "NBCUniversal"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+    "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+    "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office"
+   ],
+   "places": [
+    "Netanyahu"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T22:07:15+00:00"
+    },
+    {
+     "title": "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protest-eisenkot-netanyahu-tel-aviv-b3105805.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T21:44:51+00:00"
+    },
+    {
+     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T23:39:29+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:SCMP Group",
+    "outlet:NBCUniversal"
+   ],
+   "emerging": true,
+   "article": null
+  }
  ],
  "outlets": {
-  "headlines": 666,
+  "headlines": 672,
   "feeds": 30,
   "owners": 21,
   "matched": 29,
-  "corroborated": 2
+  "corroborated": 3
  },
  "emerging": [
   {
@@ -580,8 +816,82 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261219-eisenkot-protest",
+   "qid": null,
+   "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+   "name": "Eisenkot",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-19",
+   "news_at": "2026-12-19T23:39:29+00:00",
+   "owners": [
+    "Independent Digital News",
+    "SCMP Group",
+    "NBCUniversal"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+    "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+    "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office"
+   ],
+   "places": [
+    "Netanyahu"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T22:07:15+00:00"
+    },
+    {
+     "title": "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protest-eisenkot-netanyahu-tel-aviv-b3105805.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T21:44:51+00:00"
+    },
+    {
+     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T23:39:29+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:SCMP Group",
+    "outlet:NBCUniversal"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 666 headlines from 30 feeds (21 owners), 29 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fc0d5601a00>, 'Co"
+ "outlet_note": "outlets: 672 headlines from 30 feeds (21 owners), 29 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest"
 }
