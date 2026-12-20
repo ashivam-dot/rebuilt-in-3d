@@ -1,12 +1,12 @@
 {
- "at": "2026-12-20T16:48:36+00:00",
+ "at": "2026-12-20T17:16:28+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): playlists 0 made, 1 videos added; untag finished 2026-10-23T11:24:10+00:00; 69 units today",
-  "watch: 1 candidates (0 quakes, 16 trending), 1 hazard alerts",
-  "outlets: 644 headlines from 29 feeds (21 owners), 22 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261219-serbia-explosion, nw-20261220-hezbollah-protest, nw-20261219-black-sea-strike",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 70 units today",
+  "watch: 1 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 646 headlines from 29 feeds (21 owners), 26 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261219-serbia-explosion, nw-20261220-hezbollah-protest, nw-20261219-black-sea-strike",
   "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51",
-  "trend radar errors: [\"wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.7 h ago, 146 people)\"]",
-  "hold wk-Q142645458: last Short went out 0.3 h ago"
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f92ea10df1\", 'google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
+  "hold wk-Q142645458: last Short went out 0.8 h ago"
  ]
 }
