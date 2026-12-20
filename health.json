@@ -1,14 +1,12 @@
 {
- "at": "2026-12-20T00:02:54+00:00",
+ "at": "2026-12-20T00:33:00+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 85 units today",
-  "watch: 3 candidates (0 quakes, 16 trending), 0 hazard alerts",
-  "outlets: 670 headlines from 29 feeds (21 owners), 34 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-tel-aviv-protest, nw-20261219-netanyahu-protest",
-  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fd9f47f0ad\"]",
-  "wait wk-Q142839271-2026w51: gate: the article is under 6 hours old; facts may still move (ready in 0.2 h)",
-  "skip nw-20261219-netanyahu-protest: gate: faceless: no free photo shows Netanyahu or the event itself (only 8 photos of places or things near it)",
-  "skip nw-20261219-netanyahu-protest: gate: faceless: no free photo shows Netanyahu or the event itself (only 8 photos of places or things near it)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 86 units today",
+  "watch: 1 candidates (0 quakes, 14 trending), 0 hazard alerts",
+  "outlets: 671 headlines from 29 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f660b9fdd9\"]",
+  "skip wk-Q142839271-2026w51: gate: only 2 usable photos of 2026 Israeli protests on Wikimedia Commons (want 4)",
   "nothing eligible to publish"
  ]
 }
