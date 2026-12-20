@@ -1,18 +1,19 @@
 {
- "at": "2026-12-20T14:03:28+00:00",
+ "at": "2026-12-20T14:32:32+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 13 units today",
-  "watch: 15 candidates (0 quakes, 15 trending), 1 hazard alerts",
-  "outlets: 631 headlines from 29 feeds (21 owners), 23 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261219-eisenkot-protest, nw-20261219-black-sea-strike, nw-20261219-serbia-explosion",
-  "quiet day (no Short yet today): 13 tribute candidates: Hậu Hoàng, Nagen Saikia, Alireza Marandi, Márta Mészáros",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 14 units today",
+  "watch: 12 candidates (0 quakes, 15 trending), 1 hazard alerts",
+  "outlets: 636 headlines from 29 feeds (21 owners), 20 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-serbia-explosion, nw-20261220-hezbollah-protest",
+  "quiet day (no Short yet today): 10 tribute candidates: Hậu Hoàng, Alireza Marandi, Márta Mészáros, Luis Landriscina",
   "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51",
-  "skip nw-20261219-eisenkot-protest: gate: faceless: no free photo shows Eisenkot or the event itself (only 8 photos of places or things near it)",
-  "skip nw-20261219-eisenkot-protest: gate: faceless: no free photo shows Eisenkot or the event itself (only 8 photos of places or things near it)",
-  "skip wk-Q16056606: gate: only 3 usable photos of Nagen Saikia on Wikimedia Commons (want 4)",
+  "trend radar errors: ['wikidata recent deaths: HTTP 502 (used the list from 0.5 h ago, 145 people)']",
+  "skip nw-20261220-hezbollah-protest: gate: faceless: no free photo shows Hezbollah or the event itself (only 8 photos of places or things near it)",
+  "skip nw-20261220-hezbollah-protest: gate: faceless: no free photo shows Hezbollah or the event itself (only 8 photos of places or things near it)",
   "skip wk-Q5487389: gate: the article has no infobox to confirm the death",
-  "skip wk-Q16053013: gate: no photo on Wikimedia Commons shows Faramarz Sedighi's face (a tribute needs one)",
-  "skip wk-Q3499367: gate: only 3 usable photos of Niko Grafenauer on Wikimedia Commons (want 4)",
+  "skip wk-Q97163706: gate: only 2 usable photos of Hậu Hoàng on Wikimedia Commons (want 4)",
+  "skip wk-Q257427: gate: only 1 usable photos of Márta Mészáros on Wikimedia Commons (want 4)",
+  "skip wk-Q1451226: voice: beat 3 came out garbled (79% of words heard)",
   "nothing eligible to publish"
  ]
 }
