@@ -1,14 +1,14 @@
 {
- "at": "2026-12-20T13:33:56+00:00",
+ "at": "2026-12-20T14:03:28+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q142839271",
    "title": "2026 Israeli protests",
-   "fame": 375000,
+   "fame": 475000,
    "views": 0,
    "traffic": 0,
-   "news": 375000,
+   "news": 475000,
    "news_at": "2026-12-20T11:14:22+00:00",
    "headlines": [
     "Twenty-nine police injured as protests against new Israeli Government turns violent",
@@ -93,35 +93,56 @@
    "has_coords": false
   },
   {
-   "id": "nw-20261219-serbia-explosion",
+   "qid": "Q5325563",
+   "title": "Eamonn Holmes",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-20T10:30:00+00:00",
+   "headlines": [
+    "Eamonn Holmes 'planned to marry Katie Alexander once Ruth Langsford divorce was finalised'"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Eamonn Holmes 'planned to marry Katie Alexander once Ruth Langsford divorce was finalised'"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5325563",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "nw-20261219-eisenkot-protest",
    "qid": null,
-   "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
-   "name": "Serbia",
+   "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+   "name": "Eisenkot",
    "kind": "incident",
-   "category": "explosion",
+   "category": "protest",
    "date": "2026-12-19",
-   "news_at": "2026-12-20T10:10:31+00:00",
+   "news_at": "2026-12-20T13:34:37+00:00",
    "owners": [
-    "SCMP Group",
-    "BBC",
-    "France Médias Monde",
     "Independent Digital News",
-    "Paramount (CBS)"
+    "SCMP Group",
+    "NBCUniversal",
+    "Deutsche Welle",
+    "Bennett, Coleman & Co."
    ],
    "fame": 125000,
    "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "US believes Russia was behind Serbia explosives factory blast, report says",
-    "Serbia seeks international help to investigate factory explosion",
-    "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
-    "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
-    "US believes Russia was behind Serbia explosives factory blast (NYT)"
+    "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+    "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+    "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+    "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+    "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests"
    ],
    "places": [
-    "NYT",
-    "Belgrade"
+    "Netanyahu"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -134,72 +155,72 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
-     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
+     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+     "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T10:10:31+00:00"
+     "at": "2026-12-20T03:30:00+00:00"
     },
     {
-     "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
-     "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T05:19:35+00:00"
-    },
-    {
-     "title": "Serbia seeks international help to investigate factory explosion",
-     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T02:00:53+00:00"
-    },
-    {
-     "title": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
+     "title": "Israel protests turn violent as Netanyahu calls for toppling of Eisenkot’s government",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protests-netanyahu-tel-aviv-b3105908.html",
      "outlet": "The Independent",
      "outlet_hi": "द इंडिपेंडेंट",
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-20T09:45:07+00:00"
+     "at": "2026-12-20T13:34:37+00:00"
     },
     {
-     "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-     "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
      "outlet": "South China Morning Post",
      "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
      "owner": "SCMP Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-19T20:19:05+00:00"
+     "at": "2026-12-19T22:07:15+00:00"
     },
     {
-     "title": "Serbia seeks international help in explosives blast probe",
-     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
+     "title": "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protest-eisenkot-netanyahu-tel-aviv-b3105805.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T21:44:51+00:00"
+    },
+    {
+     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-20T06:37:04+00:00"
+     "at": "2026-12-19T23:39:29+00:00"
+    },
+    {
+     "title": "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/no-netanyahu-intifada-eisenkot-vows-wont-surrender-as-violent-protests-rock-israel/articleshow/136892984.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-20T09:28:57+00:00"
     }
    ],
    "via": [
-    "outlet:SCMP Group",
-    "outlet:BBC",
-    "outlet:France Médias Monde",
     "outlet:Independent Digital News",
-    "outlet:Paramount (CBS)"
+    "outlet:SCMP Group",
+    "outlet:NBCUniversal",
+    "outlet:Deutsche Welle",
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
@@ -305,34 +326,35 @@
    "article": null
   },
   {
-   "id": "nw-20261219-eisenkot-protest",
+   "id": "nw-20261219-serbia-explosion",
    "qid": null,
-   "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-   "name": "Eisenkot",
+   "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+   "name": "Serbia",
    "kind": "incident",
-   "category": "protest",
+   "category": "explosion",
    "date": "2026-12-19",
-   "news_at": "2026-12-20T09:28:57+00:00",
+   "news_at": "2026-12-20T10:10:31+00:00",
    "owners": [
-    "Independent Digital News",
     "SCMP Group",
-    "NBCUniversal",
-    "Deutsche Welle",
-    "Bennett, Coleman & Co."
+    "BBC",
+    "Paramount (CBS)",
+    "Independent Digital News",
+    "France Médias Monde"
    ],
    "fame": 125000,
    "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
-    "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
-    "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
-    "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-    "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests"
+    "US believes Russia was behind Serbia explosives factory blast, report says",
+    "Serbia seeks international help to investigate factory explosion",
+    "Serbia seeks international help in explosives blast probe",
+    "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+    "US believes Russia was behind Serbia explosives factory blast (NYT)"
    ],
    "places": [
-    "Netanyahu"
+    "Belgrade",
+    "NYT"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -345,62 +367,62 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-     "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
+     "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T03:30:00+00:00"
+     "at": "2026-12-20T10:10:31+00:00"
     },
     {
-     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-19T22:07:15+00:00"
+     "at": "2026-12-20T02:00:53+00:00"
     },
     {
-     "title": "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
-     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protest-eisenkot-netanyahu-tel-aviv-b3105805.html",
+     "title": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
      "outlet": "The Independent",
      "outlet_hi": "द इंडिपेंडेंट",
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-19T21:44:51+00:00"
+     "at": "2026-12-20T09:45:07+00:00"
     },
     {
-     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
-     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
+     "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+     "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T20:19:05+00:00"
+    },
+    {
+     "title": "Serbia seeks international help in explosives blast probe",
+     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-19T23:39:29+00:00"
-    },
-    {
-     "title": "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests",
-     "url": "https://timesofindia.indiatimes.com/world/middle-east/no-netanyahu-intifada-eisenkot-vows-wont-surrender-as-violent-protests-rock-israel/articleshow/136892984.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-20T09:28:57+00:00"
+     "at": "2026-12-20T06:37:04+00:00"
     }
    ],
    "via": [
-    "outlet:Independent Digital News",
     "outlet:SCMP Group",
-    "outlet:NBCUniversal",
-    "outlet:Deutsche Welle",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:BBC",
+    "outlet:Paramount (CBS)",
+    "outlet:Independent Digital News",
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
@@ -491,6 +513,92 @@
     "outlet:BBC",
     "outlet:Deutsche Welle",
     "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261220-beirut-protest",
+   "qid": null,
+   "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "name": "Beirut",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T13:41:34+00:00",
+   "owners": [
+    "France Médias Monde",
+    "ABC (Australia)",
+    "Disney (ABC News)",
+    "NPR"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+    "Hezbollah supporters in stage biggest anti-government protests in Beirut",
+    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "Hezbollah supporters stream into Beirut for anti-government protest"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T13:41:34+00:00"
+    },
+    {
+     "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
+     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T12:52:08+00:00"
+    },
+    {
+     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T08:30:52+00:00"
+    },
+    {
+     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-20T13:01:50+00:00"
+    }
+   ],
+   "via": [
+    "outlet:France Médias Monde",
+    "outlet:ABC (Australia)",
+    "outlet:Disney (ABC News)",
+    "outlet:NPR"
    ],
    "emerging": true,
    "article": null
@@ -591,86 +699,13 @@
    "article": null
   },
   {
-   "id": "nw-20261220-beirut-protest",
-   "qid": null,
-   "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-   "name": "Beirut",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T13:01:50+00:00",
-   "owners": [
-    "France Médias Monde",
-    "ABC (Australia)",
-    "Disney (ABC News)"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-    "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T12:52:08+00:00"
-    },
-    {
-     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T08:30:52+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-20T13:01:50+00:00"
-    }
-   ],
-   "via": [
-    "outlet:France Médias Monde",
-    "outlet:ABC (Australia)",
-    "outlet:Disney (ABC News)"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
    "qid": "Q142511293",
    "title": "2026 Barič explosions",
    "fame": 58763,
    "views": 8763,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-20T13:33:56.938135+00:00",
+   "news_at": "2026-12-20T14:03:28.918803+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -812,193 +847,34 @@
  ],
  "candidates": [
   {
-   "id": "nw-20261220-beirut-protest",
+   "id": "nw-20261219-eisenkot-protest",
    "qid": null,
-   "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-   "name": "Beirut",
+   "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+   "name": "Eisenkot",
    "kind": "incident",
    "category": "protest",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T13:01:50+00:00",
-   "owners": [
-    "France Médias Monde",
-    "ABC (Australia)",
-    "Disney (ABC News)"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-    "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T12:52:08+00:00"
-    },
-    {
-     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T08:30:52+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-20T13:01:50+00:00"
-    }
-   ],
-   "via": [
-    "outlet:France Médias Monde",
-    "outlet:ABC (Australia)",
-    "outlet:Disney (ABC News)"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261220-beirut-protest",
-   "qid": null,
-   "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-   "name": "Beirut",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T13:01:50+00:00",
-   "owners": [
-    "France Médias Monde",
-    "ABC (Australia)",
-    "Disney (ABC News)"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-    "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T12:52:08+00:00"
-    },
-    {
-     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T08:30:52+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-20T13:01:50+00:00"
-    }
-   ],
-   "via": [
-    "outlet:France Médias Monde",
-    "outlet:ABC (Australia)",
-    "outlet:Disney (ABC News)"
-   ],
-   "emerging": true,
-   "article": null
-  }
- ],
- "trend_errors": [
-  "wikidata recent deaths: HTTP 502 (used the list from 0.5 h ago, 143 people)"
- ],
- "outlets": {
-  "headlines": 633,
-  "feeds": 29,
-  "owners": 21,
-  "matched": 22,
-  "corroborated": 7
- },
- "emerging": [
-  {
-   "id": "nw-20261219-serbia-explosion",
-   "qid": null,
-   "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
-   "name": "Serbia",
-   "kind": "incident",
-   "category": "explosion",
    "date": "2026-12-19",
-   "news_at": "2026-12-20T10:10:31+00:00",
+   "news_at": "2026-12-20T13:34:37+00:00",
    "owners": [
-    "SCMP Group",
-    "BBC",
-    "France Médias Monde",
     "Independent Digital News",
-    "Paramount (CBS)"
+    "SCMP Group",
+    "NBCUniversal",
+    "Deutsche Welle",
+    "Bennett, Coleman & Co."
    ],
    "fame": 125000,
    "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "US believes Russia was behind Serbia explosives factory blast, report says",
-    "Serbia seeks international help to investigate factory explosion",
-    "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
-    "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
-    "US believes Russia was behind Serbia explosives factory blast (NYT)"
+    "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+    "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+    "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+    "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+    "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests"
    ],
    "places": [
-    "NYT",
-    "Belgrade"
+    "Netanyahu"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -1011,72 +887,563 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
-     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
+     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+     "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T10:10:31+00:00"
+     "at": "2026-12-20T03:30:00+00:00"
     },
     {
-     "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
-     "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T05:19:35+00:00"
-    },
-    {
-     "title": "Serbia seeks international help to investigate factory explosion",
-     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T02:00:53+00:00"
-    },
-    {
-     "title": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
-     "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
+     "title": "Israel protests turn violent as Netanyahu calls for toppling of Eisenkot’s government",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protests-netanyahu-tel-aviv-b3105908.html",
      "outlet": "The Independent",
      "outlet_hi": "द इंडिपेंडेंट",
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-20T09:45:07+00:00"
+     "at": "2026-12-20T13:34:37+00:00"
     },
     {
-     "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-     "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
      "outlet": "South China Morning Post",
      "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
      "owner": "SCMP Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-19T20:19:05+00:00"
+     "at": "2026-12-19T22:07:15+00:00"
     },
     {
-     "title": "Serbia seeks international help in explosives blast probe",
-     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
+     "title": "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protest-eisenkot-netanyahu-tel-aviv-b3105805.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T21:44:51+00:00"
+    },
+    {
+     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-20T06:37:04+00:00"
+     "at": "2026-12-19T23:39:29+00:00"
+    },
+    {
+     "title": "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/no-netanyahu-intifada-eisenkot-vows-wont-surrender-as-violent-protests-rock-israel/articleshow/136892984.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-20T09:28:57+00:00"
     }
    ],
    "via": [
-    "outlet:SCMP Group",
-    "outlet:BBC",
-    "outlet:France Médias Monde",
     "outlet:Independent Digital News",
-    "outlet:Paramount (CBS)"
+    "outlet:SCMP Group",
+    "outlet:NBCUniversal",
+    "outlet:Deutsche Welle",
+    "outlet:Bennett, Coleman & Co."
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261219-eisenkot-protest",
+   "qid": null,
+   "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+   "name": "Eisenkot",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-19",
+   "news_at": "2026-12-20T13:34:37+00:00",
+   "owners": [
+    "Independent Digital News",
+    "SCMP Group",
+    "NBCUniversal",
+    "Deutsche Welle",
+    "Bennett, Coleman & Co."
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+    "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+    "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+    "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+    "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests"
+   ],
+   "places": [
+    "Netanyahu"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+     "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T03:30:00+00:00"
+    },
+    {
+     "title": "Israel protests turn violent as Netanyahu calls for toppling of Eisenkot’s government",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protests-netanyahu-tel-aviv-b3105908.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T13:34:37+00:00"
+    },
+    {
+     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T22:07:15+00:00"
+    },
+    {
+     "title": "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protest-eisenkot-netanyahu-tel-aviv-b3105805.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T21:44:51+00:00"
+    },
+    {
+     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T23:39:29+00:00"
+    },
+    {
+     "title": "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/no-netanyahu-intifada-eisenkot-vows-wont-surrender-as-violent-protests-rock-israel/articleshow/136892984.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-20T09:28:57+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:SCMP Group",
+    "outlet:NBCUniversal",
+    "outlet:Deutsche Welle",
+    "outlet:Bennett, Coleman & Co."
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "qid": "Q16056606",
+   "title": "Nagen Saikia",
+   "fame": 5082,
+   "views": 5082,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "india",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q16056606",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-18"
+  },
+  {
+   "qid": "Q5487389",
+   "title": "Luis Landriscina",
+   "fame": 2379,
+   "views": 2379,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5487389",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q16053013",
+   "title": "Faramarz Sedighi",
+   "fame": 2362,
+   "views": 2362,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q16053013",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q3499367",
+   "title": "Niko Grafenauer",
+   "fame": 1927,
+   "views": 1927,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3499367",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q97163706",
+   "title": "Hậu Hoàng",
+   "fame": 7010,
+   "views": 7010,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q97163706",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-16"
+  },
+  {
+   "qid": "Q257427",
+   "title": "Márta Mészáros",
+   "fame": 2470,
+   "views": 2470,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q257427",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-18"
+  },
+  {
+   "qid": "Q1451226",
+   "title": "François Walthéry",
+   "fame": 1468,
+   "views": 1468,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1451226",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q4726884",
+   "title": "Alireza Marandi",
+   "fame": 3076,
+   "views": 3076,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q4726884",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-17"
+  },
+  {
+   "qid": "Q3774070",
+   "title": "Marin Dan",
+   "fame": 1152,
+   "views": 1152,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3774070",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-18"
+  },
+  {
+   "qid": "Q348890",
+   "title": "Serge Moati",
+   "fame": 1723,
+   "views": 1723,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q348890",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-17"
+  },
+  {
+   "qid": "Q284258",
+   "title": "Dunja Vejzović",
+   "fame": 2377,
+   "views": 2377,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q284258",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-16"
+  },
+  {
+   "qid": "Q1979321",
+   "title": "Anaclet Wamba",
+   "fame": 1440,
+   "views": 1440,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1979321",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-16"
+  },
+  {
+   "qid": "Q5904511",
+   "title": "Hugo Hiriart",
+   "fame": 1094,
+   "views": 1094,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5904511",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-16"
+  }
+ ],
+ "outlets": {
+  "headlines": 631,
+  "feeds": 29,
+  "owners": 21,
+  "matched": 23,
+  "corroborated": 7
+ },
+ "emerging": [
+  {
+   "id": "nw-20261219-eisenkot-protest",
+   "qid": null,
+   "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+   "name": "Eisenkot",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-19",
+   "news_at": "2026-12-20T13:34:37+00:00",
+   "owners": [
+    "Independent Digital News",
+    "SCMP Group",
+    "NBCUniversal",
+    "Deutsche Welle",
+    "Bennett, Coleman & Co."
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+    "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+    "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+    "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+    "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests"
+   ],
+   "places": [
+    "Netanyahu"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+     "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T03:30:00+00:00"
+    },
+    {
+     "title": "Israel protests turn violent as Netanyahu calls for toppling of Eisenkot’s government",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protests-netanyahu-tel-aviv-b3105908.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T13:34:37+00:00"
+    },
+    {
+     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T22:07:15+00:00"
+    },
+    {
+     "title": "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protest-eisenkot-netanyahu-tel-aviv-b3105805.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T21:44:51+00:00"
+    },
+    {
+     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+     "outlet": "NBC News",
+     "outlet_hi": "एनबीसी न्यूज़",
+     "owner": "NBCUniversal",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T23:39:29+00:00"
+    },
+    {
+     "title": "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/no-netanyahu-intifada-eisenkot-vows-wont-surrender-as-violent-protests-rock-israel/articleshow/136892984.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-20T09:28:57+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:SCMP Group",
+    "outlet:NBCUniversal",
+    "outlet:Deutsche Welle",
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
@@ -1182,34 +1549,35 @@
    "article": null
   },
   {
-   "id": "nw-20261219-eisenkot-protest",
+   "id": "nw-20261219-serbia-explosion",
    "qid": null,
-   "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-   "name": "Eisenkot",
+   "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+   "name": "Serbia",
    "kind": "incident",
-   "category": "protest",
+   "category": "explosion",
    "date": "2026-12-19",
-   "news_at": "2026-12-20T09:28:57+00:00",
+   "news_at": "2026-12-20T10:10:31+00:00",
    "owners": [
-    "Independent Digital News",
     "SCMP Group",
-    "NBCUniversal",
-    "Deutsche Welle",
-    "Bennett, Coleman & Co."
+    "BBC",
+    "Paramount (CBS)",
+    "Independent Digital News",
+    "France Médias Monde"
    ],
    "fame": 125000,
    "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
-    "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
-    "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
-    "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-    "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests"
+    "US believes Russia was behind Serbia explosives factory blast, report says",
+    "Serbia seeks international help to investigate factory explosion",
+    "Serbia seeks international help in explosives blast probe",
+    "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+    "US believes Russia was behind Serbia explosives factory blast (NYT)"
    ],
    "places": [
-    "Netanyahu"
+    "Belgrade",
+    "NYT"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -1222,62 +1590,62 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-     "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
+     "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T03:30:00+00:00"
+     "at": "2026-12-20T10:10:31+00:00"
     },
     {
-     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-19T22:07:15+00:00"
+     "at": "2026-12-20T02:00:53+00:00"
     },
     {
-     "title": "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
-     "url": "https://www.independent.co.uk/news/world/middle-east/israel-protest-eisenkot-netanyahu-tel-aviv-b3105805.html",
+     "title": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
      "outlet": "The Independent",
      "outlet_hi": "द इंडिपेंडेंट",
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-19T21:44:51+00:00"
+     "at": "2026-12-20T09:45:07+00:00"
     },
     {
-     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
-     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
+     "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+     "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T20:19:05+00:00"
+    },
+    {
+     "title": "Serbia seeks international help in explosives blast probe",
+     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-19T23:39:29+00:00"
-    },
-    {
-     "title": "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests",
-     "url": "https://timesofindia.indiatimes.com/world/middle-east/no-netanyahu-intifada-eisenkot-vows-wont-surrender-as-violent-protests-rock-israel/articleshow/136892984.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-20T09:28:57+00:00"
+     "at": "2026-12-20T06:37:04+00:00"
     }
    ],
    "via": [
-    "outlet:Independent Digital News",
     "outlet:SCMP Group",
-    "outlet:NBCUniversal",
-    "outlet:Deutsche Welle",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:BBC",
+    "outlet:Paramount (CBS)",
+    "outlet:Independent Digital News",
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
@@ -1373,6 +1741,92 @@
    "article": null
   },
   {
+   "id": "nw-20261220-beirut-protest",
+   "qid": null,
+   "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "name": "Beirut",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T13:41:34+00:00",
+   "owners": [
+    "France Médias Monde",
+    "ABC (Australia)",
+    "Disney (ABC News)",
+    "NPR"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+    "Hezbollah supporters in stage biggest anti-government protests in Beirut",
+    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "Hezbollah supporters stream into Beirut for anti-government protest"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T13:41:34+00:00"
+    },
+    {
+     "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
+     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T12:52:08+00:00"
+    },
+    {
+     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T08:30:52+00:00"
+    },
+    {
+     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-20T13:01:50+00:00"
+    }
+   ],
+   "via": [
+    "outlet:France Médias Monde",
+    "outlet:ABC (Australia)",
+    "outlet:Disney (ABC News)",
+    "outlet:NPR"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "id": "nw-20261219-hundreds-protest",
    "qid": null,
    "title": "Hundreds arrested as France cracks down on cost-of-living protests",
@@ -1446,81 +1900,9 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "id": "nw-20261220-beirut-protest",
-   "qid": null,
-   "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-   "name": "Beirut",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T13:01:50+00:00",
-   "owners": [
-    "France Médias Monde",
-    "ABC (Australia)",
-    "Disney (ABC News)"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-    "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T12:52:08+00:00"
-    },
-    {
-     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T08:30:52+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-20T13:01:50+00:00"
-    }
-   ],
-   "via": [
-    "outlet:France Médias Monde",
-    "outlet:ABC (Australia)",
-    "outlet:Disney (ABC News)"
-   ],
-   "emerging": true,
-   "article": null
   }
  ],
- "outlet_note": "outlets: 633 headlines from 29 feeds (21 owners), 22 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261219-serbia-explosion, nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest",
- "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51"
+ "outlet_note": "outlets: 631 headlines from 29 feeds (21 owners), 23 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261219-eisenkot-protest, nw-20261219-black-sea-strike, nw-20261219-serbia-explosion",
+ "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51",
+ "quiet_note": "quiet day (no Short yet today): 13 tribute candidates: Hậu Hoàng, Nagen Saikia, Alireza Marandi, Márta Mészáros"
 }
