@@ -1,14 +1,14 @@
 {
- "at": "2026-12-20T00:50:31+00:00",
+ "at": "2026-12-20T01:18:13+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q142839271",
    "title": "2026 Israeli protests",
-   "fame": 400000,
+   "fame": 375000,
    "views": 0,
    "traffic": 0,
-   "news": 400000,
+   "news": 375000,
    "news_at": "2026-12-19T23:51:49+00:00",
    "headlines": [
     "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
@@ -26,7 +26,6 @@
     "outlet:Guardian Media Group",
     "outlet:France Médias Monde",
     "outlet:NDTV",
-    "outlet:Al Jazeera Media Network",
     "outlet:Bennett, Coleman & Co."
    ],
    "owners": [
@@ -34,7 +33,6 @@
     "Guardian Media Group",
     "France Médias Monde",
     "NDTV",
-    "Al Jazeera Media Network",
     "Bennett, Coleman & Co."
    ],
    "reports": [
@@ -89,16 +87,6 @@
      "at": "2026-12-19T18:26:33+00:00"
     },
     {
-     "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-19T17:20:20+00:00"
-    },
-    {
      "title": "Germany clears €7bn Elbit missile deal, largest-ever Israeli defence export contract",
      "url": "https://timesofindia.indiatimes.com/defence/international/germany-clears-7-billion-elbit-missile-deal-largest-ever-israeli-defence-export-contract-report/articleshow/136881840.cms",
      "outlet": "Times of India",
@@ -125,34 +113,6 @@
    "date": "2026-12-19",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "qid": "Q142511293",
-   "title": "2026 Barič explosions",
-   "fame": 132796,
-   "views": 7796,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-19T20:04:12+00:00",
-   "headlines": [
-    "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-18",
-    "google-news:U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142511293",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "coords": [
-    44.65694444,
-    20.26194444
-   ],
-   "has_coords": true
   },
   {
    "id": "nw-20261219-black-sea-strike",
@@ -315,42 +275,6 @@
    "date": "2026-12-16"
   },
   {
-   "qid": "Q6848386",
-   "title": "Mike Phillips (baseball)",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-19T19:15:10+00:00",
-   "headlines": [
-    "Former NY Mets infielder Mike Phillips, a buddy of Keith Hernandez, passes away at 76"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Former NY Mets infielder Mike Phillips, a buddy of Keith Hernandez, passes away at 76",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "Former NY Mets infielder Mike Phillips, a buddy of Keith Hernandez, passes away at 76",
-     "url": "https://www.foxnews.com/outkick-sports/former-ny-mets-infielder-mike-phillips-buddy-keith-hernandez-passes-away-76",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-19T19:15:10+00:00"
-    }
-   ],
-   "id": "wk-Q6848386",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-18"
-  },
-  {
    "qid": "Q1797414",
    "title": "Raoni Metuktire",
    "fame": 22708,
@@ -496,6 +420,31 @@
    "date": "2026-12-16"
   },
   {
+   "qid": "Q142511293",
+   "title": "2026 Barič explosions",
+   "fame": 7796,
+   "views": 7796,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-18"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142511293",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "coords": [
+    44.65694444,
+    20.26194444
+   ],
+   "has_coords": true
+  },
+  {
    "qid": "Q2523966",
    "title": "Deen Castronovo",
    "fame": 7461,
@@ -516,28 +465,16 @@
    "date": "2026-12-12"
   }
  ],
- "hazards": [
-  {
-   "id": "gdacs-EQ-1583419",
-   "kind": "EQ",
-   "level": "Orange",
-   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-   "country": "Turkey",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-   "published": "2026-12-19T21:57:25+00:00",
-   "lat": "38.91",
-   "lon": "43.7259"
-  }
- ],
+ "hazards": [],
  "candidates": [],
  "trend_errors": [
-  "wikidata recent deaths: HTTP 500 (used the list from 0.3 h ago, 129 people)"
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fc0dd90922"
  ],
  "outlets": {
-  "headlines": 671,
+  "headlines": 666,
   "feeds": 30,
   "owners": 21,
-  "matched": 30,
+  "matched": 29,
   "corroborated": 2
  },
  "emerging": [
@@ -645,5 +582,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 671 headlines from 30 feeds (21 owners), 30 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike"
+ "outlet_note": "outlets: 666 headlines from 30 feeds (21 owners), 29 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261219-black-sea-strike",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fc0d5601a00>, 'Co"
 }
