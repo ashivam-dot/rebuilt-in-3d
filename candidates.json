@@ -1,35 +1,33 @@
 {
- "at": "2026-12-20T08:16:14+00:00",
+ "at": "2026-12-20T08:49:35+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q142839271",
    "title": "2026 Israeli protests",
-   "fame": 350000,
+   "fame": 325000,
    "views": 0,
    "traffic": 0,
-   "news": 350000,
+   "news": 325000,
    "news_at": "2026-12-20T07:53:06+00:00",
    "headlines": [
+    "Twenty-nine police injured as protests against new Israeli Government turns violent",
     "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-    "Eisenkot said planning to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
     "At least 29 police officers injured as Israeli anti-government protests turn violent",
-    "Netanyahu urges toppling of new Israeli government amid violent protests",
-    "Twenty-nine police injured during Tel Aviv protests against new Israeli government"
+    "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+    "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'"
    ],
    "region": "world",
    "via": [
+    "google-news:Twenty-nine police injured as protests against new Israeli Government turns violent",
     "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-    "google-news:Eisenkot said planning to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
     "google-news:At least 29 police officers injured as Israeli anti-government protests turn violent",
     "outlet:Euronews",
-    "outlet:ABC (Australia)",
     "outlet:Guardian Media Group",
     "outlet:France Médias Monde"
    ],
    "owners": [
     "Euronews",
-    "ABC (Australia)",
     "Guardian Media Group",
     "France Médias Monde"
    ],
@@ -43,16 +41,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-20T07:53:06+00:00"
-    },
-    {
-     "title": "Netanyahu urges toppling of new Israeli government amid violent protests",
-     "url": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-19T23:51:49+00:00"
     },
     {
      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
@@ -193,43 +181,6 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "qid": "Q232845",
-   "title": "Geneviève Bujold",
-   "fame": 117395,
-   "views": 92395,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-18T20:48:02+00:00",
-   "headlines": [
-    "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-19",
-    "google-news:Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-    "outlet:Guardian Media Group"
-   ],
-   "owners": [
-    "Guardian Media Group"
-   ],
-   "reports": [
-    {
-     "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-     "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-18T20:48:02+00:00"
-    }
-   ],
-   "id": "wk-Q232845",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-18"
   },
   {
    "id": "nw-20261219-eisenkot-protest",
@@ -408,6 +359,26 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q232845",
+   "title": "Geneviève Bujold",
+   "fame": 92395,
+   "views": 92395,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-19"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q232845",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-18"
   },
   {
    "id": "nw-20261219-serbia-explosion",
@@ -631,14 +602,11 @@
   }
  ],
  "candidates": [],
- "trend_errors": [
-  "wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.5 h ago, 133 people)"
- ],
  "outlets": {
-  "headlines": 635,
+  "headlines": 634,
   "feeds": 30,
   "owners": 21,
-  "matched": 14,
+  "matched": 15,
   "corroborated": 5
  },
  "emerging": [
@@ -998,6 +966,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 635 headlines from 30 feeds (21 owners), 14 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261220-australia-home-affairs-cyberattack",
+ "outlet_note": "outlets: 634 headlines from 30 feeds (21 owners), 15 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261220-australia-home-affairs-cyberattack",
  "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51"
 }
