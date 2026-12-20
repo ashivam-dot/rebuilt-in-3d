@@ -1,27 +1,27 @@
 {
- "at": "2026-12-20T21:17:49+00:00",
+ "at": "2026-12-20T21:50:16+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q142839271",
    "title": "2026 Israeli protests",
-   "fame": 525000,
+   "fame": 400000,
    "views": 0,
    "traffic": 0,
-   "news": 525000,
+   "news": 400000,
    "news_at": "2026-12-20T20:01:47+00:00",
    "headlines": [
     "Israeli strikes on Gaza kill 11 people, including mother and daughter",
     "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-    "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
     "New Israeli prime minister condemns violent pro-Netanyahu protests",
-    "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate"
+    "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
+    "More than 60 Palestinians arrested in Israeli raids on occupied West Bank"
    ],
    "region": "world",
    "via": [
     "google-news:Israeli strikes on Gaza kill 11 people, including mother and daughter",
     "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-    "google-news:‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
+    "google-news:New Israeli prime minister condemns violent pro-Netanyahu protests",
     "outlet:ABC (Australia)",
     "outlet:Disney (ABC News)",
     "outlet:Al Jazeera Media Network",
@@ -131,20 +131,21 @@
   {
    "id": "nw-20261219-serbia-explosion",
    "qid": null,
-   "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+   "title": "Serbia to seek international help over arms factory blast",
    "name": "Serbia",
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-19",
-   "news_at": "2026-12-20T10:10:31+00:00",
+   "news_at": "2026-12-20T21:28:00+00:00",
    "owners": [
     "BBC",
     "Paramount (CBS)",
     "Independent Digital News",
-    "France Médias Monde"
+    "France Médias Monde",
+    "Deutsche Welle"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -168,6 +169,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Serbia to seek international help over arms factory blast",
+     "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T21:28:00+00:00"
+    },
     {
      "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
      "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
@@ -223,7 +234,8 @@
     "outlet:BBC",
     "outlet:Paramount (CBS)",
     "outlet:Independent Digital News",
-    "outlet:France Médias Monde"
+    "outlet:France Médias Monde",
+    "outlet:Deutsche Welle"
    ],
    "emerging": true,
    "article": null
@@ -358,8 +370,8 @@
    "date": "2026-12-19",
    "news_at": "2026-12-20T15:15:00+00:00",
    "owners": [
-    "Independent Digital News",
     "SCMP Group",
+    "Independent Digital News",
     "Deutsche Welle"
    ],
    "fame": 75000,
@@ -427,8 +439,8 @@
     }
    ],
    "via": [
-    "outlet:Independent Digital News",
     "outlet:SCMP Group",
+    "outlet:Independent Digital News",
     "outlet:Deutsche Welle"
    ],
    "emerging": true,
@@ -721,6 +733,160 @@
  ],
  "candidates": [
   {
+   "id": "nw-20261220-home-cyberattack",
+   "qid": null,
+   "title": "Australia's Home Affairs Department hit in latest cyberattack",
+   "name": "Home",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T19:07:28+00:00",
+   "owners": [
+    "BBC",
+    "Deutsche Welle",
+    "Guardian Media Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    "Australia's Home Affairs Department hit in latest cyberattack",
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
+   ],
+   "places": [
+    "Affairs",
+    "department",
+    "Aldi"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia's Home Affairs Department hit in latest cyberattack",
+     "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T07:13:00+00:00"
+    },
+    {
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T05:26:43+00:00"
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T19:07:28+00:00"
+    }
+   ],
+   "via": [
+    "outlet:BBC",
+    "outlet:Deutsche Welle",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261220-home-cyberattack",
+   "qid": null,
+   "title": "Australia's Home Affairs Department hit in latest cyberattack",
+   "name": "Home",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T19:07:28+00:00",
+   "owners": [
+    "BBC",
+    "Deutsche Welle",
+    "Guardian Media Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    "Australia's Home Affairs Department hit in latest cyberattack",
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
+   ],
+   "places": [
+    "Affairs",
+    "department",
+    "Aldi"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia's Home Affairs Department hit in latest cyberattack",
+     "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T07:13:00+00:00"
+    },
+    {
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T05:26:43+00:00"
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T19:07:28+00:00"
+    }
+   ],
+   "via": [
+    "outlet:BBC",
+    "outlet:Deutsche Welle",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q142645458",
    "title": "2026 Kulti coal mine disaster",
    "fame": 50000,
@@ -747,30 +913,31 @@
   }
  ],
  "outlets": {
-  "headlines": 652,
+  "headlines": 657,
   "feeds": 29,
   "owners": 21,
-  "matched": 30,
+  "matched": 33,
   "corroborated": 5
  },
  "emerging": [
   {
    "id": "nw-20261219-serbia-explosion",
    "qid": null,
-   "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+   "title": "Serbia to seek international help over arms factory blast",
    "name": "Serbia",
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-19",
-   "news_at": "2026-12-20T10:10:31+00:00",
+   "news_at": "2026-12-20T21:28:00+00:00",
    "owners": [
     "BBC",
     "Paramount (CBS)",
     "Independent Digital News",
-    "France Médias Monde"
+    "France Médias Monde",
+    "Deutsche Welle"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -794,6 +961,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Serbia to seek international help over arms factory blast",
+     "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T21:28:00+00:00"
+    },
     {
      "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
      "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
@@ -849,7 +1026,8 @@
     "outlet:BBC",
     "outlet:Paramount (CBS)",
     "outlet:Independent Digital News",
-    "outlet:France Médias Monde"
+    "outlet:France Médias Monde",
+    "outlet:Deutsche Welle"
    ],
    "emerging": true,
    "article": null
@@ -964,8 +1142,8 @@
    "date": "2026-12-19",
    "news_at": "2026-12-20T15:15:00+00:00",
    "owners": [
-    "Independent Digital News",
     "SCMP Group",
+    "Independent Digital News",
     "Deutsche Welle"
    ],
    "fame": 75000,
@@ -1033,8 +1211,8 @@
     }
    ],
    "via": [
-    "outlet:Independent Digital News",
     "outlet:SCMP Group",
+    "outlet:Independent Digital News",
     "outlet:Deutsche Welle"
    ],
    "emerging": true,
@@ -1118,6 +1296,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 652 headlines from 29 feeds (21 owners), 30 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-serbia-explosion, nw-20261220-hezbollah-protest, nw-20261219-eisenkot-protest",
+ "outlet_note": "outlets: 657 headlines from 29 feeds (21 owners), 33 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-serbia-explosion, nw-20261220-hezbollah-protest, nw-20261219-eisenkot-protest",
  "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51"
 }
