@@ -1,27 +1,27 @@
 {
- "at": "2026-12-20T11:18:56+00:00",
+ "at": "2026-12-20T11:49:18+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q142839271",
    "title": "2026 Israeli protests",
-   "fame": 350000,
+   "fame": 475000,
    "views": 0,
    "traffic": 0,
-   "news": 350000,
+   "news": 475000,
    "news_at": "2026-12-20T11:00:00+00:00",
    "headlines": [
+    "Twenty-nine police injured as protests against new Israeli Government turns violent",
     "Israeli strikes on Gaza kill 11 people, including mother and daughter",
     "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
     "Caught between a ceasefire and Israeli fire, a Lebanese village waits to rebuild",
-    "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
-    "At least 29 police officers injured as Israeli anti-government protests turn violent"
+    "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured"
    ],
    "region": "world",
    "via": [
+    "google-news:Twenty-nine police injured as protests against new Israeli Government turns violent",
     "google-news:Israeli strikes on Gaza kill 11 people, including mother and daughter",
     "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-    "google-news:Caught between a ceasefire and Israeli fire, a Lebanese village waits to rebuild",
     "outlet:Los Angeles Times",
     "outlet:Guardian Media Group",
     "outlet:Euronews",
@@ -116,7 +116,6 @@
     "Deutsche Welle",
     "Independent Digital News",
     "Disney (ABC News)",
-    "The Hindu Group",
     "Bennett, Coleman & Co.",
     "France Médias Monde"
    ],
@@ -128,8 +127,7 @@
     "Romania accuses Russia over Black Sea drone attacks on 3 ships",
     "Romania says Russia is targeting ships in Black Sea drone attacks",
     "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
-    "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-    "Two Indian seafarers safe after tanker comes under drone attack in Black Sea"
+    "Romanian president blames Russia for drone attacks on 3 ships in Black Sea"
    ],
    "places": [
     "Sea"
@@ -138,11 +136,10 @@
    "hindi_headlines": [],
    "hindi_news": 0,
    "geos": [
-    "IN",
     "world"
    ],
    "region": "world",
-   "india_link": true,
+   "india_link": false,
    "label_hi": null,
    "reports": [
     {
@@ -204,16 +201,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2026-12-20T09:33:41+00:00"
-    },
-    {
-     "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
-     "url": "https://www.thehindu.com/news/national/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/article71837434.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-20T04:18:56+00:00"
     }
    ],
    "via": [
@@ -221,7 +208,6 @@
     "outlet:Deutsche Welle",
     "outlet:Independent Digital News",
     "outlet:Disney (ABC News)",
-    "outlet:The Hindu Group",
     "outlet:Bennett, Coleman & Co.",
     "outlet:France Médias Monde"
    ],
@@ -770,167 +756,25 @@
    "has_coords": true
   }
  ],
- "hazards": [],
- "candidates": [
+ "hazards": [
   {
-   "id": "nw-20261219-hundreds-protest",
-   "qid": null,
-   "title": "Hundreds arrested as France cracks down on cost-of-living protests",
-   "name": "Hundreds",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-19",
-   "news_at": "2026-12-20T10:43:35+00:00",
-   "owners": [
-    "Deutsche Welle",
-    "Independent Digital News",
-    "ABC (Australia)"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "France: Hundreds arrested in cost-of-living protests before Christmas",
-    "Hundreds arrested as cost-of-living protesters and police clash in France",
-    "Hundreds arrested as France cracks down on cost-of-living protests"
-   ],
-   "places": [
-    "Christmas"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Hundreds arrested as France cracks down on cost-of-living protests",
-     "url": "https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T10:43:35+00:00"
-    },
-    {
-     "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
-     "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-19T18:44:00+00:00"
-    },
-    {
-     "title": "Hundreds arrested as cost-of-living protesters and police clash in France",
-     "url": "https://www.independent.co.uk/news/world/europe/france-protests-police-cost-of-living-paris-arrests-b3105801.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-19T21:30:09+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Deutsche Welle",
-    "outlet:Independent Digital News",
-    "outlet:ABC (Australia)"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261219-hundreds-protest",
-   "qid": null,
-   "title": "Hundreds arrested as France cracks down on cost-of-living protests",
-   "name": "Hundreds",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-19",
-   "news_at": "2026-12-20T10:43:35+00:00",
-   "owners": [
-    "Deutsche Welle",
-    "Independent Digital News",
-    "ABC (Australia)"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "France: Hundreds arrested in cost-of-living protests before Christmas",
-    "Hundreds arrested as cost-of-living protesters and police clash in France",
-    "Hundreds arrested as France cracks down on cost-of-living protests"
-   ],
-   "places": [
-    "Christmas"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Hundreds arrested as France cracks down on cost-of-living protests",
-     "url": "https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T10:43:35+00:00"
-    },
-    {
-     "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
-     "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-19T18:44:00+00:00"
-    },
-    {
-     "title": "Hundreds arrested as cost-of-living protesters and police clash in France",
-     "url": "https://www.independent.co.uk/news/world/europe/france-protests-police-cost-of-living-paris-arrests-b3105801.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-19T21:30:09+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Deutsche Welle",
-    "outlet:Independent Digital News",
-    "outlet:ABC (Australia)"
-   ],
-   "emerging": true,
-   "article": null
+   "id": "gdacs-EQ-1583419",
+   "kind": "EQ",
+   "level": "Orange",
+   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+   "country": "Turkey",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+   "published": "2026-12-19T21:57:25+00:00",
+   "lat": "38.91",
+   "lon": "43.7259"
   }
  ],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f2620ffd9d"
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 640,
+  "headlines": 637,
   "feeds": 30,
   "owners": 21,
-  "matched": 21,
+  "matched": 20,
   "corroborated": 6
  },
  "emerging": [
@@ -948,7 +792,6 @@
     "Deutsche Welle",
     "Independent Digital News",
     "Disney (ABC News)",
-    "The Hindu Group",
     "Bennett, Coleman & Co.",
     "France Médias Monde"
    ],
@@ -960,8 +803,7 @@
     "Romania accuses Russia over Black Sea drone attacks on 3 ships",
     "Romania says Russia is targeting ships in Black Sea drone attacks",
     "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
-    "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-    "Two Indian seafarers safe after tanker comes under drone attack in Black Sea"
+    "Romanian president blames Russia for drone attacks on 3 ships in Black Sea"
    ],
    "places": [
     "Sea"
@@ -970,11 +812,10 @@
    "hindi_headlines": [],
    "hindi_news": 0,
    "geos": [
-    "IN",
     "world"
    ],
    "region": "world",
-   "india_link": true,
+   "india_link": false,
    "label_hi": null,
    "reports": [
     {
@@ -1036,16 +877,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2026-12-20T09:33:41+00:00"
-    },
-    {
-     "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
-     "url": "https://www.thehindu.com/news/national/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/article71837434.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-20T04:18:56+00:00"
     }
    ],
    "via": [
@@ -1053,7 +884,6 @@
     "outlet:Deutsche Welle",
     "outlet:Independent Digital News",
     "outlet:Disney (ABC News)",
-    "outlet:The Hindu Group",
     "outlet:Bennett, Coleman & Co.",
     "outlet:France Médias Monde"
    ],
@@ -1450,7 +1280,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 640 headlines from 30 feeds (21 owners), 21 matched to articles, 6 candidates with 2+ owners, 5 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-serbia-explosion, nw-20261219-eisenkot-protest",
- "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f261cfc4ce0>, 'Co"
+ "outlet_note": "outlets: 637 headlines from 30 feeds (21 owners), 20 matched to articles, 6 candidates with 2+ owners, 5 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-serbia-explosion, nw-20261219-eisenkot-protest",
+ "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51"
 }
