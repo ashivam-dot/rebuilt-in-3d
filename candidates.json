@@ -1,37 +1,35 @@
 {
- "at": "2026-12-20T05:19:12+00:00",
+ "at": "2026-12-20T05:47:41+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q142839271",
    "title": "2026 Israeli protests",
-   "fame": 350000,
+   "fame": 450000,
    "views": 0,
    "traffic": 0,
-   "news": 350000,
+   "news": 450000,
    "news_at": "2026-12-19T23:51:49+00:00",
    "headlines": [
-    "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
     "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+    "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "Eisenkot said planning to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
     "Netanyahu urges toppling of new Israeli government amid violent protests",
-    "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-    "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'"
+    "Twenty-nine police injured during Tel Aviv protests against new Israeli government"
    ],
    "region": "world",
    "via": [
-    "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
     "google-news:Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-    "google-news:Netanyahu urges toppling of new Israeli government amid violent protests",
+    "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "google-news:Eisenkot said planning to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
     "outlet:ABC (Australia)",
     "outlet:Guardian Media Group",
-    "outlet:France Médias Monde",
-    "outlet:NDTV"
+    "outlet:France Médias Monde"
    ],
    "owners": [
     "ABC (Australia)",
     "Guardian Media Group",
-    "France Médias Monde",
-    "NDTV"
+    "France Médias Monde"
    ],
    "reports": [
     {
@@ -73,16 +71,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-19T18:57:38+00:00"
-    },
-    {
-     "title": "\"Blatant Disregard\": Hamas Accuses Israeli PM Of Ceasefire Violations In Gaza",
-     "url": "https://www.ndtv.com/world-news/blatant-disregard-hamas-accuses-israeli-pm-of-ceasefire-violations-in-gaza-12488608#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-19T18:26:33+00:00"
     }
    ],
    "id": "wk-Q142839271-2026w51",
@@ -320,6 +308,96 @@
    "article": null
   },
   {
+   "id": "nw-20261220-australia-home-affairs-cyberattack",
+   "qid": null,
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "name": "Australia Home Affairs",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T05:26:43+00:00",
+   "owners": [
+    "Al Jazeera Media Network",
+    "ABC (Australia)",
+    "Guardian Media Group",
+    "BBC"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Australia’s Department of Home Affairs hit by cyberattack",
+    "Australia's Home Affairs hit by cyber attack affecting online services",
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+    "Australia's Home Affairs department hit in latest wave of cyber-attacks"
+   ],
+   "places": [
+    "Affairs",
+    "Department",
+    "Aldi"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T05:26:43+00:00"
+    },
+    {
+     "title": "Australia's Home Affairs hit by cyber attack affecting online services",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T04:59:12+00:00"
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T05:14:36+00:00"
+    },
+    {
+     "title": "Australia’s Department of Home Affairs hit by cyberattack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T03:55:02+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Al Jazeera Media Network",
+    "outlet:ABC (Australia)",
+    "outlet:Guardian Media Group",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "id": "nw-20261219-serbia-explosion",
    "qid": null,
    "title": "Serbia seeks international help to investigate factory explosion",
@@ -397,81 +475,54 @@
    "article": null
   },
   {
-   "id": "nw-20261220-home-cyberattack",
-   "qid": null,
-   "title": "Australia's Home Affairs hit by cyber attack affecting online services",
-   "name": "Home",
-   "kind": "incident",
-   "category": "cyberattack",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T05:14:36+00:00",
-   "owners": [
-    "Al Jazeera Media Network",
-    "ABC (Australia)",
-    "Guardian Media Group"
-   ],
-   "fame": 75000,
-   "news": 75000,
+   "qid": "Q141615137",
+   "title": "2026 French civil unrest",
+   "fame": 50000,
    "views": 0,
    "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-20T00:00:00+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-19"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q141615137-2026w51",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-20",
+   "coords": null,
+   "has_coords": true
+  },
+  {
+   "qid": "Q142511293",
+   "title": "2026 Barič explosions",
+   "fame": 33763,
+   "views": 8763,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-19T18:08:01+00:00",
    "headlines": [
-    "Australia’s Department of Home Affairs hit by cyberattack",
-    "Australia's Home Affairs hit by cyber attack affecting online services",
-    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
-   ],
-   "places": [
-    "Affairs",
-    "Department",
-    "Aldi"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
+    "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
    ],
    "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Australia's Home Affairs hit by cyber attack affecting online services",
-     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T04:59:12+00:00"
-    },
-    {
-     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T05:14:36+00:00"
-    },
-    {
-     "title": "Australia’s Department of Home Affairs hit by cyberattack",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T03:55:02+00:00"
-    }
-   ],
    "via": [
-    "outlet:Al Jazeera Media Network",
-    "outlet:ABC (Australia)",
-    "outlet:Guardian Media Group"
+    "wikipedia-top-2026-12-19",
+    "google-news:U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
    ],
-   "emerging": true,
-   "article": null
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142511293",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "coords": [
+    44.65694444,
+    20.26194444
+   ],
+   "has_coords": true
   },
   {
    "qid": "Q454088",
@@ -557,57 +608,46 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
-  },
-  {
-   "qid": "Q142511293",
-   "title": "2026 Barič explosions",
-   "fame": 8763,
-   "views": 8763,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-19"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142511293",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "coords": [
-    44.65694444,
-    20.26194444
-   ],
-   "has_coords": true
   }
  ],
- "hazards": [],
+ "hazards": [
+  {
+   "id": "gdacs-EQ-1583419",
+   "kind": "EQ",
+   "level": "Orange",
+   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+   "country": "Turkey",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+   "published": "2026-12-19T21:57:25+00:00",
+   "lat": "38.91",
+   "lon": "43.7259"
+  }
+ ],
  "candidates": [
   {
-   "id": "nw-20261220-home-cyberattack",
+   "id": "nw-20261220-australia-home-affairs-cyberattack",
    "qid": null,
-   "title": "Australia's Home Affairs hit by cyber attack affecting online services",
-   "name": "Home",
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "name": "Australia Home Affairs",
    "kind": "incident",
    "category": "cyberattack",
    "date": "2026-12-20",
-   "news_at": "2026-12-20T05:14:36+00:00",
+   "news_at": "2026-12-20T05:26:43+00:00",
    "owners": [
     "Al Jazeera Media Network",
     "ABC (Australia)",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "BBC"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Australia’s Department of Home Affairs hit by cyberattack",
     "Australia's Home Affairs hit by cyber attack affecting online services",
-    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+    "Australia's Home Affairs department hit in latest wave of cyber-attacks"
    ],
    "places": [
     "Affairs",
@@ -624,6 +664,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T05:26:43+00:00"
+    },
     {
      "title": "Australia's Home Affairs hit by cyber attack affecting online services",
      "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
@@ -658,33 +708,36 @@
    "via": [
     "outlet:Al Jazeera Media Network",
     "outlet:ABC (Australia)",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
   },
   {
-   "id": "nw-20261220-home-cyberattack",
+   "id": "nw-20261220-australia-home-affairs-cyberattack",
    "qid": null,
-   "title": "Australia's Home Affairs hit by cyber attack affecting online services",
-   "name": "Home",
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "name": "Australia Home Affairs",
    "kind": "incident",
    "category": "cyberattack",
    "date": "2026-12-20",
-   "news_at": "2026-12-20T05:14:36+00:00",
+   "news_at": "2026-12-20T05:26:43+00:00",
    "owners": [
     "Al Jazeera Media Network",
     "ABC (Australia)",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "BBC"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Australia’s Department of Home Affairs hit by cyberattack",
     "Australia's Home Affairs hit by cyber attack affecting online services",
-    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+    "Australia's Home Affairs department hit in latest wave of cyber-attacks"
    ],
    "places": [
     "Affairs",
@@ -701,6 +754,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T05:26:43+00:00"
+    },
     {
      "title": "Australia's Home Affairs hit by cyber attack affecting online services",
      "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
@@ -735,20 +798,222 @@
    "via": [
     "outlet:Al Jazeera Media Network",
     "outlet:ABC (Australia)",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261219-black-sea-strike",
+   "qid": null,
+   "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+   "name": "Black Sea",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-19",
+   "news_at": "2026-12-20T04:18:56+00:00",
+   "owners": [
+    "SCMP Group",
+    "Deutsche Welle",
+    "Independent Digital News",
+    "Disney (ABC News)",
+    "The Hindu Group"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+    "Romania says Russia is targeting ships in Black Sea drone attacks",
+    "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+    "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+    "Two Indian seafarers safe after tanker comes under drone attack in Black Sea"
+   ],
+   "places": [
+    "Sea"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+     "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-19T16:48:00+00:00"
+    },
+    {
+     "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T17:36:44+00:00"
+    },
+    {
+     "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+     "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T15:39:29+00:00"
+    },
+    {
+     "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T18:02:27+00:00"
+    },
+    {
+     "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
+     "url": "https://www.thehindu.com/news/national/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/article71837434.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-20T04:18:56+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Deutsche Welle",
+    "outlet:Independent Digital News",
+    "outlet:Disney (ABC News)",
+    "outlet:The Hindu Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261219-black-sea-strike",
+   "qid": null,
+   "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+   "name": "Black Sea",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-19",
+   "news_at": "2026-12-20T04:18:56+00:00",
+   "owners": [
+    "SCMP Group",
+    "Deutsche Welle",
+    "Independent Digital News",
+    "Disney (ABC News)",
+    "The Hindu Group"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+    "Romania says Russia is targeting ships in Black Sea drone attacks",
+    "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+    "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+    "Two Indian seafarers safe after tanker comes under drone attack in Black Sea"
+   ],
+   "places": [
+    "Sea"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+     "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-19T16:48:00+00:00"
+    },
+    {
+     "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T17:36:44+00:00"
+    },
+    {
+     "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+     "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T15:39:29+00:00"
+    },
+    {
+     "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-19T18:02:27+00:00"
+    },
+    {
+     "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
+     "url": "https://www.thehindu.com/news/national/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/article71837434.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-20T04:18:56+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Deutsche Welle",
+    "outlet:Independent Digital News",
+    "outlet:Disney (ABC News)",
+    "outlet:The Hindu Group"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f1ca87fdc4"
- ],
  "outlets": {
-  "headlines": 653,
+  "headlines": 650,
   "feeds": 30,
   "owners": 21,
-  "matched": 30,
+  "matched": 27,
   "corroborated": 5
  },
  "emerging": [
@@ -943,6 +1208,96 @@
    "article": null
   },
   {
+   "id": "nw-20261220-australia-home-affairs-cyberattack",
+   "qid": null,
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "name": "Australia Home Affairs",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T05:26:43+00:00",
+   "owners": [
+    "Al Jazeera Media Network",
+    "ABC (Australia)",
+    "Guardian Media Group",
+    "BBC"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Australia’s Department of Home Affairs hit by cyberattack",
+    "Australia's Home Affairs hit by cyber attack affecting online services",
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+    "Australia's Home Affairs department hit in latest wave of cyber-attacks"
+   ],
+   "places": [
+    "Affairs",
+    "Department",
+    "Aldi"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T05:26:43+00:00"
+    },
+    {
+     "title": "Australia's Home Affairs hit by cyber attack affecting online services",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T04:59:12+00:00"
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T05:14:36+00:00"
+    },
+    {
+     "title": "Australia’s Department of Home Affairs hit by cyberattack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T03:55:02+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Al Jazeera Media Network",
+    "outlet:ABC (Australia)",
+    "outlet:Guardian Media Group",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "id": "nw-20261219-serbia-explosion",
    "qid": null,
    "title": "Serbia seeks international help to investigate factory explosion",
@@ -1018,85 +1373,8 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "id": "nw-20261220-home-cyberattack",
-   "qid": null,
-   "title": "Australia's Home Affairs hit by cyber attack affecting online services",
-   "name": "Home",
-   "kind": "incident",
-   "category": "cyberattack",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T05:14:36+00:00",
-   "owners": [
-    "Al Jazeera Media Network",
-    "ABC (Australia)",
-    "Guardian Media Group"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Australia’s Department of Home Affairs hit by cyberattack",
-    "Australia's Home Affairs hit by cyber attack affecting online services",
-    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
-   ],
-   "places": [
-    "Affairs",
-    "Department",
-    "Aldi"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Australia's Home Affairs hit by cyber attack affecting online services",
-     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T04:59:12+00:00"
-    },
-    {
-     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T05:14:36+00:00"
-    },
-    {
-     "title": "Australia’s Department of Home Affairs hit by cyberattack",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T03:55:02+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Al Jazeera Media Network",
-    "outlet:ABC (Australia)",
-    "outlet:Guardian Media Group"
-   ],
-   "emerging": true,
-   "article": null
   }
  ],
- "outlet_note": "outlets: 653 headlines from 30 feeds (21 owners), 30 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261219-serbia-explosion",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f1c958a4ad0>, 'Co"
+ "outlet_note": "outlets: 650 headlines from 30 feeds (21 owners), 27 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261220-australia-home-affairs-cyberattack",
+ "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51"
 }
