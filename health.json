@@ -1,10 +1,14 @@
 {
- "at": "2026-12-20T10:46:27+00:00",
+ "at": "2026-12-20T11:18:55+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 6 units today",
-  "watch: 0 candidates (0 quakes, 12 trending), 1 hazard alerts",
-  "outlets: 635 headlines from 30 feeds (21 owners), 22 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261219-serbia-explosion",
-  "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 7 units today",
+  "watch: 2 candidates (0 quakes, 13 trending), 0 hazard alerts",
+  "outlets: 640 headlines from 30 feeds (21 owners), 21 matched to articles, 6 candidates with 2+ owners, 5 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-serbia-explosion, nw-20261219-eisenkot-protest",
+  "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f2620ffd9d\"]",
+  "skip nw-20261219-hundreds-protest: gate: fewer than 2 independent outlets' articles name Hundreds",
+  "skip nw-20261219-hundreds-protest: gate: fewer than 2 independent outlets' articles name Hundreds",
+  "nothing eligible to publish"
  ]
 }
