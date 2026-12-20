@@ -1,27 +1,28 @@
 {
- "at": "2026-12-20T18:50:57+00:00",
+ "at": "2026-12-20T19:20:14+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q142839271",
    "title": "2026 Israeli protests",
-   "fame": 625000,
+   "fame": 650000,
    "views": 0,
    "traffic": 0,
-   "news": 625000,
-   "news_at": "2026-12-20T16:17:54+00:00",
+   "news": 650000,
+   "news_at": "2026-12-20T18:50:04+00:00",
    "headlines": [
     "Twenty-nine police injured as protests against new Israeli Government turns violent",
     "Israeli strikes on Gaza kill 11 people, including mother and daughter",
     "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
     "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
-    "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies"
+    "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate"
    ],
    "region": "world",
    "via": [
     "google-news:Twenty-nine police injured as protests against new Israeli Government turns violent",
     "google-news:Israeli strikes on Gaza kill 11 people, including mother and daughter",
     "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "outlet:Disney (ABC News)",
     "outlet:Al Jazeera Media Network",
     "outlet:Guardian Media Group",
     "outlet:BBC",
@@ -29,6 +30,7 @@
     "outlet:Euronews"
    ],
    "owners": [
+    "Disney (ABC News)",
     "Al Jazeera Media Network",
     "Guardian Media Group",
     "BBC",
@@ -36,6 +38,36 @@
     "Euronews"
    ],
    "reports": [
+    {
+     "title": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
+     "url": "https://abcnews.com/International/wireStory/israeli-city-celebrates-interfaith-holiday-arab-jewish-tensions-139076267",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-20T18:50:04+00:00"
+    },
+    {
+     "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+     "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T18:37:44+00:00"
+    },
+    {
+     "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T18:25:29+00:00"
+    },
     {
      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
@@ -85,16 +117,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-20T07:53:06+00:00"
-    },
-    {
-     "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-19T22:46:48+00:00"
     }
    ],
    "id": "wk-Q142839271-2026w51",
@@ -420,25 +442,25 @@
    "kind": "incident",
    "category": "cyberattack",
    "date": "2026-12-20",
-   "news_at": "2026-12-20T07:13:00+00:00",
+   "news_at": "2026-12-20T19:07:28+00:00",
    "owners": [
-    "Guardian Media Group",
     "BBC",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Guardian Media Group"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
     "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-    "Australia's Home Affairs Department hit in latest cyberattack"
+    "Australia's Home Affairs Department hit in latest cyberattack",
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
    ],
    "places": [
-    "affairs",
-    "Aldi",
-    "Kmart"
+    "Affairs",
+    "department",
+    "Aldi"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -478,13 +500,13 @@
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-20T05:14:36+00:00"
+     "at": "2026-12-20T19:07:28+00:00"
     }
    ],
    "via": [
-    "outlet:Guardian Media Group",
     "outlet:BBC",
-    "outlet:Deutsche Welle"
+    "outlet:Deutsche Welle",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
@@ -648,19 +670,7 @@
    "date": "2026-12-10"
   }
  ],
- "hazards": [
-  {
-   "id": "gdacs-EQ-1583419",
-   "kind": "EQ",
-   "level": "Orange",
-   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-   "country": "Turkey",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-   "published": "2026-12-19T21:57:25+00:00",
-   "lat": "38.91",
-   "lon": "43.7259"
-  }
- ],
+ "hazards": [],
  "candidates": [
   {
    "qid": "Q142645458",
@@ -688,11 +698,14 @@
    "has_coords": true
   }
  ],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fc966d0de8"
+ ],
  "outlets": {
-  "headlines": 647,
+  "headlines": 648,
   "feeds": 29,
   "owners": 21,
-  "matched": 27,
+  "matched": 32,
   "corroborated": 5
  },
  "emerging": [
@@ -992,25 +1005,25 @@
    "kind": "incident",
    "category": "cyberattack",
    "date": "2026-12-20",
-   "news_at": "2026-12-20T07:13:00+00:00",
+   "news_at": "2026-12-20T19:07:28+00:00",
    "owners": [
-    "Guardian Media Group",
     "BBC",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Guardian Media Group"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
     "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-    "Australia's Home Affairs Department hit in latest cyberattack"
+    "Australia's Home Affairs Department hit in latest cyberattack",
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
    ],
    "places": [
-    "affairs",
-    "Aldi",
-    "Kmart"
+    "Affairs",
+    "department",
+    "Aldi"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -1050,18 +1063,19 @@
      "owner": "Guardian Media Group",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-20T05:14:36+00:00"
+     "at": "2026-12-20T19:07:28+00:00"
     }
    ],
    "via": [
-    "outlet:Guardian Media Group",
     "outlet:BBC",
-    "outlet:Deutsche Welle"
+    "outlet:Deutsche Welle",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 647 headlines from 29 feeds (21 owners), 27 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-serbia-explosion, nw-20261220-hezbollah-protest, nw-20261219-eisenkot-protest",
- "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51"
+ "outlet_note": "outlets: 648 headlines from 29 feeds (21 owners), 32 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-serbia-explosion, nw-20261220-hezbollah-protest, nw-20261219-eisenkot-protest",
+ "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fc95efe4d10>, 'Co"
 }
