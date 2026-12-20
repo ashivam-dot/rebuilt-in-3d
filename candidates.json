@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T19:20:14+00:00",
+ "at": "2026-12-20T19:47:25+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,7 +9,7 @@
    "views": 0,
    "traffic": 0,
    "news": 650000,
-   "news_at": "2026-12-20T18:50:04+00:00",
+   "news_at": "2026-12-20T19:31:16+00:00",
    "headlines": [
     "Twenty-nine police injured as protests against new Israeli Government turns violent",
     "Israeli strikes on Gaza kill 11 people, including mother and daughter",
@@ -46,7 +46,7 @@
      "owner": "Disney (ABC News)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-20T18:50:04+00:00"
+     "at": "2026-12-20T19:31:16+00:00"
     },
     {
      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
@@ -670,7 +670,19 @@
    "date": "2026-12-10"
   }
  ],
- "hazards": [],
+ "hazards": [
+  {
+   "id": "gdacs-EQ-1583419",
+   "kind": "EQ",
+   "level": "Orange",
+   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+   "country": "Turkey",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+   "published": "2026-12-19T21:57:25+00:00",
+   "lat": "38.91",
+   "lon": "43.7259"
+  }
+ ],
  "candidates": [
   {
    "qid": "Q142645458",
@@ -699,13 +711,13 @@
   }
  ],
  "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fc966d0de8"
+  "wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 149 people)"
  ],
  "outlets": {
-  "headlines": 648,
+  "headlines": 651,
   "feeds": 29,
   "owners": 21,
-  "matched": 32,
+  "matched": 28,
   "corroborated": 5
  },
  "emerging": [
@@ -1075,7 +1087,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 648 headlines from 29 feeds (21 owners), 32 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-serbia-explosion, nw-20261220-hezbollah-protest, nw-20261219-eisenkot-protest",
- "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fc95efe4d10>, 'Co"
+ "outlet_note": "outlets: 651 headlines from 29 feeds (21 owners), 28 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-serbia-explosion, nw-20261220-hezbollah-protest, nw-20261219-eisenkot-protest",
+ "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51"
 }
