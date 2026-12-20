@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T03:47:03+00:00",
+ "at": "2026-12-20T04:18:18+00:00",
  "quakes": [],
  "trending": [
   {
@@ -521,129 +521,16 @@
    "date": "2026-12-10"
   }
  ],
- "hazards": [
-  {
-   "id": "gdacs-EQ-1583419",
-   "kind": "EQ",
-   "level": "Orange",
-   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-   "country": "Turkey",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-   "published": "2026-12-19T21:57:25+00:00",
-   "lat": "38.91",
-   "lon": "43.7259"
-  }
- ],
- "candidates": [
-  {
-   "qid": "Q142839271",
-   "title": "2026 Israeli protests",
-   "fame": 350000,
-   "views": 0,
-   "traffic": 0,
-   "news": 350000,
-   "news_at": "2026-12-19T23:51:49+00:00",
-   "headlines": [
-    "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-    "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-    "Netanyahu urges toppling of new Israeli government amid violent protests",
-    "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-    "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-    "google-news:Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-    "google-news:Netanyahu urges toppling of new Israeli government amid violent protests",
-    "outlet:ABC (Australia)",
-    "outlet:Guardian Media Group",
-    "outlet:France Médias Monde",
-    "outlet:NDTV"
-   ],
-   "owners": [
-    "ABC (Australia)",
-    "Guardian Media Group",
-    "France Médias Monde",
-    "NDTV"
-   ],
-   "reports": [
-    {
-     "title": "Netanyahu urges toppling of new Israeli government amid violent protests",
-     "url": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-19T23:51:49+00:00"
-    },
-    {
-     "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-19T22:46:48+00:00"
-    },
-    {
-     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-19T20:17:34+00:00"
-    },
-    {
-     "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
-     "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-19T18:57:38+00:00"
-    },
-    {
-     "title": "\"Blatant Disregard\": Hamas Accuses Israeli PM Of Ceasefire Violations In Gaza",
-     "url": "https://www.ndtv.com/world-news/blatant-disregard-hamas-accuses-israeli-pm-of-ceasefire-violations-in-gaza-12488608#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-19T18:26:33+00:00"
-    },
-    {
-     "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-     "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-18T17:00:44+00:00"
-    }
-   ],
-   "id": "wk-Q142839271-2026w51",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-19",
-   "coords": null,
-   "has_coords": false
-  }
- ],
+ "hazards": [],
+ "candidates": [],
  "trend_errors": [
-  "wikidata recent deaths: HTTP 500 (used the list from 1.5 h ago, 129 people)"
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f76615f4b6"
  ],
  "outlets": {
-  "headlines": 663,
+  "headlines": 660,
   "feeds": 30,
   "owners": 21,
-  "matched": 31,
+  "matched": 28,
   "corroborated": 4
  },
  "emerging": [
@@ -916,5 +803,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 663 headlines from 30 feeds (21 owners), 31 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261219-serbia-explosion"
+ "outlet_note": "outlets: 660 headlines from 30 feeds (21 owners), 28 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261219-serbia-explosion",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f764beb17c0>, 'Co"
 }

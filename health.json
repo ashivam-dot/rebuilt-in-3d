@@ -1,12 +1,10 @@
 {
- "at": "2026-12-20T03:47:02+00:00",
+ "at": "2026-12-20T04:18:17+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 93 units today",
-  "watch: 1 candidates (0 quakes, 10 trending), 1 hazard alerts",
-  "outlets: 663 headlines from 30 feeds (21 owners), 31 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261219-serbia-explosion",
-  "trend radar errors: ['wikidata recent deaths: HTTP 500 (used the list from 1.5 h ago, 129 people)']",
-  "skip wk-Q142839271-2026w51: gate: only 2 usable photos of 2026 Israeli protests on Wikimedia Commons (want 4)",
-  "nothing eligible to publish"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 94 units today",
+  "watch: 0 candidates (0 quakes, 10 trending), 0 hazard alerts",
+  "outlets: 660 headlines from 30 feeds (21 owners), 28 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261219-serbia-explosion",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f76615f4b6\"]"
  ]
 }
