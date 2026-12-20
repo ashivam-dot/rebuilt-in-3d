@@ -1,39 +1,50 @@
 {
- "at": "2026-12-20T14:32:33+00:00",
+ "at": "2026-12-20T15:33:19+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q142839271",
    "title": "2026 Israeli protests",
-   "fame": 475000,
+   "fame": 475200,
    "views": 0,
-   "traffic": 0,
+   "traffic": 200,
    "news": 475000,
-   "news_at": "2026-12-20T11:14:22+00:00",
+   "news_at": "2026-12-20T14:31:02+00:00",
    "headlines": [
     "Twenty-nine police injured as protests against new Israeli Government turns violent",
     "Israeli strikes on Gaza kill 11 people, including mother and daughter",
     "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-    "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
-    "Caught between a ceasefire and Israeli fire, a Lebanese village waits to rebuild"
+    "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+    "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent"
    ],
    "region": "world",
    "via": [
+    "google-trends-US:adam hamilton",
     "google-news:Twenty-nine police injured as protests against new Israeli Government turns violent",
     "google-news:Israeli strikes on Gaza kill 11 people, including mother and daughter",
     "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "outlet:Guardian Media Group",
     "outlet:BBC",
     "outlet:Los Angeles Times",
-    "outlet:Guardian Media Group",
     "outlet:Euronews"
    ],
    "owners": [
+    "Guardian Media Group",
     "BBC",
     "Los Angeles Times",
-    "Guardian Media Group",
     "Euronews"
    ],
    "reports": [
+    {
+     "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T14:31:02+00:00"
+    },
     {
      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
@@ -53,16 +64,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-20T11:00:00+00:00"
-    },
-    {
-     "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
-     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T08:58:49+00:00"
     },
     {
      "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
@@ -317,115 +318,14 @@
    "article": null
   },
   {
-   "id": "nw-20261220-hezbollah-protest",
-   "qid": null,
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "name": "Hezbollah",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T14:24:05+00:00",
-   "owners": [
-    "France Médias Monde",
-    "ABC (Australia)",
-    "Disney (ABC News)",
-    "NPR",
-    "BBC"
-   ],
-   "fame": 125000,
-   "news": 125000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-    "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-    "Hezbollah supporters stream into Beirut for anti-government protest",
-    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
-   ],
-   "places": [
-    "Beirut"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T14:24:05+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T13:41:34+00:00"
-    },
-    {
-     "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T12:52:08+00:00"
-    },
-    {
-     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T08:30:52+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-20T13:01:50+00:00"
-    }
-   ],
-   "via": [
-    "outlet:France Médias Monde",
-    "outlet:ABC (Australia)",
-    "outlet:Disney (ABC News)",
-    "outlet:NPR",
-    "outlet:BBC"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
    "id": "nw-20261219-eisenkot-protest",
    "qid": null,
-   "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+   "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
    "name": "Eisenkot",
    "kind": "incident",
    "category": "protest",
    "date": "2026-12-19",
-   "news_at": "2026-12-20T13:34:37+00:00",
+   "news_at": "2026-12-20T15:15:00+00:00",
    "owners": [
     "Independent Digital News",
     "SCMP Group",
@@ -440,8 +340,8 @@
     "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
     "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
     "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
-    "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-    "Israel protests turn violent as Netanyahu calls for toppling of Eisenkot’s government"
+    "Israel protests turn violent as Netanyahu calls for toppling of Eisenkot’s government",
+    "Israel: Eisenkot 'won't surrender' after violent far-right protests"
    ],
    "places": [
     "Netanyahu"
@@ -457,14 +357,14 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-     "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+     "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
      "outlet": "DW",
      "outlet_hi": "डीडब्ल्यू",
      "owner": "Deutsche Welle",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T03:30:00+00:00"
+     "at": "2026-12-20T15:15:00+00:00"
     },
     {
      "title": "Israel protests turn violent as Netanyahu calls for toppling of Eisenkot’s government",
@@ -517,34 +417,32 @@
    "article": null
   },
   {
-   "id": "nw-20261220-home-cyberattack",
+   "id": "nw-20261220-hezbollah-protest",
    "qid": null,
-   "title": "Australia's Home Affairs Department hit in latest cyberattack",
-   "name": "Home",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "name": "Hezbollah",
    "kind": "incident",
-   "category": "cyberattack",
+   "category": "protest",
    "date": "2026-12-20",
-   "news_at": "2026-12-20T09:04:55+00:00",
+   "news_at": "2026-12-20T14:38:23+00:00",
    "owners": [
-    "Guardian Media Group",
-    "BBC",
-    "Deutsche Welle",
-    "Al Jazeera Media Network"
+    "France Médias Monde",
+    "Disney (ABC News)",
+    "NPR",
+    "BBC"
    ],
    "fame": 100000,
    "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-    "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-    "Australia's Home Affairs Department hit in latest cyberattack",
-    "Cyberattack hits Australia’s Home Affairs Department"
+    "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "Hezbollah supporters stream into Beirut for anti-government protest",
+    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
    ],
    "places": [
-    "affairs",
-    "department",
-    "Aldi"
+    "Beirut"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -557,51 +455,51 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Australia's Home Affairs Department hit in latest cyberattack",
-     "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T07:13:00+00:00"
-    },
-    {
-     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
      "outlet": "BBC",
      "outlet_hi": "बीबीसी",
      "owner": "BBC",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T05:26:43+00:00"
+     "at": "2026-12-20T14:38:23+00:00"
     },
     {
-     "title": "Cyberattack hits Australia’s Home Affairs Department",
-     "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T09:04:55+00:00"
+     "at": "2026-12-20T13:41:34+00:00"
     },
     {
-     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
+     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T05:14:36+00:00"
+     "at": "2026-12-20T08:30:52+00:00"
+    },
+    {
+     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-20T13:01:50+00:00"
     }
    ],
    "via": [
-    "outlet:Guardian Media Group",
-    "outlet:BBC",
-    "outlet:Deutsche Welle",
-    "outlet:Al Jazeera Media Network"
+    "outlet:France Médias Monde",
+    "outlet:Disney (ABC News)",
+    "outlet:NPR",
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
@@ -702,13 +600,90 @@
    "article": null
   },
   {
+   "id": "nw-20261220-home-cyberattack",
+   "qid": null,
+   "title": "Australia's Home Affairs Department hit in latest cyberattack",
+   "name": "Home",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T07:13:00+00:00",
+   "owners": [
+    "Guardian Media Group",
+    "BBC",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+    "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    "Australia's Home Affairs Department hit in latest cyberattack"
+   ],
+   "places": [
+    "affairs",
+    "Aldi",
+    "Kmart"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia's Home Affairs Department hit in latest cyberattack",
+     "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T07:13:00+00:00"
+    },
+    {
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T05:26:43+00:00"
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T05:14:36+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Guardian Media Group",
+    "outlet:BBC",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q142511293",
    "title": "2026 Barič explosions",
    "fame": 58763,
    "views": 8763,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-20T14:32:33.504334+00:00",
+   "news_at": "2026-12-20T15:33:19.216547+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -724,6 +699,31 @@
    "coords": [
     44.65555555555556,
     20.259166666666665
+   ],
+   "has_coords": true
+  },
+  {
+   "qid": "Q142645458",
+   "title": "2026 Kulti coal mine disaster",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-20T00:00:00+00:00",
+   "headlines": [],
+   "region": "india",
+   "via": [
+    "wikipedia-current-events-2026-12-19"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142645458",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "coords": [
+    23.68555556,
+    86.86055556
    ],
    "has_coords": true
   },
@@ -850,34 +850,35 @@
  ],
  "candidates": [
   {
-   "id": "nw-20261220-hezbollah-protest",
+   "id": "nw-20261219-serbia-explosion",
    "qid": null,
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "name": "Hezbollah",
+   "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+   "name": "Serbia",
    "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T14:24:05+00:00",
+   "category": "explosion",
+   "date": "2026-12-19",
+   "news_at": "2026-12-20T10:10:31+00:00",
    "owners": [
-    "France Médias Monde",
-    "ABC (Australia)",
-    "Disney (ABC News)",
-    "NPR",
-    "BBC"
+    "SCMP Group",
+    "BBC",
+    "Paramount (CBS)",
+    "Independent Digital News",
+    "France Médias Monde"
    ],
    "fame": 125000,
    "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-    "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-    "Hezbollah supporters stream into Beirut for anti-government protest",
-    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
+    "US believes Russia was behind Serbia explosives factory blast, report says",
+    "Serbia seeks international help to investigate factory explosion",
+    "Serbia seeks international help in explosives blast probe",
+    "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+    "US believes Russia was behind Serbia explosives factory blast (NYT)"
    ],
    "places": [
-    "Beirut"
+    "Belgrade",
+    "NYT"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -890,95 +891,96 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T14:24:05+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T13:41:34+00:00"
-    },
-    {
-     "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T12:52:08+00:00"
-    },
-    {
-     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+     "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
      "outlet": "France 24",
      "outlet_hi": "फ़्रांस 24",
      "owner": "France Médias Monde",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T08:30:52+00:00"
+     "at": "2026-12-20T10:10:31+00:00"
     },
     {
-     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T02:00:53+00:00"
+    },
+    {
+     "title": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T09:45:07+00:00"
+    },
+    {
+     "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+     "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T20:19:05+00:00"
+    },
+    {
+     "title": "Serbia seeks international help in explosives blast probe",
+     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-20T13:01:50+00:00"
+     "at": "2026-12-20T06:37:04+00:00"
     }
    ],
    "via": [
-    "outlet:France Médias Monde",
-    "outlet:ABC (Australia)",
-    "outlet:Disney (ABC News)",
-    "outlet:NPR",
-    "outlet:BBC"
+    "outlet:SCMP Group",
+    "outlet:BBC",
+    "outlet:Paramount (CBS)",
+    "outlet:Independent Digital News",
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
   },
   {
-   "id": "nw-20261220-hezbollah-protest",
+   "id": "nw-20261219-serbia-explosion",
    "qid": null,
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "name": "Hezbollah",
+   "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+   "name": "Serbia",
    "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T14:24:05+00:00",
+   "category": "explosion",
+   "date": "2026-12-19",
+   "news_at": "2026-12-20T10:10:31+00:00",
    "owners": [
-    "France Médias Monde",
-    "ABC (Australia)",
-    "Disney (ABC News)",
-    "NPR",
-    "BBC"
+    "SCMP Group",
+    "BBC",
+    "Paramount (CBS)",
+    "Independent Digital News",
+    "France Médias Monde"
    ],
    "fame": 125000,
    "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-    "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-    "Hezbollah supporters stream into Beirut for anti-government protest",
-    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
+    "US believes Russia was behind Serbia explosives factory blast, report says",
+    "Serbia seeks international help to investigate factory explosion",
+    "Serbia seeks international help in explosives blast probe",
+    "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+    "US believes Russia was behind Serbia explosives factory blast (NYT)"
    ],
    "places": [
-    "Beirut"
+    "Belgrade",
+    "NYT"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -991,62 +993,62 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T14:24:05+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T13:41:34+00:00"
-    },
-    {
-     "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T12:52:08+00:00"
-    },
-    {
-     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+     "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
      "outlet": "France 24",
      "outlet_hi": "फ़्रांस 24",
      "owner": "France Médias Monde",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T08:30:52+00:00"
+     "at": "2026-12-20T10:10:31+00:00"
     },
     {
-     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T02:00:53+00:00"
+    },
+    {
+     "title": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T09:45:07+00:00"
+    },
+    {
+     "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+     "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T20:19:05+00:00"
+    },
+    {
+     "title": "Serbia seeks international help in explosives blast probe",
+     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-20T13:01:50+00:00"
+     "at": "2026-12-20T06:37:04+00:00"
     }
    ],
    "via": [
-    "outlet:France Médias Monde",
-    "outlet:ABC (Australia)",
-    "outlet:Disney (ABC News)",
-    "outlet:NPR",
-    "outlet:BBC"
+    "outlet:SCMP Group",
+    "outlet:BBC",
+    "outlet:Paramount (CBS)",
+    "outlet:Independent Digital News",
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
@@ -1070,46 +1072,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-19"
-  },
-  {
-   "qid": "Q97163706",
-   "title": "Hậu Hoàng",
-   "fame": 7010,
-   "views": 7010,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q97163706",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-16"
-  },
-  {
-   "qid": "Q257427",
-   "title": "Márta Mészáros",
-   "fame": 2470,
-   "views": 2470,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q257427",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-18"
   },
   {
    "qid": "Q1451226",
@@ -1232,6 +1194,51 @@
    "date": "2026-12-16"
   },
   {
+   "qid": "Q4275334",
+   "title": "Aleksandr Sergeyevich Makarov",
+   "fame": 2248,
+   "views": 2248,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q4275334",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-15"
+  },
+  {
+   "qid": "Q142645458",
+   "title": "2026 Kulti coal mine disaster",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-20T00:00:00+00:00",
+   "headlines": [],
+   "region": "india",
+   "via": [
+    "wikipedia-current-events-2026-12-19"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142645458",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "coords": [
+    23.68555556,
+    86.86055556
+   ],
+   "has_coords": true
+  },
+  {
    "qid": "Q5904511",
    "title": "Hugo Hiriart",
    "fame": 1094,
@@ -1252,14 +1259,11 @@
    "date": "2026-12-16"
   }
  ],
- "trend_errors": [
-  "wikidata recent deaths: HTTP 502 (used the list from 0.5 h ago, 145 people)"
- ],
  "outlets": {
-  "headlines": 636,
+  "headlines": 642,
   "feeds": 29,
   "owners": 21,
-  "matched": 20,
+  "matched": 19,
   "corroborated": 7
  },
  "emerging": [
@@ -1466,115 +1470,14 @@
    "article": null
   },
   {
-   "id": "nw-20261220-hezbollah-protest",
-   "qid": null,
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "name": "Hezbollah",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T14:24:05+00:00",
-   "owners": [
-    "France Médias Monde",
-    "ABC (Australia)",
-    "Disney (ABC News)",
-    "NPR",
-    "BBC"
-   ],
-   "fame": 125000,
-   "news": 125000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-    "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-    "Hezbollah supporters stream into Beirut for anti-government protest",
-    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
-   ],
-   "places": [
-    "Beirut"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T14:24:05+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T13:41:34+00:00"
-    },
-    {
-     "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T12:52:08+00:00"
-    },
-    {
-     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T08:30:52+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-20T13:01:50+00:00"
-    }
-   ],
-   "via": [
-    "outlet:France Médias Monde",
-    "outlet:ABC (Australia)",
-    "outlet:Disney (ABC News)",
-    "outlet:NPR",
-    "outlet:BBC"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
    "id": "nw-20261219-eisenkot-protest",
    "qid": null,
-   "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+   "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
    "name": "Eisenkot",
    "kind": "incident",
    "category": "protest",
    "date": "2026-12-19",
-   "news_at": "2026-12-20T13:34:37+00:00",
+   "news_at": "2026-12-20T15:15:00+00:00",
    "owners": [
     "Independent Digital News",
     "SCMP Group",
@@ -1589,8 +1492,8 @@
     "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
     "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
     "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
-    "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-    "Israel protests turn violent as Netanyahu calls for toppling of Eisenkot’s government"
+    "Israel protests turn violent as Netanyahu calls for toppling of Eisenkot’s government",
+    "Israel: Eisenkot 'won't surrender' after violent far-right protests"
    ],
    "places": [
     "Netanyahu"
@@ -1606,14 +1509,14 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-     "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+     "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
      "outlet": "DW",
      "outlet_hi": "डीडब्ल्यू",
      "owner": "Deutsche Welle",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T03:30:00+00:00"
+     "at": "2026-12-20T15:15:00+00:00"
     },
     {
      "title": "Israel protests turn violent as Netanyahu calls for toppling of Eisenkot’s government",
@@ -1666,34 +1569,32 @@
    "article": null
   },
   {
-   "id": "nw-20261220-home-cyberattack",
+   "id": "nw-20261220-hezbollah-protest",
    "qid": null,
-   "title": "Australia's Home Affairs Department hit in latest cyberattack",
-   "name": "Home",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "name": "Hezbollah",
    "kind": "incident",
-   "category": "cyberattack",
+   "category": "protest",
    "date": "2026-12-20",
-   "news_at": "2026-12-20T09:04:55+00:00",
+   "news_at": "2026-12-20T14:38:23+00:00",
    "owners": [
-    "Guardian Media Group",
-    "BBC",
-    "Deutsche Welle",
-    "Al Jazeera Media Network"
+    "France Médias Monde",
+    "Disney (ABC News)",
+    "NPR",
+    "BBC"
    ],
    "fame": 100000,
    "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-    "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-    "Australia's Home Affairs Department hit in latest cyberattack",
-    "Cyberattack hits Australia’s Home Affairs Department"
+    "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "Hezbollah supporters stream into Beirut for anti-government protest",
+    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
    ],
    "places": [
-    "affairs",
-    "department",
-    "Aldi"
+    "Beirut"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -1706,51 +1607,51 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Australia's Home Affairs Department hit in latest cyberattack",
-     "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T07:13:00+00:00"
-    },
-    {
-     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
      "outlet": "BBC",
      "outlet_hi": "बीबीसी",
      "owner": "BBC",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T05:26:43+00:00"
+     "at": "2026-12-20T14:38:23+00:00"
     },
     {
-     "title": "Cyberattack hits Australia’s Home Affairs Department",
-     "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T09:04:55+00:00"
+     "at": "2026-12-20T13:41:34+00:00"
     },
     {
-     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
+     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-20T05:14:36+00:00"
+     "at": "2026-12-20T08:30:52+00:00"
+    },
+    {
+     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-20T13:01:50+00:00"
     }
    ],
    "via": [
-    "outlet:Guardian Media Group",
-    "outlet:BBC",
-    "outlet:Deutsche Welle",
-    "outlet:Al Jazeera Media Network"
+    "outlet:France Médias Monde",
+    "outlet:Disney (ABC News)",
+    "outlet:NPR",
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
@@ -1829,9 +1730,86 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261220-home-cyberattack",
+   "qid": null,
+   "title": "Australia's Home Affairs Department hit in latest cyberattack",
+   "name": "Home",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T07:13:00+00:00",
+   "owners": [
+    "Guardian Media Group",
+    "BBC",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+    "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    "Australia's Home Affairs Department hit in latest cyberattack"
+   ],
+   "places": [
+    "affairs",
+    "Aldi",
+    "Kmart"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia's Home Affairs Department hit in latest cyberattack",
+     "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T07:13:00+00:00"
+    },
+    {
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T05:26:43+00:00"
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T05:14:36+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Guardian Media Group",
+    "outlet:BBC",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 636 headlines from 29 feeds (21 owners), 20 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-serbia-explosion, nw-20261220-hezbollah-protest",
+ "outlet_note": "outlets: 642 headlines from 29 feeds (21 owners), 19 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-serbia-explosion, nw-20261219-eisenkot-protest",
  "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51",
- "quiet_note": "quiet day (no Short yet today): 10 tribute candidates: Hậu Hoàng, Alireza Marandi, Márta Mészáros, Luis Landriscina"
+ "quiet_note": "quiet day (no Short yet today): 9 tribute candidates: Alireza Marandi, Luis Landriscina, Dunja Vejzović, Aleksandr Sergeyevich Makarov"
 }
