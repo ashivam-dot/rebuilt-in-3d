@@ -1,14 +1,14 @@
 {
- "at": "2026-12-20T12:05:30+00:00",
+ "at": "2026-12-20T12:33:29+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q142839271",
    "title": "2026 Israeli protests",
-   "fame": 475000,
+   "fame": 375000,
    "views": 0,
    "traffic": 0,
-   "news": 475000,
+   "news": 375000,
    "news_at": "2026-12-20T11:00:00+00:00",
    "headlines": [
     "Twenty-nine police injured as protests against new Israeli Government turns violent",
@@ -83,16 +83,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-19T20:17:34+00:00"
-    },
-    {
-     "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
-     "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-19T18:57:38+00:00"
     }
    ],
    "id": "wk-Q142839271-2026w51",
@@ -624,6 +614,32 @@
    "article": null
   },
   {
+   "qid": "Q142511293",
+   "title": "2026 Barič explosions",
+   "fame": 58763,
+   "views": 8763,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-20T12:33:29.910837+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-19",
+    "wikipedia-current-events-2026-12-20"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142511293",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "coords": [
+    44.65555555555556,
+    20.259166666666665
+   ],
+   "has_coords": true
+  },
+  {
    "qid": "Q141615137",
    "title": "2026 French civil unrest",
    "fame": 50000,
@@ -729,31 +745,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
-  },
-  {
-   "qid": "Q142511293",
-   "title": "2026 Barič explosions",
-   "fame": 8763,
-   "views": 8763,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-19"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142511293",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "coords": [
-    44.65555555555556,
-    20.259166666666665
-   ],
-   "has_coords": true
   }
  ],
  "hazards": [
@@ -771,10 +762,10 @@
  ],
  "candidates": [],
  "outlets": {
-  "headlines": 638,
+  "headlines": 634,
   "feeds": 29,
   "owners": 21,
-  "matched": 23,
+  "matched": 24,
   "corroborated": 6
  },
  "emerging": [
@@ -1280,6 +1271,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 638 headlines from 29 feeds (21 owners), 23 matched to articles, 6 candidates with 2+ owners, 5 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-serbia-explosion, nw-20261219-eisenkot-protest",
+ "outlet_note": "outlets: 634 headlines from 29 feeds (21 owners), 24 matched to articles, 6 candidates with 2+ owners, 5 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-serbia-explosion, nw-20261219-eisenkot-protest",
  "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51"
 }
