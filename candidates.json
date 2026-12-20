@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T04:47:14+00:00",
+ "at": "2026-12-20T05:19:12+00:00",
  "quakes": [],
  "trending": [
   {
@@ -83,16 +83,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2026-12-19T18:26:33+00:00"
-    },
-    {
-     "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-     "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-18T17:00:44+00:00"
     }
    ],
    "id": "wk-Q142839271-2026w51",
@@ -101,34 +91,6 @@
    "date": "2026-12-19",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "qid": "Q142511293",
-   "title": "2026 Barič explosions",
-   "fame": 133763,
-   "views": 8763,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-19T20:04:12+00:00",
-   "headlines": [
-    "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-19",
-    "google-news:U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142511293",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "coords": [
-    44.65694444,
-    20.26194444
-   ],
-   "has_coords": true
   },
   {
    "id": "nw-20261219-black-sea-strike",
@@ -435,6 +397,83 @@
    "article": null
   },
   {
+   "id": "nw-20261220-home-cyberattack",
+   "qid": null,
+   "title": "Australia's Home Affairs hit by cyber attack affecting online services",
+   "name": "Home",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T05:14:36+00:00",
+   "owners": [
+    "Al Jazeera Media Network",
+    "ABC (Australia)",
+    "Guardian Media Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Australia’s Department of Home Affairs hit by cyberattack",
+    "Australia's Home Affairs hit by cyber attack affecting online services",
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
+   ],
+   "places": [
+    "Affairs",
+    "Department",
+    "Aldi"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia's Home Affairs hit by cyber attack affecting online services",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T04:59:12+00:00"
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T05:14:36+00:00"
+    },
+    {
+     "title": "Australia’s Department of Home Affairs hit by cyberattack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T03:55:02+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Al Jazeera Media Network",
+    "outlet:ABC (Australia)",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q454088",
    "title": "Lee Majors",
    "fame": 17407,
@@ -518,31 +557,199 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-10"
-  }
- ],
- "hazards": [
+  },
   {
-   "id": "gdacs-EQ-1583419",
-   "kind": "EQ",
-   "level": "Orange",
-   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-   "country": "Turkey",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-   "published": "2026-12-19T21:57:25+00:00",
-   "lat": "38.91",
-   "lon": "43.7259"
+   "qid": "Q142511293",
+   "title": "2026 Barič explosions",
+   "fame": 8763,
+   "views": 8763,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-19"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142511293",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "coords": [
+    44.65694444,
+    20.26194444
+   ],
+   "has_coords": true
   }
  ],
- "candidates": [],
+ "hazards": [],
+ "candidates": [
+  {
+   "id": "nw-20261220-home-cyberattack",
+   "qid": null,
+   "title": "Australia's Home Affairs hit by cyber attack affecting online services",
+   "name": "Home",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T05:14:36+00:00",
+   "owners": [
+    "Al Jazeera Media Network",
+    "ABC (Australia)",
+    "Guardian Media Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Australia’s Department of Home Affairs hit by cyberattack",
+    "Australia's Home Affairs hit by cyber attack affecting online services",
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
+   ],
+   "places": [
+    "Affairs",
+    "Department",
+    "Aldi"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia's Home Affairs hit by cyber attack affecting online services",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T04:59:12+00:00"
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T05:14:36+00:00"
+    },
+    {
+     "title": "Australia’s Department of Home Affairs hit by cyberattack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T03:55:02+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Al Jazeera Media Network",
+    "outlet:ABC (Australia)",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261220-home-cyberattack",
+   "qid": null,
+   "title": "Australia's Home Affairs hit by cyber attack affecting online services",
+   "name": "Home",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T05:14:36+00:00",
+   "owners": [
+    "Al Jazeera Media Network",
+    "ABC (Australia)",
+    "Guardian Media Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Australia’s Department of Home Affairs hit by cyberattack",
+    "Australia's Home Affairs hit by cyber attack affecting online services",
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
+   ],
+   "places": [
+    "Affairs",
+    "Department",
+    "Aldi"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia's Home Affairs hit by cyber attack affecting online services",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T04:59:12+00:00"
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T05:14:36+00:00"
+    },
+    {
+     "title": "Australia’s Department of Home Affairs hit by cyberattack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T03:55:02+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Al Jazeera Media Network",
+    "outlet:ABC (Australia)",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
  "trend_errors": [
-  "wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.5 h ago, 130 people)"
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f1ca87fdc4"
  ],
  "outlets": {
-  "headlines": 659,
+  "headlines": 653,
   "feeds": 30,
   "owners": 21,
-  "matched": 31,
-  "corroborated": 4
+  "matched": 30,
+  "corroborated": 5
  },
  "emerging": [
   {
@@ -811,7 +1018,85 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261220-home-cyberattack",
+   "qid": null,
+   "title": "Australia's Home Affairs hit by cyber attack affecting online services",
+   "name": "Home",
+   "kind": "incident",
+   "category": "cyberattack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T05:14:36+00:00",
+   "owners": [
+    "Al Jazeera Media Network",
+    "ABC (Australia)",
+    "Guardian Media Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Australia’s Department of Home Affairs hit by cyberattack",
+    "Australia's Home Affairs hit by cyber attack affecting online services",
+    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
+   ],
+   "places": [
+    "Affairs",
+    "Department",
+    "Aldi"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Australia's Home Affairs hit by cyber attack affecting online services",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T04:59:12+00:00"
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T05:14:36+00:00"
+    },
+    {
+     "title": "Australia’s Department of Home Affairs hit by cyberattack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T03:55:02+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Al Jazeera Media Network",
+    "outlet:ABC (Australia)",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 659 headlines from 30 feeds (21 owners), 31 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261219-serbia-explosion"
+ "outlet_note": "outlets: 653 headlines from 30 feeds (21 owners), 30 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261219-serbia-explosion",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f1c958a4ad0>, 'Co"
 }
