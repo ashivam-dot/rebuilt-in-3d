@@ -1,27 +1,27 @@
 {
- "at": "2026-12-20T09:47:17+00:00",
+ "at": "2026-12-20T10:20:17+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q142839271",
    "title": "2026 Israeli protests",
-   "fame": 350000,
+   "fame": 225000,
    "views": 0,
    "traffic": 0,
-   "news": 350000,
+   "news": 225000,
    "news_at": "2026-12-20T08:58:49+00:00",
    "headlines": [
-    "Twenty-nine police injured as protests against new Israeli Government turns violent",
     "Israeli strikes on Gaza kill 11 people, including mother and daughter",
     "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
     "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
-    "At least 29 police officers injured as Israeli anti-government protests turn violent"
+    "At least 29 police officers injured as Israeli anti-government protests turn violent",
+    "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'"
    ],
    "region": "world",
    "via": [
-    "google-news:Twenty-nine police injured as protests against new Israeli Government turns violent",
     "google-news:Israeli strikes on Gaza kill 11 people, including mother and daughter",
     "google-news:Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "google-news:Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
     "outlet:Guardian Media Group",
     "outlet:Euronews",
     "outlet:France Médias Monde"
@@ -93,19 +93,20 @@
   {
    "id": "nw-20261219-black-sea-strike",
    "qid": null,
-   "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+   "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
    "name": "Black Sea",
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-19",
-   "news_at": "2026-12-20T09:33:41+00:00",
+   "news_at": "2026-12-20T10:02:02+00:00",
    "owners": [
     "SCMP Group",
     "Deutsche Welle",
     "Independent Digital News",
     "Disney (ABC News)",
     "The Hindu Group",
-    "Bennett, Coleman & Co."
+    "Bennett, Coleman & Co.",
+    "France Médias Monde"
    ],
    "fame": 150000,
    "news": 150000,
@@ -132,6 +133,16 @@
    "india_link": true,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+     "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T10:02:02+00:00"
+    },
     {
      "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
      "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
@@ -199,7 +210,8 @@
     "outlet:Independent Digital News",
     "outlet:Disney (ABC News)",
     "outlet:The Hindu Group",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
@@ -313,6 +325,118 @@
     "outlet:Deutsche Welle",
     "outlet:BBC",
     "outlet:Bennett, Coleman & Co."
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261219-serbia-explosion",
+   "qid": null,
+   "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-19",
+   "news_at": "2026-12-20T10:10:31+00:00",
+   "owners": [
+    "SCMP Group",
+    "BBC",
+    "France Médias Monde",
+    "Independent Digital News",
+    "Paramount (CBS)"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "US believes Russia was behind Serbia explosives factory blast, report says",
+    "Serbia seeks international help to investigate factory explosion",
+    "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+    "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+    "US believes Russia was behind Serbia explosives factory blast (NYT)"
+   ],
+   "places": [
+    "NYT",
+    "Belgrade"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T10:10:31+00:00"
+    },
+    {
+     "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+     "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T05:19:35+00:00"
+    },
+    {
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T02:00:53+00:00"
+    },
+    {
+     "title": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T09:45:07+00:00"
+    },
+    {
+     "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+     "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T20:19:05+00:00"
+    },
+    {
+     "title": "Serbia seeks international help in explosives blast probe",
+     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-20T06:37:04+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:BBC",
+    "outlet:France Médias Monde",
+    "outlet:Independent Digital News",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
@@ -437,81 +561,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-18"
-  },
-  {
-   "id": "nw-20261219-serbia-explosion",
-   "qid": null,
-   "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
-   "name": "Serbia",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-19",
-   "news_at": "2026-12-20T05:19:35+00:00",
-   "owners": [
-    "SCMP Group",
-    "BBC",
-    "France Médias Monde"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "US believes Russia was behind Serbia explosives factory blast, report says",
-    "Serbia seeks international help to investigate factory explosion",
-    "US suspects Russia was behind deadly Serbia factory explosion, NYT reports"
-   ],
-   "places": [
-    "NYT"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
-     "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T05:19:35+00:00"
-    },
-    {
-     "title": "Serbia seeks international help to investigate factory explosion",
-     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T02:00:53+00:00"
-    },
-    {
-     "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-     "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-19T20:19:05+00:00"
-    }
-   ],
-   "via": [
-    "outlet:SCMP Group",
-    "outlet:BBC",
-    "outlet:France Médias Monde"
-   ],
-   "emerging": true,
-   "article": null
   },
   {
    "qid": "Q141615137",
@@ -644,26 +693,6 @@
     20.26194444
    ],
    "has_coords": true
-  },
-  {
-   "qid": "Q609762",
-   "title": "Antti Niemi (ice hockey)",
-   "fame": 200,
-   "views": 0,
-   "traffic": 200,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-US:antti niemi hockey"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q609762",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-19"
   }
  ],
  "hazards": [
@@ -679,254 +708,32 @@
    "lon": "43.7259"
   }
  ],
- "candidates": [
-  {
-   "id": "nw-20261220-home-cyberattack",
-   "qid": null,
-   "title": "Australia's Home Affairs Department hit in latest cyberattack",
-   "name": "Home",
-   "kind": "incident",
-   "category": "cyberattack",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T09:04:55+00:00",
-   "owners": [
-    "Al Jazeera Media Network",
-    "Guardian Media Group",
-    "BBC",
-    "Deutsche Welle"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Australia’s Department of Home Affairs hit by cyberattack",
-    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-    "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-    "Australia's Home Affairs Department hit in latest cyberattack",
-    "Cyberattack hits Australia’s Home Affairs Department"
-   ],
-   "places": [
-    "Affairs",
-    "Department",
-    "Aldi"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Australia's Home Affairs Department hit in latest cyberattack",
-     "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T07:13:00+00:00"
-    },
-    {
-     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T05:26:43+00:00"
-    },
-    {
-     "title": "Cyberattack hits Australia’s Home Affairs Department",
-     "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T09:04:55+00:00"
-    },
-    {
-     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T05:14:36+00:00"
-    },
-    {
-     "title": "Australia’s Department of Home Affairs hit by cyberattack",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T03:55:02+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Al Jazeera Media Network",
-    "outlet:Guardian Media Group",
-    "outlet:BBC",
-    "outlet:Deutsche Welle"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261220-home-cyberattack",
-   "qid": null,
-   "title": "Australia's Home Affairs Department hit in latest cyberattack",
-   "name": "Home",
-   "kind": "incident",
-   "category": "cyberattack",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T09:04:55+00:00",
-   "owners": [
-    "Al Jazeera Media Network",
-    "Guardian Media Group",
-    "BBC",
-    "Deutsche Welle"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Australia’s Department of Home Affairs hit by cyberattack",
-    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-    "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-    "Australia's Home Affairs Department hit in latest cyberattack",
-    "Cyberattack hits Australia’s Home Affairs Department"
-   ],
-   "places": [
-    "Affairs",
-    "Department",
-    "Aldi"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Australia's Home Affairs Department hit in latest cyberattack",
-     "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T07:13:00+00:00"
-    },
-    {
-     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T05:26:43+00:00"
-    },
-    {
-     "title": "Cyberattack hits Australia’s Home Affairs Department",
-     "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T09:04:55+00:00"
-    },
-    {
-     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T05:14:36+00:00"
-    },
-    {
-     "title": "Australia’s Department of Home Affairs hit by cyberattack",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T03:55:02+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Al Jazeera Media Network",
-    "outlet:Guardian Media Group",
-    "outlet:BBC",
-    "outlet:Deutsche Welle"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "qid": "Q609762",
-   "title": "Antti Niemi (ice hockey)",
-   "fame": 200,
-   "views": 0,
-   "traffic": 200,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-US:antti niemi hockey"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q609762",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-19"
-  }
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 630,
+  "headlines": 634,
   "feeds": 30,
   "owners": 21,
-  "matched": 15,
+  "matched": 18,
   "corroborated": 5
  },
  "emerging": [
   {
    "id": "nw-20261219-black-sea-strike",
    "qid": null,
-   "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+   "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
    "name": "Black Sea",
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-19",
-   "news_at": "2026-12-20T09:33:41+00:00",
+   "news_at": "2026-12-20T10:02:02+00:00",
    "owners": [
     "SCMP Group",
     "Deutsche Welle",
     "Independent Digital News",
     "Disney (ABC News)",
     "The Hindu Group",
-    "Bennett, Coleman & Co."
+    "Bennett, Coleman & Co.",
+    "France Médias Monde"
    ],
    "fame": 150000,
    "news": 150000,
@@ -953,6 +760,16 @@
    "india_link": true,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+     "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T10:02:02+00:00"
+    },
     {
      "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
      "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
@@ -1020,7 +837,8 @@
     "outlet:Independent Digital News",
     "outlet:Disney (ABC News)",
     "outlet:The Hindu Group",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:France Médias Monde"
    ],
    "emerging": true,
    "article": null
@@ -1139,6 +957,118 @@
    "article": null
   },
   {
+   "id": "nw-20261219-serbia-explosion",
+   "qid": null,
+   "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+   "name": "Serbia",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-19",
+   "news_at": "2026-12-20T10:10:31+00:00",
+   "owners": [
+    "SCMP Group",
+    "BBC",
+    "France Médias Monde",
+    "Independent Digital News",
+    "Paramount (CBS)"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "US believes Russia was behind Serbia explosives factory blast, report says",
+    "Serbia seeks international help to investigate factory explosion",
+    "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+    "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+    "US believes Russia was behind Serbia explosives factory blast (NYT)"
+   ],
+   "places": [
+    "NYT",
+    "Belgrade"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T10:10:31+00:00"
+    },
+    {
+     "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+     "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T05:19:35+00:00"
+    },
+    {
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T02:00:53+00:00"
+    },
+    {
+     "title": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T09:45:07+00:00"
+    },
+    {
+     "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+     "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-19T20:19:05+00:00"
+    },
+    {
+     "title": "Serbia seeks international help in explosives blast probe",
+     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-20T06:37:04+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:BBC",
+    "outlet:France Médias Monde",
+    "outlet:Independent Digital News",
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "id": "nw-20261220-home-cyberattack",
    "qid": null,
    "title": "Australia's Home Affairs Department hit in latest cyberattack",
@@ -1238,83 +1168,8 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "id": "nw-20261219-serbia-explosion",
-   "qid": null,
-   "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
-   "name": "Serbia",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-19",
-   "news_at": "2026-12-20T05:19:35+00:00",
-   "owners": [
-    "SCMP Group",
-    "BBC",
-    "France Médias Monde"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "US believes Russia was behind Serbia explosives factory blast, report says",
-    "Serbia seeks international help to investigate factory explosion",
-    "US suspects Russia was behind deadly Serbia factory explosion, NYT reports"
-   ],
-   "places": [
-    "NYT"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
-     "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T05:19:35+00:00"
-    },
-    {
-     "title": "Serbia seeks international help to investigate factory explosion",
-     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T02:00:53+00:00"
-    },
-    {
-     "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-     "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-19T20:19:05+00:00"
-    }
-   ],
-   "via": [
-    "outlet:SCMP Group",
-    "outlet:BBC",
-    "outlet:France Médias Monde"
-   ],
-   "emerging": true,
-   "article": null
   }
  ],
- "outlet_note": "outlets: 630 headlines from 30 feeds (21 owners), 15 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261220-home-cyberattack",
+ "outlet_note": "outlets: 634 headlines from 30 feeds (21 owners), 18 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-eisenkot-protest, nw-20261219-serbia-explosion",
  "retell_note": "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51"
 }
