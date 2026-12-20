@@ -1,19 +1,22 @@
 {
- "at": "2026-12-20T15:33:16+00:00",
+ "at": "2026-12-20T16:04:42+00:00",
  "ok": true,
  "steps": [
-  "learn: 114 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 77, 'lift': 1.223, 'typical_views_24h': 534, 'n_retention': 74, 'typical_view_pct': 53.9}, 'kind:incident': {'n': 29, 'lift': 0.753, 'typical_views_24h': 170, 'n_retention': 29, 'typical_view_pct': 57.9}, 'category:death': {'n': 76, 'lift':",
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 15 units today",
-  "watch: 12 candidates (0 quakes, 16 trending), 1 hazard alerts",
-  "outlets: 642 headlines from 29 feeds (21 owners), 19 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261219-black-sea-strike, nw-20261219-serbia-explosion, nw-20261219-eisenkot-protest",
-  "quiet day (no Short yet today): 9 tribute candidates: Alireza Marandi, Luis Landriscina, Dunja Vejzović, Aleksandr Sergeyevich Makarov",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 16 units today",
+  "watch: 9 candidates (0 quakes, 15 trending), 0 hazard alerts",
+  "outlets: 643 headlines from 29 feeds (21 owners), 20 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261219-serbia-explosion, nw-20261219-black-sea-strike, nw-20261220-hezbollah-protest",
+  "quiet day (no Short yet today): 7 tribute candidates: Luis Landriscina, Dunja Vejzović, Aleksandr Sergeyevich Makarov, Serge Moati",
   "no retell (last Short under 50% of the baseline): wk-Q141615137-2026w51",
-  "skip nw-20261219-serbia-explosion: gate: faceless: no free photo shows Serbia or the event itself (only 0 photos of places or things near it)",
-  "skip nw-20261219-serbia-explosion: gate: faceless: no free photo shows Serbia or the event itself (only 0 photos of places or things near it)",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f97acd063f\", 'google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
+  "skip wk-Q142839271-2026w51: gate: only 1 usable photos of 2026 Israeli protests on Wikimedia Commons (want 4)",
   "skip wk-Q5487389: gate: the article has no infobox to confirm the death",
-  "skip wk-Q1451226: gate: no draft passed the fact checks: line 7 (He continued to collaborate with many artists on works like ): partly: The source lists 'Les machines incertaines' as a work where Walthéry provided 'additional art' (or was part of the production), but the script was written by Étienne Borgers; the line implies he collaborated with many art | second look: The source sentences do not state that the subject 'continued to collaborate with ma",
-  "skip wk-Q4726884: gate: only 3 usable photos of Alireza Marandi on Wikimedia Commons (want 4)",
-  "skip wk-Q3774070: gate: no photo on Wikimedia Commons shows Marin Dan's face (a tribute needs one)",
-  "nothing eligible to publish"
- ]
+  "published wk-Q1451226: https://www.youtube.com/shorts/FxFi6cFRpP4"
+ ],
+ "published": {
+  "video_id": "FxFi6cFRpP4",
+  "url": "https://www.youtube.com/shorts/FxFi6cFRpP4",
+  "title": "François Walthéry, Creator of Natacha, Dies at 80",
+  "privacy": "public",
+  "synthetic_declared": true
+ }
 }
