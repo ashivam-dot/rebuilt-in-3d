@@ -1,11 +1,11 @@
 {
- "at": "2026-12-21T22:38:06+00:00",
+ "at": "2026-12-21T23:03:52+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 183 units today",
-  "watch: 2 candidates (0 quakes, 11 trending), 1 hazard alerts",
-  "outlets: 769 headlines from 29 feeds (21 owners), 55 matched to articles, 4 candidates with 2+ owners, 0 nw- stories (on)",
-  "hold wp-2026_Ecuador_floods: already 3 Shorts today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 184 units today",
+  "watch: 1 candidates (0 quakes, 10 trending), 0 hazard alerts",
+  "outlets: 745 headlines from 28 feeds (20 owners), 53 matched to articles, 3 candidates with 2+ owners, 0 nw- stories (on)",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fe0e86031d\", 'outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss', 'google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
   "hold wk-Q5798154: already 3 Shorts today"
  ]
 }
