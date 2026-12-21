@@ -1,13 +1,18 @@
 {
- "at": "2026-12-21T06:51:17+00:00",
+ "at": "2026-12-21T07:20:25+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 97 units today",
-  "watch: 3 candidates (0 quakes, 11 trending), 1 hazard alerts",
-  "outlets: 652 headlines from 28 feeds (21 owners), 32 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261220-hezbollah-protest, nw-20261220-serbia-explosion",
-  "hold wk-Q465632: outside the world window",
-  "hold wk-Q312077: outside the world window",
-  "skip wk-Q142839271-2026w52: gate: only 2 usable photos of 2026 Israeli protests on Wikimedia Commons (want 4)",
-  "nothing eligible to publish"
- ]
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 98 units today",
+  "watch: 3 candidates (0 quakes, 12 trending), 1 hazard alerts",
+  "outlets: 656 headlines from 28 feeds (21 owners), 30 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261220-hezbollah-protest, nw-20261220-serbia-explosion",
+  "trend radar errors: [\"wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.5 h ago, 137 people)\"]",
+  "published wk-Q465632: https://www.youtube.com/shorts/U1T62g_BeIk"
+ ],
+ "published": {
+  "video_id": "U1T62g_BeIk",
+  "url": "https://www.youtube.com/shorts/U1T62g_BeIk",
+  "title": "Frankie Valli, Four Seasons Lead Singer, Dies at 92",
+  "privacy": "public",
+  "synthetic_declared": true
+ }
 }
