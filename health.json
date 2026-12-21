@@ -1,10 +1,11 @@
 {
- "at": "2026-12-21T04:35:01+00:00",
+ "at": "2026-12-21T05:05:53+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 92 units today",
-  "watch: 0 candidates (0 quakes, 0 trending), 0 hazard alerts",
-  "outlets: 649 headlines from 28 feeds (21 owners), 27 matched to articles, 0 candidates with 2+ owners, 0 nw- stories (on)",
-  "trend radar errors: ['wikidata recent deaths: HTTP 504 (used the list from 1.0 h ago, 133 people)', \"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fe89d1fdf7\", \"wikidata: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=45)\"]"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 93 units today",
+  "watch: 1 candidates (0 quakes, 11 trending), 1 hazard alerts",
+  "outlets: 651 headlines from 28 feeds (21 owners), 31 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261220-hezbollah-protest, nw-20261220-serbia-explosion, nw-20261220-beirut-attack",
+  "trend radar errors: [\"gdacs: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\"]",
+  "hold wk-Q465632: outside the world window"
  ]
 }
