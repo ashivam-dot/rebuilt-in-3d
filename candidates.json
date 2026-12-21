@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T18:38:07+00:00",
+ "at": "2026-12-21T19:08:00+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,9 +9,9 @@
    "views": 0,
    "traffic": 0,
    "news": 400000,
-   "news_at": "2026-12-21T17:04:00+00:00",
+   "news_at": "2026-12-21T17:38:37+00:00",
    "headlines": [
-    "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+    "Frankie Valli, Sky-High Voice of the Four Seasons, Dies at 92",
     "Four Seasons singer Frankie Valli dies aged 92",
     "Frankie Valli, Four Seasons frontman, dies at 92",
     "Lead singer Frankie Valli of The Four Seasons passes away aged 92",
@@ -19,7 +19,7 @@
    ],
    "region": "world",
    "via": [
-    "google-news:Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+    "google-news:Frankie Valli, Sky-High Voice of the Four Seasons, Dies at 92",
     "google-news:Four Seasons singer Frankie Valli dies aged 92",
     "google-news:Frankie Valli, Four Seasons frontman, dies at 92",
     "outlet:Paramount (CBS)",
@@ -133,15 +133,15 @@
    "news": 250000,
    "news_at": "2026-12-21T16:47:25+00:00",
    "headlines": [
-    "Aliens and Terminator actor Lance Henriksen dies at 86",
+    "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
     "Lance Henriksen, star of Aliens and The Terminator, dead at 86",
     "\"Aliens\" actor Lance Henriksen dies at 86",
     "'Aliens' Actor Lance Henriksen Dead at 86",
-    "Lance Henriksen: a life in pictures"
+    "Aliens and Terminator actor Lance Henriksen dies at 86"
    ],
    "region": "world",
    "via": [
-    "google-news:Aliens and Terminator actor Lance Henriksen dies at 86",
+    "google-news:Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
     "google-news:Lance Henriksen, star of Aliens and The Terminator, dead at 86",
     "google-news:\"Aliens\" actor Lance Henriksen dies at 86",
     "outlet:SCMP Group",
@@ -467,6 +467,44 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-18"
+  },
+  {
+   "qid": "Q142396493",
+   "title": "2026 Reko Diq mine attack",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-21T18:32:13+00:00",
+   "headlines": [
+    "'Baseless': India rejects Pakistan's claims of intelligence role in Reko Diq attack"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:'Baseless': India rejects Pakistan's claims of intelligence role in Reko Diq attack",
+    "outlet:Bennett, Coleman & Co."
+   ],
+   "owners": [
+    "Bennett, Coleman & Co."
+   ],
+   "reports": [
+    {
+     "title": "'Baseless': India rejects Pakistan's claims of intelligence role in Reko Diq attack",
+     "url": "https://timesofindia.indiatimes.com/india/baseless-allegations-india-rejects-claims-of-intelligence-role-in-reko-diq-attack-reminds-pakistan-of-terror-links/articleshow/136931604.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-21T18:32:13+00:00"
+    }
+   ],
+   "id": "wk-Q142396493",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-04",
+   "coords": null,
+   "has_coords": true
   },
   {
    "qid": "Q1797414",
@@ -892,13 +930,33 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q5798154",
+   "title": "Daniel Betancourth",
+   "fame": 11765,
+   "views": 11765,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-20"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5798154",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
   }
  ],
  "outlets": {
-  "headlines": 753,
+  "headlines": 757,
   "feeds": 29,
   "owners": 21,
-  "matched": 32,
+  "matched": 35,
   "corroborated": 5
  },
  "emerging": [
@@ -1053,5 +1111,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 753 headlines from 29 feeds (21 owners), 32 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261220-serbia-explosion, nw-20261221-ex-president-aoun-explosion"
+ "outlet_note": "outlets: 757 headlines from 29 feeds (21 owners), 35 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261220-serbia-explosion, nw-20261221-ex-president-aoun-explosion"
 }
