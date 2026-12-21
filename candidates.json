@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T02:20:39+00:00",
+ "at": "2026-12-21T02:35:33+00:00",
  "quakes": [],
  "trending": [
   {
@@ -680,19 +680,7 @@
    "has_coords": true
   }
  ],
- "hazards": [
-  {
-   "id": "gdacs-EQ-1583419",
-   "kind": "EQ",
-   "level": "Orange",
-   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-   "country": "Turkey",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-   "published": "2026-12-19T21:57:25+00:00",
-   "lat": "38.91",
-   "lon": "43.7259"
-  }
- ],
+ "hazards": [],
  "candidates": [
   {
    "qid": "Q142645458",
@@ -736,11 +724,14 @@
    "has_coords": true
   }
  ],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f9516b033e"
+ ],
  "outlets": {
-  "headlines": 650,
+  "headlines": 646,
   "feeds": 28,
   "owners": 21,
-  "matched": 28,
+  "matched": 27,
   "corroborated": 5
  },
  "emerging": [
@@ -1109,5 +1100,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 650 headlines from 28 feeds (21 owners), 28 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261220-hezbollah-protest, nw-20261220-serbia-explosion, nw-20261220-home-cyberattack"
+ "outlet_note": "outlets: 646 headlines from 28 feeds (21 owners), 27 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261220-hezbollah-protest, nw-20261220-serbia-explosion, nw-20261220-home-cyberattack",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f950e844ce0>, 'Co"
 }
