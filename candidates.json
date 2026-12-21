@@ -1,27 +1,27 @@
 {
- "at": "2026-12-21T01:17:03+00:00",
+ "at": "2026-12-21T02:20:39+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q142839271",
    "title": "2026 Israeli protests",
-   "fame": 275000,
+   "fame": 400000,
    "views": 0,
    "traffic": 0,
-   "news": 275000,
+   "news": 400000,
    "news_at": "2026-12-20T20:53:13+00:00",
    "headlines": [
+    "Twenty-nine police injured as protests against new Israeli Government turns violent",
     "Israeli strikes on Gaza kill 11 people, including mother and daughter",
     "Investigation reveals French students sent to help Israeli army",
     "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
-    "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-    "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured"
+    "More than 60 Palestinians arrested in Israeli raids on occupied West Bank"
    ],
    "region": "world",
    "via": [
+    "google-news:Twenty-nine police injured as protests against new Israeli Government turns violent",
     "google-news:Israeli strikes on Gaza kill 11 people, including mother and daughter",
     "google-news:Investigation reveals French students sent to help Israeli army",
-    "google-news:Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
     "outlet:France Médias Monde",
     "outlet:Disney (ABC News)",
     "outlet:Al Jazeera Media Network",
@@ -81,16 +81,6 @@
      "at": "2026-12-20T18:25:29+00:00"
     },
     {
-     "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-     "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T16:17:54+00:00"
-    },
-    {
      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
      "outlet": "The Guardian",
@@ -119,6 +109,16 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-20T11:00:00+00:00"
+    },
+    {
+     "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
+     "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T07:53:06+00:00"
     }
    ],
    "id": "wk-Q142839271-2026w51",
@@ -127,6 +127,118 @@
    "date": "2026-12-20",
    "coords": null,
    "has_coords": false
+  },
+  {
+   "id": "nw-20261220-hezbollah-protest",
+   "qid": null,
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "name": "Hezbollah",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-20",
+   "news_at": "2026-12-21T02:00:16+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "NPR",
+    "Deutsche Welle",
+    "BBC",
+    "Guardian Media Group"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "Hezbollah supporters stream into Beirut for anti-government protest",
+    "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+    "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
+   ],
+   "places": [
+    "Beirut",
+    "Lebanese"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T17:57:08+00:00"
+    },
+    {
+     "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T16:23:27+00:00"
+    },
+    {
+     "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+     "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T15:40:00+00:00"
+    },
+    {
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T13:41:34+00:00"
+    },
+    {
+     "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+     "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-21T02:00:16+00:00"
+    },
+    {
+     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-20T13:01:50+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:NPR",
+    "outlet:Deutsche Welle",
+    "outlet:BBC",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "id": "nw-20261220-serbia-explosion",
@@ -138,14 +250,13 @@
    "date": "2026-12-20",
    "news_at": "2026-12-20T21:28:00+00:00",
    "owners": [
-    "BBC",
     "Independent Digital News",
     "France Médias Monde",
     "Deutsche Welle",
     "Paramount (CBS)"
    ],
-   "fame": 125000,
-   "news": 125000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -221,111 +332,10 @@
     }
    ],
    "via": [
-    "outlet:BBC",
     "outlet:Independent Digital News",
     "outlet:France Médias Monde",
     "outlet:Deutsche Welle",
     "outlet:Paramount (CBS)"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261220-hezbollah-protest",
-   "qid": null,
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "name": "Hezbollah",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T17:57:08+00:00",
-   "owners": [
-    "Disney (ABC News)",
-    "NPR",
-    "Deutsche Welle",
-    "BBC"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-    "Hezbollah supporters stream into Beirut for anti-government protest",
-    "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-    "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
-   ],
-   "places": [
-    "Beirut",
-    "Lebanese"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T17:57:08+00:00"
-    },
-    {
-     "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T16:23:27+00:00"
-    },
-    {
-     "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-     "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T15:40:00+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T13:41:34+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-20T13:01:50+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Disney (ABC News)",
-    "outlet:NPR",
-    "outlet:Deutsche Welle",
-    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
@@ -727,13 +737,125 @@
   }
  ],
  "outlets": {
-  "headlines": 645,
+  "headlines": 650,
   "feeds": 28,
   "owners": 21,
-  "matched": 34,
+  "matched": 28,
   "corroborated": 5
  },
  "emerging": [
+  {
+   "id": "nw-20261220-hezbollah-protest",
+   "qid": null,
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "name": "Hezbollah",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-20",
+   "news_at": "2026-12-21T02:00:16+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "NPR",
+    "Deutsche Welle",
+    "BBC",
+    "Guardian Media Group"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "Hezbollah supporters stream into Beirut for anti-government protest",
+    "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+    "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
+   ],
+   "places": [
+    "Beirut",
+    "Lebanese"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T17:57:08+00:00"
+    },
+    {
+     "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T16:23:27+00:00"
+    },
+    {
+     "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+     "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T15:40:00+00:00"
+    },
+    {
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T13:41:34+00:00"
+    },
+    {
+     "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+     "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-21T02:00:16+00:00"
+    },
+    {
+     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-20T13:01:50+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:NPR",
+    "outlet:Deutsche Welle",
+    "outlet:BBC",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
   {
    "id": "nw-20261220-serbia-explosion",
    "qid": null,
@@ -744,14 +866,13 @@
    "date": "2026-12-20",
    "news_at": "2026-12-20T21:28:00+00:00",
    "owners": [
-    "BBC",
     "Independent Digital News",
     "France Médias Monde",
     "Deutsche Welle",
     "Paramount (CBS)"
    ],
-   "fame": 125000,
-   "news": 125000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -827,111 +948,10 @@
     }
    ],
    "via": [
-    "outlet:BBC",
     "outlet:Independent Digital News",
     "outlet:France Médias Monde",
     "outlet:Deutsche Welle",
     "outlet:Paramount (CBS)"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261220-hezbollah-protest",
-   "qid": null,
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "name": "Hezbollah",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-20",
-   "news_at": "2026-12-20T17:57:08+00:00",
-   "owners": [
-    "Disney (ABC News)",
-    "NPR",
-    "Deutsche Welle",
-    "BBC"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-    "Hezbollah supporters stream into Beirut for anti-government protest",
-    "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-    "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
-   ],
-   "places": [
-    "Beirut",
-    "Lebanese"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T17:57:08+00:00"
-    },
-    {
-     "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T16:23:27+00:00"
-    },
-    {
-     "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-     "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T15:40:00+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-20T13:41:34+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-20T13:01:50+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Disney (ABC News)",
-    "outlet:NPR",
-    "outlet:Deutsche Welle",
-    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
@@ -1089,5 +1109,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 645 headlines from 28 feeds (21 owners), 34 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261220-serbia-explosion, nw-20261220-hezbollah-protest, nw-20261220-home-cyberattack"
+ "outlet_note": "outlets: 650 headlines from 28 feeds (21 owners), 28 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261220-hezbollah-protest, nw-20261220-serbia-explosion, nw-20261220-home-cyberattack"
 }
