@@ -1,31 +1,31 @@
 # What this channel's own numbers say
 
-Updated 2026-12-21T15:07:41+00:00. Scored Shorts (views at 24 h): 114. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
+Updated 2026-12-21T18:38:05+00:00. Scored Shorts (views at 24 h): 115. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
 
-Baseline: a typical Short has 340 views at 24 h.
+Baseline: a typical Short has 341 views at 24 h.
 Retention: a typical Short is watched 55.5% through; a group's retention is blended into its lift at 0.5.
-- category:cyclone: x1.314 ranking lift (4 Shorts, typical 508 views; 4 with retention, typically 111.7% watched)
-- kind:death: x1.223 ranking lift (77 Shorts, typical 534 views; 76 with retention, typically 54.0% watched)
-- category:death: x1.217 ranking lift (76 Shorts, typical 526 views; 75 with retention, typically 54.2% watched)
+- category:cyclone: x1.313 ranking lift (4 Shorts, typical 508 views; 4 with retention, typically 111.7% watched)
+- kind:death: x1.221 ranking lift (78 Shorts, typical 532 views; 76 with retention, typically 54.0% watched)
+- category:death: x1.214 ranking lift (77 Shorts, typical 525 views; 75 with retention, typically 54.2% watched)
 - category:attack: x0.785 ranking lift (4 Shorts, typical 128 views; 4 with retention, typically 55.7% watched)
-- kind:incident: x0.753 ranking lift (29 Shorts, typical 170 views; 29 with retention, typically 57.9% watched)
+- kind:incident: x0.752 ranking lift (29 Shorts, typical 170 views; 29 with retention, typically 57.9% watched)
 - kind:quake: x0.75 ranking lift (8 Shorts, typical 54 views; 7 with retention, typically 61.9% watched)
 - category:protest: x0.75 ranking lift (9 Shorts, typical 97 views; 9 with retention, typically 56.0% watched)
 
 | Short | published | kind | category | views now | views at 24 h |
 |---|---|---|---|---|---|
-| wk-Q312077 | 2026-12-21T11:18 | death | death | 1361 |  |
-| wk-Q465632 | 2026-12-21T08:04 | death | death | 517 |  |
-| wk-Q1451226 | 2026-12-20T16:39 | death | death | 429 |  |
+| wk-Q312077 | 2026-12-21T11:18 | death | death | 2032 |  |
+| wk-Q465632 | 2026-12-21T08:04 | death | death | 788 |  |
+| wk-Q1451226 | 2026-12-20T16:39 | death | death | 453 | 439 |
 | wk-Q2253290 | 2026-12-19T15:17 | death | death | 1012 | 928 |
-| wk-Q2121969 | 2026-12-18T04:25 | death | death | 1269 | 986 |
+| wk-Q2121969 | 2026-12-18T04:25 | death | death | 1267 | 986 |
 | wk-Q4443185 | 2026-12-17T20:30 | death | death | 1144 | 994 |
-| wk-Q70331 | 2026-12-16T03:32 | death | death | 1077 | 999 |
+| wk-Q70331 | 2026-12-16T03:32 | death | death | 1079 | 999 |
 | wk-Q3988842 | 2026-12-15T20:30 | death | death | 442 | 416 |
 | wk-Q361250 | 2026-12-14T20:30 | death | death | 217 | 178 |
 | wk-Q128529 | 2026-12-13T23:32 | death | death | 1095 | 1081 |
 | wk-Q454088 | 2026-12-13T20:30 | death | death | 1403 | 1352 |
-| wk-Q5311619 | 2026-12-12T10:32 | death | death | 1341 | 1219 |
+| wk-Q5311619 | 2026-12-12T10:32 | death | death | 1342 | 1219 |
 | wk-Q57339 | 2026-12-11T00:05 | death | death | 1388 | 1303 |
 | wk-Q4881622 | 2026-12-10T14:26 | death | death | 846 | 529 |
 | wk-Q1322669 | 2026-12-09T20:30 | death | death | 1032 | 983 |

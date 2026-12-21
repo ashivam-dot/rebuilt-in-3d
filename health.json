@@ -1,10 +1,14 @@
 {
- "at": "2026-12-21T18:07:00+00:00",
+ "at": "2026-12-21T18:38:05+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 122 units today",
-  "watch: 0 candidates (0 quakes, 10 trending), 1 hazard alerts",
-  "outlets: 748 headlines from 29 feeds (21 owners), 28 matched to articles, 3 candidates with 2+ owners, 0 nw- stories (on)",
-  "trend radar errors: [\"gdacs: 'query'\"]"
+  "learn: 115 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 78, 'lift': 1.221, 'typical_views_24h': 532, 'n_retention': 76, 'typical_view_pct': 54.0}, 'kind:incident': {'n': 29, 'lift': 0.752, 'typical_views_24h': 170, 'n_retention': 29, 'typical_view_pct': 57.9}, 'category:death': {'n': 77, 'lift':",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 123 units today",
+  "watch: 4 candidates (0 quakes, 12 trending), 1 hazard alerts",
+  "outlets: 753 headlines from 29 feeds (21 owners), 32 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261220-serbia-explosion, nw-20261221-ex-president-aoun-explosion",
+  "hold nw-20261221-ex-president-aoun-explosion: already 3 Shorts today",
+  "hold nw-20261221-ex-president-aoun-explosion: already 3 Shorts today",
+  "hold nw-20261220-serbia-explosion: already 3 Shorts today",
+  "hold nw-20261220-serbia-explosion: already 3 Shorts today"
  ]
 }
