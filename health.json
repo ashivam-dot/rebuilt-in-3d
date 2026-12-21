@@ -1,11 +1,15 @@
 {
- "at": "2026-12-21T02:35:32+00:00",
+ "at": "2026-12-21T03:04:03+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 88 units today",
-  "watch: 1 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 646 headlines from 28 feeds (21 owners), 27 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261220-hezbollah-protest, nw-20261220-serbia-explosion, nw-20261220-home-cyberattack",
-  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f9516b033e\"]",
-  "hold wk-Q142645458: outside the india window"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 89 units today",
+  "watch: 4 candidates (0 quakes, 12 trending), 1 hazard alerts",
+  "outlets: 652 headlines from 29 feeds (21 owners), 30 matched to articles, 6 candidates with 2+ owners, 5 nw- stories (on): nw-20261220-hezbollah-protest, nw-20261220-serbia-explosion, nw-20261220-home-cyberattack",
+  "ad-suitability x0.85 (attack, not breaking): nw-20261220-beirut-attack, nw-20261220-beirut-attack",
+  "skip nw-20261220-hezbollah-protest: gate: faceless: no free photo shows Hezbollah or the event itself (only 7 photos of places or things near it)",
+  "skip nw-20261220-hezbollah-protest: gate: faceless: no free photo shows Hezbollah or the event itself (only 7 photos of places or things near it)",
+  "skip nw-20261220-beirut-attack: gate: fewer than 2 independent outlets' articles about Beirut could be read",
+  "skip nw-20261220-beirut-attack: gate: fewer than 2 independent outlets' articles about Beirut could be read",
+  "nothing eligible to publish"
  ]
 }

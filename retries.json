@@ -2979,9 +2979,9 @@
   "kind": "death"
  },
  "nw-20261220-hezbollah-protest": {
-  "count": 2,
-  "reason": "gate: faceless: no free photo shows Hezbollah or the event itself (only 8 photos of places or things near it)",
-  "at": "2026-12-20T14:40:58+00:00",
+  "count": 4,
+  "reason": "gate: faceless: no free photo shows Hezbollah or the event itself (only 7 photos of places or things near it)",
+  "at": "2026-12-21T03:09:02+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"
@@ -3014,6 +3014,14 @@
   "count": 2,
   "reason": "gate: faceless: no free photo shows Eisenkot or the event itself (only 8 photos of places or things near it)",
   "at": "2026-12-20T23:22:14+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
+ },
+ "nw-20261220-beirut-attack": {
+  "count": 2,
+  "reason": "gate: fewer than 2 independent outlets' articles about Beirut could be read",
+  "at": "2026-12-21T03:09:05+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T02:35:33+00:00",
+ "at": "2026-12-21T03:04:04+00:00",
  "quakes": [],
  "trending": [
   {
@@ -438,6 +438,81 @@
    "article": null
   },
   {
+   "id": "nw-20261220-beirut-attack",
+   "qid": null,
+   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+   "name": "Beirut",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T19:32:57+00:00",
+   "owners": [
+    "SCMP Group",
+    "France Médias Monde",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
+    "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+    "Beirut shooting leaves one person dead after Hezbollah rally"
+   ],
+   "places": [],
+   "attackers": [
+    "Hezbollah"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T15:37:00+00:00"
+    },
+    {
+     "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T19:32:57+00:00"
+    },
+    {
+     "title": "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T12:44:28+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:France Médias Monde",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "id": "nw-20261220-eisenkot-protest",
    "qid": null,
    "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
@@ -511,47 +586,6 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "qid": "Q142645458",
-   "title": "2026 Kulti coal mine disaster",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-20T22:28:58+00:00",
-   "headlines": [
-    "Indian mine blast death toll rises to 50 as rescue enters final phase"
-   ],
-   "region": "india",
-   "via": [
-    "google-news:Indian mine blast death toll rises to 50 as rescue enters final phase",
-    "outlet:Al Jazeera Media Network"
-   ],
-   "owners": [
-    "Al Jazeera Media Network"
-   ],
-   "reports": [
-    {
-     "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-     "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-20T22:28:58+00:00"
-    }
-   ],
-   "id": "wk-Q142645458",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-13",
-   "coords": [
-    23.68555556,
-    86.86055556
-   ],
-   "has_coords": true
   },
   {
    "qid": "Q609762",
@@ -680,59 +714,401 @@
    "has_coords": true
   }
  ],
- "hazards": [],
+ "hazards": [
+  {
+   "id": "gdacs-EQ-1583419",
+   "kind": "EQ",
+   "level": "Orange",
+   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+   "country": "Turkey",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+   "published": "2026-12-19T21:57:25+00:00",
+   "lat": "38.91",
+   "lon": "43.7259"
+  }
+ ],
  "candidates": [
   {
-   "qid": "Q142645458",
-   "title": "2026 Kulti coal mine disaster",
-   "fame": 25000,
+   "id": "nw-20261220-hezbollah-protest",
+   "qid": null,
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "name": "Hezbollah",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-20",
+   "news_at": "2026-12-21T02:00:16+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "NPR",
+    "Deutsche Welle",
+    "BBC",
+    "Guardian Media Group"
+   ],
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-20T22:28:58+00:00",
    "headlines": [
-    "Indian mine blast death toll rises to 50 as rescue enters final phase"
+    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "Hezbollah supporters stream into Beirut for anti-government protest",
+    "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+    "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
    ],
-   "region": "india",
-   "via": [
-    "google-news:Indian mine blast death toll rises to 50 as rescue enters final phase",
-    "outlet:Al Jazeera Media Network"
+   "places": [
+    "Beirut",
+    "Lebanese"
    ],
-   "owners": [
-    "Al Jazeera Media Network"
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
    ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
    "reports": [
     {
-     "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-     "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T17:57:08+00:00"
+    },
+    {
+     "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T16:23:27+00:00"
+    },
+    {
+     "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+     "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T15:40:00+00:00"
+    },
+    {
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T13:41:34+00:00"
+    },
+    {
+     "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+     "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-21T02:00:16+00:00"
+    },
+    {
+     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-20T13:01:50+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:NPR",
+    "outlet:Deutsche Welle",
+    "outlet:BBC",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261220-hezbollah-protest",
+   "qid": null,
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "name": "Hezbollah",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-20",
+   "news_at": "2026-12-21T02:00:16+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "NPR",
+    "Deutsche Welle",
+    "BBC",
+    "Guardian Media Group"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "Hezbollah supporters stream into Beirut for anti-government protest",
+    "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+    "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
+   ],
+   "places": [
+    "Beirut",
+    "Lebanese"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T17:57:08+00:00"
+    },
+    {
+     "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T16:23:27+00:00"
+    },
+    {
+     "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+     "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T15:40:00+00:00"
+    },
+    {
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T13:41:34+00:00"
+    },
+    {
+     "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+     "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-21T02:00:16+00:00"
+    },
+    {
+     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+     "url": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-20T13:01:50+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:NPR",
+    "outlet:Deutsche Welle",
+    "outlet:BBC",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261220-beirut-attack",
+   "qid": null,
+   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+   "name": "Beirut",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T19:32:57+00:00",
+   "owners": [
+    "SCMP Group",
+    "France Médias Monde",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
+    "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+    "Beirut shooting leaves one person dead after Hezbollah rally"
+   ],
+   "places": [],
+   "attackers": [
+    "Hezbollah"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T15:37:00+00:00"
+    },
+    {
+     "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
      "outlet": "Al Jazeera",
      "outlet_hi": "अल जज़ीरा",
      "owner": "Al Jazeera Media Network",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-20T22:28:58+00:00"
+     "at": "2026-12-20T19:32:57+00:00"
+    },
+    {
+     "title": "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T12:44:28+00:00"
     }
    ],
-   "id": "wk-Q142645458",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-13",
-   "coords": [
-    23.68555556,
-    86.86055556
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:France Médias Monde",
+    "outlet:Al Jazeera Media Network"
    ],
-   "has_coords": true
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261220-beirut-attack",
+   "qid": null,
+   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+   "name": "Beirut",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T19:32:57+00:00",
+   "owners": [
+    "SCMP Group",
+    "France Médias Monde",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
+    "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+    "Beirut shooting leaves one person dead after Hezbollah rally"
+   ],
+   "places": [],
+   "attackers": [
+    "Hezbollah"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T15:37:00+00:00"
+    },
+    {
+     "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T19:32:57+00:00"
+    },
+    {
+     "title": "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T12:44:28+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:France Médias Monde",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f9516b033e"
- ],
  "outlets": {
-  "headlines": 646,
-  "feeds": 28,
+  "headlines": 652,
+  "feeds": 29,
   "owners": 21,
-  "matched": 27,
-  "corroborated": 5
+  "matched": 30,
+  "corroborated": 6
  },
  "emerging": [
   {
@@ -1025,6 +1401,81 @@
    "article": null
   },
   {
+   "id": "nw-20261220-beirut-attack",
+   "qid": null,
+   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+   "name": "Beirut",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-20",
+   "news_at": "2026-12-20T19:32:57+00:00",
+   "owners": [
+    "SCMP Group",
+    "France Médias Monde",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
+    "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+    "Beirut shooting leaves one person dead after Hezbollah rally"
+   ],
+   "places": [],
+   "attackers": [
+    "Hezbollah"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-20T15:37:00+00:00"
+    },
+    {
+     "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T19:32:57+00:00"
+    },
+    {
+     "title": "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-20T12:44:28+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:France Médias Monde",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "id": "nw-20261220-eisenkot-protest",
    "qid": null,
    "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
@@ -1100,6 +1551,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 646 headlines from 28 feeds (21 owners), 27 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261220-hezbollah-protest, nw-20261220-serbia-explosion, nw-20261220-home-cyberattack",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f950e844ce0>, 'Co"
+ "outlet_note": "outlets: 652 headlines from 29 feeds (21 owners), 30 matched to articles, 6 candidates with 2+ owners, 5 nw- stories (on): nw-20261220-hezbollah-protest, nw-20261220-serbia-explosion, nw-20261220-home-cyberattack"
 }
