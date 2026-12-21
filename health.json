@@ -1,11 +1,12 @@
 {
- "at": "2026-12-21T05:05:53+00:00",
+ "at": "2026-12-21T05:35:08+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 93 units today",
-  "watch: 1 candidates (0 quakes, 11 trending), 1 hazard alerts",
-  "outlets: 651 headlines from 28 feeds (21 owners), 31 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261220-hezbollah-protest, nw-20261220-serbia-explosion, nw-20261220-beirut-attack",
-  "trend radar errors: [\"gdacs: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\"]",
+  "learn: 114 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 77, 'lift': 1.223, 'typical_views_24h': 534, 'n_retention': 76, 'typical_view_pct': 54.0}, 'kind:incident': {'n': 29, 'lift': 0.753, 'typical_views_24h': 170, 'n_retention': 29, 'typical_view_pct': 57.9}, 'category:death': {'n': 76, 'lift':",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 94 units today",
+  "watch: 1 candidates (0 quakes, 11 trending), 0 hazard alerts",
+  "outlets: 649 headlines from 28 feeds (21 owners), 25 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261220-hezbollah-protest, nw-20261220-serbia-explosion, nw-20261220-beirut-attack",
+  "trend radar errors: [\"wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 0.5 h ago, 136 people)\", \"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fb44a9ec6e\"]",
   "hold wk-Q465632: outside the world window"
  ]
 }
