@@ -1,12 +1,19 @@
 {
- "at": "2026-12-21T09:50:03+00:00",
+ "at": "2026-12-21T10:19:34+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 56 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 57 units today",
   "watch: 2 candidates (0 quakes, 10 trending), 1 hazard alerts",
-  "outlets: 670 headlines from 29 feeds (21 owners), 44 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261220-hezbollah-protest",
-  "trend radar errors: ['wikidata recent deaths: HTTP 502 (used the list from 1.0 h ago, 140 people)']",
-  "hold wk-Q142839271-2026w52: last Short went out 1.8 h ago",
-  "hold wk-Q312077: last Short went out 1.8 h ago"
- ]
+  "outlets: 673 headlines from 29 feeds (21 owners), 45 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261220-hezbollah-protest",
+  "trend radar errors: [\"wikidata recent deaths: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=65) (used the list from 1.5 h ago, 140 people)\"]",
+  "skip wk-Q142839271-2026w52: gate: only 2 usable photos of 2026 Israeli protests on Wikimedia Commons (want 4)",
+  "published wk-Q312077: https://www.youtube.com/shorts/QVY5SY8kJyM"
+ ],
+ "published": {
+  "video_id": "QVY5SY8kJyM",
+  "url": "https://www.youtube.com/shorts/QVY5SY8kJyM",
+  "title": "Lance Henriksen, 'Aliens' Actor, Dies at 86",
+  "privacy": "public",
+  "synthetic_declared": true
+ }
 }
