@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T22:08:04+00:00",
+ "at": "2026-12-21T22:38:07+00:00",
  "quakes": [],
  "trending": [
   {
@@ -11,14 +11,14 @@
    "news": 350000,
    "news_at": "2026-12-21T21:42:00+00:00",
    "headlines": [
-    "Frankie Valli's cause of death revealed",
+    "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
     "Four Seasons singer Frankie Valli dies aged 92",
     "Frankie Valli, Four Seasons frontman, dies at 92",
     "Frankie Valli, lead singer of the Four Seasons, dies at 92"
    ],
    "region": "world",
    "via": [
-    "google-news:Frankie Valli's cause of death revealed",
+    "google-news:Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
     "google-news:Four Seasons singer Frankie Valli dies aged 92",
     "google-news:Frankie Valli, Four Seasons frontman, dies at 92",
     "outlet:Paramount (CBS)",
@@ -98,6 +98,70 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-20"
+  },
+  {
+   "qid": null,
+   "title": "2026 Ecuador floods",
+   "fame": 175000,
+   "views": 0,
+   "traffic": 0,
+   "news": 175000,
+   "news_at": "2026-12-21T13:06:11+00:00",
+   "headlines": [
+    "Death toll rises to 19 in Ecuador floods linked to El Nino",
+    "Deadly flooding in Ecuador",
+    "Deadly flash floods leave a trail of destruction in Ecuador"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Death toll rises to 19 in Ecuador floods linked to El Nino",
+    "google-news:Deadly flooding in Ecuador",
+    "google-news:Deadly flash floods leave a trail of destruction in Ecuador",
+    "outlet:France Médias Monde",
+    "outlet:Euronews"
+   ],
+   "owners": [
+    "France Médias Monde",
+    "Euronews"
+   ],
+   "reports": [
+    {
+     "title": "Deadly flooding in Ecuador",
+     "url": "https://www.france24.com/en/deadly-flooding-in-ecuador",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-21T13:06:11+00:00"
+    },
+    {
+     "title": "Deadly flash floods leave a trail of destruction in Ecuador",
+     "url": "https://www.euronews.com/video/2026/12/21/deadly-flash-floods-leave-a-trail-of-destruction-in-ecuador",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-21T09:45:57+00:00"
+    },
+    {
+     "title": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
+     "url": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-21T05:31:37+00:00"
+    }
+   ],
+   "id": "wp-2026_Ecuador_floods",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-21",
+   "coords": null,
+   "has_coords": false
   },
   {
    "qid": "Q609762",
@@ -417,8 +481,84 @@
    "has_coords": true
   }
  ],
- "hazards": [],
+ "hazards": [
+  {
+   "id": "gdacs-EQ-1583419",
+   "kind": "EQ",
+   "level": "Orange",
+   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+   "country": "Turkey",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+   "published": "2026-12-19T21:57:25+00:00",
+   "lat": "38.91",
+   "lon": "43.7259"
+  }
+ ],
  "candidates": [
+  {
+   "qid": null,
+   "title": "2026 Ecuador floods",
+   "fame": 175000,
+   "views": 0,
+   "traffic": 0,
+   "news": 175000,
+   "news_at": "2026-12-21T13:06:11+00:00",
+   "headlines": [
+    "Death toll rises to 19 in Ecuador floods linked to El Nino",
+    "Deadly flooding in Ecuador",
+    "Deadly flash floods leave a trail of destruction in Ecuador"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Death toll rises to 19 in Ecuador floods linked to El Nino",
+    "google-news:Deadly flooding in Ecuador",
+    "google-news:Deadly flash floods leave a trail of destruction in Ecuador",
+    "outlet:France Médias Monde",
+    "outlet:Euronews"
+   ],
+   "owners": [
+    "France Médias Monde",
+    "Euronews"
+   ],
+   "reports": [
+    {
+     "title": "Deadly flooding in Ecuador",
+     "url": "https://www.france24.com/en/deadly-flooding-in-ecuador",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-21T13:06:11+00:00"
+    },
+    {
+     "title": "Deadly flash floods leave a trail of destruction in Ecuador",
+     "url": "https://www.euronews.com/video/2026/12/21/deadly-flash-floods-leave-a-trail-of-destruction-in-ecuador",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-21T09:45:57+00:00"
+    },
+    {
+     "title": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
+     "url": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-21T05:31:37+00:00"
+    }
+   ],
+   "id": "wp-2026_Ecuador_floods",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-21",
+   "coords": null,
+   "has_coords": false
+  },
   {
    "qid": "Q5798154",
    "title": "Daniel Betancourth",
@@ -440,17 +580,13 @@
    "date": "2026-12-19"
   }
  ],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f59d75edaf"
- ],
  "outlets": {
   "headlines": 769,
   "feeds": 29,
   "owners": 21,
-  "matched": 51,
-  "corroborated": 3
+  "matched": 55,
+  "corroborated": 4
  },
  "emerging": [],
- "outlet_note": "outlets: 769 headlines from 29 feeds (21 owners), 51 matched to articles, 3 candidates with 2+ owners, 0 nw- stories (on)",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f59c4b044a0>, 'Co"
+ "outlet_note": "outlets: 769 headlines from 29 feeds (21 owners), 55 matched to articles, 4 candidates with 2+ owners, 0 nw- stories (on)"
 }
