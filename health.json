@@ -1,12 +1,11 @@
 {
- "at": "2026-12-21T19:07:59+00:00",
+ "at": "2026-12-21T19:39:39+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 124 units today",
-  "watch: 5 candidates (0 quakes, 13 trending), 1 hazard alerts",
-  "outlets: 757 headlines from 29 feeds (21 owners), 35 matched to articles, 5 candidates with 2+ owners, 2 nw- stories (on): nw-20261220-serbia-explosion, nw-20261221-ex-president-aoun-explosion",
-  "hold nw-20261221-ex-president-aoun-explosion: already 3 Shorts today",
-  "hold nw-20261221-ex-president-aoun-explosion: already 3 Shorts today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 125 units today",
+  "watch: 3 candidates (0 quakes, 12 trending), 1 hazard alerts",
+  "outlets: 743 headlines from 28 feeds (20 owners), 34 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261220-serbia-explosion",
+  "trend radar errors: ['outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss']",
   "hold nw-20261220-serbia-explosion: already 3 Shorts today",
   "hold nw-20261220-serbia-explosion: already 3 Shorts today",
   "hold wk-Q5798154: already 3 Shorts today"
