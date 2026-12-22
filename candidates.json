@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T12:25:05+00:00",
+ "at": "2026-12-22T12:56:08+00:00",
  "quakes": [],
  "trending": [
   {
@@ -126,30 +126,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-17"
-  },
-  {
-   "qid": "Q142396493",
-   "title": "2026 Reko Diq mine attack",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-21T11:03:56+00:00",
-   "headlines": [
-    "Barrick invokes force majeure at Pakistan mine after militant attack"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Barrick invokes force majeure at Pakistan mine after militant attack"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142396493",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-04",
-   "coords": null,
-   "has_coords": true
   },
   {
    "id": "nw-20261222-kuwait-strike",
@@ -462,59 +438,27 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-14"
-  },
-  {
-   "qid": "Q5798154",
-   "title": "Daniel Betancourth",
-   "fame": 100,
-   "views": 0,
-   "traffic": 100,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-US:adamari lópez"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q5798154",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-19"
   }
  ],
- "hazards": [],
- "candidates": [
+ "hazards": [
   {
-   "qid": "Q5798154",
-   "title": "Daniel Betancourth",
-   "fame": 100,
-   "views": 0,
-   "traffic": 100,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-US:adamari lópez"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q5798154",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-19"
+   "id": "gdacs-EQ-1583419",
+   "kind": "EQ",
+   "level": "Orange",
+   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+   "country": "Turkey",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+   "published": "2026-12-19T21:57:25+00:00",
+   "lat": "38.91",
+   "lon": "43.7259"
   }
  ],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f890710ab7"
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 761,
+  "headlines": 759,
   "feeds": 30,
   "owners": 21,
-  "matched": 38,
+  "matched": 40,
   "corroborated": 4
  },
  "emerging": [
@@ -610,6 +554,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 761 headlines from 30 feeds (21 owners), 38 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f88fe4304d0>, 'Co"
+ "outlet_note": "outlets: 759 headlines from 30 feeds (21 owners), 40 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike"
 }
