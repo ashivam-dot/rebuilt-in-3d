@@ -1,18 +1,16 @@
 {
- "at": "2026-12-22T04:55:17+00:00",
+ "at": "2026-12-22T05:25:19+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q465632",
    "title": "Frankie Valli",
-   "fame": 958832,
+   "fame": 709032,
    "views": 633832,
-   "traffic": 0,
-   "news": 325000,
+   "traffic": 200,
+   "news": 75000,
    "news_at": "2026-12-22T00:48:31+00:00",
    "headlines": [
-    "Four Seasons frontman Frankie Valli’s cause of death revealed",
-    "Frankie Valli, Jersey boy and Four Seasons star, dies aged 92",
     "Frankie Valli, Four Seasons frontman, dies at 92",
     "Four Seasons singer Frankie Valli dies aged 92",
     "Frankie Valli, lead singer of the Four Seasons, dies at 92"
@@ -20,9 +18,10 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-21",
-    "google-news:Four Seasons frontman Frankie Valli’s cause of death revealed",
-    "google-news:Frankie Valli, Jersey boy and Four Seasons star, dies aged 92",
+    "google-trends-GB:kansas city chiefs",
     "google-news:Frankie Valli, Four Seasons frontman, dies at 92",
+    "google-news:Four Seasons singer Frankie Valli dies aged 92",
+    "google-news:Frankie Valli, lead singer of the Four Seasons, dies at 92",
     "outlet:Paramount (CBS)",
     "outlet:BBC",
     "outlet:Deutsche Welle"
@@ -507,11 +506,18 @@
   }
  ],
  "candidates": [],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 772,
+  "headlines": 768,
   "feeds": 30,
   "owners": 21,
-  "matched": 31,
+  "matched": 28,
   "corroborated": 4
  },
  "emerging": [
@@ -606,5 +612,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 772 headlines from 30 feeds (21 owners), 31 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike"
+ "outlet_note": "outlets: 768 headlines from 30 feeds (21 owners), 28 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike"
 }
