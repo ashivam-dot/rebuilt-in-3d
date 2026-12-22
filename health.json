@@ -1,9 +1,15 @@
 {
- "at": "2026-12-22T03:08:12+00:00",
+ "at": "2026-12-22T03:39:12+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 192 units today",
-  "watch: 0 candidates (0 quakes, 11 trending), 1 hazard alerts",
-  "outlets: 773 headlines from 30 feeds (21 owners), 42 matched to articles, 3 candidates with 2+ owners, 0 nw- stories (on)"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 193 units today",
+  "watch: 4 candidates (0 quakes, 13 trending), 1 hazard alerts",
+  "outlets: 777 headlines from 30 feeds (21 owners), 39 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike",
+  "ad-suitability x0.85 (attack, not breaking): nw-20261222-kuwait-strike, nw-20261222-kuwait-strike",
+  "skip nw-20261222-kuwait-strike: gate: faceless: no free photo shows Kuwait or the event itself (only 0 photos of places or things near it)",
+  "skip nw-20261222-kuwait-strike: gate: faceless: no free photo shows Kuwait or the event itself (only 0 photos of places or things near it)",
+  "skip wk-Q2546222: gate: no photo on Wikimedia Commons shows Ian Ure's face (a tribute needs one)",
+  "skip wk-Q12408700: gate: only 1 usable photos of Lirit Balaban on Wikimedia Commons (want 4)",
+  "nothing eligible to publish"
  ]
 }

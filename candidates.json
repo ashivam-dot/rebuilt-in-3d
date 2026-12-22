@@ -1,12 +1,12 @@
 {
- "at": "2026-12-22T03:08:13+00:00",
+ "at": "2026-12-22T03:39:13+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q465632",
    "title": "Frankie Valli",
-   "fame": 325000,
-   "views": 0,
+   "fame": 958832,
+   "views": 633832,
    "traffic": 0,
    "news": 325000,
    "news_at": "2026-12-22T00:48:31+00:00",
@@ -19,6 +19,7 @@
    ],
    "region": "world",
    "via": [
+    "wikipedia-top-2026-12-21",
     "google-news:Four Seasons frontman Frankie Valli’s cause of death revealed",
     "google-news:Frankie Valli, Jersey boy and Four Seasons star, dies aged 92",
     "google-news:Frankie Valli, Four Seasons frontman, dies at 92",
@@ -89,30 +90,10 @@
    "date": "2026-12-20"
   },
   {
-   "qid": "Q609762",
-   "title": "Antti Niemi (ice hockey)",
-   "fame": 159268,
-   "views": 159268,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-20"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q609762",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-19"
-  },
-  {
    "qid": "Q312077",
    "title": "Lance Henriksen",
-   "fame": 125000,
-   "views": 0,
+   "fame": 448468,
+   "views": 323468,
    "traffic": 0,
    "news": 125000,
    "news_at": "2026-12-21T20:58:52+00:00",
@@ -125,6 +106,7 @@
    ],
    "region": "world",
    "via": [
+    "wikipedia-top-2026-12-21",
     "google-news:Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
     "google-news:Lance Henriksen, star of Aliens and The Terminator, dead at 86",
     "google-news:\"Aliens\" actor Lance Henriksen dies at 86",
@@ -201,8 +183,8 @@
   {
    "qid": "Q571707",
    "title": "Mohamed Mounir",
-   "fame": 100000,
-   "views": 0,
+   "fame": 127690,
+   "views": 27690,
    "traffic": 0,
    "news": 100000,
    "news_at": "2026-12-21T20:50:13+00:00",
@@ -214,6 +196,7 @@
    ],
    "region": "world",
    "via": [
+    "wikipedia-top-2026-12-21",
     "google-news:Egyptian music legend Mohamed Mounir dies at 72",
     "google-news:King of Egyptian pop Mohamed Mounir dies aged 72",
     "google-news:Renowned Egyptian singer Mohamed Mounir dies at 72",
@@ -276,24 +259,114 @@
    "date": "2026-12-21"
   },
   {
-   "qid": "Q232845",
-   "title": "Geneviève Bujold",
-   "fame": 34018,
-   "views": 34018,
+   "id": "nw-20261222-kuwait-strike",
+   "qid": null,
+   "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
+   "name": "Kuwait",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-22",
+   "news_at": "2026-12-22T03:13:26+00:00",
+   "owners": [
+    "Fox Corporation",
+    "NDTV",
+    "Bennett, Coleman & Co.",
+    "SCMP Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+    "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military",
+    "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base",
+    "Kuwait responds to missile and drone attack as Iran targets US Patriot system"
+   ],
+   "places": [
+    "Patriot",
+    "claims",
+    "base"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-22T03:13:26+00:00"
+    },
+    {
+     "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+     "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-22T00:18:08+00:00"
+    },
+    {
+     "title": "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-missile-strike-on-us-linked-patriot-defence-system-at-kuwait-air-base/articleshow/136936372.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-22T01:45:13+00:00"
+    },
+    {
+     "title": "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military",
+     "url": "https://www.ndtv.com/world-news/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-military-12496793#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-22T00:25:15+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Fox Corporation",
+    "outlet:NDTV",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:SCMP Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "qid": "Q609762",
+   "title": "Antti Niemi (ice hockey)",
+   "fame": 65759,
+   "views": 65759,
    "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-20"
+    "wikipedia-top-2026-12-21"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q232845",
+   "id": "wk-Q609762",
    "kind": "death",
    "category": "death",
-   "date": "2026-12-18"
+   "date": "2026-12-19"
   },
   {
    "qid": "Q142396493",
@@ -334,17 +407,37 @@
    "has_coords": true
   },
   {
-   "qid": "Q1797414",
-   "title": "Raoni Metuktire",
-   "fame": 15113,
-   "views": 15113,
+   "qid": "Q232845",
+   "title": "Geneviève Bujold",
+   "fame": 16594,
+   "views": 16594,
    "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-20"
+    "wikipedia-top-2026-12-21"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q232845",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-18"
+  },
+  {
+   "qid": "Q1797414",
+   "title": "Raoni Metuktire",
+   "fame": 15107,
+   "views": 15107,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-21"
    ],
    "owners": [],
    "reports": [],
@@ -354,37 +447,17 @@
    "date": "2026-12-14"
   },
   {
-   "qid": "Q454088",
-   "title": "Lee Majors",
-   "fame": 14240,
-   "views": 14240,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-20"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q454088",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-12"
-  },
-  {
    "qid": "Q142511293",
    "title": "2026 Barič explosions",
-   "fame": 12570,
-   "views": 12570,
+   "fame": 11072,
+   "views": 11072,
    "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-20"
+    "wikipedia-top-2026-12-21"
    ],
    "owners": [],
    "reports": [],
@@ -399,21 +472,41 @@
    "has_coords": true
   },
   {
-   "qid": "Q5798154",
-   "title": "Daniel Betancourth",
-   "fame": 11765,
-   "views": 11765,
+   "qid": "Q454088",
+   "title": "Lee Majors",
+   "fame": 10385,
+   "views": 10385,
    "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-20"
+    "wikipedia-top-2026-12-21"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q5798154",
+   "id": "wk-Q454088",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-12"
+  },
+  {
+   "qid": "Q2546222",
+   "title": "Ian Ure",
+   "fame": 9368,
+   "views": 9368,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-21"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q2546222",
    "kind": "death",
    "category": "death",
    "date": "2026-12-19"
@@ -421,15 +514,15 @@
   {
    "qid": "Q142495178",
    "title": "2026 Milwaukee mosque shooting",
-   "fame": 10005,
-   "views": 10005,
+   "fame": 9335,
+   "views": 9335,
    "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-20"
+    "wikipedia-top-2026-12-21"
    ],
    "owners": [],
    "reports": [],
@@ -442,6 +535,26 @@
     -87.95
    ],
    "has_coords": true
+  },
+  {
+   "qid": "Q12408700",
+   "title": "Lirit Balaban",
+   "fame": 8444,
+   "views": 8444,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-21"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q12408700",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-14"
   }
  ],
  "hazards": [
@@ -457,14 +570,326 @@
    "lon": "43.7259"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261222-kuwait-strike",
+   "qid": null,
+   "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
+   "name": "Kuwait",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-22",
+   "news_at": "2026-12-22T03:13:26+00:00",
+   "owners": [
+    "Fox Corporation",
+    "NDTV",
+    "Bennett, Coleman & Co.",
+    "SCMP Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+    "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military",
+    "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base",
+    "Kuwait responds to missile and drone attack as Iran targets US Patriot system"
+   ],
+   "places": [
+    "Patriot",
+    "claims",
+    "base"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-22T03:13:26+00:00"
+    },
+    {
+     "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+     "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-22T00:18:08+00:00"
+    },
+    {
+     "title": "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-missile-strike-on-us-linked-patriot-defence-system-at-kuwait-air-base/articleshow/136936372.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-22T01:45:13+00:00"
+    },
+    {
+     "title": "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military",
+     "url": "https://www.ndtv.com/world-news/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-military-12496793#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-22T00:25:15+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Fox Corporation",
+    "outlet:NDTV",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:SCMP Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261222-kuwait-strike",
+   "qid": null,
+   "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
+   "name": "Kuwait",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-22",
+   "news_at": "2026-12-22T03:13:26+00:00",
+   "owners": [
+    "Fox Corporation",
+    "NDTV",
+    "Bennett, Coleman & Co.",
+    "SCMP Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+    "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military",
+    "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base",
+    "Kuwait responds to missile and drone attack as Iran targets US Patriot system"
+   ],
+   "places": [
+    "Patriot",
+    "claims",
+    "base"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-22T03:13:26+00:00"
+    },
+    {
+     "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+     "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-22T00:18:08+00:00"
+    },
+    {
+     "title": "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-missile-strike-on-us-linked-patriot-defence-system-at-kuwait-air-base/articleshow/136936372.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-22T01:45:13+00:00"
+    },
+    {
+     "title": "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military",
+     "url": "https://www.ndtv.com/world-news/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-military-12496793#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-22T00:25:15+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Fox Corporation",
+    "outlet:NDTV",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:SCMP Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "qid": "Q2546222",
+   "title": "Ian Ure",
+   "fame": 9368,
+   "views": 9368,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-21"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q2546222",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q12408700",
+   "title": "Lirit Balaban",
+   "fame": 8444,
+   "views": 8444,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-21"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q12408700",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-14"
+  }
+ ],
  "outlets": {
-  "headlines": 773,
+  "headlines": 777,
   "feeds": 30,
   "owners": 21,
-  "matched": 42,
-  "corroborated": 3
+  "matched": 39,
+  "corroborated": 4
  },
- "emerging": [],
- "outlet_note": "outlets: 773 headlines from 30 feeds (21 owners), 42 matched to articles, 3 candidates with 2+ owners, 0 nw- stories (on)"
+ "emerging": [
+  {
+   "id": "nw-20261222-kuwait-strike",
+   "qid": null,
+   "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
+   "name": "Kuwait",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-22",
+   "news_at": "2026-12-22T03:13:26+00:00",
+   "owners": [
+    "Fox Corporation",
+    "NDTV",
+    "Bennett, Coleman & Co.",
+    "SCMP Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+    "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military",
+    "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base",
+    "Kuwait responds to missile and drone attack as Iran targets US Patriot system"
+   ],
+   "places": [
+    "Patriot",
+    "claims",
+    "base"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-22T03:13:26+00:00"
+    },
+    {
+     "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+     "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-22T00:18:08+00:00"
+    },
+    {
+     "title": "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-missile-strike-on-us-linked-patriot-defence-system-at-kuwait-air-base/articleshow/136936372.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-22T01:45:13+00:00"
+    },
+    {
+     "title": "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military",
+     "url": "https://www.ndtv.com/world-news/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-military-12496793#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-22T00:25:15+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Fox Corporation",
+    "outlet:NDTV",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:SCMP Group"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 777 headlines from 30 feeds (21 owners), 39 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike"
 }
