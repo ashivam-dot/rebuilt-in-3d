@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T06:23:13+00:00",
+ "at": "2026-12-22T06:53:28+00:00",
  "quakes": [],
  "trending": [
   {
@@ -479,19 +479,7 @@
    "date": "2026-12-14"
   }
  ],
- "hazards": [
-  {
-   "id": "gdacs-EQ-1583419",
-   "kind": "EQ",
-   "level": "Orange",
-   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-   "country": "Turkey",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-   "published": "2026-12-19T21:57:25+00:00",
-   "lat": "38.91",
-   "lon": "43.7259"
-  }
- ],
+ "hazards": [],
  "candidates": [
   {
    "id": "nw-20261222-patriot-strike",
@@ -644,13 +632,36 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q12408700",
+   "title": "Lirit Balaban",
+   "fame": 8444,
+   "views": 8444,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-21"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q12408700",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-14"
   }
  ],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f68e53fd5e"
+ ],
  "outlets": {
-  "headlines": 769,
+  "headlines": 771,
   "feeds": 30,
   "owners": 21,
-  "matched": 26,
+  "matched": 29,
   "corroborated": 4
  },
  "emerging": [
@@ -731,5 +742,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 769 headlines from 30 feeds (21 owners), 26 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-patriot-strike"
+ "outlet_note": "outlets: 771 headlines from 30 feeds (21 owners), 29 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-patriot-strike",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f68e23a8590>, 'Co"
 }
