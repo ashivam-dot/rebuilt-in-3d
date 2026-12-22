@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T13:58:01+00:00",
+ "at": "2026-12-22T14:25:38+00:00",
  "quakes": [],
  "trending": [
   {
@@ -138,24 +138,21 @@
    "owners": [
     "Fox Corporation",
     "SCMP Group",
-    "Al Jazeera Media Network",
     "Independent Digital News",
     "Euronews"
    ],
-   "fame": 125000,
-   "news": 125000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
     "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
-    "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
     "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians",
     "Drone strike in Iraq kills at least four as Iran hits Kuwait base"
    ],
    "places": [
-    "Patriot",
-    "IRGC"
+    "Patriot"
    ],
    "attackers": [
     "Iran"
@@ -190,16 +187,6 @@
      "at": "2026-12-22T08:35:09+00:00"
     },
     {
-     "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-22T08:14:20+00:00"
-    },
-    {
      "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
      "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
      "outlet": "South China Morning Post",
@@ -223,7 +210,6 @@
    "via": [
     "outlet:Fox Corporation",
     "outlet:SCMP Group",
-    "outlet:Al Jazeera Media Network",
     "outlet:Independent Digital News",
     "outlet:Euronews"
    ],
@@ -467,86 +453,6 @@
  ],
  "candidates": [
   {
-   "qid": "Q1068511",
-   "title": "Chavalit Yongchaiyudh",
-   "fame": 5254,
-   "views": 5254,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1068511",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-21"
-  },
-  {
-   "qid": "Q14733417",
-   "title": "Socorro Ramos",
-   "fame": 5099,
-   "views": 5099,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q14733417",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-20"
-  },
-  {
-   "qid": "Q345558",
-   "title": "Psarantonis",
-   "fame": 5090,
-   "views": 5090,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q345558",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-20"
-  },
-  {
-   "qid": "Q1162333",
-   "title": "Daniel R. Jenky",
-   "fame": 2820,
-   "views": 2820,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1162333",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-20"
-  },
-  {
    "qid": "Q630738",
    "title": "Carlo Scognamiglio",
    "fame": 1696,
@@ -707,6 +613,26 @@
    "date": "2026-12-19"
   },
   {
+   "qid": "Q3159754",
+   "title": "Jacques Peyrat",
+   "fame": 1466,
+   "views": 1466,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3159754",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
    "qid": "Q4532735",
    "title": "Avigdor Eskin",
    "fame": 2167,
@@ -807,6 +733,26 @@
    "date": "2026-12-18"
   },
   {
+   "qid": "Q5359054",
+   "title": "Elena Langer",
+   "fame": 2323,
+   "views": 2323,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5359054",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-18"
+  },
+  {
    "qid": "Q4726884",
    "title": "Alireza Marandi",
    "fame": 3076,
@@ -868,10 +814,10 @@
   }
  ],
  "outlets": {
-  "headlines": 773,
+  "headlines": 779,
   "feeds": 30,
   "owners": 21,
-  "matched": 36,
+  "matched": 32,
   "corroborated": 4
  },
  "emerging": [
@@ -887,24 +833,21 @@
    "owners": [
     "Fox Corporation",
     "SCMP Group",
-    "Al Jazeera Media Network",
     "Independent Digital News",
     "Euronews"
    ],
-   "fame": 125000,
-   "news": 125000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
     "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
-    "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
     "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians",
     "Drone strike in Iraq kills at least four as Iran hits Kuwait base"
    ],
    "places": [
-    "Patriot",
-    "IRGC"
+    "Patriot"
    ],
    "attackers": [
     "Iran"
@@ -939,16 +882,6 @@
      "at": "2026-12-22T08:35:09+00:00"
     },
     {
-     "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-22T08:14:20+00:00"
-    },
-    {
      "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
      "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
      "outlet": "South China Morning Post",
@@ -972,7 +905,6 @@
    "via": [
     "outlet:Fox Corporation",
     "outlet:SCMP Group",
-    "outlet:Al Jazeera Media Network",
     "outlet:Independent Digital News",
     "outlet:Euronews"
    ],
@@ -980,6 +912,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 773 headlines from 30 feeds (21 owners), 36 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike",
- "quiet_note": "quiet day (no Short yet today): 20 tribute candidates: William Sheller, Chavalit Yongchaiyudh, Socorro Ramos, Psarantonis"
+ "outlet_note": "outlets: 779 headlines from 30 feeds (21 owners), 32 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike",
+ "quiet_note": "quiet day (no Short yet today): 18 tribute candidates: William Sheller, Nagen Saikia, Alireza Marandi, Solomon H. Snyder"
 }
