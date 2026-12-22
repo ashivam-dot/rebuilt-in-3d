@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T09:24:59+00:00",
+ "at": "2026-12-22T09:54:33+00:00",
  "quakes": [],
  "trending": [
   {
@@ -78,29 +78,25 @@
   {
    "qid": "Q312077",
    "title": "Lance Henriksen",
-   "fame": 398468,
+   "fame": 373468,
    "views": 323468,
    "traffic": 0,
-   "news": 75000,
+   "news": 50000,
    "news_at": "2026-12-21T15:51:55+00:00",
    "headlines": [
     "\"Aliens\" actor Lance Henriksen dies at 86",
-    "Aliens and Terminator actor Lance Henriksen dies at 86",
     "Lance Henriksen: a life in pictures"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-21",
     "google-news:\"Aliens\" actor Lance Henriksen dies at 86",
-    "google-news:Aliens and Terminator actor Lance Henriksen dies at 86",
     "google-news:Lance Henriksen: a life in pictures",
     "outlet:Paramount (CBS)",
-    "outlet:BBC",
     "outlet:Guardian Media Group"
    ],
    "owners": [
     "Paramount (CBS)",
-    "BBC",
     "Guardian Media Group"
    ],
    "reports": [
@@ -113,16 +109,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-21T15:51:55+00:00"
-    },
-    {
-     "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-     "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-21T13:01:36+00:00"
     },
     {
      "title": "Lance Henriksen: a life in pictures",
@@ -505,11 +491,14 @@
   }
  ],
  "candidates": [],
+ "trend_errors": [
+  "gdacs: 'query'"
+ ],
  "outlets": {
-  "headlines": 757,
+  "headlines": 756,
   "feeds": 30,
   "owners": 21,
-  "matched": 35,
+  "matched": 30,
   "corroborated": 4
  },
  "emerging": [
@@ -605,5 +594,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 757 headlines from 30 feeds (21 owners), 35 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike"
+ "outlet_note": "outlets: 756 headlines from 30 feeds (21 owners), 30 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike"
 }
