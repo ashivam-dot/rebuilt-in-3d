@@ -1,24 +1,22 @@
 {
- "at": "2026-12-22T15:59:00+00:00",
+ "at": "2026-12-22T16:32:54+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q465632",
    "title": "Frankie Valli",
-   "fame": 808832,
+   "fame": 683832,
    "views": 633832,
    "traffic": 0,
-   "news": 175000,
+   "news": 50000,
    "news_at": "2026-12-22T00:48:00+00:00",
    "headlines": [
-    "Four Seasons frontman Frankie Valli’s cause of death revealed",
     "Frankie Valli, Four Seasons frontman, dies at 92",
     "When Frankie Valli was awarded a star on Hollywood Walk of Fame"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-21",
-    "google-news:Four Seasons frontman Frankie Valli’s cause of death revealed",
     "google-news:Frankie Valli, Four Seasons frontman, dies at 92",
     "google-news:When Frankie Valli was awarded a star on Hollywood Walk of Fame",
     "outlet:Paramount (CBS)",
@@ -72,24 +70,34 @@
    "views": 323468,
    "traffic": 0,
    "news": 50000,
-   "news_at": "2026-12-21T15:51:55+00:00",
+   "news_at": "2026-12-22T15:49:56+00:00",
    "headlines": [
-    "\"Aliens\" actor Lance Henriksen dies at 86",
-    "Lance Henriksen: a life in pictures"
+    "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+    "\"Aliens\" actor Lance Henriksen dies at 86"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-21",
+    "google-news:James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
     "google-news:\"Aliens\" actor Lance Henriksen dies at 86",
-    "google-news:Lance Henriksen: a life in pictures",
-    "outlet:Paramount (CBS)",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:Paramount (CBS)"
    ],
    "owners": [
-    "Paramount (CBS)",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "Paramount (CBS)"
    ],
    "reports": [
+    {
+     "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+     "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-22T15:49:56+00:00"
+    },
     {
      "title": "\"Aliens\" actor Lance Henriksen dies at 86",
      "url": "https://www.cbsnews.com/news/lance-henriksen-aliens-millenium-dies-86/",
@@ -443,6 +451,26 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-14"
+  },
+  {
+   "qid": "Q11997026",
+   "title": "Ralphe Armstrong",
+   "fame": 1000,
+   "views": 0,
+   "traffic": 1000,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "google-trends-US:ralphe armstrong"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q11997026",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
   }
  ],
  "hazards": [
@@ -638,13 +666,33 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q11997026",
+   "title": "Ralphe Armstrong",
+   "fame": 1000,
+   "views": 0,
+   "traffic": 1000,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "google-trends-US:ralphe armstrong"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q11997026",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
   }
  ],
  "outlets": {
-  "headlines": 788,
+  "headlines": 795,
   "feeds": 30,
   "owners": 21,
-  "matched": 28,
+  "matched": 30,
   "corroborated": 4
  },
  "emerging": [
@@ -739,5 +787,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 788 headlines from 30 feeds (21 owners), 28 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike"
+ "outlet_note": "outlets: 795 headlines from 30 feeds (21 owners), 30 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike"
 }
