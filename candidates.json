@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T13:24:22+00:00",
+ "at": "2026-12-22T13:58:01+00:00",
  "quakes": [],
  "trending": [
   {
@@ -127,53 +127,31 @@
    "date": "2026-12-17"
   },
   {
-   "qid": "Q142396493",
-   "title": "2026 Reko Diq mine attack",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-21T11:03:56+00:00",
-   "headlines": [
-    "Barrick invokes force majeure at Pakistan mine after militant attack"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Barrick invokes force majeure at Pakistan mine after militant attack"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142396493",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-04",
-   "coords": null,
-   "has_coords": true
-  },
-  {
    "id": "nw-20261222-kuwait-strike",
    "qid": null,
-   "title": "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians",
+   "title": "Drone strike in Iraq kills at least four as Iran hits Kuwait base",
    "name": "Kuwait",
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-22",
-   "news_at": "2026-12-22T08:35:09+00:00",
+   "news_at": "2026-12-22T13:44:12+00:00",
    "owners": [
     "Fox Corporation",
     "SCMP Group",
     "Al Jazeera Media Network",
-    "Independent Digital News"
+    "Independent Digital News",
+    "Euronews"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
     "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
     "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-    "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians"
+    "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians",
+    "Drone strike in Iraq kills at least four as Iran hits Kuwait base"
    ],
    "places": [
     "Patriot",
@@ -191,6 +169,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Drone strike in Iraq kills at least four as Iran hits Kuwait base",
+     "url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-22T13:44:12+00:00"
+    },
     {
      "title": "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians",
      "url": "https://www.independent.co.uk/news/world/middle-east/iran-kuwait-air-base-attack-us-strike-iraq-middle-east-latest-b3106826.html",
@@ -236,7 +224,8 @@
     "outlet:Fox Corporation",
     "outlet:SCMP Group",
     "outlet:Al Jazeera Media Network",
-    "outlet:Independent Digital News"
+    "outlet:Independent Digital News",
+    "outlet:Euronews"
    ],
    "emerging": true,
    "article": null
@@ -476,39 +465,442 @@
    "lon": "43.7259"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q1068511",
+   "title": "Chavalit Yongchaiyudh",
+   "fame": 5254,
+   "views": 5254,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1068511",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-21"
+  },
+  {
+   "qid": "Q14733417",
+   "title": "Socorro Ramos",
+   "fame": 5099,
+   "views": 5099,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q14733417",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q345558",
+   "title": "Psarantonis",
+   "fame": 5090,
+   "views": 5090,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q345558",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q1162333",
+   "title": "Daniel R. Jenky",
+   "fame": 2820,
+   "views": 2820,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1162333",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q630738",
+   "title": "Carlo Scognamiglio",
+   "fame": 1696,
+   "views": 1696,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q630738",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-21"
+  },
+  {
+   "qid": "Q1681665",
+   "title": "Solomon H. Snyder",
+   "fame": 2632,
+   "views": 2632,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1681665",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q2377502",
+   "title": "William Sheller",
+   "fame": 10304,
+   "views": 10304,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q2377502",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-17"
+  },
+  {
+   "qid": "Q11997026",
+   "title": "Ralphe Armstrong",
+   "fame": 2536,
+   "views": 2536,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q11997026",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q11801494",
+   "title": "Oleksandr Lysenko",
+   "fame": 1407,
+   "views": 1407,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q11801494",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-21"
+  },
+  {
+   "qid": "Q16056606",
+   "title": "Nagen Saikia",
+   "fame": 5082,
+   "views": 5082,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "india",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q16056606",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-18"
+  },
+  {
+   "qid": "Q840793",
+   "title": "Kazem al-Haeri",
+   "fame": 1683,
+   "views": 1683,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q840793",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q5487389",
+   "title": "Luis Landriscina",
+   "fame": 2379,
+   "views": 2379,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5487389",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q4532735",
+   "title": "Avigdor Eskin",
+   "fame": 2167,
+   "views": 2167,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q4532735",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q3499367",
+   "title": "Niko Grafenauer",
+   "fame": 1927,
+   "views": 1927,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3499367",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q437288",
+   "title": "Pam Kilborn",
+   "fame": 1736,
+   "views": 1736,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q437288",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q85418",
+   "title": "Peter Assmann",
+   "fame": 1688,
+   "views": 1688,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q85418",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q257427",
+   "title": "Márta Mészáros",
+   "fame": 2470,
+   "views": 2470,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q257427",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-18"
+  },
+  {
+   "qid": "Q4726884",
+   "title": "Alireza Marandi",
+   "fame": 3076,
+   "views": 3076,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q4726884",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-17"
+  },
+  {
+   "qid": "Q3904178",
+   "title": "Pierre Polo",
+   "fame": 1213,
+   "views": 1213,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3904178",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q348890",
+   "title": "Serge Moati",
+   "fame": 1723,
+   "views": 1723,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q348890",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-17"
+  }
+ ],
  "outlets": {
-  "headlines": 767,
+  "headlines": 773,
   "feeds": 30,
   "owners": 21,
-  "matched": 39,
+  "matched": 36,
   "corroborated": 4
  },
  "emerging": [
   {
    "id": "nw-20261222-kuwait-strike",
    "qid": null,
-   "title": "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians",
+   "title": "Drone strike in Iraq kills at least four as Iran hits Kuwait base",
    "name": "Kuwait",
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-22",
-   "news_at": "2026-12-22T08:35:09+00:00",
+   "news_at": "2026-12-22T13:44:12+00:00",
    "owners": [
     "Fox Corporation",
     "SCMP Group",
     "Al Jazeera Media Network",
-    "Independent Digital News"
+    "Independent Digital News",
+    "Euronews"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
     "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
     "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-    "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians"
+    "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians",
+    "Drone strike in Iraq kills at least four as Iran hits Kuwait base"
    ],
    "places": [
     "Patriot",
@@ -526,6 +918,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Drone strike in Iraq kills at least four as Iran hits Kuwait base",
+     "url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-22T13:44:12+00:00"
+    },
     {
      "title": "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians",
      "url": "https://www.independent.co.uk/news/world/middle-east/iran-kuwait-air-base-attack-us-strike-iraq-middle-east-latest-b3106826.html",
@@ -571,11 +973,13 @@
     "outlet:Fox Corporation",
     "outlet:SCMP Group",
     "outlet:Al Jazeera Media Network",
-    "outlet:Independent Digital News"
+    "outlet:Independent Digital News",
+    "outlet:Euronews"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 767 headlines from 30 feeds (21 owners), 39 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike"
+ "outlet_note": "outlets: 773 headlines from 30 feeds (21 owners), 36 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-kuwait-strike",
+ "quiet_note": "quiet day (no Short yet today): 20 tribute candidates: William Sheller, Chavalit Yongchaiyudh, Socorro Ramos, Psarantonis"
 }
