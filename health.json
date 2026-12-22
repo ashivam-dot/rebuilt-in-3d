@@ -1,15 +1,13 @@
 {
- "at": "2026-12-22T06:53:27+00:00",
+ "at": "2026-12-22T07:25:18+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 200 units today",
-  "watch: 3 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 771 headlines from 30 feeds (21 owners), 29 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-patriot-strike",
-  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f68e53fd5e\"]",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 201 units today",
+  "watch: 2 candidates (0 quakes, 13 trending), 1 hazard alerts",
+  "outlets: 764 headlines from 30 feeds (21 owners), 28 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-patriot-strike",
   "ad-suitability x0.85 (attack, not breaking): nw-20261222-patriot-strike, nw-20261222-patriot-strike",
   "skip nw-20261222-patriot-strike: gate: fewer than 2 independent outlets' articles about Patriot could be read",
   "skip nw-20261222-patriot-strike: gate: fewer than 2 independent outlets' articles about Patriot could be read",
-  "skip wk-Q12408700: gate: only 1 usable photos of Lirit Balaban on Wikimedia Commons (want 4)",
   "nothing eligible to publish"
  ]
 }
