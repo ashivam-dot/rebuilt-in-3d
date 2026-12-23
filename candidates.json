@@ -1,31 +1,31 @@
 {
- "at": "2026-12-23T22:53:57+00:00",
+ "at": "2026-12-23T23:31:49+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 561078,
+   "fame": 611078,
    "views": 11078,
    "traffic": 0,
-   "news": 550000,
-   "news_at": "2026-12-23T22:38:37+00:00",
+   "news": 600000,
+   "news_at": "2026-12-23T22:56:45+00:00",
    "headlines": [
     "Legendary Clint Eastwood's demise leaves Bollywood star Hrithik Roshan \"teary eyed\"",
-    "Clint Eastwood’s daughter says she’ll always remember her father for his ‘tender heart’",
+    "Clint Eastwood’s Cause Of Death Confirmed",
     "Clint Eastwood’s Film Philosophy Explained: “Bird Shot vs. Rifle”",
     "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
-    "Clint Eastwood's biggest hits and where to watch them"
+    "The complicated politics of Clint Eastwood"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-22",
     "google-news:Legendary Clint Eastwood's demise leaves Bollywood star Hrithik Roshan \"teary eyed\"",
-    "google-news:Clint Eastwood’s daughter says she’ll always remember her father for his ‘tender heart’",
+    "google-news:Clint Eastwood’s Cause Of Death Confirmed",
     "google-news:Clint Eastwood’s Film Philosophy Explained: “Bird Shot vs. Rifle”",
+    "outlet:BBC",
     "outlet:ABC (Australia)",
     "outlet:Fox Corporation",
-    "outlet:BBC",
     "outlet:Independent Digital News",
     "outlet:France Médias Monde",
     "outlet:NBCUniversal",
@@ -36,9 +36,9 @@
     "outlet:Guardian Media Group"
    ],
    "owners": [
+    "BBC",
     "ABC (Australia)",
     "Fox Corporation",
-    "BBC",
     "Independent Digital News",
     "France Médias Monde",
     "NBCUniversal",
@@ -49,6 +49,16 @@
     "Guardian Media Group"
    ],
    "reports": [
+    {
+     "title": "The complicated politics of Clint Eastwood",
+     "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T22:56:45+00:00"
+    },
     {
      "title": "Clint Eastwood's biggest hits and where to watch them",
      "url": "https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210",
@@ -118,16 +128,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-23T11:16:33+00:00"
-    },
-    {
-     "title": "Clint Eastwood: From Hollywood to politics",
-     "url": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-23T09:36:50+00:00"
     }
    ],
    "id": "wk-Q43203",
@@ -158,16 +158,15 @@
   {
    "qid": "Q312077",
    "title": "Lance Henriksen",
-   "fame": 81852,
+   "fame": 81652,
    "views": 81652,
-   "traffic": 200,
+   "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-22",
-    "google-trends-GB:terminator"
+    "wikipedia-top-2026-12-22"
    ],
    "owners": [],
    "reports": [],
@@ -479,25 +478,164 @@
    "date": "2026-12-18"
   }
  ],
- "hazards": [
+ "hazards": [],
+ "candidates": [
   {
-   "id": "gdacs-EQ-1583419",
-   "kind": "EQ",
-   "level": "Orange",
-   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-   "country": "Turkey",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-   "published": "2026-12-19T21:57:25+00:00",
-   "lat": "38.91",
-   "lon": "43.7259"
+   "id": "nw-20261223-hezbollah-protest",
+   "qid": null,
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "name": "Hezbollah",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-23",
+   "news_at": "2026-12-23T16:56:28+00:00",
+   "owners": [
+    "France Médias Monde",
+    "Euronews",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+    "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
+    "Hezbollah supporters disrupt Beirut airport access as protests intensify"
+   ],
+   "places": [
+    "Beirut"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T16:56:28+00:00"
+    },
+    {
+     "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T08:10:13+00:00"
+    },
+    {
+     "title": "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
+     "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-23T10:48:33+00:00"
+    }
+   ],
+   "via": [
+    "outlet:France Médias Monde",
+    "outlet:Euronews",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261223-hezbollah-protest",
+   "qid": null,
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "name": "Hezbollah",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-23",
+   "news_at": "2026-12-23T16:56:28+00:00",
+   "owners": [
+    "France Médias Monde",
+    "Euronews",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+    "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
+    "Hezbollah supporters disrupt Beirut airport access as protests intensify"
+   ],
+   "places": [
+    "Beirut"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T16:56:28+00:00"
+    },
+    {
+     "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T08:10:13+00:00"
+    },
+    {
+     "title": "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
+     "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-23T10:48:33+00:00"
+    }
+   ],
+   "via": [
+    "outlet:France Médias Monde",
+    "outlet:Euronews",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "candidates": [],
  "outlets": {
-  "headlines": 796,
-  "feeds": 29,
+  "headlines": 799,
+  "feeds": 30,
   "owners": 21,
-  "matched": 46,
+  "matched": 47,
   "corroborated": 2
  },
  "emerging": [
@@ -577,5 +715,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 796 headlines from 29 feeds (21 owners), 46 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261223-hezbollah-protest"
+ "outlet_note": "outlets: 799 headlines from 30 feeds (21 owners), 47 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261223-hezbollah-protest"
 }

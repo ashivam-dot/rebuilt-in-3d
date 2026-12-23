@@ -1,9 +1,12 @@
 {
- "at": "2026-12-23T22:53:56+00:00",
+ "at": "2026-12-23T23:31:48+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 30 units today",
-  "watch: 0 candidates (0 quakes, 14 trending), 1 hazard alerts",
-  "outlets: 796 headlines from 29 feeds (21 owners), 46 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261223-hezbollah-protest"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 31 units today",
+  "watch: 2 candidates (0 quakes, 14 trending), 0 hazard alerts",
+  "outlets: 799 headlines from 30 feeds (21 owners), 47 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261223-hezbollah-protest",
+  "skip nw-20261223-hezbollah-protest: gate: faceless: no free photo shows Hezbollah or the event itself (only 7 photos of places or things near it)",
+  "skip nw-20261223-hezbollah-protest: gate: faceless: no free photo shows Hezbollah or the event itself (only 8 photos of places or things near it)",
+  "nothing eligible to publish"
  ]
 }
