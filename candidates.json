@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:11:44+00:00",
+ "at": "2026-12-23T05:43:21+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,21 +9,22 @@
    "views": 11078,
    "traffic": 50000,
    "news": 525000,
-   "news_at": "2026-12-23T04:51:32+00:00",
+   "news_at": "2026-12-23T05:11:32+00:00",
    "headlines": [
     "Clint Eastwood, iconic Western actor and Oscar-winning director, dies at 96",
-    "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+    "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
     "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-    "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
-    "Clint Eastwood passes away: Hollywood stars pay tribute"
+    "Hollywood mourns Clint Eastwood as stars share emotional memories of legendary actor",
+    "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-22",
     "google-trends-GB:clint eastwood",
     "google-news:Clint Eastwood, iconic Western actor and Oscar-winning director, dies at 96",
-    "google-news:Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+    "google-news:Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
     "google-news:Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+    "outlet:Fox Corporation",
     "outlet:BBC",
     "outlet:Bennett, Coleman & Co.",
     "outlet:Al Jazeera Media Network",
@@ -34,12 +35,12 @@
     "outlet:Independent Digital News",
     "outlet:Guardian Media Group",
     "outlet:ABC (Australia)",
-    "outlet:NBCUniversal",
     "outlet:SCMP Group",
     "outlet:France Médias Monde",
-    "outlet:Fox Corporation"
+    "outlet:NBCUniversal"
    ],
    "owners": [
+    "Fox Corporation",
     "BBC",
     "Bennett, Coleman & Co.",
     "Al Jazeera Media Network",
@@ -50,12 +51,21 @@
     "Independent Digital News",
     "Guardian Media Group",
     "ABC (Australia)",
-    "NBCUniversal",
     "SCMP Group",
     "France Médias Monde",
-    "Fox Corporation"
+    "NBCUniversal"
    ],
    "reports": [
+    {
+     "title": "Hollywood mourns Clint Eastwood as stars share emotional memories of legendary actor",
+     "url": "https://www.foxnews.com/entertainment/hollywood-mourns-clint-eastwood-stars-share-emotional-memories-legendary-actor",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-23T05:11:32+00:00"
+    },
     {
      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
@@ -125,16 +135,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-23T03:37:38+00:00"
-    },
-    {
-     "title": "WATCH: Film icon and Oscar-winning director Clint Eastwood dies at 96",
-     "url": "https://abcnews.com/video/139136628/",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-23T02:57:13+00:00"
     }
    ],
    "id": "wk-Q43203",
@@ -387,15 +387,16 @@
   {
    "qid": "Q609762",
    "title": "Antti Niemi (ice hockey)",
-   "fame": 16477,
+   "fame": 16677,
    "views": 16477,
-   "traffic": 0,
+   "traffic": 200,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-22"
+    "wikipedia-top-2026-12-22",
+    "google-trends-US:sj sharks"
    ],
    "owners": [],
    "reports": [],
@@ -545,6 +546,26 @@
  ],
  "candidates": [
   {
+   "qid": "Q355201",
+   "title": "Alvin Plantinga",
+   "fame": 10070,
+   "views": 10070,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-22"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q355201",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-22"
+  },
+  {
    "qid": null,
    "title": "2026 Zaporizhzhia missile strike",
    "fame": 25000,
@@ -581,38 +602,13 @@
    "date": "2026-12-21",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "qid": "Q142645458",
-   "title": "2026 Kulti coal mine disaster",
-   "fame": 12010,
-   "views": 12010,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "india",
-   "via": [
-    "wikipedia-top-2026-12-22"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142645458",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-13",
-   "coords": [
-    23.68555556,
-    86.86055556
-   ],
-   "has_coords": true
   }
  ],
  "outlets": {
-  "headlines": 789,
+  "headlines": 787,
   "feeds": 30,
   "owners": 21,
-  "matched": 36,
+  "matched": 40,
   "corroborated": 3
  },
  "emerging": [
@@ -705,5 +701,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 789 headlines from 30 feeds (21 owners), 36 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-peru-landslide"
+ "outlet_note": "outlets: 787 headlines from 30 feeds (21 owners), 40 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-peru-landslide"
 }
