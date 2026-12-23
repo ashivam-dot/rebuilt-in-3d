@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T17:12:39+00:00",
+ "at": "2026-12-23T17:43:58+00:00",
  "quakes": [],
  "trending": [
   {
@@ -12,8 +12,8 @@
    "news_at": "2026-12-23T17:00:14+00:00",
    "headlines": [
     "Clint Eastwood, iconic Western actor and Oscar-winning director, dies at 96",
-    "Clint Eastwood Tributes: Steven Spielberg, Morgan Freeman and Others Remember Late Actor",
-    "Clint Eastwood dies aged 96 - latest updates",
+    "Trump shares Clint Eastwood’s 2012 RNC ‘empty chair’ roast of Obama in tribute to late actor",
+    "Barbra Streisand hails ‘extraordinary’ Clint Eastwood after death – latest updates",
     "Trump praises Clint Eastwood for ‘spewing Conservative thought’ in second tribute post to Oscar winner",
     "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96"
    ],
@@ -21,11 +21,10 @@
    "via": [
     "wikipedia-top-2026-12-22",
     "google-news:Clint Eastwood, iconic Western actor and Oscar-winning director, dies at 96",
-    "google-news:Clint Eastwood Tributes: Steven Spielberg, Morgan Freeman and Others Remember Late Actor",
-    "google-news:Clint Eastwood dies aged 96 - latest updates",
+    "google-news:Trump shares Clint Eastwood’s 2012 RNC ‘empty chair’ roast of Obama in tribute to late actor",
+    "google-news:Barbra Streisand hails ‘extraordinary’ Clint Eastwood after death – latest updates",
     "outlet:Independent Digital News",
     "outlet:BBC",
-    "outlet:Fox Corporation",
     "outlet:Guardian Media Group",
     "outlet:Bennett, Coleman & Co.",
     "outlet:France Médias Monde",
@@ -38,7 +37,6 @@
    "owners": [
     "Independent Digital News",
     "BBC",
-    "Fox Corporation",
     "Guardian Media Group",
     "Bennett, Coleman & Co.",
     "France Médias Monde",
@@ -68,16 +66,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-23T16:02:19+00:00"
-    },
-    {
-     "title": "LIVE CHAT: What's your favorite Clint Eastwood movie?",
-     "url": "https://www.foxnews.com/entertainment/live-chat-whats-your-favorite-clint-eastwood-movie",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-23T13:30:53+00:00"
     },
     {
      "title": "Hollywood mourns death of screen legend Clint Eastwood | First Thing",
@@ -128,6 +116,16 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-23T09:36:50+00:00"
+    },
+    {
+     "title": "Clint Eastwood dies at 96",
+     "url": "https://www.france24.com/en/clint-eastwood-dies-at-96",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T09:18:26+00:00"
     }
    ],
    "id": "wk-Q43203",
@@ -332,6 +330,81 @@
     "outlet:Independent Digital News",
     "outlet:Euronews",
     "outlet:Disney (ABC News)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261223-christmas-strike",
+   "qid": null,
+   "title": "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire",
+   "name": "Christmas",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-23",
+   "news_at": "2026-12-23T17:19:00+00:00",
+   "owners": [
+    "Fox Corporation",
+    "Paramount (CBS)",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+    "Russian missiles slam Ukraine hours before Christmas ceasefire",
+    "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire"
+   ],
+   "places": [],
+   "attackers": [
+    "Russian"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-missile-christmas-ceasefire-b3107708.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-23T16:21:52+00:00"
+    },
+    {
+     "title": "Russian missiles slam Ukraine hours before Christmas ceasefire",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-23T17:19:00+00:00"
+    },
+    {
+     "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+     "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-23T15:19:55+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Fox Corporation",
+    "outlet:Paramount (CBS)",
+    "outlet:Independent Digital News"
    ],
    "emerging": true,
    "article": null
@@ -577,13 +650,164 @@
    "lon": "43.7259"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261223-christmas-strike",
+   "qid": null,
+   "title": "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire",
+   "name": "Christmas",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-23",
+   "news_at": "2026-12-23T17:19:00+00:00",
+   "owners": [
+    "Fox Corporation",
+    "Paramount (CBS)",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+    "Russian missiles slam Ukraine hours before Christmas ceasefire",
+    "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire"
+   ],
+   "places": [],
+   "attackers": [
+    "Russian"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-missile-christmas-ceasefire-b3107708.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-23T16:21:52+00:00"
+    },
+    {
+     "title": "Russian missiles slam Ukraine hours before Christmas ceasefire",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-23T17:19:00+00:00"
+    },
+    {
+     "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+     "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-23T15:19:55+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Fox Corporation",
+    "outlet:Paramount (CBS)",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261223-christmas-strike",
+   "qid": null,
+   "title": "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire",
+   "name": "Christmas",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-23",
+   "news_at": "2026-12-23T17:19:00+00:00",
+   "owners": [
+    "Fox Corporation",
+    "Paramount (CBS)",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+    "Russian missiles slam Ukraine hours before Christmas ceasefire",
+    "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire"
+   ],
+   "places": [],
+   "attackers": [
+    "Russian"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-missile-christmas-ceasefire-b3107708.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-23T16:21:52+00:00"
+    },
+    {
+     "title": "Russian missiles slam Ukraine hours before Christmas ceasefire",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-23T17:19:00+00:00"
+    },
+    {
+     "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+     "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-23T15:19:55+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Fox Corporation",
+    "outlet:Paramount (CBS)",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
  "outlets": {
-  "headlines": 807,
+  "headlines": 809,
   "feeds": 30,
   "owners": 21,
-  "matched": 38,
-  "corroborated": 3
+  "matched": 45,
+  "corroborated": 4
  },
  "emerging": [
   {
@@ -746,7 +970,82 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261223-christmas-strike",
+   "qid": null,
+   "title": "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire",
+   "name": "Christmas",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-23",
+   "news_at": "2026-12-23T17:19:00+00:00",
+   "owners": [
+    "Fox Corporation",
+    "Paramount (CBS)",
+    "Independent Digital News"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+    "Russian missiles slam Ukraine hours before Christmas ceasefire",
+    "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire"
+   ],
+   "places": [],
+   "attackers": [
+    "Russian"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-missile-christmas-ceasefire-b3107708.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-23T16:21:52+00:00"
+    },
+    {
+     "title": "Russian missiles slam Ukraine hours before Christmas ceasefire",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-23T17:19:00+00:00"
+    },
+    {
+     "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+     "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-23T15:19:55+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Fox Corporation",
+    "outlet:Paramount (CBS)",
+    "outlet:Independent Digital News"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 807 headlines from 30 feeds (21 owners), 38 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261223-hezbollah-protest, nw-20261222-peru-landslide"
+ "outlet_note": "outlets: 809 headlines from 30 feeds (21 owners), 45 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261223-hezbollah-protest, nw-20261222-peru-landslide, nw-20261223-christmas-strike"
 }
