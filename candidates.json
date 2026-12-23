@@ -1,28 +1,28 @@
 {
- "at": "2026-12-23T14:46:23+00:00",
+ "at": "2026-12-23T15:15:13+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 536078,
+   "fame": 411078,
    "views": 11078,
    "traffic": 0,
-   "news": 525000,
-   "news_at": "2026-12-23T14:12:56+00:00",
+   "news": 400000,
+   "news_at": "2026-12-23T13:30:53+00:00",
    "headlines": [
     "Clint Eastwood, iconic Western actor and Oscar-winning director, dies at 96",
-    "‘He was Hollywood’: Tributes pour in for Clint Eastwood",
     "Clint Eastwood dies aged 96 - latest updates",
     "LIVE CHAT: What's your favorite Clint Eastwood movie?",
-    "'He was Hollywood': Showbiz mourns Clint Eastwood"
+    "'He was Hollywood': Showbiz mourns Clint Eastwood",
+    "Hollywood mourns death of screen legend Clint Eastwood | First Thing"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-22",
     "google-news:Clint Eastwood, iconic Western actor and Oscar-winning director, dies at 96",
-    "google-news:‘He was Hollywood’: Tributes pour in for Clint Eastwood",
     "google-news:Clint Eastwood dies aged 96 - latest updates",
+    "google-news:LIVE CHAT: What's your favorite Clint Eastwood movie?",
     "outlet:Fox Corporation",
     "outlet:BBC",
     "outlet:Guardian Media Group",
@@ -138,15 +138,16 @@
   {
    "qid": "Q465632",
    "title": "Frankie Valli",
-   "fame": 186284,
+   "fame": 187284,
    "views": 186284,
-   "traffic": 0,
+   "traffic": 1000,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-22"
+    "wikipedia-top-2026-12-22",
+    "google-trends-US:nancy sinatra frankie valli friendship"
    ],
    "owners": [],
    "reports": [],
@@ -363,6 +364,42 @@
    "has_coords": true
   },
   {
+   "qid": "Q31984",
+   "title": "William Kennedy (author)",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-23T15:06:47+00:00",
+   "headlines": [
+    "Novelist William Kennedy, who made Albany his muse, dies at 98"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Novelist William Kennedy, who made Albany his muse, dies at 98",
+    "outlet:NPR"
+   ],
+   "owners": [
+    "NPR"
+   ],
+   "reports": [
+    {
+     "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+     "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T15:06:47+00:00"
+    }
+   ],
+   "id": "wk-Q31984",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-22"
+  },
+  {
    "qid": "Q609762",
    "title": "Antti Niemi (ice hockey)",
    "fame": 16477,
@@ -542,11 +579,14 @@
   }
  ],
  "candidates": [],
+ "trend_errors": [
+  "gdacs: 'query'"
+ ],
  "outlets": {
-  "headlines": 795,
+  "headlines": 801,
   "feeds": 30,
   "owners": 21,
-  "matched": 45,
+  "matched": 36,
   "corroborated": 3
  },
  "emerging": [
@@ -712,5 +752,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 795 headlines from 30 feeds (21 owners), 45 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261223-hezbollah-protest, nw-20261222-peru-landslide"
+ "outlet_note": "outlets: 801 headlines from 30 feeds (21 owners), 36 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261223-hezbollah-protest, nw-20261222-peru-landslide"
 }
