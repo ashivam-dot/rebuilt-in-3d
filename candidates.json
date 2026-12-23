@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T03:26:25+00:00",
+ "at": "2026-12-23T03:38:34+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,13 +9,13 @@
    "views": 11078,
    "traffic": 50000,
    "news": 525000,
-   "news_at": "2026-12-23T03:24:07+00:00",
+   "news_at": "2026-12-23T03:37:38+00:00",
    "headlines": [
     "Clint Eastwood passes away at 96 at his California home",
     "Clint Eastwood: gunslinging Hollywood giant turned Oscar-winning director",
     "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-    "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
-    "Clint Eastwood, 'Dirty Harry' star and 2-time Oscar-winning director, dies at 96"
+    "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
+    "Clint Eastwood, film icon and Oscar-winning director, dead at 96"
    ],
    "region": "world",
    "via": [
@@ -24,11 +24,11 @@
     "google-news:Clint Eastwood passes away at 96 at his California home",
     "google-news:Clint Eastwood: gunslinging Hollywood giant turned Oscar-winning director",
     "google-news:Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+    "outlet:Paramount (CBS)",
     "outlet:Disney (ABC News)",
     "outlet:Independent Digital News",
     "outlet:BBC",
     "outlet:Guardian Media Group",
-    "outlet:Paramount (CBS)",
     "outlet:ABC (Australia)",
     "outlet:NBCUniversal",
     "outlet:SCMP Group",
@@ -37,11 +37,11 @@
     "outlet:Fox Corporation"
    ],
    "owners": [
+    "Paramount (CBS)",
     "Disney (ABC News)",
     "Independent Digital News",
     "BBC",
     "Guardian Media Group",
-    "Paramount (CBS)",
     "ABC (Australia)",
     "NBCUniversal",
     "SCMP Group",
@@ -50,6 +50,16 @@
     "Fox Corporation"
    ],
    "reports": [
+    {
+     "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
+     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-23T03:37:38+00:00"
+    },
     {
      "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
      "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
@@ -99,16 +109,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-23T02:31:13+00:00"
-    },
-    {
-     "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
-     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-23T02:28:00+00:00"
     },
     {
      "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
@@ -670,10 +670,10 @@
   }
  ],
  "outlets": {
-  "headlines": 796,
+  "headlines": 795,
   "feeds": 30,
   "owners": 21,
-  "matched": 43,
+  "matched": 41,
   "corroborated": 3
  },
  "emerging": [
@@ -766,5 +766,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 796 headlines from 30 feeds (21 owners), 43 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-peru-landslide"
+ "outlet_note": "outlets: 795 headlines from 30 feeds (21 owners), 41 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-peru-landslide"
 }
