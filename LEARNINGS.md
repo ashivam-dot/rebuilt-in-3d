@@ -1,10 +1,10 @@
 # What this channel's own numbers say
 
-Updated 2026-12-23T17:56:32+00:00. Scored Shorts (views at 24 h): 119. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
+Updated 2026-12-23T20:59:15+00:00. Scored Shorts (views at 24 h): 119. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
 
 Baseline: a typical Short has 360 views at 24 h.
 Retention: a typical Short is watched 55.3% through; a group's retention is blended into its lift at 0.5.
-- category:cyclone: x1.297 ranking lift (4 Shorts, typical 508 views; 4 with retention, typically 111.7% watched)
+- category:cyclone: x1.296 ranking lift (4 Shorts, typical 508 views; 4 with retention, typically 111.6% watched)
 - kind:death: x1.222 ranking lift (82 Shorts, typical 563 views; 78 with retention, typically 53.8% watched)
 - category:death: x1.216 ranking lift (81 Shorts, typical 556 views; 77 with retention, typically 53.9% watched)
 - category:attack: x0.775 ranking lift (4 Shorts, typical 128 views; 4 with retention, typically 55.7% watched)
@@ -14,14 +14,14 @@ Retention: a typical Short is watched 55.3% through; a group's retention is blen
 
 | Short | published | kind | category | views now | views at 24 h |
 |---|---|---|---|---|---|
-| wk-Q43203 | 2026-12-23T02:40 | death | death | 3244 |  |
-| wk-Q630738 | 2026-12-22T15:12 | death | death | 1265 | 1263 |
-| wk-Q571707 | 2026-12-21T20:30 | death | death | 1757 | 1598 |
-| wk-Q312077 | 2026-12-21T11:18 | death | death | 3389 | 3173 |
-| wk-Q465632 | 2026-12-21T08:04 | death | death | 1345 | 1261 |
+| wk-Q43203 | 2026-12-23T02:40 | death | death | 3392 |  |
+| wk-Q630738 | 2026-12-22T15:12 | death | death | 1267 | 1263 |
+| wk-Q571707 | 2026-12-21T20:30 | death | death | 1765 | 1598 |
+| wk-Q312077 | 2026-12-21T11:18 | death | death | 3390 | 3173 |
+| wk-Q465632 | 2026-12-21T08:04 | death | death | 1346 | 1261 |
 | wk-Q1451226 | 2026-12-20T16:39 | death | death | 580 | 439 |
 | wk-Q2253290 | 2026-12-19T15:17 | death | death | 1014 | 928 |
-| wk-Q2121969 | 2026-12-18T04:25 | death | death | 1292 | 986 |
+| wk-Q2121969 | 2026-12-18T04:25 | death | death | 1297 | 986 |
 | wk-Q4443185 | 2026-12-17T20:30 | death | death | 1144 | 994 |
 | wk-Q70331 | 2026-12-16T03:32 | death | death | 1082 | 999 |
 | wk-Q3988842 | 2026-12-15T20:30 | death | death | 444 | 416 |
