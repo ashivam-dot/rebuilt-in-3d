@@ -1,6 +1,6 @@
 # What this channel's own numbers say
 
-Updated 2026-12-23T01:11:51+00:00. Scored Shorts (views at 24 h): 118. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
+Updated 2026-12-23T04:14:07+00:00. Scored Shorts (views at 24 h): 118. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
 
 Baseline: a typical Short has 356 views at 24 h.
 Retention: a typical Short is watched 55.4% through; a group's retention is blended into its lift at 0.5.
@@ -14,11 +14,12 @@ Retention: a typical Short is watched 55.4% through; a group's retention is blen
 
 | Short | published | kind | category | views now | views at 24 h |
 |---|---|---|---|---|---|
-| wk-Q630738 | 2026-12-22T15:12 | death | death | 1245 |  |
-| wk-Q571707 | 2026-12-21T20:30 | death | death | 1656 | 1598 |
-| wk-Q312077 | 2026-12-21T11:18 | death | death | 3315 | 3173 |
-| wk-Q465632 | 2026-12-21T08:04 | death | death | 1327 | 1261 |
-| wk-Q1451226 | 2026-12-20T16:39 | death | death | 573 | 439 |
+| wk-Q43203 | 2026-12-23T02:40 | death | death | 1026 |  |
+| wk-Q630738 | 2026-12-22T15:12 | death | death | 1248 |  |
+| wk-Q571707 | 2026-12-21T20:30 | death | death | 1707 | 1598 |
+| wk-Q312077 | 2026-12-21T11:18 | death | death | 3330 | 3173 |
+| wk-Q465632 | 2026-12-21T08:04 | death | death | 1343 | 1261 |
+| wk-Q1451226 | 2026-12-20T16:39 | death | death | 575 | 439 |
 | wk-Q2253290 | 2026-12-19T15:17 | death | death | 1014 | 928 |
 | wk-Q2121969 | 2026-12-18T04:25 | death | death | 1275 | 986 |
 | wk-Q4443185 | 2026-12-17T20:30 | death | death | 1144 | 994 |
@@ -43,4 +44,3 @@ Retention: a typical Short is watched 55.4% through; a group's retention is blen
 | wk-Q123351 | 2026-12-01T20:30 | death | death | 1095 | 948 |
 | wk-Q1151501 | 2026-12-01T08:39 | death | death | 1337 | 1220 |
 | wk-Q1071060 | 2026-11-30T15:37 | death | death | 968 | 932 |
-| wk-Q453330 | 2026-11-29T07:55 | death | death | 1131 | 1115 |
