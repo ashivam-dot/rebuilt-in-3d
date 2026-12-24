@@ -1,29 +1,28 @@
 {
- "at": "2026-12-24T05:17:39+00:00",
+ "at": "2026-12-24T05:47:12+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 4304898,
+   "fame": 4669898,
    "views": 4144898,
-   "traffic": 10000,
-   "news": 150000,
+   "traffic": 0,
+   "news": 525000,
    "news_at": "2026-12-24T00:28:00+00:00",
    "headlines": [
+    "Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
+    "Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood",
+    "Clint Eastwood’s cause of death released after actor dies at 96",
     "Hollywood legends remember Clint Eastwood",
-    "The complicated politics of Clint Eastwood",
-    "Clint Eastwood’s daughter says she’ll always remember her father for his ‘tender heart’",
-    "WATCH: Clint Eastwood’s legacy as a Hollywood icon and Oscar-winning director",
-    "Trump praises Clint Eastwood for ‘spewing Conservative thought’ in second tribute post to Oscar winner"
+    "The complicated politics of Clint Eastwood"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-23",
-    "google-trends-US:did clint eastwood really pass away",
-    "google-news:Hollywood legends remember Clint Eastwood",
-    "google-news:The complicated politics of Clint Eastwood",
-    "google-news:Clint Eastwood’s daughter says she’ll always remember her father for his ‘tender heart’",
+    "google-news:Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
+    "google-news:Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood",
+    "google-news:Clint Eastwood’s cause of death released after actor dies at 96",
     "outlet:Paramount (CBS)",
     "outlet:BBC",
     "outlet:Fox Corporation",
@@ -153,6 +152,81 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-20"
+  },
+  {
+   "id": "nw-20261223-peru-landslide",
+   "qid": null,
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "name": "Peru",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-23",
+   "news_at": "2026-12-24T05:46:50+00:00",
+   "owners": [
+    "Deutsche Welle",
+    "SCMP Group",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "El Nino fueled mudslides kill dozens in Peru",
+    "Dozens missing in Peru as mountain mudslide death toll passes 60",
+    "Peru landslide death toll jumps as rescue efforts continue"
+   ],
+   "places": [
+    "Nino"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Peru landslide death toll jumps as rescue efforts continue",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T03:38:18+00:00"
+    },
+    {
+     "title": "El Nino fueled mudslides kill dozens in Peru",
+     "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T20:33:00+00:00"
+    },
+    {
+     "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+     "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-24T05:46:50+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Deutsche Welle",
+    "outlet:SCMP Group",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "qid": "Q312077",
@@ -391,21 +465,241 @@
   }
  ],
  "hazards": [],
- "candidates": [],
- "trend_errors": [
-  "google news IN: HTTP 503",
-  "google news IN-nation: HTTP 503",
-  "google news US: HTTP 503",
-  "google news world: HTTP 503",
-  "google news GB: HTTP 503"
+ "candidates": [
+  {
+   "id": "nw-20261223-peru-landslide",
+   "qid": null,
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "name": "Peru",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-23",
+   "news_at": "2026-12-24T05:46:50+00:00",
+   "owners": [
+    "Deutsche Welle",
+    "SCMP Group",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "El Nino fueled mudslides kill dozens in Peru",
+    "Dozens missing in Peru as mountain mudslide death toll passes 60",
+    "Peru landslide death toll jumps as rescue efforts continue"
+   ],
+   "places": [
+    "Nino"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Peru landslide death toll jumps as rescue efforts continue",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T03:38:18+00:00"
+    },
+    {
+     "title": "El Nino fueled mudslides kill dozens in Peru",
+     "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T20:33:00+00:00"
+    },
+    {
+     "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+     "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-24T05:46:50+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Deutsche Welle",
+    "outlet:SCMP Group",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261223-peru-landslide",
+   "qid": null,
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "name": "Peru",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-23",
+   "news_at": "2026-12-24T05:46:50+00:00",
+   "owners": [
+    "Deutsche Welle",
+    "SCMP Group",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "El Nino fueled mudslides kill dozens in Peru",
+    "Dozens missing in Peru as mountain mudslide death toll passes 60",
+    "Peru landslide death toll jumps as rescue efforts continue"
+   ],
+   "places": [
+    "Nino"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Peru landslide death toll jumps as rescue efforts continue",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T03:38:18+00:00"
+    },
+    {
+     "title": "El Nino fueled mudslides kill dozens in Peru",
+     "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T20:33:00+00:00"
+    },
+    {
+     "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+     "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-24T05:46:50+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Deutsche Welle",
+    "outlet:SCMP Group",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  }
  ],
  "outlets": {
-  "headlines": 774,
+  "headlines": 769,
   "feeds": 29,
   "owners": 21,
-  "matched": 32,
-  "corroborated": 1
+  "matched": 31,
+  "corroborated": 2
  },
- "emerging": [],
- "outlet_note": "outlets: 774 headlines from 29 feeds (21 owners), 32 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "emerging": [
+  {
+   "id": "nw-20261223-peru-landslide",
+   "qid": null,
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "name": "Peru",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-23",
+   "news_at": "2026-12-24T05:46:50+00:00",
+   "owners": [
+    "Deutsche Welle",
+    "SCMP Group",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "El Nino fueled mudslides kill dozens in Peru",
+    "Dozens missing in Peru as mountain mudslide death toll passes 60",
+    "Peru landslide death toll jumps as rescue efforts continue"
+   ],
+   "places": [
+    "Nino"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Peru landslide death toll jumps as rescue efforts continue",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T03:38:18+00:00"
+    },
+    {
+     "title": "El Nino fueled mudslides kill dozens in Peru",
+     "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T20:33:00+00:00"
+    },
+    {
+     "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+     "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-24T05:46:50+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Deutsche Welle",
+    "outlet:SCMP Group",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 769 headlines from 29 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261223-peru-landslide"
 }

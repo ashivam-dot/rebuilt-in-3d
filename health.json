@@ -1,10 +1,11 @@
 {
- "at": "2026-12-24T05:17:38+00:00",
+ "at": "2026-12-24T05:47:11+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 43 units today",
-  "watch: 0 candidates (0 quakes, 11 trending), 0 hazard alerts",
-  "outlets: 774 headlines from 29 feeds (21 owners), 32 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
-  "trend radar errors: ['google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 44 units today",
+  "watch: 2 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 769 headlines from 29 feeds (21 owners), 31 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261223-peru-landslide",
+  "hold nw-20261223-peru-landslide: outside the world window",
+  "hold nw-20261223-peru-landslide: outside the world window"
  ]
 }
