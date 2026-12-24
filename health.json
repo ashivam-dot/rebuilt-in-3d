@@ -1,16 +1,19 @@
 {
- "at": "2026-12-24T17:32:50+00:00",
+ "at": "2026-12-24T17:43:23+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 20 units today",
-  "watch: 11 candidates (0 quakes, 14 trending), 0 hazard alerts",
-  "outlets: 771 headlines from 29 feeds (21 owners), 26 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
-  "quiet day (no Short yet today): 11 tribute candidates: Bernie Farber, Ralphe Armstrong, Avigdor Eskin, Niko Grafenauer",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 21 units today",
+  "watch: 9 candidates (0 quakes, 14 trending), 0 hazard alerts",
+  "outlets: 773 headlines from 29 feeds (21 owners), 30 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
+  "quiet day (no Short yet today): 9 tribute candidates: Tri Tharyat, Allen Kukovich, Niko Grafenauer, Pam Kilborn",
   "hold wk-Q97498595: outside the india window",
-  "skip wk-Q2899056: gate: only 1 usable photos of Bernie Farber on Wikimedia Commons (want 4)",
-  "skip wk-Q11997026: gate: only 1 usable photos of Ralphe Armstrong on Wikimedia Commons (want 4)",
-  "skip wk-Q5945226: gate: the article has no infobox to confirm the death",
-  "skip wk-Q4532735: gate: only 2 usable photos of Avigdor Eskin on Wikimedia Commons (want 4)",
-  "nothing eligible to publish"
- ]
+  "published wk-Q114554113: https://www.youtube.com/shorts/o2epdD2oqLw"
+ ],
+ "published": {
+  "video_id": "o2epdD2oqLw",
+  "url": "https://www.youtube.com/shorts/o2epdD2oqLw",
+  "title": "Tri Tharyat, Indonesian Diplomat, Dies at 60",
+  "privacy": "public",
+  "synthetic_declared": true
+ }
 }
