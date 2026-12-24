@@ -1,17 +1,17 @@
 {
- "at": "2026-12-24T12:34:32+00:00",
+ "at": "2026-12-24T13:01:44+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 4544898,
+   "fame": 4544998,
    "views": 4144898,
-   "traffic": 0,
+   "traffic": 100,
    "news": 400000,
    "news_at": "2026-12-24T09:35:00+00:00",
    "headlines": [
-    "Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
+    "Legendary Clint Eastwood's demise leaves Bollywood star Hrithik Roshan \"teary eyed\"",
     "Clint Eastwood’s net worth as Hollywood legend leaves behind vast fortune",
     "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
     "How Clint Eastwood shaped the teen world in small-town India of 70s and 80s",
@@ -20,7 +20,8 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-23",
-    "google-news:Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
+    "google-trends-US:richard jewell",
+    "google-news:Legendary Clint Eastwood's demise leaves Bollywood star Hrithik Roshan \"teary eyed\"",
     "google-news:Clint Eastwood’s net worth as Hollywood legend leaves behind vast fortune",
     "google-news:All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
     "outlet:Independent Digital News",
@@ -128,6 +129,136 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-22"
+  },
+  {
+   "qid": "Q142645458",
+   "title": "2026 Kulti coal mine disaster",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-23T20:11:00+00:00",
+   "headlines": [
+    "11 days after Chinakuri mine blast, West Bengal police arrest all 10 accused"
+   ],
+   "region": "india",
+   "via": [
+    "google-news:11 days after Chinakuri mine blast, West Bengal police arrest all 10 accused"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142645458",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "coords": [
+    23.68555556,
+    86.86055556
+   ],
+   "has_coords": true
+  },
+  {
+   "id": "nw-20261224-suicide-attack",
+   "qid": null,
+   "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+   "name": "Suicide",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-24",
+   "news_at": "2026-12-24T12:52:00+00:00",
+   "owners": [
+    "SCMP Group",
+    "ABC (Australia)",
+    "NDTV",
+    "NPR",
+    "Deutsche Welle"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+    "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
+    "27 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
+    "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "Pakistan: Suicide bombing at funeral kills at least 27 people"
+   ],
+   "places": [
+    "Injured",
+    "During",
+    "funeral"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+     "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T12:52:00+00:00"
+    },
+    {
+     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T11:13:06+00:00"
+    },
+    {
+     "title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
+     "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T10:19:38+00:00"
+    },
+    {
+     "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-24T09:50:30+00:00"
+    },
+    {
+     "title": "27 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
+     "url": "https://www.ndtv.com/world-news/10-killed-in-bomb-blast-during-funeral-in-pakistan-qambar-khel-khyber-pakhtunkhwa-12507594#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-24T10:38:23+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:ABC (Australia)",
+    "outlet:NDTV",
+    "outlet:NPR",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "qid": "Q465632",
@@ -262,96 +393,6 @@
     "outlet:France Médias Monde",
     "outlet:BBC",
     "outlet:SCMP Group"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261224-suicide-attack",
-   "qid": null,
-   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-   "name": "Suicide",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-24",
-   "news_at": "2026-12-24T11:13:06+00:00",
-   "owners": [
-    "SCMP Group",
-    "ABC (Australia)",
-    "NDTV",
-    "NPR"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
-    "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
-    "27 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
-    "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan"
-   ],
-   "places": [
-    "Injured",
-    "During",
-    "funeral"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T11:13:06+00:00"
-    },
-    {
-     "title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
-     "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T10:19:38+00:00"
-    },
-    {
-     "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-24T09:50:30+00:00"
-    },
-    {
-     "title": "27 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
-     "url": "https://www.ndtv.com/world-news/10-killed-in-bomb-blast-during-funeral-in-pakistan-qambar-khel-khyber-pakhtunkhwa-12507594#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-24T10:38:23+00:00"
-    }
-   ],
-   "via": [
-    "outlet:SCMP Group",
-    "outlet:ABC (Australia)",
-    "outlet:NDTV",
-    "outlet:NPR"
    ],
    "emerging": true,
    "article": null
@@ -535,43 +576,121 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-19"
-  },
-  {
-   "qid": "Q142278417",
-   "title": "Iowa lead azide detonation",
-   "fame": 1000,
-   "views": 0,
-   "traffic": 1000,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-US:iowa road conditions"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142278417",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-11-25",
-   "coords": [
-    40.80944444,
-    -91.26888889
-   ],
-   "has_coords": true
   }
  ],
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 766,
+  "headlines": 765,
   "feeds": 28,
   "owners": 21,
-  "matched": 44,
+  "matched": 46,
   "corroborated": 3
  },
  "emerging": [
+  {
+   "id": "nw-20261224-suicide-attack",
+   "qid": null,
+   "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+   "name": "Suicide",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-24",
+   "news_at": "2026-12-24T12:52:00+00:00",
+   "owners": [
+    "SCMP Group",
+    "ABC (Australia)",
+    "NDTV",
+    "NPR",
+    "Deutsche Welle"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+    "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
+    "27 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
+    "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "Pakistan: Suicide bombing at funeral kills at least 27 people"
+   ],
+   "places": [
+    "Injured",
+    "During",
+    "funeral"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+     "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T12:52:00+00:00"
+    },
+    {
+     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T11:13:06+00:00"
+    },
+    {
+     "title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
+     "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T10:19:38+00:00"
+    },
+    {
+     "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-24T09:50:30+00:00"
+    },
+    {
+     "title": "27 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
+     "url": "https://www.ndtv.com/world-news/10-killed-in-bomb-blast-during-funeral-in-pakistan-qambar-khel-khyber-pakhtunkhwa-12507594#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-24T10:38:23+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:ABC (Australia)",
+    "outlet:NDTV",
+    "outlet:NPR",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
   {
    "id": "nw-20261223-peru-landslide",
    "qid": null,
@@ -671,97 +790,7 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "id": "nw-20261224-suicide-attack",
-   "qid": null,
-   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-   "name": "Suicide",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-24",
-   "news_at": "2026-12-24T11:13:06+00:00",
-   "owners": [
-    "SCMP Group",
-    "ABC (Australia)",
-    "NDTV",
-    "NPR"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
-    "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
-    "27 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
-    "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan"
-   ],
-   "places": [
-    "Injured",
-    "During",
-    "funeral"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T11:13:06+00:00"
-    },
-    {
-     "title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
-     "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T10:19:38+00:00"
-    },
-    {
-     "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-24T09:50:30+00:00"
-    },
-    {
-     "title": "27 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
-     "url": "https://www.ndtv.com/world-news/10-killed-in-bomb-blast-during-funeral-in-pakistan-qambar-khel-khyber-pakhtunkhwa-12507594#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-24T10:38:23+00:00"
-    }
-   ],
-   "via": [
-    "outlet:SCMP Group",
-    "outlet:ABC (Australia)",
-    "outlet:NDTV",
-    "outlet:NPR"
-   ],
-   "emerging": true,
-   "article": null
   }
  ],
- "outlet_note": "outlets: 766 headlines from 28 feeds (21 owners), 44 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261223-peru-landslide, nw-20261224-suicide-attack"
+ "outlet_note": "outlets: 765 headlines from 28 feeds (21 owners), 46 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide"
 }
