@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T00:59:22+00:00",
+ "at": "2026-12-24T01:30:25+00:00",
  "quakes": [],
  "trending": [
   {
@@ -70,7 +70,7 @@
      "at": "2026-12-23T22:56:45+00:00"
     },
     {
-     "title": "Clint Eastwood's biggest hits and where to watch them",
+     "title": "The hit movies featuring Clint Eastwood to remember him by",
      "url": "https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210",
      "outlet": "ABC News (Australia)",
      "outlet_hi": "एबीसी न्यूज़",
@@ -404,13 +404,16 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "outlet scmp: HTTPError: HTTP 429"
+ ],
  "outlets": {
-  "headlines": 798,
-  "feeds": 29,
-  "owners": 21,
-  "matched": 43,
+  "headlines": 742,
+  "feeds": 28,
+  "owners": 20,
+  "matched": 46,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 798 headlines from 29 feeds (21 owners), 43 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 742 headlines from 28 feeds (20 owners), 46 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
