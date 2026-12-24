@@ -1,51 +1,51 @@
 {
- "at": "2026-12-23T23:31:49+00:00",
+ "at": "2026-12-24T00:00:06+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 611078,
+   "fame": 536078,
    "views": 11078,
    "traffic": 0,
-   "news": 600000,
+   "news": 525000,
    "news_at": "2026-12-23T22:56:45+00:00",
    "headlines": [
     "Legendary Clint Eastwood's demise leaves Bollywood star Hrithik Roshan \"teary eyed\"",
-    "Clint Eastwood’s Cause Of Death Confirmed",
-    "Clint Eastwood’s Film Philosophy Explained: “Bird Shot vs. Rifle”",
+    "Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood",
     "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
-    "The complicated politics of Clint Eastwood"
+    "The complicated politics of Clint Eastwood",
+    "Clint Eastwood's biggest hits and where to watch them"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-22",
     "google-news:Legendary Clint Eastwood's demise leaves Bollywood star Hrithik Roshan \"teary eyed\"",
-    "google-news:Clint Eastwood’s Cause Of Death Confirmed",
-    "google-news:Clint Eastwood’s Film Philosophy Explained: “Bird Shot vs. Rifle”",
+    "google-news:Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood",
+    "google-news:How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
     "outlet:BBC",
     "outlet:ABC (Australia)",
     "outlet:Fox Corporation",
+    "outlet:Disney (ABC News)",
     "outlet:Independent Digital News",
     "outlet:France Médias Monde",
     "outlet:NBCUniversal",
     "outlet:Deutsche Welle",
     "outlet:Paramount (CBS)",
     "outlet:Los Angeles Times",
-    "outlet:Disney (ABC News)",
     "outlet:Guardian Media Group"
    ],
    "owners": [
     "BBC",
     "ABC (Australia)",
     "Fox Corporation",
+    "Disney (ABC News)",
     "Independent Digital News",
     "France Médias Monde",
     "NBCUniversal",
     "Deutsche Welle",
     "Paramount (CBS)",
     "Los Angeles Times",
-    "Disney (ABC News)",
     "Guardian Media Group"
    ],
    "reports": [
@@ -90,6 +90,16 @@
      "at": "2026-12-23T21:08:04+00:00"
     },
     {
+     "title": "WATCH: Clint Eastwood’s legacy as a Hollywood icon and Oscar-winning director",
+     "url": "https://abcnews.com/video/139151403/",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-23T19:23:16+00:00"
+    },
+    {
      "title": "Trump praises Clint Eastwood for ‘spewing Conservative thought’ in second tribute post to Oscar winner",
      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-clint-eastwood-tribute-conservative-obama-b3107745.html",
      "outlet": "The Independent",
@@ -118,16 +128,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-23T12:01:08+00:00"
-    },
-    {
-     "title": "‘He was Hollywood’: Tributes pour in for Clint Eastwood",
-     "url": "https://www.nbcnews.com/pop-culture/movies/clint-eastwood-dead-tributes-hollywood-spielberg-schwarzenegger-actor-rcna616097",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-23T11:16:33+00:00"
     }
    ],
    "id": "wk-Q43203",
@@ -249,32 +249,6 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "qid": "Q142511293",
-   "title": "2026 Barič explosions",
-   "fame": 59318,
-   "views": 9318,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-12-23T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-22",
-    "wikipedia-current-events-2026-12-22"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142511293",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-12",
-   "coords": [
-    44.65555555555556,
-    20.259166666666665
-   ],
-   "has_coords": true
   },
   {
    "qid": "Q31984",
@@ -458,6 +432,31 @@
    "date": "2026-12-22"
   },
   {
+   "qid": "Q142511293",
+   "title": "2026 Barič explosions",
+   "fame": 9318,
+   "views": 9318,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-22"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142511293",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-12",
+   "coords": [
+    44.65555555555556,
+    20.259166666666665
+   ],
+   "has_coords": true
+  },
+  {
    "qid": "Q232845",
    "title": "Geneviève Bujold",
    "fame": 8705,
@@ -479,163 +478,15 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "id": "nw-20261223-hezbollah-protest",
-   "qid": null,
-   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "name": "Hezbollah",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-23",
-   "news_at": "2026-12-23T16:56:28+00:00",
-   "owners": [
-    "France Médias Monde",
-    "Euronews",
-    "BBC"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-    "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
-    "Hezbollah supporters disrupt Beirut airport access as protests intensify"
-   ],
-   "places": [
-    "Beirut"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-23T16:56:28+00:00"
-    },
-    {
-     "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-23T08:10:13+00:00"
-    },
-    {
-     "title": "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
-     "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-23T10:48:33+00:00"
-    }
-   ],
-   "via": [
-    "outlet:France Médias Monde",
-    "outlet:Euronews",
-    "outlet:BBC"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261223-hezbollah-protest",
-   "qid": null,
-   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "name": "Hezbollah",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-23",
-   "news_at": "2026-12-23T16:56:28+00:00",
-   "owners": [
-    "France Médias Monde",
-    "Euronews",
-    "BBC"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-    "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
-    "Hezbollah supporters disrupt Beirut airport access as protests intensify"
-   ],
-   "places": [
-    "Beirut"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-23T16:56:28+00:00"
-    },
-    {
-     "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-23T08:10:13+00:00"
-    },
-    {
-     "title": "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
-     "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-23T10:48:33+00:00"
-    }
-   ],
-   "via": [
-    "outlet:France Médias Monde",
-    "outlet:Euronews",
-    "outlet:BBC"
-   ],
-   "emerging": true,
-   "article": null
-  }
+ "candidates": [],
+ "trend_errors": [
+  "wikidata recent deaths: HTTP 500 (used the list from 0.5 h ago, 152 people)"
  ],
  "outlets": {
-  "headlines": 799,
+  "headlines": 791,
   "feeds": 30,
   "owners": 21,
-  "matched": 47,
+  "matched": 43,
   "corroborated": 2
  },
  "emerging": [
@@ -715,5 +566,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 799 headlines from 30 feeds (21 owners), 47 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261223-hezbollah-protest"
+ "outlet_note": "outlets: 791 headlines from 30 feeds (21 owners), 43 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261223-hezbollah-protest"
 }
