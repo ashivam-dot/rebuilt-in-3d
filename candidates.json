@@ -1,13 +1,13 @@
 {
- "at": "2026-12-24T16:32:21+00:00",
+ "at": "2026-12-24T17:03:08+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 4419898,
+   "fame": 4420098,
    "views": 4144898,
-   "traffic": 0,
+   "traffic": 200,
    "news": 275000,
    "news_at": "2026-12-24T15:30:27+00:00",
    "headlines": [
@@ -20,6 +20,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-23",
+    "google-trends-US:chris jericho",
     "google-news:Clint Eastwood’s net worth as Hollywood legend leaves behind vast fortune",
     "google-news:The quaint California enclave where Clint Eastwood served as mayor",
     "google-news:AEW star Chris Jericho says Clint Eastwood 'personally' asked for him to audition for 'American Sniper'",
@@ -589,15 +590,15 @@
   {
    "qid": "Q11997026",
    "title": "Ralphe Armstrong",
-   "fame": 2000,
+   "fame": 500,
    "views": 0,
-   "traffic": 2000,
+   "traffic": 500,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "google-trends-US:musician"
+    "google-trends-GB:musician"
    ],
    "owners": [],
    "reports": [],
@@ -609,6 +610,26 @@
  ],
  "hazards": [],
  "candidates": [
+  {
+   "qid": "Q135700091",
+   "title": "Hilal Ferdaoussi",
+   "fame": 1156,
+   "views": 1156,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q135700091",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-23"
+  },
   {
    "qid": "Q26924469",
    "title": "Alberto José Poletti",
@@ -668,26 +689,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-19"
-  },
-  {
-   "qid": "Q3159754",
-   "title": "Jacques Peyrat",
-   "fame": 1466,
-   "views": 1466,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q3159754",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-20"
   },
   {
    "qid": "Q4532735",
@@ -848,13 +849,33 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-19"
+  },
+  {
+   "qid": "Q11997026",
+   "title": "Ralphe Armstrong",
+   "fame": 500,
+   "views": 0,
+   "traffic": 500,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "google-trends-GB:musician"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q11997026",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
   }
  ],
  "outlets": {
   "headlines": 776,
   "feeds": 29,
   "owners": 21,
-  "matched": 27,
+  "matched": 25,
   "corroborated": 3
  },
  "emerging": [
@@ -1060,6 +1081,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 776 headlines from 29 feeds (21 owners), 27 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
+ "outlet_note": "outlets: 776 headlines from 29 feeds (21 owners), 25 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
  "quiet_note": "quiet day (no Short yet today): 12 tribute candidates: Luis Landriscina, Avigdor Eskin, Niko Grafenauer, Pam Kilborn"
 }
