@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T10:16:18+00:00",
+ "at": "2026-12-24T10:46:42+00:00",
  "quakes": [],
  "trending": [
   {
@@ -256,6 +256,83 @@
    "article": null
   },
   {
+   "id": "nw-20261224-suicide-attack",
+   "qid": null,
+   "title": "Suicide bomber kills at least 14, injures dozens at Pakistan funeral",
+   "name": "Suicide",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-24",
+   "news_at": "2026-12-24T10:19:38+00:00",
+   "owners": [
+    "NDTV",
+    "SCMP Group",
+    "ABC (Australia)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "14 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
+    "Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan",
+    "Suicide bomber kills at least 14, injures dozens at Pakistan funeral"
+   ],
+   "places": [
+    "Injured",
+    "During",
+    "Funeral"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Suicide bomber kills at least 14, injures dozens at Pakistan funeral",
+     "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T10:19:38+00:00"
+    },
+    {
+     "title": "Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-24T09:50:30+00:00"
+    },
+    {
+     "title": "14 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
+     "url": "https://www.ndtv.com/world-news/10-killed-in-bomb-blast-during-funeral-in-pakistan-qambar-khel-khyber-pakhtunkhwa-12507594#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-24T09:04:34+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NDTV",
+    "outlet:SCMP Group",
+    "outlet:ABC (Australia)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q312077",
    "title": "Lance Henriksen",
    "fame": 46038,
@@ -417,13 +494,168 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261224-suicide-attack",
+   "qid": null,
+   "title": "Suicide bomber kills at least 14, injures dozens at Pakistan funeral",
+   "name": "Suicide",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-24",
+   "news_at": "2026-12-24T10:19:38+00:00",
+   "owners": [
+    "NDTV",
+    "SCMP Group",
+    "ABC (Australia)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "14 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
+    "Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan",
+    "Suicide bomber kills at least 14, injures dozens at Pakistan funeral"
+   ],
+   "places": [
+    "Injured",
+    "During",
+    "Funeral"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Suicide bomber kills at least 14, injures dozens at Pakistan funeral",
+     "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T10:19:38+00:00"
+    },
+    {
+     "title": "Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-24T09:50:30+00:00"
+    },
+    {
+     "title": "14 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
+     "url": "https://www.ndtv.com/world-news/10-killed-in-bomb-blast-during-funeral-in-pakistan-qambar-khel-khyber-pakhtunkhwa-12507594#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-24T09:04:34+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NDTV",
+    "outlet:SCMP Group",
+    "outlet:ABC (Australia)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261224-suicide-attack",
+   "qid": null,
+   "title": "Suicide bomber kills at least 14, injures dozens at Pakistan funeral",
+   "name": "Suicide",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-24",
+   "news_at": "2026-12-24T10:19:38+00:00",
+   "owners": [
+    "NDTV",
+    "SCMP Group",
+    "ABC (Australia)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "14 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
+    "Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan",
+    "Suicide bomber kills at least 14, injures dozens at Pakistan funeral"
+   ],
+   "places": [
+    "Injured",
+    "During",
+    "Funeral"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Suicide bomber kills at least 14, injures dozens at Pakistan funeral",
+     "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T10:19:38+00:00"
+    },
+    {
+     "title": "Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-24T09:50:30+00:00"
+    },
+    {
+     "title": "14 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
+     "url": "https://www.ndtv.com/world-news/10-killed-in-bomb-blast-during-funeral-in-pakistan-qambar-khel-khyber-pakhtunkhwa-12507594#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-24T09:04:34+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NDTV",
+    "outlet:SCMP Group",
+    "outlet:ABC (Australia)"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
  "outlets": {
-  "headlines": 765,
+  "headlines": 766,
   "feeds": 29,
   "owners": 21,
-  "matched": 35,
-  "corroborated": 2
+  "matched": 34,
+  "corroborated": 3
  },
  "emerging": [
   {
@@ -513,7 +745,84 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261224-suicide-attack",
+   "qid": null,
+   "title": "Suicide bomber kills at least 14, injures dozens at Pakistan funeral",
+   "name": "Suicide",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-24",
+   "news_at": "2026-12-24T10:19:38+00:00",
+   "owners": [
+    "NDTV",
+    "SCMP Group",
+    "ABC (Australia)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "14 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
+    "Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan",
+    "Suicide bomber kills at least 14, injures dozens at Pakistan funeral"
+   ],
+   "places": [
+    "Injured",
+    "During",
+    "Funeral"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Suicide bomber kills at least 14, injures dozens at Pakistan funeral",
+     "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T10:19:38+00:00"
+    },
+    {
+     "title": "Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-24T09:50:30+00:00"
+    },
+    {
+     "title": "14 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
+     "url": "https://www.ndtv.com/world-news/10-killed-in-bomb-blast-during-funeral-in-pakistan-qambar-khel-khyber-pakhtunkhwa-12507594#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-24T09:04:34+00:00"
+    }
+   ],
+   "via": [
+    "outlet:NDTV",
+    "outlet:SCMP Group",
+    "outlet:ABC (Australia)"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 765 headlines from 29 feeds (21 owners), 35 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261223-peru-landslide"
+ "outlet_note": "outlets: 766 headlines from 29 feeds (21 owners), 34 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261223-peru-landslide, nw-20261224-suicide-attack"
 }
