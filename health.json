@@ -1,9 +1,12 @@
 {
- "at": "2026-12-24T11:31:52+00:00",
+ "at": "2026-12-24T12:03:30+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 8 units today",
-  "watch: 0 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 764 headlines from 29 feeds (21 owners), 33 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261223-peru-landslide, nw-20261224-suicide-attack"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 9 units today",
+  "watch: 1 candidates (0 quakes, 14 trending), 0 hazard alerts",
+  "outlets: 761 headlines from 29 feeds (21 owners), 41 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261223-peru-landslide, nw-20261224-suicide-attack",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f754f9fd6a\"]",
+  "skip wk-Q3453475: gate: no photo on Wikimedia Commons shows Russell Hoult's face (a tribute needs one)",
+  "nothing eligible to publish"
  ]
 }

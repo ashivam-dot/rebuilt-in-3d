@@ -1,13 +1,13 @@
 {
- "at": "2026-12-24T11:31:53+00:00",
+ "at": "2026-12-24T12:03:31+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 4544898,
+   "fame": 4546898,
    "views": 4144898,
-   "traffic": 0,
+   "traffic": 2000,
    "news": 400000,
    "news_at": "2026-12-24T09:35:00+00:00",
    "headlines": [
@@ -20,6 +20,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-23",
+    "google-trends-GB:clint eastwood cause of passing",
     "google-news:Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
     "google-news:Clint Eastwood’s net worth as Hollywood legend leaves behind vast fortune",
     "google-news:All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
@@ -365,6 +366,26 @@
    "date": "2026-12-17"
   },
   {
+   "qid": "Q3453475",
+   "title": "Russell Hoult",
+   "fame": 38173,
+   "views": 38173,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-23"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3453475",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-23"
+  },
+  {
    "qid": "Q3536463",
    "title": "Tragedy Khadafi",
    "fame": 28780,
@@ -503,15 +524,64 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-19"
+  },
+  {
+   "qid": "Q142278417",
+   "title": "Iowa lead azide detonation",
+   "fame": 2000,
+   "views": 0,
+   "traffic": 2000,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "google-trends-US:iowa road conditions"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142278417",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-11-25",
+   "coords": [
+    40.80944444,
+    -91.26888889
+   ],
+   "has_coords": true
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q3453475",
+   "title": "Russell Hoult",
+   "fame": 38173,
+   "views": 38173,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-23"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3453475",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-23"
+  }
+ ],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f754f9fd6a"
+ ],
  "outlets": {
-  "headlines": 764,
+  "headlines": 761,
   "feeds": 29,
   "owners": 21,
-  "matched": 33,
+  "matched": 41,
   "corroborated": 3
  },
  "emerging": [
@@ -694,5 +764,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 764 headlines from 29 feeds (21 owners), 33 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261223-peru-landslide, nw-20261224-suicide-attack"
+ "outlet_note": "outlets: 761 headlines from 29 feeds (21 owners), 41 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261223-peru-landslide, nw-20261224-suicide-attack",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f753facc620>, 'Co"
 }
