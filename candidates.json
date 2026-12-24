@@ -1,13 +1,13 @@
 {
- "at": "2026-12-24T17:03:08+00:00",
+ "at": "2026-12-24T17:32:51+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 4420098,
+   "fame": 4420398,
    "views": 4144898,
-   "traffic": 200,
+   "traffic": 500,
    "news": 275000,
    "news_at": "2026-12-24T15:30:27+00:00",
    "headlines": [
@@ -93,16 +93,6 @@
      "at": "2026-12-23T19:23:16+00:00"
     },
     {
-     "title": "Trump praises Clint Eastwood for ‘spewing Conservative thought’ in second tribute post to Oscar winner",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-clint-eastwood-tribute-conservative-obama-b3107745.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-23T17:00:14+00:00"
-    },
-    {
      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
      "outlet": "BBC",
@@ -121,6 +111,16 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-23T12:45:13+00:00"
+    },
+    {
+     "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
+     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-23T07:51:00+00:00"
     }
    ],
    "id": "wk-Q43203",
@@ -586,19 +586,42 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-19"
-  },
+  }
+ ],
+ "hazards": [],
+ "candidates": [
   {
-   "qid": "Q11997026",
-   "title": "Ralphe Armstrong",
-   "fame": 500,
-   "views": 0,
-   "traffic": 500,
+   "qid": "Q2899056",
+   "title": "Bernie Farber",
+   "fame": 4420,
+   "views": 4420,
+   "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "google-trends-GB:musician"
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q2899056",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-22"
+  },
+  {
+   "qid": "Q11997026",
+   "title": "Ralphe Armstrong",
+   "fame": 3459,
+   "views": 3459,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
    ],
    "owners": [],
    "reports": [],
@@ -606,49 +629,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-20"
-  }
- ],
- "hazards": [],
- "candidates": [
-  {
-   "qid": "Q135700091",
-   "title": "Hilal Ferdaoussi",
-   "fame": 1156,
-   "views": 1156,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q135700091",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-23"
-  },
-  {
-   "qid": "Q26924469",
-   "title": "Alberto José Poletti",
-   "fame": 1083,
-   "views": 1083,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q26924469",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-22"
   },
   {
    "qid": "Q5945226",
@@ -669,26 +649,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-22"
-  },
-  {
-   "qid": "Q5487389",
-   "title": "Luis Landriscina",
-   "fame": 2379,
-   "views": 2379,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q5487389",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-19"
   },
   {
    "qid": "Q4532735",
@@ -849,33 +809,13 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-19"
-  },
-  {
-   "qid": "Q11997026",
-   "title": "Ralphe Armstrong",
-   "fame": 500,
-   "views": 0,
-   "traffic": 500,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-GB:musician"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q11997026",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-20"
   }
  ],
  "outlets": {
-  "headlines": 776,
+  "headlines": 771,
   "feeds": 29,
   "owners": 21,
-  "matched": 25,
+  "matched": 26,
   "corroborated": 3
  },
  "emerging": [
@@ -1081,6 +1021,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 776 headlines from 29 feeds (21 owners), 25 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
- "quiet_note": "quiet day (no Short yet today): 12 tribute candidates: Luis Landriscina, Avigdor Eskin, Niko Grafenauer, Pam Kilborn"
+ "outlet_note": "outlets: 771 headlines from 29 feeds (21 owners), 26 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
+ "quiet_note": "quiet day (no Short yet today): 11 tribute candidates: Bernie Farber, Ralphe Armstrong, Avigdor Eskin, Niko Grafenauer"
 }
