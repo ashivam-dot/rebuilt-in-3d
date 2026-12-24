@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T08:46:19+00:00",
+ "at": "2026-12-24T09:15:37+00:00",
  "quakes": [],
  "trending": [
   {
@@ -131,47 +131,30 @@
    "date": "2026-12-22"
   },
   {
-   "qid": "Q465632",
-   "title": "Frankie Valli",
-   "fame": 78605,
-   "views": 78605,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-23"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q465632",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-20"
-  },
-  {
-   "id": "nw-20261223-peru-landslide",
+   "id": "nw-20261222-peru-landslide",
    "qid": null,
    "title": "Peru landslide death toll jumps as rescue efforts continue",
    "name": "Peru",
    "kind": "incident",
    "category": "landslide",
-   "date": "2026-12-23",
+   "date": "2026-12-22",
    "news_at": "2026-12-24T05:46:50+00:00",
    "owners": [
-    "Deutsche Welle",
+    "France Médias Monde",
+    "BBC",
     "SCMP Group",
-    "BBC"
+    "Deutsche Welle"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "El Nino fueled mudslides kill dozens in Peru",
+    "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+    "Death toll from Peru mudslide linked to El Nino rises to 61",
+    "Peru landslide death toll jumps as rescue efforts continue",
     "Dozens missing in Peru as mountain mudslide death toll passes 60",
-    "Peru landslide death toll jumps as rescue efforts continue"
+    "El Nino fueled mudslides kill dozens in Peru"
    ],
    "places": [
     "Nino"
@@ -197,6 +180,16 @@
      "at": "2026-12-24T03:38:18+00:00"
     },
     {
+     "title": "Death toll from Peru mudslide linked to El Nino rises to 61",
+     "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T21:29:40+00:00"
+    },
+    {
      "title": "El Nino fueled mudslides kill dozens in Peru",
      "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
      "outlet": "DW",
@@ -215,15 +208,46 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-24T05:46:50+00:00"
+    },
+    {
+     "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+     "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-22T21:21:10+00:00"
     }
    ],
    "via": [
-    "outlet:Deutsche Welle",
+    "outlet:France Médias Monde",
+    "outlet:BBC",
     "outlet:SCMP Group",
-    "outlet:BBC"
+    "outlet:Deutsche Welle"
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q465632",
+   "title": "Frankie Valli",
+   "fame": 78605,
+   "views": 78605,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-23"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q465632",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
   },
   {
    "qid": "Q312077",
@@ -406,35 +430,38 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 761,
+  "headlines": 756,
   "feeds": 29,
   "owners": 21,
-  "matched": 26,
+  "matched": 28,
   "corroborated": 2
  },
  "emerging": [
   {
-   "id": "nw-20261223-peru-landslide",
+   "id": "nw-20261222-peru-landslide",
    "qid": null,
    "title": "Peru landslide death toll jumps as rescue efforts continue",
    "name": "Peru",
    "kind": "incident",
    "category": "landslide",
-   "date": "2026-12-23",
+   "date": "2026-12-22",
    "news_at": "2026-12-24T05:46:50+00:00",
    "owners": [
-    "Deutsche Welle",
+    "France Médias Monde",
+    "BBC",
     "SCMP Group",
-    "BBC"
+    "Deutsche Welle"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "El Nino fueled mudslides kill dozens in Peru",
+    "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+    "Death toll from Peru mudslide linked to El Nino rises to 61",
+    "Peru landslide death toll jumps as rescue efforts continue",
     "Dozens missing in Peru as mountain mudslide death toll passes 60",
-    "Peru landslide death toll jumps as rescue efforts continue"
+    "El Nino fueled mudslides kill dozens in Peru"
    ],
    "places": [
     "Nino"
@@ -460,6 +487,16 @@
      "at": "2026-12-24T03:38:18+00:00"
     },
     {
+     "title": "Death toll from Peru mudslide linked to El Nino rises to 61",
+     "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T21:29:40+00:00"
+    },
+    {
      "title": "El Nino fueled mudslides kill dozens in Peru",
      "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
      "outlet": "DW",
@@ -478,16 +515,27 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-24T05:46:50+00:00"
+    },
+    {
+     "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+     "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-22T21:21:10+00:00"
     }
    ],
    "via": [
-    "outlet:Deutsche Welle",
+    "outlet:France Médias Monde",
+    "outlet:BBC",
     "outlet:SCMP Group",
-    "outlet:BBC"
+    "outlet:Deutsche Welle"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 761 headlines from 29 feeds (21 owners), 26 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261223-peru-landslide"
+ "outlet_note": "outlets: 756 headlines from 29 feeds (21 owners), 28 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-peru-landslide"
 }
