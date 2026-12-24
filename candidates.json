@@ -1,28 +1,29 @@
 {
- "at": "2026-12-24T04:44:27+00:00",
+ "at": "2026-12-24T05:17:39+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 4669898,
+   "fame": 4304898,
    "views": 4144898,
-   "traffic": 0,
-   "news": 525000,
+   "traffic": 10000,
+   "news": 150000,
    "news_at": "2026-12-24T00:28:00+00:00",
    "headlines": [
-    "Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
-    "Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood",
-    "Clint Eastwood’s cause of death released after actor dies at 96",
     "Hollywood legends remember Clint Eastwood",
-    "The complicated politics of Clint Eastwood"
+    "The complicated politics of Clint Eastwood",
+    "Clint Eastwood’s daughter says she’ll always remember her father for his ‘tender heart’",
+    "WATCH: Clint Eastwood’s legacy as a Hollywood icon and Oscar-winning director",
+    "Trump praises Clint Eastwood for ‘spewing Conservative thought’ in second tribute post to Oscar winner"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-23",
-    "google-news:Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
-    "google-news:Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood",
-    "google-news:Clint Eastwood’s cause of death released after actor dies at 96",
+    "google-trends-US:did clint eastwood really pass away",
+    "google-news:Hollywood legends remember Clint Eastwood",
+    "google-news:The complicated politics of Clint Eastwood",
+    "google-news:Clint Eastwood’s daughter says she’ll always remember her father for his ‘tender heart’",
     "outlet:Paramount (CBS)",
     "outlet:BBC",
     "outlet:Fox Corporation",
@@ -268,6 +269,47 @@
    "date": "2026-12-22"
   },
   {
+   "qid": "Q142645458",
+   "title": "2026 Kulti coal mine disaster",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-24T03:47:50+00:00",
+   "headlines": [
+    "Asansol coal mine blast and rescue: Day-by-day update"
+   ],
+   "region": "india",
+   "via": [
+    "google-news:Asansol coal mine blast and rescue: Day-by-day update",
+    "outlet:The Hindu Group"
+   ],
+   "owners": [
+    "The Hindu Group"
+   ],
+   "reports": [
+    {
+     "title": "Asansol coal mine blast and rescue: Day-by-day update",
+     "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-24T03:47:50+00:00"
+    }
+   ],
+   "id": "wk-Q142645458",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "coords": [
+    23.68555556,
+    86.86055556
+   ],
+   "has_coords": true
+  },
+  {
    "qid": "Q6757597",
    "title": "Marco Lopez (actor)",
    "fame": 18577,
@@ -349,52 +391,21 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q4355956",
-   "title": "Bobby Shantz",
-   "fame": 34305,
-   "views": 9305,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-23T21:45:52+00:00",
-   "headlines": [
-    "Bobby Shantz, last surviving Philadelphia Athletics player and 1952 AL MVP, dead at 101"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-23",
-    "google-news:Bobby Shantz, last surviving Philadelphia Athletics player and 1952 AL MVP, dead at 101",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "Bobby Shantz, last surviving Philadelphia Athletics player and 1952 AL MVP, dead at 101",
-     "url": "https://www.foxnews.com/outkick-sports/bobby-shantz-last-surviving-philadelphia-athletics-player-1952-al-mvp-dead-101",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-23T21:45:52+00:00"
-    }
-   ],
-   "id": "wk-Q4355956",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-16"
-  }
+ "candidates": [],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
  ],
  "outlets": {
   "headlines": 774,
   "feeds": 29,
   "owners": 21,
-  "matched": 30,
+  "matched": 32,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 774 headlines from 29 feeds (21 owners), 30 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 774 headlines from 29 feeds (21 owners), 32 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
