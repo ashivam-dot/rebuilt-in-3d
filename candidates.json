@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T20:17:59+00:00",
+ "at": "2026-12-24T20:47:43+00:00",
  "quakes": [],
  "trending": [
   {
@@ -251,13 +251,12 @@
    "date": "2026-12-23",
    "news_at": "2026-12-24T12:22:21+00:00",
    "owners": [
-    "Deutsche Welle",
     "SCMP Group",
     "Euronews",
     "France Médias Monde"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -323,7 +322,6 @@
     }
    ],
    "via": [
-    "outlet:Deutsche Welle",
     "outlet:SCMP Group",
     "outlet:Euronews",
     "outlet:France Médias Monde"
@@ -355,12 +353,12 @@
   },
   {
    "qid": null,
-   "title": "2026 Qambar Khel bombing",
+   "title": "2026 Qambar Khel funeral bombing",
    "fame": 50000,
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-24T20:17:59.146809+00:00",
+   "news_at": "2026-12-24T20:47:43.600397+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -368,7 +366,7 @@
    ],
    "owners": [],
    "reports": [],
-   "id": "wp-2026_Qambar_Khel_bombing",
+   "id": "wp-2026_Qambar_Khel_funeral_bombing",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-24",
@@ -382,7 +380,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-24T20:17:59.146809+00:00",
+   "news_at": "2026-12-24T20:47:43.600397+00:00",
    "headlines": [],
    "region": "india",
    "via": [
@@ -584,193 +582,13 @@
  "hazards": [],
  "candidates": [
   {
-   "id": "nw-20261223-peru-landslide",
    "qid": null,
-   "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
-   "name": "Peru",
-   "kind": "incident",
-   "category": "landslide",
-   "date": "2026-12-23",
-   "news_at": "2026-12-24T12:22:21+00:00",
-   "owners": [
-    "Deutsche Welle",
-    "SCMP Group",
-    "Euronews",
-    "France Médias Monde"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "El Nino fueled mudslides kill dozens in Peru",
-    "Dozens missing in Peru as mountain mudslide death toll passes 60",
-    "Peru: Rescuers search for 60 missing after landslide kills 61",
-    "Peru: Death toll rises to 61 in mudslide linked to El Nino"
-   ],
-   "places": [
-    "Nino",
-    "Rescuers",
-    "death"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
-     "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T12:22:21+00:00"
-    },
-    {
-     "title": "El Nino fueled mudslides kill dozens in Peru",
-     "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-23T20:33:00+00:00"
-    },
-    {
-     "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
-     "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-24T10:13:54+00:00"
-    },
-    {
-     "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
-     "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-24T05:46:50+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Deutsche Welle",
-    "outlet:SCMP Group",
-    "outlet:Euronews",
-    "outlet:France Médias Monde"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261223-peru-landslide",
-   "qid": null,
-   "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
-   "name": "Peru",
-   "kind": "incident",
-   "category": "landslide",
-   "date": "2026-12-23",
-   "news_at": "2026-12-24T12:22:21+00:00",
-   "owners": [
-    "Deutsche Welle",
-    "SCMP Group",
-    "Euronews",
-    "France Médias Monde"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "El Nino fueled mudslides kill dozens in Peru",
-    "Dozens missing in Peru as mountain mudslide death toll passes 60",
-    "Peru: Rescuers search for 60 missing after landslide kills 61",
-    "Peru: Death toll rises to 61 in mudslide linked to El Nino"
-   ],
-   "places": [
-    "Nino",
-    "Rescuers",
-    "death"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
-     "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T12:22:21+00:00"
-    },
-    {
-     "title": "El Nino fueled mudslides kill dozens in Peru",
-     "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-23T20:33:00+00:00"
-    },
-    {
-     "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
-     "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-24T10:13:54+00:00"
-    },
-    {
-     "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
-     "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-24T05:46:50+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Deutsche Welle",
-    "outlet:SCMP Group",
-    "outlet:Euronews",
-    "outlet:France Médias Monde"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "qid": null,
-   "title": "2026 Qambar Khel bombing",
+   "title": "2026 Qambar Khel funeral bombing",
    "fame": 50000,
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-24T20:17:59.146809+00:00",
+   "news_at": "2026-12-24T20:47:43.600397+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -778,29 +596,7 @@
    ],
    "owners": [],
    "reports": [],
-   "id": "wp-2026_Qambar_Khel_bombing",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-24",
-   "coords": null,
-   "has_coords": false
-  },
-  {
-   "qid": "Q142962586",
-   "title": "2026 BKE-CTE bus crash",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-12-24T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-23"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142962586",
+   "id": "wp-2026_Qambar_Khel_funeral_bombing",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-24",
@@ -809,10 +605,10 @@
   }
  ],
  "outlets": {
-  "headlines": 768,
+  "headlines": 757,
   "feeds": 29,
   "owners": 21,
-  "matched": 26,
+  "matched": 20,
   "corroborated": 3
  },
  "emerging": [
@@ -937,13 +733,12 @@
    "date": "2026-12-23",
    "news_at": "2026-12-24T12:22:21+00:00",
    "owners": [
-    "Deutsche Welle",
     "SCMP Group",
     "Euronews",
     "France Médias Monde"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -1009,7 +804,6 @@
     }
    ],
    "via": [
-    "outlet:Deutsche Welle",
     "outlet:SCMP Group",
     "outlet:Euronews",
     "outlet:France Médias Monde"
@@ -1018,5 +812,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 768 headlines from 29 feeds (21 owners), 26 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide"
+ "outlet_note": "outlets: 757 headlines from 29 feeds (21 owners), 20 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide"
 }

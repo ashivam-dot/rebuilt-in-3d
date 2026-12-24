@@ -1,15 +1,12 @@
 {
- "at": "2026-12-24T20:17:58+00:00",
+ "at": "2026-12-24T20:47:42+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 78 units today",
-  "watch: 4 candidates (0 quakes, 16 trending), 0 hazard alerts",
-  "outlets: 768 headlines from 29 feeds (21 owners), 26 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
-  "ad-suitability x0.85 (attack, not breaking): wp-2026_Qambar_Khel_bombing, wk-Q142962586",
-  "skip nw-20261223-peru-landslide: gate: faceless: no free photo shows Peru or the event itself (only 2 photos of places or things near it)",
-  "skip nw-20261223-peru-landslide: gate: faceless: no free photo shows Peru or the event itself (only 2 photos of places or things near it)",
-  "wait wp-2026_Qambar_Khel_bombing: gate: the article is under 6 hours old; facts may still move (ready in 5.1 h)",
-  "skip wk-Q142962586: gate: only 2 usable photos of 2026 BKE-CTE bus crash on Wikimedia Commons (want 4)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 79 units today",
+  "watch: 1 candidates (0 quakes, 16 trending), 0 hazard alerts",
+  "outlets: 757 headlines from 29 feeds (21 owners), 20 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
+  "ad-suitability x0.85 (attack, not breaking): wp-2026_Qambar_Khel_funeral_bombing",
+  "wait wp-2026_Qambar_Khel_funeral_bombing: gate: the article is under 6 hours old; facts may still move (ready in 4.6 h)",
   "nothing eligible to publish"
  ]
 }
