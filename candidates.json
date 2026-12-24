@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T15:04:37+00:00",
+ "at": "2026-12-24T15:32:12+00:00",
  "quakes": [],
  "trending": [
   {
@@ -128,6 +128,33 @@
    "date": "2026-12-22"
   },
   {
+   "qid": "Q142645458",
+   "title": "2026 Kulti coal mine disaster",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-23T15:58:36+00:00",
+   "headlines": [
+    "Chinakuri coal mine blast: PIL in SC seeks judicial probe, safety audit and worker compensation"
+   ],
+   "region": "india",
+   "via": [
+    "google-news:Chinakuri coal mine blast: PIL in SC seeks judicial probe, safety audit and worker compensation"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142645458",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-13",
+   "coords": [
+    23.68555556,
+    86.86055556
+   ],
+   "has_coords": true
+  },
+  {
    "id": "nw-20261224-suicide-attack",
    "qid": null,
    "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
@@ -139,27 +166,22 @@
    "owners": [
     "SCMP Group",
     "ABC (Australia)",
-    "NDTV",
     "NPR",
     "Deutsche Welle",
     "Euronews"
    ],
-   "fame": 150000,
-   "news": 150000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
     "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
-    "27 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
     "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-    "Pakistan: Suicide bombing at funeral kills at least 27 people"
+    "Pakistan: Suicide bombing at funeral kills at least 27 people",
+    "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan"
    ],
-   "places": [
-    "Injured",
-    "During",
-    "funeral"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -219,22 +241,11 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-24T09:50:30+00:00"
-    },
-    {
-     "title": "27 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
-     "url": "https://www.ndtv.com/world-news/10-killed-in-bomb-blast-during-funeral-in-pakistan-qambar-khel-khyber-pakhtunkhwa-12507594#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-24T10:38:23+00:00"
     }
    ],
    "via": [
     "outlet:SCMP Group",
     "outlet:ABC (Australia)",
-    "outlet:NDTV",
     "outlet:NPR",
     "outlet:Deutsche Welle",
     "outlet:Euronews"
@@ -558,50 +569,10 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-19"
-  },
-  {
-   "qid": "Q142129096",
-   "title": "Horacio Beamonte",
-   "fame": 200,
-   "views": 0,
-   "traffic": 200,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-US:horacio beamonte"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142129096",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-23"
   }
  ],
  "hazards": [],
  "candidates": [
-  {
-   "qid": "Q47491374",
-   "title": "David Kaminsky",
-   "fame": 1426,
-   "views": 1426,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q47491374",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-22"
-  },
   {
    "qid": "Q26924469",
    "title": "Alberto José Poletti",
@@ -621,26 +592,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-22"
-  },
-  {
-   "qid": "Q822332",
-   "title": "Bernard Bosquier",
-   "fame": 1712,
-   "views": 1712,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q822332",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-21"
   },
   {
    "qid": "Q5945226",
@@ -678,6 +629,26 @@
    "owners": [],
    "reports": [],
    "id": "wk-Q1681665",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q6286796",
+   "title": "Joseph Azar (singer)",
+   "fame": 2312,
+   "views": 2312,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q6286796",
    "kind": "death",
    "category": "death",
    "date": "2026-12-20"
@@ -803,6 +774,26 @@
    "date": "2026-12-19"
   },
   {
+   "qid": "Q6196730",
+   "title": "Jim McCaffrey (footballer)",
+   "fame": 1193,
+   "views": 1193,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q6196730",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
    "qid": "Q437288",
    "title": "Pam Kilborn",
    "fame": 1736,
@@ -843,26 +834,6 @@
    "date": "2026-12-19"
   },
   {
-   "qid": "Q142129096",
-   "title": "Horacio Beamonte",
-   "fame": 200,
-   "views": 0,
-   "traffic": 200,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-US:horacio beamonte"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142129096",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-23"
-  },
-  {
    "qid": "Q3904178",
    "title": "Pierre Polo",
    "fame": 1213,
@@ -884,7 +855,7 @@
   }
  ],
  "outlets": {
-  "headlines": 771,
+  "headlines": 776,
   "feeds": 29,
   "owners": 21,
   "matched": 28,
@@ -903,27 +874,22 @@
    "owners": [
     "SCMP Group",
     "ABC (Australia)",
-    "NDTV",
     "NPR",
     "Deutsche Welle",
     "Euronews"
    ],
-   "fame": 150000,
-   "news": 150000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
     "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
-    "27 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
     "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-    "Pakistan: Suicide bombing at funeral kills at least 27 people"
+    "Pakistan: Suicide bombing at funeral kills at least 27 people",
+    "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan"
    ],
-   "places": [
-    "Injured",
-    "During",
-    "funeral"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -983,22 +949,11 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-24T09:50:30+00:00"
-    },
-    {
-     "title": "27 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan",
-     "url": "https://www.ndtv.com/world-news/10-killed-in-bomb-blast-during-funeral-in-pakistan-qambar-khel-khyber-pakhtunkhwa-12507594#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-24T10:38:23+00:00"
     }
    ],
    "via": [
     "outlet:SCMP Group",
     "outlet:ABC (Australia)",
-    "outlet:NDTV",
     "outlet:NPR",
     "outlet:Deutsche Welle",
     "outlet:Euronews"
@@ -1107,6 +1062,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 771 headlines from 29 feeds (21 owners), 28 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
- "quiet_note": "quiet day (no Short yet today): 14 tribute candidates: Solomon H. Snyder, Luis Landriscina, Avigdor Eskin, Niko Grafenauer"
+ "outlet_note": "outlets: 776 headlines from 29 feeds (21 owners), 28 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
+ "quiet_note": "quiet day (no Short yet today): 14 tribute candidates: Solomon H. Snyder, Luis Landriscina, Joseph Azar (singer), Avigdor Eskin"
 }
