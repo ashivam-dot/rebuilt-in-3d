@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T03:00:10+00:00",
+ "at": "2026-12-24T03:14:10+00:00",
  "quakes": [],
  "trending": [
   {
@@ -11,7 +11,7 @@
    "news": 525000,
    "news_at": "2026-12-24T00:28:00+00:00",
    "headlines": [
-    "Clint Eastwood Death News Highlights: Chiranjeevi, Hrithik Roshan, Kangana Ranaut And Others Pay Tribute",
+    "Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
     "Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood",
     "Clint Eastwood’s cause of death released after actor dies at 96",
     "Hollywood legends remember Clint Eastwood",
@@ -20,7 +20,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-23",
-    "google-news:Clint Eastwood Death News Highlights: Chiranjeevi, Hrithik Roshan, Kangana Ranaut And Others Pay Tribute",
+    "google-news:Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
     "google-news:Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood",
     "google-news:Clint Eastwood’s cause of death released after actor dies at 96",
     "outlet:Paramount (CBS)",
@@ -32,6 +32,7 @@
     "outlet:France Médias Monde",
     "outlet:NBCUniversal",
     "outlet:Deutsche Welle",
+    "outlet:Los Angeles Times",
     "outlet:Guardian Media Group"
    ],
    "owners": [
@@ -44,6 +45,7 @@
     "France Médias Monde",
     "NBCUniversal",
     "Deutsche Welle",
+    "Los Angeles Times",
     "Guardian Media Group"
    ],
    "reports": [
@@ -152,6 +154,92 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-20"
+  },
+  {
+   "id": "nw-20261222-peru-landslide",
+   "qid": null,
+   "title": "El Nino fueled mudslides kill dozens in Peru",
+   "name": "Peru",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-22",
+   "news_at": "2026-12-23T20:33:00+00:00",
+   "owners": [
+    "Al Jazeera Media Network",
+    "Deutsche Welle",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+    "Dozens dead in second landslide to hit Peru in a week",
+    "El Nino fueled mudslides kill dozens in Peru",
+    "Dozens killed in second deadly mudslide in Peru in a week"
+   ],
+   "places": [
+    "Nino"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "El Nino fueled mudslides kill dozens in Peru",
+     "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T20:33:00+00:00"
+    },
+    {
+     "title": "Dozens killed in second deadly mudslide in Peru in a week",
+     "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T10:18:51+00:00"
+    },
+    {
+     "title": "Dozens dead in second landslide to hit Peru in a week",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-23T19:48:32+00:00"
+    },
+    {
+     "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+     "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-22T21:21:10+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Al Jazeera Media Network",
+    "outlet:Deutsche Welle",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "qid": "Q312077",
@@ -313,16 +401,100 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "outlet latimes: ReadTimeout: HTTPSConnectionPool(host='www.latimes.com', port=443): Read timed out. (read timeout=30)"
- ],
  "outlets": {
-  "headlines": 777,
-  "feeds": 28,
-  "owners": 20,
-  "matched": 43,
-  "corroborated": 1
+  "headlines": 775,
+  "feeds": 29,
+  "owners": 21,
+  "matched": 41,
+  "corroborated": 2
  },
- "emerging": [],
- "outlet_note": "outlets: 777 headlines from 28 feeds (20 owners), 43 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "emerging": [
+  {
+   "id": "nw-20261222-peru-landslide",
+   "qid": null,
+   "title": "El Nino fueled mudslides kill dozens in Peru",
+   "name": "Peru",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-22",
+   "news_at": "2026-12-23T20:33:00+00:00",
+   "owners": [
+    "Al Jazeera Media Network",
+    "Deutsche Welle",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+    "Dozens dead in second landslide to hit Peru in a week",
+    "El Nino fueled mudslides kill dozens in Peru",
+    "Dozens killed in second deadly mudslide in Peru in a week"
+   ],
+   "places": [
+    "Nino"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "El Nino fueled mudslides kill dozens in Peru",
+     "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T20:33:00+00:00"
+    },
+    {
+     "title": "Dozens killed in second deadly mudslide in Peru in a week",
+     "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-23T10:18:51+00:00"
+    },
+    {
+     "title": "Dozens dead in second landslide to hit Peru in a week",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-23T19:48:32+00:00"
+    },
+    {
+     "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+     "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-22T21:21:10+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Al Jazeera Media Network",
+    "outlet:Deutsche Welle",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 775 headlines from 29 feeds (21 owners), 41 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261222-peru-landslide"
 }
