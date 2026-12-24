@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T13:34:32+00:00",
+ "at": "2026-12-24T14:03:18+00:00",
  "quakes": [],
  "trending": [
   {
@@ -135,16 +135,17 @@
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-24",
-   "news_at": "2026-12-24T12:52:00+00:00",
+   "news_at": "2026-12-24T14:02:08+00:00",
    "owners": [
     "SCMP Group",
     "ABC (Australia)",
     "NDTV",
     "NPR",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Euronews"
    ],
-   "fame": 125000,
-   "news": 125000,
+   "fame": 150000,
+   "news": 150000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -200,6 +201,16 @@
      "at": "2026-12-24T10:19:38+00:00"
     },
     {
+     "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
+     "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-24T14:02:08+00:00"
+    },
+    {
      "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
      "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
      "outlet": "South China Morning Post",
@@ -225,7 +236,8 @@
     "outlet:ABC (Australia)",
     "outlet:NDTV",
     "outlet:NPR",
-    "outlet:Deutsche Welle"
+    "outlet:Deutsche Welle",
+    "outlet:Euronews"
    ],
    "emerging": true,
    "article": null
@@ -549,12 +561,333 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q1068511",
+   "title": "Chavalit Yongchaiyudh",
+   "fame": 5254,
+   "views": 5254,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1068511",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-21"
+  },
+  {
+   "qid": "Q345558",
+   "title": "Psarantonis",
+   "fame": 5090,
+   "views": 5090,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q345558",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q1927883",
+   "title": "Michael Holroyd",
+   "fame": 2453,
+   "views": 2453,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1927883",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-21"
+  },
+  {
+   "qid": "Q11997026",
+   "title": "Ralphe Armstrong",
+   "fame": 3459,
+   "views": 3459,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q11997026",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q12037503",
+   "title": "Miloslav Výborný",
+   "fame": 1310,
+   "views": 1310,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q12037503",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-22"
+  },
+  {
+   "qid": "Q1162333",
+   "title": "Daniel R. Jenky",
+   "fame": 2820,
+   "views": 2820,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1162333",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q26924469",
+   "title": "Alberto José Poletti",
+   "fame": 1083,
+   "views": 1083,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q26924469",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-22"
+  },
+  {
+   "qid": "Q822332",
+   "title": "Bernard Bosquier",
+   "fame": 1712,
+   "views": 1712,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q822332",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-21"
+  },
+  {
+   "qid": "Q1681665",
+   "title": "Solomon H. Snyder",
+   "fame": 2632,
+   "views": 2632,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1681665",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q840793",
+   "title": "Kazem al-Haeri",
+   "fame": 1683,
+   "views": 1683,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q840793",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q5487389",
+   "title": "Luis Landriscina",
+   "fame": 2379,
+   "views": 2379,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5487389",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q4532735",
+   "title": "Avigdor Eskin",
+   "fame": 2167,
+   "views": 2167,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q4532735",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q3499367",
+   "title": "Niko Grafenauer",
+   "fame": 1927,
+   "views": 1927,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3499367",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q437288",
+   "title": "Pam Kilborn",
+   "fame": 1736,
+   "views": 1736,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q437288",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q85418",
+   "title": "Peter Assmann",
+   "fame": 1688,
+   "views": 1688,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q85418",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  },
+  {
+   "qid": "Q3904178",
+   "title": "Pierre Polo",
+   "fame": 1213,
+   "views": 1213,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3904178",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-19"
+  }
+ ],
  "outlets": {
-  "headlines": 761,
+  "headlines": 766,
   "feeds": 28,
   "owners": 21,
-  "matched": 36,
+  "matched": 31,
   "corroborated": 3
  },
  "emerging": [
@@ -566,16 +899,17 @@
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-24",
-   "news_at": "2026-12-24T12:52:00+00:00",
+   "news_at": "2026-12-24T14:02:08+00:00",
    "owners": [
     "SCMP Group",
     "ABC (Australia)",
     "NDTV",
     "NPR",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Euronews"
    ],
-   "fame": 125000,
-   "news": 125000,
+   "fame": 150000,
+   "news": 150000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -631,6 +965,16 @@
      "at": "2026-12-24T10:19:38+00:00"
     },
     {
+     "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
+     "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-24T14:02:08+00:00"
+    },
+    {
      "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
      "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
      "outlet": "South China Morning Post",
@@ -656,7 +1000,8 @@
     "outlet:ABC (Australia)",
     "outlet:NDTV",
     "outlet:NPR",
-    "outlet:Deutsche Welle"
+    "outlet:Deutsche Welle",
+    "outlet:Euronews"
    ],
    "emerging": true,
    "article": null
@@ -762,5 +1107,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 761 headlines from 28 feeds (21 owners), 36 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide"
+ "outlet_note": "outlets: 766 headlines from 28 feeds (21 owners), 31 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
+ "quiet_note": "quiet day (no Short yet today): 16 tribute candidates: Chavalit Yongchaiyudh, Psarantonis, Ralphe Armstrong, Daniel R. Jenky"
 }
