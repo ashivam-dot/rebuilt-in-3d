@@ -1,29 +1,29 @@
 # What this channel's own numbers say
 
-Updated 2026-12-24T19:17:44+00:00. Scored Shorts (views at 24 h): 120. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
+Updated 2026-12-24T22:19:00+00:00. Scored Shorts (views at 24 h): 120. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
 
 Baseline: a typical Short has 367 views at 24 h.
-Retention: a typical Short is watched 55.5% through; a group's retention is blended into its lift at 0.5.
-- category:cyclone: x1.289 ranking lift (4 Shorts, typical 508 views; 4 with retention, typically 111.6% watched)
-- kind:death: x1.226 ranking lift (83 Shorts, typical 576 views; 80 with retention, typically 54.1% watched)
-- category:death: x1.22 ranking lift (82 Shorts, typical 569 views; 79 with retention, typically 54.3% watched)
-- category:attack: x0.771 ranking lift (4 Shorts, typical 128 views; 4 with retention, typically 55.7% watched)
+Retention: a typical Short is watched 55.3% through; a group's retention is blended into its lift at 0.5.
+- category:cyclone: x1.29 ranking lift (4 Shorts, typical 508 views; 4 with retention, typically 111.5% watched)
+- kind:death: x1.225 ranking lift (83 Shorts, typical 576 views; 81 with retention, typically 53.9% watched)
+- category:death: x1.219 ranking lift (82 Shorts, typical 569 views; 80 with retention, typically 54.0% watched)
+- category:attack: x0.771 ranking lift (4 Shorts, typical 128 views; 4 with retention, typically 55.6% watched)
 - kind:quake: x0.75 ranking lift (8 Shorts, typical 54 views; 7 with retention, typically 61.9% watched)
 - category:protest: x0.75 ranking lift (9 Shorts, typical 97 views; 9 with retention, typically 56.0% watched)
-- kind:incident: x0.728 ranking lift (29 Shorts, typical 170 views; 29 with retention, typically 57.9% watched)
+- kind:incident: x0.729 ranking lift (29 Shorts, typical 170 views; 29 with retention, typically 57.8% watched)
 
 | Short | published | kind | category | views now | views at 24 h |
 |---|---|---|---|---|---|
-| wk-Q114554113 | 2026-12-24T18:12 | death | death | 64 |  |
-| wk-Q43203 | 2026-12-23T02:40 | death | death | 3968 | 3700 |
-| wk-Q630738 | 2026-12-22T15:12 | death | death | 1295 | 1263 |
-| wk-Q571707 | 2026-12-21T20:30 | death | death | 1857 | 1598 |
+| wk-Q114554113 | 2026-12-24T18:12 | death | death | 788 |  |
+| wk-Q43203 | 2026-12-23T02:40 | death | death | 4006 | 3700 |
+| wk-Q630738 | 2026-12-22T15:12 | death | death | 1296 | 1263 |
+| wk-Q571707 | 2026-12-21T20:30 | death | death | 1867 | 1598 |
 | wk-Q312077 | 2026-12-21T11:18 | death | death | 3459 | 3173 |
 | wk-Q465632 | 2026-12-21T08:04 | death | death | 1349 | 1261 |
 | wk-Q1451226 | 2026-12-20T16:39 | death | death | 582 | 439 |
 | wk-Q2253290 | 2026-12-19T15:17 | death | death | 1013 | 928 |
-| wk-Q2121969 | 2026-12-18T04:25 | death | death | 1314 | 986 |
-| wk-Q4443185 | 2026-12-17T20:30 | death | death | 1144 | 994 |
+| wk-Q2121969 | 2026-12-18T04:25 | death | death | 1316 | 986 |
+| wk-Q4443185 | 2026-12-17T20:30 | death | death | 1145 | 994 |
 | wk-Q70331 | 2026-12-16T03:32 | death | death | 1084 | 999 |
 | wk-Q3988842 | 2026-12-15T20:30 | death | death | 445 | 416 |
 | wk-Q361250 | 2026-12-14T20:30 | death | death | 219 | 178 |
