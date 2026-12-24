@@ -1,15 +1,16 @@
 {
- "at": "2026-12-24T15:32:11+00:00",
+ "at": "2026-12-24T16:04:31+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 16 units today",
-  "watch: 14 candidates (0 quakes, 14 trending), 0 hazard alerts",
-  "outlets: 776 headlines from 29 feeds (21 owners), 28 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
-  "quiet day (no Short yet today): 14 tribute candidates: Solomon H. Snyder, Luis Landriscina, Joseph Azar (singer), Avigdor Eskin",
+  "learn: 120 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 83, 'lift': 1.226, 'typical_views_24h': 576, 'n_retention': 80, 'typical_view_pct': 54.1}, 'kind:incident': {'n': 29, 'lift': 0.728, 'typical_views_24h': 170, 'n_retention': 29, 'typical_view_pct': 57.9}, 'category:death': {'n': 82, 'lift':",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 17 units today",
+  "watch: 13 candidates (0 quakes, 13 trending), 0 hazard alerts",
+  "outlets: 778 headlines from 29 feeds (21 owners), 29 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
+  "quiet day (no Short yet today): 13 tribute candidates: Luis Landriscina, Avigdor Eskin, Niko Grafenauer, Pam Kilborn",
   "skip wk-Q26924469: gate: the article has no infobox to confirm the death",
   "skip wk-Q5945226: gate: the article has no infobox to confirm the death",
-  "skip wk-Q1681665: gate: no photo on Wikimedia Commons shows Solomon H. Snyder's face (a tribute needs one)",
-  "skip wk-Q6286796: gate: no photo on Wikimedia Commons shows Joseph Salim Azar's face (a tribute needs one)",
+  "skip wk-Q11801494: gate: no photo on Wikimedia Commons shows Oleksandr Lysenko's face (a tribute needs one)",
+  "skip wk-Q840793: gate: no photo on Wikimedia Commons shows Kazem al-Haeri's face (a tribute needs one)",
   "nothing eligible to publish"
  ]
 }
