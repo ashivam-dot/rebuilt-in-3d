@@ -1,14 +1,15 @@
 {
- "at": "2026-12-25T06:35:53+00:00",
+ "at": "2026-12-25T07:05:29+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 100 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 101 units today",
   "watch: 4 candidates (0 quakes, 10 trending), 0 hazard alerts",
-  "outlets: 712 headlines from 29 feeds (21 owners), 28 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261225-christmas-eve-flood",
-  "hold nw-20261225-christmas-eve-flood: outside the world window",
-  "hold nw-20261225-christmas-eve-flood: outside the world window",
-  "hold wp-2026_Kinshasa_floods: outside the world window",
-  "hold wp-2026_Qambar_Khel_funeral_bombing: outside the world window",
-  "ad-suitability x0.85 (attack, not breaking): wp-2026_Qambar_Khel_funeral_bombing"
+  "outlets: 709 headlines from 29 feeds (21 owners), 25 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261225-christmas-eve-flood",
+  "ad-suitability x0.85 (attack, not breaking): wp-2026_Qambar_Khel_funeral_bombing",
+  "skip nw-20261225-christmas-eve-flood: gate: faceless: no free photo shows Christmas Eve or the event itself (only 0 photos of places or things near it)",
+  "skip nw-20261225-christmas-eve-flood: gate: faceless: no free photo shows Christmas Eve or the event itself (only 0 photos of places or things near it)",
+  "skip wp-2026_Kinshasa_floods: gate: neither Wikidata nor the infobox gives a date for this event",
+  "skip wp-2026_Qambar_Khel_funeral_bombing: gate: only 1 usable photos of 2026 Qambar Khel funeral bombing on Wikimedia Commons (want 4)",
+  "nothing eligible to publish"
  ]
 }

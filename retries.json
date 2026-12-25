@@ -3235,9 +3235,9 @@
   "kind": "incident"
  },
  "wp-2026_Qambar_Khel_funeral_bombing": {
-  "count": 1,
-  "reason": "gate: only 2 usable photos of 2026 Qambar Khel funeral bombing on Wikimedia Commons (want 4)",
-  "at": "2026-12-25T01:51:39+00:00",
+  "count": 2,
+  "reason": "gate: only 1 usable photos of 2026 Qambar Khel funeral bombing on Wikimedia Commons (want 4)",
+  "at": "2026-12-25T07:08:55+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"
@@ -3246,6 +3246,22 @@
   "count": 2,
   "reason": "gate: faceless: no free photo shows Christmas Eve or the event itself (only 0 photos of places or things near it)",
   "at": "2026-12-25T03:38:44+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
+ },
+ "nw-20261225-christmas-eve-flood": {
+  "count": 2,
+  "reason": "gate: faceless: no free photo shows Christmas Eve or the event itself (only 0 photos of places or things near it)",
+  "at": "2026-12-25T07:08:48+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
+ },
+ "wp-2026_Kinshasa_floods": {
+  "count": 1,
+  "reason": "gate: neither Wikidata nor the infobox gives a date for this event",
+  "at": "2026-12-25T07:08:49+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"
