@@ -1,17 +1,16 @@
 {
- "at": "2026-12-25T12:20:33+00:00",
+ "at": "2026-12-25T12:51:48+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 1092220,
+   "fame": 967220,
    "views": 892220,
    "traffic": 0,
-   "news": 200000,
-   "news_at": "2026-12-25T06:48:00+00:00",
+   "news": 75000,
+   "news_at": "2026-12-25T06:21:08+00:00",
    "headlines": [
-    "Clint Eastwood’s cause of death released after actor dies at 96",
     "Clint Eastwood's son breaks silence following legendary actor's death",
     "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
     "The quaint California enclave where Clint Eastwood served as mayor"
@@ -19,9 +18,9 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-24",
-    "google-news:Clint Eastwood’s cause of death released after actor dies at 96",
     "google-news:Clint Eastwood's son breaks silence following legendary actor's death",
     "google-news:All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
+    "google-news:The quaint California enclave where Clint Eastwood served as mayor",
     "outlet:Fox Corporation",
     "outlet:Independent Digital News",
     "outlet:Guardian Media Group"
@@ -134,90 +133,6 @@
    "date": "2026-12-24",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "id": "nw-20261224-suicide-attack",
-   "qid": null,
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "name": "Suicide",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-24",
-   "news_at": "2026-12-24T15:31:12+00:00",
-   "owners": [
-    "Deutsche Welle",
-    "Euronews",
-    "BBC"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-    "Pakistan: Suicide bombing at funeral kills at least 27 people",
-    "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-    "At least 19 people killed in suicide bombing at Pakistan funeral"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T15:31:12+00:00"
-    },
-    {
-     "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
-     "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T12:52:00+00:00"
-    },
-    {
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T11:13:06+00:00"
-    },
-    {
-     "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-     "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-24T14:02:08+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Deutsche Welle",
-    "outlet:Euronews",
-    "outlet:BBC"
-   ],
-   "emerging": true,
-   "article": null
   },
   {
    "qid": null,
@@ -349,98 +264,17 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f2935a04d4"
+ ],
  "outlets": {
-  "headlines": 688,
+  "headlines": 687,
   "feeds": 29,
   "owners": 21,
-  "matched": 16,
-  "corroborated": 3
+  "matched": 21,
+  "corroborated": 2
  },
- "emerging": [
-  {
-   "id": "nw-20261224-suicide-attack",
-   "qid": null,
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "name": "Suicide",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-24",
-   "news_at": "2026-12-24T15:31:12+00:00",
-   "owners": [
-    "Deutsche Welle",
-    "Euronews",
-    "BBC"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-    "Pakistan: Suicide bombing at funeral kills at least 27 people",
-    "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-    "At least 19 people killed in suicide bombing at Pakistan funeral"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T15:31:12+00:00"
-    },
-    {
-     "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
-     "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T12:52:00+00:00"
-    },
-    {
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T11:13:06+00:00"
-    },
-    {
-     "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-     "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-24T14:02:08+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Deutsche Welle",
-    "outlet:Euronews",
-    "outlet:BBC"
-   ],
-   "emerging": true,
-   "article": null
-  }
- ],
- "outlet_note": "outlets: 688 headlines from 29 feeds (21 owners), 16 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261224-suicide-attack"
+ "emerging": [],
+ "outlet_note": "outlets: 687 headlines from 29 feeds (21 owners), 21 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f291dc59070>, 'Co"
 }
