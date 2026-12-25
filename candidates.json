@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T19:51:32+00:00",
+ "at": "2026-12-25T20:21:26+00:00",
  "quakes": [],
  "trending": [
   {
@@ -44,7 +44,7 @@
    "date": "2026-12-22"
   },
   {
-   "qid": null,
+   "qid": "Q143051808",
    "title": "2026 Kinshasa floods",
    "fame": 125000,
    "views": 0,
@@ -103,7 +103,7 @@
      "at": "2026-12-24T19:47:07+00:00"
     }
    ],
-   "id": "wp-2026_Kinshasa_floods",
+   "id": "wk-Q143051808",
    "kind": "incident",
    "category": "flood",
    "date": "2026-12-24",
@@ -118,22 +118,24 @@
    "kind": "incident",
    "category": "disaster",
    "date": "2026-12-25",
-   "news_at": "2026-12-25T18:50:00+00:00",
+   "news_at": "2026-12-25T19:51:08+00:00",
    "owners": [
     "Bennett, Coleman & Co.",
     "Disney (ABC News)",
     "Al Jazeera Media Network",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Paramount (CBS)"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
     "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
     "Stampede at Nigeria Christmas charity event kills 19",
-    "Nigeria: Christmas Day stampede leaves many dead"
+    "Nigeria: Christmas Day stampede leaves many dead",
+    "Stampede at Christmas charity event in Nigeria kills at least 19"
    ],
    "places": [
     "Christmas"
@@ -169,6 +171,16 @@
      "at": "2026-12-25T17:57:12+00:00"
     },
     {
+     "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
+     "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-25T19:51:08+00:00"
+    },
+    {
      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
      "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
      "outlet": "ABC News",
@@ -193,13 +205,14 @@
     "outlet:Bennett, Coleman & Co.",
     "outlet:Disney (ABC News)",
     "outlet:Al Jazeera Media Network",
-    "outlet:Deutsche Welle"
+    "outlet:Deutsche Welle",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
   },
   {
-   "qid": null,
+   "qid": "Q143051769",
    "title": "2026 Qambar Khel funeral bombing",
    "fame": 50000,
    "views": 0,
@@ -213,7 +226,7 @@
    ],
    "owners": [],
    "reports": [],
-   "id": "wp-2026_Qambar_Khel_funeral_bombing",
+   "id": "wk-Q143051769",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-24",
@@ -252,7 +265,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-25T19:51:32.450525+00:00",
+   "news_at": "2026-12-25T20:21:26.027959+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -274,7 +287,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-25T19:51:32.450525+00:00",
+   "news_at": "2026-12-25T20:21:26.027959+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -330,6 +343,42 @@
    "date": "2026-12-20"
   },
   {
+   "qid": "Q26704974",
+   "title": "Clarence Munyai",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-25T19:59:46+00:00",
+   "headlines": [
+    "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+    "outlet:ABC (Australia)"
+   ],
+   "owners": [
+    "ABC (Australia)"
+   ],
+   "reports": [
+    {
+     "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+     "url": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-25T19:59:46+00:00"
+    }
+   ],
+   "id": "wk-Q26704974",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-24"
+  },
+  {
    "qid": "Q312077",
    "title": "Lance Henriksen",
    "fame": 18010,
@@ -373,13 +422,80 @@
  "hazards": [],
  "candidates": [
   {
+   "qid": "Q143051808",
+   "title": "2026 Kinshasa floods",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 75000,
+   "news_at": "2026-12-25T10:38:01+00:00",
+   "headlines": [
+    "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+    "DR Congo floods kill at least 115 in Kinshasa",
+    "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-24",
+    "google-news:At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+    "google-news:DR Congo floods kill at least 115 in Kinshasa",
+    "google-news:At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+    "outlet:France Médias Monde",
+    "outlet:BBC",
+    "outlet:Disney (ABC News)"
+   ],
+   "owners": [
+    "France Médias Monde",
+    "BBC",
+    "Disney (ABC News)"
+   ],
+   "reports": [
+    {
+     "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-25T10:38:01+00:00"
+    },
+    {
+     "title": "DR Congo floods kill at least 115 in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T23:14:26+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+     "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-24T19:47:07+00:00"
+    }
+   ],
+   "id": "wk-Q143051808",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-24",
+   "coords": null,
+   "has_coords": false
+  },
+  {
    "qid": null,
    "title": "2026 Calabar crowd crush",
    "fame": 50000,
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-25T19:51:32.450525+00:00",
+   "news_at": "2026-12-25T20:21:26.027959+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -395,51 +511,69 @@
    "has_coords": false
   },
   {
-   "qid": "Q4756693",
-   "title": "Andrew Cowan (writer)",
-   "fame": 3080,
-   "views": 3080,
+   "qid": "Q26704974",
+   "title": "Clarence Munyai",
+   "fame": 25000,
+   "views": 0,
    "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
+   "news": 25000,
+   "news_at": "2026-12-25T19:59:46+00:00",
+   "headlines": [
+    "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28"
+   ],
    "region": "world",
    "via": [
-    "quiet day"
+    "google-news:Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+    "outlet:ABC (Australia)"
    ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q4756693",
+   "owners": [
+    "ABC (Australia)"
+   ],
+   "reports": [
+    {
+     "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+     "url": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-25T19:59:46+00:00"
+    }
+   ],
+   "id": "wk-Q26704974",
    "kind": "death",
    "category": "death",
-   "date": "2026-12-21"
+   "date": "2026-12-24"
   },
   {
-   "qid": "Q12736587",
-   "title": "Nicolae Alexei",
-   "fame": 1173,
-   "views": 1173,
+   "qid": "Q143051769",
+   "title": "2026 Qambar Khel funeral bombing",
+   "fame": 50000,
+   "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": null,
+   "news_at": "2026-12-25T00:00:00+00:00",
    "headlines": [],
    "region": "world",
    "via": [
-    "quiet day"
+    "wikipedia-current-events-2026-12-24"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q12736587",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-20"
+   "id": "wk-Q143051769",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-24",
+   "coords": null,
+   "has_coords": false
   }
  ],
  "outlets": {
-  "headlines": 680,
+  "headlines": 682,
   "feeds": 28,
   "owners": 20,
-  "matched": 23,
+  "matched": 25,
   "corroborated": 2
  },
  "emerging": [
@@ -451,22 +585,24 @@
    "kind": "incident",
    "category": "disaster",
    "date": "2026-12-25",
-   "news_at": "2026-12-25T18:50:00+00:00",
+   "news_at": "2026-12-25T19:51:08+00:00",
    "owners": [
     "Bennett, Coleman & Co.",
     "Disney (ABC News)",
     "Al Jazeera Media Network",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Paramount (CBS)"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
     "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
     "Stampede at Nigeria Christmas charity event kills 19",
-    "Nigeria: Christmas Day stampede leaves many dead"
+    "Nigeria: Christmas Day stampede leaves many dead",
+    "Stampede at Christmas charity event in Nigeria kills at least 19"
    ],
    "places": [
     "Christmas"
@@ -502,6 +638,16 @@
      "at": "2026-12-25T17:57:12+00:00"
     },
     {
+     "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
+     "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-25T19:51:08+00:00"
+    },
+    {
      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
      "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
      "outlet": "ABC News",
@@ -526,12 +672,13 @@
     "outlet:Bennett, Coleman & Co.",
     "outlet:Disney (ABC News)",
     "outlet:Al Jazeera Media Network",
-    "outlet:Deutsche Welle"
+    "outlet:Deutsche Welle",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 680 headlines from 28 feeds (20 owners), 23 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261225-nigeria-disaster",
- "quiet_note": "quiet day (no Short yet today): 2 tribute candidates: Andrew Cowan (writer), Nicolae Alexei"
+ "outlet_note": "outlets: 682 headlines from 28 feeds (20 owners), 25 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261225-nigeria-disaster",
+ "quiet_note": "quiet day (no Short yet today): 0 tribute candidates"
 }
