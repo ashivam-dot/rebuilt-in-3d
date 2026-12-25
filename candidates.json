@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T03:36:00+00:00",
+ "at": "2026-12-25T04:05:10+00:00",
  "quakes": [],
  "trending": [
   {
@@ -221,6 +221,94 @@
    "has_coords": false
   },
   {
+   "id": "nw-20261224-congo-flood",
+   "qid": null,
+   "title": "Congo river floods kill dozens in Kinshasa",
+   "name": "Congo",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-24",
+   "news_at": "2026-12-25T03:31:33+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "ABC (Australia)",
+    "BBC",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+    "At least 115 people killed in Congo during days of flooding",
+    "Congo river floods kill dozens in Kinshasa",
+    "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households"
+   ],
+   "places": [
+    "Kinshasa"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Congo river floods kill dozens in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T23:14:26+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding",
+     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T20:34:38+00:00"
+    },
+    {
+     "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+     "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-25T03:31:33+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+     "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-24T19:47:07+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:ABC (Australia)",
+    "outlet:BBC",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": "2026 Kinshasa floods"
+  },
+  {
    "id": "nw-20261223-peru-landslide",
    "qid": null,
    "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
@@ -307,81 +395,6 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "id": "nw-20261224-congo-flood",
-   "qid": null,
-   "title": "Congo river floods kill dozens in Kinshasa",
-   "name": "Congo",
-   "kind": "incident",
-   "category": "flood",
-   "date": "2026-12-24",
-   "news_at": "2026-12-24T23:14:26+00:00",
-   "owners": [
-    "Disney (ABC News)",
-    "ABC (Australia)",
-    "BBC"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-    "At least 115 people killed in Congo during days of flooding",
-    "Congo river floods kill dozens in Kinshasa"
-   ],
-   "places": [
-    "Kinshasa"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Congo river floods kill dozens in Kinshasa",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T23:14:26+00:00"
-    },
-    {
-     "title": "At least 115 people killed in Congo during days of flooding",
-     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T20:34:38+00:00"
-    },
-    {
-     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-     "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-24T19:47:07+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Disney (ABC News)",
-    "outlet:ABC (Australia)",
-    "outlet:BBC"
-   ],
-   "emerging": true,
-   "article": "2026 Kinshasa floods"
   },
   {
    "id": "nw-20261224-christmas-eve-flood",
@@ -657,160 +670,10 @@
    "date": "2026-12-24",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "id": "nw-20261224-christmas-eve-flood",
-   "qid": null,
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-   "name": "Christmas Eve",
-   "kind": "incident",
-   "category": "flood",
-   "date": "2026-12-24",
-   "news_at": "2026-12-25T03:21:59+00:00",
-   "owners": [
-    "Bennett, Coleman & Co.",
-    "BBC",
-    "NBCUniversal"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "US winter storm triggers flash flood warnings, disrupts 5,000 flights on Christmas Eve",
-    "Christmas Eve storm bring flight chaos and flood warnings to US",
-    "Powerful storm brings severe flooding on Christmas Eve"
-   ],
-   "places": [
-    "Eve"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-25T01:21:15+00:00"
-    },
-    {
-     "title": "Powerful storm brings severe flooding on Christmas Eve",
-     "url": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275880005531",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-25T03:21:59+00:00"
-    },
-    {
-     "title": "US winter storm triggers flash flood warnings, disrupts 5,000 flights on Christmas Eve",
-     "url": "https://timesofindia.indiatimes.com/world/us/christmas-eve-chaos-in-us-flooding-power-cuts-and-thousands-of-flight-delays/articleshow/137029658.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-24T22:59:11+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:BBC",
-    "outlet:NBCUniversal"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261224-christmas-eve-flood",
-   "qid": null,
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-   "name": "Christmas Eve",
-   "kind": "incident",
-   "category": "flood",
-   "date": "2026-12-24",
-   "news_at": "2026-12-25T03:21:59+00:00",
-   "owners": [
-    "Bennett, Coleman & Co.",
-    "BBC",
-    "NBCUniversal"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "US winter storm triggers flash flood warnings, disrupts 5,000 flights on Christmas Eve",
-    "Christmas Eve storm bring flight chaos and flood warnings to US",
-    "Powerful storm brings severe flooding on Christmas Eve"
-   ],
-   "places": [
-    "Eve"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-25T01:21:15+00:00"
-    },
-    {
-     "title": "Powerful storm brings severe flooding on Christmas Eve",
-     "url": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275880005531",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-25T03:21:59+00:00"
-    },
-    {
-     "title": "US winter storm triggers flash flood warnings, disrupts 5,000 flights on Christmas Eve",
-     "url": "https://timesofindia.indiatimes.com/world/us/christmas-eve-chaos-in-us-flooding-power-cuts-and-thousands-of-flight-delays/articleshow/137029658.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-24T22:59:11+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:BBC",
-    "outlet:NBCUniversal"
-   ],
-   "emerging": true,
-   "article": null
   }
  ],
  "outlets": {
-  "headlines": 729,
+  "headlines": 722,
   "feeds": 29,
   "owners": 21,
   "matched": 27,
@@ -917,6 +780,94 @@
    "article": null
   },
   {
+   "id": "nw-20261224-congo-flood",
+   "qid": null,
+   "title": "Congo river floods kill dozens in Kinshasa",
+   "name": "Congo",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-24",
+   "news_at": "2026-12-25T03:31:33+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "ABC (Australia)",
+    "BBC",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+    "At least 115 people killed in Congo during days of flooding",
+    "Congo river floods kill dozens in Kinshasa",
+    "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households"
+   ],
+   "places": [
+    "Kinshasa"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Congo river floods kill dozens in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T23:14:26+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding",
+     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T20:34:38+00:00"
+    },
+    {
+     "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+     "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-25T03:31:33+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+     "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-24T19:47:07+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:ABC (Australia)",
+    "outlet:BBC",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": "2026 Kinshasa floods"
+  },
+  {
    "id": "nw-20261223-peru-landslide",
    "qid": null,
    "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
@@ -1005,81 +956,6 @@
    "article": null
   },
   {
-   "id": "nw-20261224-congo-flood",
-   "qid": null,
-   "title": "Congo river floods kill dozens in Kinshasa",
-   "name": "Congo",
-   "kind": "incident",
-   "category": "flood",
-   "date": "2026-12-24",
-   "news_at": "2026-12-24T23:14:26+00:00",
-   "owners": [
-    "Disney (ABC News)",
-    "ABC (Australia)",
-    "BBC"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-    "At least 115 people killed in Congo during days of flooding",
-    "Congo river floods kill dozens in Kinshasa"
-   ],
-   "places": [
-    "Kinshasa"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Congo river floods kill dozens in Kinshasa",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T23:14:26+00:00"
-    },
-    {
-     "title": "At least 115 people killed in Congo during days of flooding",
-     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T20:34:38+00:00"
-    },
-    {
-     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-     "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-24T19:47:07+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Disney (ABC News)",
-    "outlet:ABC (Australia)",
-    "outlet:BBC"
-   ],
-   "emerging": true,
-   "article": "2026 Kinshasa floods"
-  },
-  {
    "id": "nw-20261224-christmas-eve-flood",
    "qid": null,
    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
@@ -1155,5 +1031,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 729 headlines from 29 feeds (21 owners), 27 matched to articles, 6 candidates with 2+ owners, 4 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide, nw-20261224-congo-flood"
+ "outlet_note": "outlets: 722 headlines from 29 feeds (21 owners), 27 matched to articles, 6 candidates with 2+ owners, 4 nw- stories (on): nw-20261224-suicide-attack, nw-20261224-congo-flood, nw-20261223-peru-landslide"
 }
