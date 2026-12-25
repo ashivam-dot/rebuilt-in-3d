@@ -1,10 +1,11 @@
 {
- "at": "2026-12-25T12:51:47+00:00",
+ "at": "2026-12-25T13:21:04+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 11 units today",
-  "watch: 0 candidates (0 quakes, 8 trending), 0 hazard alerts",
-  "outlets: 687 headlines from 29 feeds (21 owners), 21 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
-  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f2935a04d4\"]"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 12 units today",
+  "watch: 1 candidates (0 quakes, 9 trending), 0 hazard alerts",
+  "outlets: 686 headlines from 29 feeds (21 owners), 18 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
+  "skip wp-2026_Peruvian_landslide: gate: neither Wikidata nor the infobox gives a date for this event",
+  "nothing eligible to publish"
  ]
 }

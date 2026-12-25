@@ -1,16 +1,17 @@
 {
- "at": "2026-12-25T12:51:48+00:00",
+ "at": "2026-12-25T13:21:05+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 967220,
+   "fame": 1092220,
    "views": 892220,
    "traffic": 0,
-   "news": 75000,
-   "news_at": "2026-12-25T06:21:08+00:00",
+   "news": 200000,
+   "news_at": "2026-12-25T06:48:00+00:00",
    "headlines": [
+    "Clint Eastwood’s cause of death released after actor dies at 96",
     "Clint Eastwood's son breaks silence following legendary actor's death",
     "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
     "The quaint California enclave where Clint Eastwood served as mayor"
@@ -18,9 +19,9 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-24",
+    "google-news:Clint Eastwood’s cause of death released after actor dies at 96",
     "google-news:Clint Eastwood's son breaks silence following legendary actor's death",
     "google-news:All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
-    "google-news:The quaint California enclave where Clint Eastwood served as mayor",
     "outlet:Fox Corporation",
     "outlet:Independent Digital News",
     "outlet:Guardian Media Group"
@@ -69,30 +70,50 @@
   },
   {
    "qid": null,
-   "title": "2026 Kinshasa floods",
+   "title": "2026 Peruvian landslide",
    "fame": 125000,
    "views": 0,
    "traffic": 0,
-   "news": 75000,
+   "news": 125000,
+   "news_at": "2026-12-24T13:07:54+00:00",
+   "headlines": [
+    "Peru landslide death toll jumps as rescue efforts continue"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Peru landslide death toll jumps as rescue efforts continue"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Peruvian_landslide",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-24",
+   "coords": null,
+   "has_coords": false
+  },
+  {
+   "qid": null,
+   "title": "2026 Kinshasa floods",
+   "fame": 100000,
+   "views": 0,
+   "traffic": 0,
+   "news": 50000,
    "news_at": "2026-12-25T10:38:01+00:00",
    "headlines": [
     "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-    "Congo river floods kill dozens in Kinshasa",
     "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
    ],
    "region": "world",
    "via": [
     "wikipedia-current-events-2026-12-24",
     "google-news:At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-    "google-news:Congo river floods kill dozens in Kinshasa",
     "google-news:At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
     "outlet:France Médias Monde",
-    "outlet:BBC",
     "outlet:Disney (ABC News)"
    ],
    "owners": [
     "France Médias Monde",
-    "BBC",
     "Disney (ABC News)"
    ],
    "reports": [
@@ -105,16 +126,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-25T10:38:01+00:00"
-    },
-    {
-     "title": "Congo river floods kill dozens in Kinshasa",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T23:14:26+00:00"
     },
     {
      "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
@@ -263,18 +274,39 @@
   }
  ],
  "hazards": [],
- "candidates": [],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f2935a04d4"
+ "candidates": [
+  {
+   "qid": null,
+   "title": "2026 Peruvian landslide",
+   "fame": 125000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-24T13:07:54+00:00",
+   "headlines": [
+    "Peru landslide death toll jumps as rescue efforts continue"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Peru landslide death toll jumps as rescue efforts continue"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Peruvian_landslide",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-24",
+   "coords": null,
+   "has_coords": false
+  }
  ],
  "outlets": {
-  "headlines": 687,
+  "headlines": 686,
   "feeds": 29,
   "owners": 21,
-  "matched": 21,
+  "matched": 18,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 687 headlines from 29 feeds (21 owners), 21 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f291dc59070>, 'Co"
+ "outlet_note": "outlets: 686 headlines from 29 feeds (21 owners), 18 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
