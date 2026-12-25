@@ -1,23 +1,24 @@
 {
- "at": "2026-12-25T17:52:04+00:00",
+ "at": "2026-12-25T18:22:43+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 1042720,
+   "fame": 1167220,
    "views": 892220,
-   "traffic": 500,
-   "news": 150000,
-   "news_at": "2026-12-25T09:35:28+00:00",
+   "traffic": 0,
+   "news": 275000,
+   "news_at": "2026-12-25T15:35:00+00:00",
    "headlines": [
+    "Coroner confirms cause of death for Hollywood legend Clint Eastwood",
     "Leonardo DiCaprio makes rare personal online statement with tribute to Clint Eastwood",
     "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-24",
-    "google-trends-GB:famous people",
+    "google-news:Coroner confirms cause of death for Hollywood legend Clint Eastwood",
     "google-news:Leonardo DiCaprio makes rare personal online statement with tribute to Clint Eastwood",
     "google-news:All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
     "outlet:Independent Digital News"
@@ -45,42 +46,28 @@
   {
    "qid": null,
    "title": "2026 Kinshasa floods",
-   "fame": 125000,
+   "fame": 100000,
    "views": 0,
    "traffic": 0,
-   "news": 75000,
-   "news_at": "2026-12-25T10:38:01+00:00",
+   "news": 50000,
+   "news_at": "2026-12-25T00:00:00+00:00",
    "headlines": [
-    "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
     "DR Congo floods kill at least 115 in Kinshasa",
     "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
    ],
    "region": "world",
    "via": [
     "wikipedia-current-events-2026-12-24",
-    "google-news:At least 115 people killed in DR Congo after days of flooding in Kinshasa",
     "google-news:DR Congo floods kill at least 115 in Kinshasa",
     "google-news:At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-    "outlet:France Médias Monde",
     "outlet:BBC",
     "outlet:Disney (ABC News)"
    ],
    "owners": [
-    "France Médias Monde",
     "BBC",
     "Disney (ABC News)"
    ],
    "reports": [
-    {
-     "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-25T10:38:01+00:00"
-    },
     {
      "title": "DR Congo floods kill at least 115 in Kinshasa",
      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
@@ -108,6 +95,81 @@
    "date": "2026-12-24",
    "coords": null,
    "has_coords": false
+  },
+  {
+   "id": "nw-20261225-nigeria-disaster",
+   "qid": null,
+   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "name": "Nigeria",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-25",
+   "news_at": "2026-12-25T17:57:12+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
+    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+    "Stampede at Nigeria Christmas charity event kills 19"
+   ],
+   "places": [
+    "Christmas"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Stampede at Nigeria Christmas charity event kills 19",
+     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-25T17:57:12+00:00"
+    },
+    {
+     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+     "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-25T16:11:06+00:00"
+    },
+    {
+     "title": "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/19-killed-12-injured-in-nigeria-crowd-crush-over-false-christmas-rice-distribution-information/articleshow/137042606.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-25T14:26:37+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "qid": null,
@@ -163,7 +225,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-25T17:52:04.992313+00:00",
+   "news_at": "2026-12-25T18:22:43.900642+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -262,24 +324,154 @@
  "hazards": [],
  "candidates": [
   {
-   "qid": "Q142129096",
-   "title": "Horacio Beamonte",
-   "fame": 3233,
-   "views": 3233,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
+   "id": "nw-20261225-nigeria-disaster",
+   "qid": null,
+   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "name": "Nigeria",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-25",
+   "news_at": "2026-12-25T17:57:12+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
    ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142129096",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-23"
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
+    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+    "Stampede at Nigeria Christmas charity event kills 19"
+   ],
+   "places": [
+    "Christmas"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Stampede at Nigeria Christmas charity event kills 19",
+     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-25T17:57:12+00:00"
+    },
+    {
+     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+     "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-25T16:11:06+00:00"
+    },
+    {
+     "title": "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/19-killed-12-injured-in-nigeria-crowd-crush-over-false-christmas-rice-distribution-information/articleshow/137042606.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-25T14:26:37+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261225-nigeria-disaster",
+   "qid": null,
+   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "name": "Nigeria",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-25",
+   "news_at": "2026-12-25T17:57:12+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
+    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+    "Stampede at Nigeria Christmas charity event kills 19"
+   ],
+   "places": [
+    "Christmas"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Stampede at Nigeria Christmas charity event kills 19",
+     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-25T17:57:12+00:00"
+    },
+    {
+     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+     "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-25T16:11:06+00:00"
+    },
+    {
+     "title": "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/19-killed-12-injured-in-nigeria-crowd-crush-over-false-christmas-rice-distribution-information/articleshow/137042606.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-25T14:26:37+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "qid": "Q5403154",
@@ -300,26 +492,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-23"
-  },
-  {
-   "qid": "Q7408605",
-   "title": "Samanta Bardini",
-   "fame": 4356,
-   "views": 4356,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q7408605",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-21"
   },
   {
    "qid": "Q4756693",
@@ -462,14 +634,93 @@
    "date": "2026-12-20"
   }
  ],
+ "trend_errors": [
+  "outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss"
+ ],
  "outlets": {
-  "headlines": 686,
-  "feeds": 28,
-  "owners": 20,
+  "headlines": 661,
+  "feeds": 27,
+  "owners": 19,
   "matched": 22,
-  "corroborated": 1
+  "corroborated": 2
  },
- "emerging": [],
- "outlet_note": "outlets: 686 headlines from 28 feeds (20 owners), 22 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
- "quiet_note": "quiet day (no Short yet today): 10 tribute candidates: Samanta Bardini, Horacio Beamonte, Ioannis Loverdos, Andrew Cowan (writer)"
+ "emerging": [
+  {
+   "id": "nw-20261225-nigeria-disaster",
+   "qid": null,
+   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "name": "Nigeria",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-25",
+   "news_at": "2026-12-25T17:57:12+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
+    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+    "Stampede at Nigeria Christmas charity event kills 19"
+   ],
+   "places": [
+    "Christmas"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Stampede at Nigeria Christmas charity event kills 19",
+     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-25T17:57:12+00:00"
+    },
+    {
+     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+     "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-25T16:11:06+00:00"
+    },
+    {
+     "title": "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/19-killed-12-injured-in-nigeria-crowd-crush-over-false-christmas-rice-distribution-information/articleshow/137042606.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-25T14:26:37+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 661 headlines from 27 feeds (19 owners), 22 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261225-nigeria-disaster",
+ "quiet_note": "quiet day (no Short yet today): 8 tribute candidates: Ioannis Loverdos, Andrew Cowan (writer), Daniel R. Jenky, Sami Pitkämö"
 }
