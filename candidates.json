@@ -1,16 +1,18 @@
 {
- "at": "2026-12-25T01:20:30+00:00",
+ "at": "2026-12-25T01:48:53+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 4219898,
+   "fame": 4469898,
    "views": 4144898,
    "traffic": 0,
-   "news": 75000,
+   "news": 325000,
    "news_at": "2026-12-24T15:30:27+00:00",
    "headlines": [
+    "Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
+    "Clint Eastwood’s net worth as Hollywood legend leaves behind vast fortune",
     "The quaint California enclave where Clint Eastwood served as mayor",
     "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
     "WATCH: Clint Eastwood’s legacy as a Hollywood icon and Oscar-winning director"
@@ -18,9 +20,9 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-23",
+    "google-news:Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
+    "google-news:Clint Eastwood’s net worth as Hollywood legend leaves behind vast fortune",
     "google-news:The quaint California enclave where Clint Eastwood served as mayor",
-    "google-news:All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
-    "google-news:WATCH: Clint Eastwood’s legacy as a Hollywood icon and Oscar-winning director",
     "outlet:Guardian Media Group",
     "outlet:Independent Digital News",
     "outlet:Disney (ABC News)"
@@ -206,24 +208,38 @@
   {
    "qid": null,
    "title": "2026 Kinshasa floods",
-   "fame": 75000,
+   "fame": 100000,
    "views": 0,
    "traffic": 0,
-   "news": 25000,
+   "news": 50000,
    "news_at": "2026-12-25T00:00:00+00:00",
    "headlines": [
+    "Congo river floods kill dozens in Kinshasa",
     "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
    ],
    "region": "world",
    "via": [
     "wikipedia-current-events-2026-12-24",
+    "google-news:Congo river floods kill dozens in Kinshasa",
     "google-news:At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+    "outlet:BBC",
     "outlet:Disney (ABC News)"
    ],
    "owners": [
+    "BBC",
     "Disney (ABC News)"
    ],
    "reports": [
+    {
+     "title": "Congo river floods kill dozens in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T23:14:26+00:00"
+    },
     {
      "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
      "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
@@ -329,6 +345,81 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261224-congo-flood",
+   "qid": null,
+   "title": "Congo river floods kill dozens in Kinshasa",
+   "name": "Congo",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-24",
+   "news_at": "2026-12-24T23:14:26+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "ABC (Australia)",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+    "At least 115 people killed in Congo during days of flooding",
+    "Congo river floods kill dozens in Kinshasa"
+   ],
+   "places": [
+    "Kinshasa"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Congo river floods kill dozens in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T23:14:26+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding",
+     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T20:34:38+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+     "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-24T19:47:07+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:ABC (Australia)",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": "2026 Kinshasa floods"
   },
   {
    "qid": null,
@@ -563,24 +654,38 @@
   {
    "qid": null,
    "title": "2026 Kinshasa floods",
-   "fame": 75000,
+   "fame": 100000,
    "views": 0,
    "traffic": 0,
-   "news": 25000,
+   "news": 50000,
    "news_at": "2026-12-25T00:00:00+00:00",
    "headlines": [
+    "Congo river floods kill dozens in Kinshasa",
     "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
    ],
    "region": "world",
    "via": [
     "wikipedia-current-events-2026-12-24",
+    "google-news:Congo river floods kill dozens in Kinshasa",
     "google-news:At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+    "outlet:BBC",
     "outlet:Disney (ABC News)"
    ],
    "owners": [
+    "BBC",
     "Disney (ABC News)"
    ],
    "reports": [
+    {
+     "title": "Congo river floods kill dozens in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T23:14:26+00:00"
+    },
     {
      "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
      "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
@@ -598,6 +703,156 @@
    "date": "2026-12-24",
    "coords": null,
    "has_coords": false
+  },
+  {
+   "id": "nw-20261224-congo-flood",
+   "qid": null,
+   "title": "Congo river floods kill dozens in Kinshasa",
+   "name": "Congo",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-24",
+   "news_at": "2026-12-24T23:14:26+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "ABC (Australia)",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+    "At least 115 people killed in Congo during days of flooding",
+    "Congo river floods kill dozens in Kinshasa"
+   ],
+   "places": [
+    "Kinshasa"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Congo river floods kill dozens in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T23:14:26+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding",
+     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T20:34:38+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+     "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-24T19:47:07+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:ABC (Australia)",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": "2026 Kinshasa floods"
+  },
+  {
+   "id": "nw-20261224-congo-flood",
+   "qid": null,
+   "title": "Congo river floods kill dozens in Kinshasa",
+   "name": "Congo",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-24",
+   "news_at": "2026-12-24T23:14:26+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "ABC (Australia)",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+    "At least 115 people killed in Congo during days of flooding",
+    "Congo river floods kill dozens in Kinshasa"
+   ],
+   "places": [
+    "Kinshasa"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Congo river floods kill dozens in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T23:14:26+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding",
+     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T20:34:38+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+     "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-24T19:47:07+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:ABC (Australia)",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": "2026 Kinshasa floods"
   },
   {
    "qid": null,
@@ -622,19 +877,12 @@
    "has_coords": false
   }
  ],
- "trend_errors": [
-  "google news IN: HTTP 503",
-  "google news IN-nation: HTTP 503",
-  "google news US: HTTP 503",
-  "google news world: HTTP 503",
-  "google news GB: HTTP 503"
- ],
  "outlets": {
-  "headlines": 730,
+  "headlines": 727,
   "feeds": 29,
   "owners": 21,
   "matched": 42,
-  "corroborated": 3
+  "corroborated": 5
  },
  "emerging": [
   {
@@ -823,7 +1071,82 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261224-congo-flood",
+   "qid": null,
+   "title": "Congo river floods kill dozens in Kinshasa",
+   "name": "Congo",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-24",
+   "news_at": "2026-12-24T23:14:26+00:00",
+   "owners": [
+    "Disney (ABC News)",
+    "ABC (Australia)",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+    "At least 115 people killed in Congo during days of flooding",
+    "Congo river floods kill dozens in Kinshasa"
+   ],
+   "places": [
+    "Kinshasa"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Congo river floods kill dozens in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T23:14:26+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding",
+     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T20:34:38+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+     "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-24T19:47:07+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Disney (ABC News)",
+    "outlet:ABC (Australia)",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": "2026 Kinshasa floods"
   }
  ],
- "outlet_note": "outlets: 730 headlines from 29 feeds (21 owners), 42 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide"
+ "outlet_note": "outlets: 727 headlines from 29 feeds (21 owners), 42 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide, nw-20261224-congo-flood"
 }

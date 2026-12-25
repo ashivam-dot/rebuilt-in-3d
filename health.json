@@ -1,15 +1,15 @@
 {
- "at": "2026-12-25T01:20:28+00:00",
+ "at": "2026-12-25T01:48:52+00:00",
  "ok": true,
  "steps": [
-  "learn: 120 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 83, 'lift': 1.225, 'typical_views_24h': 576, 'n_retention': 81, 'typical_view_pct': 53.9}, 'kind:incident': {'n': 29, 'lift': 0.729, 'typical_views_24h': 170, 'n_retention': 29, 'typical_view_pct': 57.8}, 'category:death': {'n': 82, 'lift':",
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 89 units today",
-  "watch: 2 candidates (0 quakes, 16 trending), 0 hazard alerts",
-  "outlets: 730 headlines from 29 feeds (21 owners), 42 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide",
-  "trend radar errors: ['google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 90 units today",
+  "watch: 4 candidates (0 quakes, 17 trending), 0 hazard alerts",
+  "outlets: 727 headlines from 29 feeds (21 owners), 42 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide, nw-20261224-congo-flood",
   "ad-suitability x0.85 (attack, not breaking): wp-2026_Qambar_Khel_funeral_bombing",
-  "wait wp-2026_Kinshasa_floods: gate: the article is under 6 hours old; facts may still move (ready in 4.0 h)",
-  "wait wp-2026_Qambar_Khel_funeral_bombing: gate: the article is under 6 hours old; facts may still move (ready in 0.1 h)",
+  "wait wp-2026_Kinshasa_floods: gate: the article is under 6 hours old; facts may still move (ready in 3.6 h)",
+  "skip nw-20261224-congo-flood: gate: faceless: no free photo shows Congo or the event itself (only 1 photos of places or things near it)",
+  "skip nw-20261224-congo-flood: gate: faceless: no free photo shows Congo or the event itself (only 1 photos of places or things near it)",
+  "skip wp-2026_Qambar_Khel_funeral_bombing: gate: only 2 usable photos of 2026 Qambar Khel funeral bombing on Wikimedia Commons (want 4)",
   "nothing eligible to publish"
  ]
 }
