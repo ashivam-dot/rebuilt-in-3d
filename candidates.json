@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T22:12:18+00:00",
+ "at": "2026-12-25T22:52:32+00:00",
  "quakes": [],
  "trending": [
   {
@@ -116,7 +116,7 @@
    "kind": "incident",
    "category": "disaster",
    "date": "2026-12-25",
-   "news_at": "2026-12-25T19:51:08+00:00",
+   "news_at": "2026-12-25T19:51:00+00:00",
    "owners": [
     "Bennett, Coleman & Co.",
     "Disney (ABC News)",
@@ -176,7 +176,7 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-25T19:51:08+00:00"
+     "at": "2026-12-25T19:51:00+00:00"
     },
     {
      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
@@ -216,7 +216,7 @@
    "views": 0,
    "traffic": 0,
    "news": 25000,
-   "news_at": "2026-12-25T22:12:18.601800+00:00",
+   "news_at": "2026-12-25T22:52:32.662774+00:00",
    "headlines": [
     "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead"
    ],
@@ -288,7 +288,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-25T22:12:18.601800+00:00",
+   "news_at": "2026-12-25T22:52:32.662774+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -344,6 +344,42 @@
    "date": "2026-12-20"
   },
   {
+   "qid": "Q26704974",
+   "title": "Clarence Munyai",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-25T19:59:46+00:00",
+   "headlines": [
+    "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+    "outlet:ABC (Australia)"
+   ],
+   "owners": [
+    "ABC (Australia)"
+   ],
+   "reports": [
+    {
+     "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+     "url": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-25T19:59:46+00:00"
+    }
+   ],
+   "id": "wk-Q26704974",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-24"
+  },
+  {
    "qid": "Q312077",
    "title": "Lance Henriksen",
    "fame": 18210,
@@ -394,7 +430,7 @@
    "views": 0,
    "traffic": 0,
    "news": 25000,
-   "news_at": "2026-12-25T22:12:18.601800+00:00",
+   "news_at": "2026-12-25T22:52:32.662774+00:00",
    "headlines": [
     "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead"
    ],
@@ -414,10 +450,10 @@
   }
  ],
  "outlets": {
-  "headlines": 670,
+  "headlines": 664,
   "feeds": 28,
   "owners": 20,
-  "matched": 20,
+  "matched": 24,
   "corroborated": 2
  },
  "emerging": [
@@ -429,7 +465,7 @@
    "kind": "incident",
    "category": "disaster",
    "date": "2026-12-25",
-   "news_at": "2026-12-25T19:51:08+00:00",
+   "news_at": "2026-12-25T19:51:00+00:00",
    "owners": [
     "Bennett, Coleman & Co.",
     "Disney (ABC News)",
@@ -489,7 +525,7 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-25T19:51:08+00:00"
+     "at": "2026-12-25T19:51:00+00:00"
     },
     {
      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
@@ -523,6 +559,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 670 headlines from 28 feeds (20 owners), 20 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261225-nigeria-disaster",
+ "outlet_note": "outlets: 664 headlines from 28 feeds (20 owners), 24 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261225-nigeria-disaster",
  "quiet_note": "quiet day (no Short yet today): 0 tribute candidates"
 }
