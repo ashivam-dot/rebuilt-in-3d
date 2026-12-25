@@ -1,14 +1,14 @@
 {
- "at": "2026-12-25T13:52:12+00:00",
+ "at": "2026-12-25T14:21:43+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 1092220,
+   "fame": 967220,
    "views": 892220,
    "traffic": 0,
-   "news": 200000,
+   "news": 75000,
    "news_at": "2026-12-25T06:21:08+00:00",
    "headlines": [
     "Clint Eastwood's son breaks silence following legendary actor's death",
@@ -69,50 +69,30 @@
   },
   {
    "qid": null,
-   "title": "2026 Peruvian landslide",
+   "title": "2026 Kinshasa floods",
    "fame": 125000,
    "views": 0,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-24T13:07:54+00:00",
-   "headlines": [
-    "Peru landslide death toll jumps as rescue efforts continue"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Peru landslide death toll jumps as rescue efforts continue"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wp-2026_Peruvian_landslide",
-   "kind": "incident",
-   "category": "landslide",
-   "date": "2026-12-24",
-   "coords": null,
-   "has_coords": false
-  },
-  {
-   "qid": null,
-   "title": "2026 Kinshasa floods",
-   "fame": 100000,
-   "views": 0,
-   "traffic": 0,
-   "news": 50000,
+   "news": 75000,
    "news_at": "2026-12-25T10:38:01+00:00",
    "headlines": [
     "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+    "DR Congo floods kill at least 115 in Kinshasa",
     "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
    ],
    "region": "world",
    "via": [
     "wikipedia-current-events-2026-12-24",
     "google-news:At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+    "google-news:DR Congo floods kill at least 115 in Kinshasa",
     "google-news:At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
     "outlet:France Médias Monde",
+    "outlet:BBC",
     "outlet:Disney (ABC News)"
    ],
    "owners": [
     "France Médias Monde",
+    "BBC",
     "Disney (ABC News)"
    ],
    "reports": [
@@ -125,6 +105,16 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-25T10:38:01+00:00"
+    },
+    {
+     "title": "DR Congo floods kill at least 115 in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T23:14:26+00:00"
     },
     {
      "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
@@ -275,37 +265,374 @@
  "hazards": [],
  "candidates": [
   {
-   "qid": null,
-   "title": "2026 Peruvian landslide",
-   "fame": 125000,
-   "views": 0,
+   "qid": "Q508061",
+   "title": "Erik Solér",
+   "fame": 5707,
+   "views": 5707,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-24T13:07:54+00:00",
-   "headlines": [
-    "Peru landslide death toll jumps as rescue efforts continue"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "google-news:Peru landslide death toll jumps as rescue efforts continue"
+    "quiet day"
    ],
    "owners": [],
    "reports": [],
-   "id": "wp-2026_Peruvian_landslide",
-   "kind": "incident",
-   "category": "landslide",
-   "date": "2026-12-24",
-   "coords": null,
-   "has_coords": false
+   "id": "wk-Q508061",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-24"
+  },
+  {
+   "qid": "Q2850120",
+   "title": "Anis Lounifi",
+   "fame": 3654,
+   "views": 3654,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q2850120",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-24"
+  },
+  {
+   "qid": "Q5800153",
+   "title": "David Manzur",
+   "fame": 2720,
+   "views": 2720,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5800153",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-24"
+  },
+  {
+   "qid": "Q13056906",
+   "title": "A. S. M. Abdur Rab",
+   "fame": 2494,
+   "views": 2494,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q13056906",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-24"
+  },
+  {
+   "qid": "Q2899056",
+   "title": "Bernie Farber",
+   "fame": 4420,
+   "views": 4420,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q2899056",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-22"
+  },
+  {
+   "qid": "Q893836",
+   "title": "Borivoje Đorđević",
+   "fame": 1603,
+   "views": 1603,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q893836",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-24"
+  },
+  {
+   "qid": "Q1068511",
+   "title": "Chavalit Yongchaiyudh",
+   "fame": 5254,
+   "views": 5254,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1068511",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-21"
+  },
+  {
+   "qid": "Q1685198",
+   "title": "Jean-Pierre Ducos",
+   "fame": 1695,
+   "views": 1695,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1685198",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-23"
+  },
+  {
+   "qid": "Q343534",
+   "title": "Riccardo Pizzuti",
+   "fame": 3875,
+   "views": 3875,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q343534",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-21"
+  },
+  {
+   "qid": "Q4730580",
+   "title": "Allan Erdman",
+   "fame": 1509,
+   "views": 1509,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q4730580",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-23"
+  },
+  {
+   "qid": "Q4731744",
+   "title": "Allen Kukovich",
+   "fame": 2079,
+   "views": 2079,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q4731744",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-22"
+  },
+  {
+   "qid": "Q345558",
+   "title": "Psarantonis",
+   "fame": 5090,
+   "views": 5090,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q345558",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q11997026",
+   "title": "Ralphe Armstrong",
+   "fame": 3459,
+   "views": 3459,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q11997026",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q1162333",
+   "title": "Daniel R. Jenky",
+   "fame": 2820,
+   "views": 2820,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q1162333",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q4316864",
+   "title": "Boris Nemensky",
+   "fame": 1586,
+   "views": 1586,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q4316864",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q3159754",
+   "title": "Jacques Peyrat",
+   "fame": 1466,
+   "views": 1466,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q3159754",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q6196730",
+   "title": "Jim McCaffrey (footballer)",
+   "fame": 1193,
+   "views": 1193,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q6196730",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
+  },
+  {
+   "qid": "Q12736587",
+   "title": "Nicolae Alexei",
+   "fame": 1173,
+   "views": 1173,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q12736587",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-20"
   }
  ],
  "outlets": {
-  "headlines": 692,
+  "headlines": 696,
   "feeds": 29,
   "owners": 21,
-  "matched": 22,
+  "matched": 23,
   "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 692 headlines from 29 feeds (21 owners), 22 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 696 headlines from 29 feeds (21 owners), 23 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
+ "quiet_note": "quiet day (no Short yet today): 18 tribute candidates: Erik Solér, Chavalit Yongchaiyudh, Psarantonis, Bernie Farber"
 }
