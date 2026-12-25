@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T18:50:39+00:00",
+ "at": "2026-12-25T19:22:57+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,17 +9,17 @@
    "views": 892220,
    "traffic": 0,
    "news": 275000,
-   "news_at": "2026-12-25T14:40:00+00:00",
+   "news_at": "2026-12-25T15:35:00+00:00",
    "headlines": [
     "Clint Eastwood’s son breaks silence on dad’s death: ‘Our family can feel it’",
-    "Leonardo DiCaprio makes rare personal online statement with tribute to Clint Eastwood",
+    "Coroner confirms cause of death for Hollywood legend Clint Eastwood",
     "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-24",
     "google-news:Clint Eastwood’s son breaks silence on dad’s death: ‘Our family can feel it’",
-    "google-news:Leonardo DiCaprio makes rare personal online statement with tribute to Clint Eastwood",
+    "google-news:Coroner confirms cause of death for Hollywood legend Clint Eastwood",
     "google-news:All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
     "outlet:Independent Digital News"
    ],
@@ -113,25 +113,27 @@
   {
    "id": "nw-20261225-nigeria-disaster",
    "qid": null,
-   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "title": "Nigeria: Christmas Day stampede leaves many dead",
    "name": "Nigeria",
    "kind": "incident",
    "category": "disaster",
    "date": "2026-12-25",
-   "news_at": "2026-12-25T17:57:12+00:00",
+   "news_at": "2026-12-25T18:50:00+00:00",
    "owners": [
     "Bennett, Coleman & Co.",
     "Disney (ABC News)",
-    "Al Jazeera Media Network"
+    "Al Jazeera Media Network",
+    "Deutsche Welle"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
     "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-    "Stampede at Nigeria Christmas charity event kills 19"
+    "Stampede at Nigeria Christmas charity event kills 19",
+    "Nigeria: Christmas Day stampede leaves many dead"
    ],
    "places": [
     "Christmas"
@@ -146,6 +148,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Nigeria: Christmas Day stampede leaves many dead",
+     "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-25T18:50:00+00:00"
+    },
     {
      "title": "Stampede at Nigeria Christmas charity event kills 19",
      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
@@ -180,7 +192,8 @@
    "via": [
     "outlet:Bennett, Coleman & Co.",
     "outlet:Disney (ABC News)",
-    "outlet:Al Jazeera Media Network"
+    "outlet:Al Jazeera Media Network",
+    "outlet:Deutsche Welle"
    ],
    "emerging": true,
    "article": null
@@ -233,13 +246,13 @@
    "has_coords": true
   },
   {
-   "qid": null,
+   "qid": "Q143049792",
    "title": "2026 Canterbury wildfires",
    "fame": 50000,
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-25T18:50:39.905307+00:00",
+   "news_at": "2026-12-25T19:22:57.421391+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -247,9 +260,31 @@
    ],
    "owners": [],
    "reports": [],
-   "id": "wp-2026_Canterbury_wildfires",
+   "id": "wk-Q143049792",
    "kind": "incident",
    "category": "wildfire",
+   "date": "2026-12-25",
+   "coords": null,
+   "has_coords": false
+  },
+  {
+   "qid": null,
+   "title": "2026 Calabar crowd crush",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-25T19:22:57.421391+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-25"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Calabar_crowd_crush",
+   "kind": "incident",
+   "category": "disaster",
    "date": "2026-12-25",
    "coords": null,
    "has_coords": false
@@ -338,10 +373,54 @@
  "hazards": [],
  "candidates": [
   {
-   "qid": "Q343534",
-   "title": "Riccardo Pizzuti",
-   "fame": 3875,
-   "views": 3875,
+   "qid": null,
+   "title": "2026 Calabar crowd crush",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-25T19:22:57.421391+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-25"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Calabar_crowd_crush",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-25",
+   "coords": null,
+   "has_coords": false
+  },
+  {
+   "qid": null,
+   "title": "2026 Qambar Khel funeral bombing",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-25T00:00:00+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-24"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Qambar_Khel_funeral_bombing",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-24",
+   "coords": null,
+   "has_coords": false
+  },
+  {
+   "qid": "Q4731744",
+   "title": "Allen Kukovich",
+   "fame": 2079,
+   "views": 2079,
    "traffic": 0,
    "news": 0,
    "news_at": null,
@@ -352,10 +431,10 @@
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q343534",
+   "id": "wk-Q4731744",
    "kind": "death",
    "category": "death",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   {
    "qid": "Q4756693",
@@ -376,46 +455,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-21"
-  },
-  {
-   "qid": "Q4316864",
-   "title": "Boris Nemensky",
-   "fame": 1586,
-   "views": 1586,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q4316864",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-20"
-  },
-  {
-   "qid": "Q3159754",
-   "title": "Jacques Peyrat",
-   "fame": 1466,
-   "views": 1466,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q3159754",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-20"
   },
   {
    "qid": "Q6196730",
@@ -459,35 +498,37 @@
   }
  ],
  "outlets": {
-  "headlines": 684,
+  "headlines": 680,
   "feeds": 28,
   "owners": 20,
-  "matched": 23,
+  "matched": 24,
   "corroborated": 2
  },
  "emerging": [
   {
    "id": "nw-20261225-nigeria-disaster",
    "qid": null,
-   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "title": "Nigeria: Christmas Day stampede leaves many dead",
    "name": "Nigeria",
    "kind": "incident",
    "category": "disaster",
    "date": "2026-12-25",
-   "news_at": "2026-12-25T17:57:12+00:00",
+   "news_at": "2026-12-25T18:50:00+00:00",
    "owners": [
     "Bennett, Coleman & Co.",
     "Disney (ABC News)",
-    "Al Jazeera Media Network"
+    "Al Jazeera Media Network",
+    "Deutsche Welle"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
     "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-    "Stampede at Nigeria Christmas charity event kills 19"
+    "Stampede at Nigeria Christmas charity event kills 19",
+    "Nigeria: Christmas Day stampede leaves many dead"
    ],
    "places": [
     "Christmas"
@@ -502,6 +543,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Nigeria: Christmas Day stampede leaves many dead",
+     "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-25T18:50:00+00:00"
+    },
     {
      "title": "Stampede at Nigeria Christmas charity event kills 19",
      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
@@ -536,12 +587,13 @@
    "via": [
     "outlet:Bennett, Coleman & Co.",
     "outlet:Disney (ABC News)",
-    "outlet:Al Jazeera Media Network"
+    "outlet:Al Jazeera Media Network",
+    "outlet:Deutsche Welle"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 684 headlines from 28 feeds (20 owners), 23 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261225-nigeria-disaster",
- "quiet_note": "quiet day (no Short yet today): 6 tribute candidates: Riccardo Pizzuti, Andrew Cowan (writer), Boris Nemensky, Jacques Peyrat"
+ "outlet_note": "outlets: 680 headlines from 28 feeds (20 owners), 24 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261225-nigeria-disaster",
+ "quiet_note": "quiet day (no Short yet today): 4 tribute candidates: Andrew Cowan (writer), Allen Kukovich, Jim McCaffrey (footballer), Nicolae Alexei"
 }
