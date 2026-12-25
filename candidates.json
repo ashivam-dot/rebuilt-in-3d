@@ -1,13 +1,13 @@
 {
- "at": "2026-12-25T17:30:47+00:00",
+ "at": "2026-12-25T17:52:04+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 1042220,
+   "fame": 1042720,
    "views": 892220,
-   "traffic": 0,
+   "traffic": 500,
    "news": 150000,
    "news_at": "2026-12-25T09:35:28+00:00",
    "headlines": [
@@ -17,6 +17,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-24",
+    "google-trends-GB:famous people",
     "google-news:Leonardo DiCaprio makes rare personal online statement with tribute to Clint Eastwood",
     "google-news:All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
     "outlet:Independent Digital News"
@@ -162,7 +163,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-25T17:30:47.108158+00:00",
+   "news_at": "2026-12-25T17:52:04.992313+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -261,6 +262,26 @@
  "hazards": [],
  "candidates": [
   {
+   "qid": "Q142129096",
+   "title": "Horacio Beamonte",
+   "fame": 3233,
+   "views": 3233,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "quiet day"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142129096",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-23"
+  },
+  {
    "qid": "Q5403154",
    "title": "Sami Pitkämö",
    "fame": 2800,
@@ -319,26 +340,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-21"
-  },
-  {
-   "qid": "Q11997026",
-   "title": "Ralphe Armstrong",
-   "fame": 3459,
-   "views": 3459,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q11997026",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-20"
   },
   {
    "qid": "Q61885718",
@@ -461,17 +462,14 @@
    "date": "2026-12-20"
   }
  ],
- "trend_errors": [
-  "google news IN-nation: HTTP 429"
- ],
  "outlets": {
   "headlines": 686,
   "feeds": 28,
   "owners": 20,
-  "matched": 24,
+  "matched": 22,
   "corroborated": 1
  },
  "emerging": [],
- "outlet_note": "outlets: 686 headlines from 28 feeds (20 owners), 24 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
- "quiet_note": "quiet day (no Short yet today): 10 tribute candidates: Samanta Bardini, Ralphe Armstrong, Ioannis Loverdos, Andrew Cowan (writer)"
+ "outlet_note": "outlets: 686 headlines from 28 feeds (20 owners), 22 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
+ "quiet_note": "quiet day (no Short yet today): 10 tribute candidates: Samanta Bardini, Horacio Beamonte, Ioannis Loverdos, Andrew Cowan (writer)"
 }
