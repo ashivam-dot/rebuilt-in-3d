@@ -1,37 +1,33 @@
 {
- "at": "2026-12-25T00:49:25+00:00",
+ "at": "2026-12-25T01:20:30+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 4494898,
+   "fame": 4219898,
    "views": 4144898,
    "traffic": 0,
-   "news": 350000,
+   "news": 75000,
    "news_at": "2026-12-24T15:30:27+00:00",
    "headlines": [
-    "Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
-    "Clint Eastwood’s net worth as Hollywood legend leaves behind vast fortune",
     "The quaint California enclave where Clint Eastwood served as mayor",
     "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
-    "Hollywood legends remember Clint Eastwood"
+    "WATCH: Clint Eastwood’s legacy as a Hollywood icon and Oscar-winning director"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-23",
-    "google-news:Clint Eastwood's cause of death revealed, Monterey County Coroner release report",
-    "google-news:Clint Eastwood’s net worth as Hollywood legend leaves behind vast fortune",
     "google-news:The quaint California enclave where Clint Eastwood served as mayor",
+    "google-news:All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
+    "google-news:WATCH: Clint Eastwood’s legacy as a Hollywood icon and Oscar-winning director",
     "outlet:Guardian Media Group",
     "outlet:Independent Digital News",
-    "outlet:Paramount (CBS)",
     "outlet:Disney (ABC News)"
    ],
    "owners": [
     "Guardian Media Group",
     "Independent Digital News",
-    "Paramount (CBS)",
     "Disney (ABC News)"
    ],
    "reports": [
@@ -54,16 +50,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-24T07:20:51+00:00"
-    },
-    {
-     "title": "Hollywood legends remember Clint Eastwood",
-     "url": "https://www.cbsnews.com/video/hollywood-legends-remember-clint-eastwood/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-24T00:28:00+00:00"
     },
     {
      "title": "WATCH: Clint Eastwood’s legacy as a Hollywood icon and Oscar-winning director",
@@ -636,11 +622,18 @@
    "has_coords": false
   }
  ],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 728,
+  "headlines": 730,
   "feeds": 29,
   "owners": 21,
-  "matched": 39,
+  "matched": 42,
   "corroborated": 3
  },
  "emerging": [
@@ -832,5 +825,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 728 headlines from 29 feeds (21 owners), 39 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide"
+ "outlet_note": "outlets: 730 headlines from 29 feeds (21 owners), 42 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261223-peru-landslide"
 }
