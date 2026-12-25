@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T08:35:48+00:00",
+ "at": "2026-12-25T09:06:26+00:00",
  "quakes": [],
  "trending": [
   {
@@ -69,6 +69,59 @@
    "date": "2026-12-22"
   },
   {
+   "qid": null,
+   "title": "2026 Kinshasa floods",
+   "fame": 100000,
+   "views": 0,
+   "traffic": 0,
+   "news": 50000,
+   "news_at": "2026-12-25T00:00:00+00:00",
+   "headlines": [
+    "Congo river floods kill dozens in Kinshasa",
+    "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-24",
+    "google-news:Congo river floods kill dozens in Kinshasa",
+    "google-news:At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+    "outlet:BBC",
+    "outlet:Disney (ABC News)"
+   ],
+   "owners": [
+    "BBC",
+    "Disney (ABC News)"
+   ],
+   "reports": [
+    {
+     "title": "Congo river floods kill dozens in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T23:14:26+00:00"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+     "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-24T19:47:07+00:00"
+    }
+   ],
+   "id": "wp-2026_Kinshasa_floods",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-24",
+   "coords": null,
+   "has_coords": false
+  },
+  {
    "id": "nw-20261224-suicide-attack",
    "qid": null,
    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -78,18 +131,16 @@
    "date": "2026-12-24",
    "news_at": "2026-12-24T15:31:12+00:00",
    "owners": [
-    "SCMP Group",
     "NPR",
     "Deutsche Welle",
     "Euronews",
     "BBC"
    ],
-   "fame": 125000,
-   "news": 125000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
     "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
     "Pakistan: Suicide bombing at funeral kills at least 27 people",
     "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
@@ -145,20 +196,9 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-24T14:02:08+00:00"
-    },
-    {
-     "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-24T09:50:30+00:00"
     }
    ],
    "via": [
-    "outlet:SCMP Group",
     "outlet:NPR",
     "outlet:Deutsche Welle",
     "outlet:Euronews",
@@ -166,59 +206,6 @@
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "qid": null,
-   "title": "2026 Kinshasa floods",
-   "fame": 100000,
-   "views": 0,
-   "traffic": 0,
-   "news": 50000,
-   "news_at": "2026-12-25T00:00:00+00:00",
-   "headlines": [
-    "Congo river floods kill dozens in Kinshasa",
-    "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-24",
-    "google-news:Congo river floods kill dozens in Kinshasa",
-    "google-news:At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-    "outlet:BBC",
-    "outlet:Disney (ABC News)"
-   ],
-   "owners": [
-    "BBC",
-    "Disney (ABC News)"
-   ],
-   "reports": [
-    {
-     "title": "Congo river floods kill dozens in Kinshasa",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T23:14:26+00:00"
-    },
-    {
-     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-     "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-24T19:47:07+00:00"
-    }
-   ],
-   "id": "wp-2026_Kinshasa_floods",
-   "kind": "incident",
-   "category": "flood",
-   "date": "2026-12-24",
-   "coords": null,
-   "has_coords": false
   },
   {
    "id": "nw-20261225-christmas-eve-flood",
@@ -445,10 +432,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 701,
+  "headlines": 696,
   "feeds": 29,
   "owners": 21,
-  "matched": 27,
+  "matched": 25,
   "corroborated": 4
  },
  "emerging": [
@@ -462,18 +449,16 @@
    "date": "2026-12-24",
    "news_at": "2026-12-24T15:31:12+00:00",
    "owners": [
-    "SCMP Group",
     "NPR",
     "Deutsche Welle",
     "Euronews",
     "BBC"
    ],
-   "fame": 125000,
-   "news": 125000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
     "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
     "Pakistan: Suicide bombing at funeral kills at least 27 people",
     "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
@@ -529,20 +514,9 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-24T14:02:08+00:00"
-    },
-    {
-     "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-24T09:50:30+00:00"
     }
    ],
    "via": [
-    "outlet:SCMP Group",
     "outlet:NPR",
     "outlet:Deutsche Welle",
     "outlet:Euronews",
@@ -629,5 +603,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 701 headlines from 29 feeds (21 owners), 27 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261225-christmas-eve-flood"
+ "outlet_note": "outlets: 696 headlines from 29 feeds (21 owners), 25 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261224-suicide-attack, nw-20261225-christmas-eve-flood"
 }
