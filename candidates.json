@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T15:10:26+00:00",
+ "at": "2026-12-26T15:37:34+00:00",
  "quakes": [],
  "trending": [
   {
@@ -49,12 +49,12 @@
    "date": "2026-12-25",
    "news_at": "2026-12-26T14:39:23+00:00",
    "owners": [
-    "Fox Corporation",
     "ABC (Australia)",
     "SCMP Group",
     "Deutsche Welle",
     "Independent Digital News",
     "NPR",
+    "Fox Corporation",
     "Paramount (CBS)",
     "Guardian Media Group"
    ],
@@ -168,12 +168,12 @@
     }
    ],
    "via": [
-    "outlet:Fox Corporation",
     "outlet:ABC (Australia)",
     "outlet:SCMP Group",
     "outlet:Deutsche Welle",
     "outlet:Independent Digital News",
     "outlet:NPR",
+    "outlet:Fox Corporation",
     "outlet:Paramount (CBS)",
     "outlet:Guardian Media Group"
    ],
@@ -591,106 +591,16 @@
    "date": "2026-12-17"
   }
  ],
- "hazards": [
-  {
-   "id": "gdacs-EQ-1584449",
-   "kind": "EQ",
-   "level": "Orange",
-   "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
-   "country": "China",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
-   "published": "2026-12-26T09:18:16+00:00",
-   "lat": "29.0843",
-   "lon": "105.6369"
-  }
- ],
- "candidates": [
-  {
-   "qid": "Q1068511",
-   "title": "Chavalit Yongchaiyudh",
-   "fame": 5254,
-   "views": 5254,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q1068511",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-21"
-  },
-  {
-   "qid": "Q5980772",
-   "title": "Ian Angus (footballer)",
-   "fame": 2901,
-   "views": 2901,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q5980772",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-22"
-  },
-  {
-   "qid": "Q343534",
-   "title": "Riccardo Pizzuti",
-   "fame": 4364,
-   "views": 4364,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q343534",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-21"
-  },
-  {
-   "qid": "Q4731744",
-   "title": "Allen Kukovich",
-   "fame": 2079,
-   "views": 2079,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "quiet day"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q4731744",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-22"
-  }
+ "hazards": [],
+ "candidates": [],
+ "trend_errors": [
+  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f1047df537"
  ],
  "outlets": {
-  "headlines": 611,
+  "headlines": 613,
   "feeds": 29,
   "owners": 21,
-  "matched": 17,
+  "matched": 18,
   "corroborated": 4
  },
  "emerging": [
@@ -704,12 +614,12 @@
    "date": "2026-12-25",
    "news_at": "2026-12-26T14:39:23+00:00",
    "owners": [
-    "Fox Corporation",
     "ABC (Australia)",
     "SCMP Group",
     "Deutsche Welle",
     "Independent Digital News",
     "NPR",
+    "Fox Corporation",
     "Paramount (CBS)",
     "Guardian Media Group"
    ],
@@ -823,12 +733,12 @@
     }
    ],
    "via": [
-    "outlet:Fox Corporation",
     "outlet:ABC (Australia)",
     "outlet:SCMP Group",
     "outlet:Deutsche Welle",
     "outlet:Independent Digital News",
     "outlet:NPR",
+    "outlet:Fox Corporation",
     "outlet:Paramount (CBS)",
     "outlet:Guardian Media Group"
    ],
@@ -1125,6 +1035,7 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 611 headlines from 29 feeds (21 owners), 17 matched to articles, 4 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide",
- "quiet_note": "quiet day (no Short yet today): 4 tribute candidates: Chavalit Yongchaiyudh, Riccardo Pizzuti, Ian Angus (footballer), Allen Kukovich"
+ "outlet_note": "outlets: 613 headlines from 29 feeds (21 owners), 18 matched to articles, 4 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide",
+ "quiet_note": "quiet day (no Short yet today): 0 tribute candidates",
+ "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f1027477290>, 'Co"
 }

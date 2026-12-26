@@ -1,15 +1,11 @@
 {
- "at": "2026-12-26T15:10:26+00:00",
+ "at": "2026-12-26T15:37:33+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 15 units today",
-  "watch: 4 candidates (0 quakes, 10 trending), 1 hazard alerts",
-  "outlets: 611 headlines from 29 feeds (21 owners), 17 matched to articles, 4 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide",
-  "quiet day (no Short yet today): 4 tribute candidates: Chavalit Yongchaiyudh, Riccardo Pizzuti, Ian Angus (footballer), Allen Kukovich",
-  "skip wk-Q1068511: gate: only 1 usable photos of Chawalit Yongchaiyut on Wikimedia Commons (want 4)",
-  "skip wk-Q5980772: gate: no photo on Wikimedia Commons shows Ian Angus's face (a tribute needs one)",
-  "skip wk-Q343534: gate: only 1 usable photos of Riccardo Pizzuti on Wikimedia Commons (want 4)",
-  "skip wk-Q4731744: gate: only 1 usable photos of Allen Kukovich on Wikimedia Commons (want 4)",
-  "nothing eligible to publish"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 16 units today",
+  "watch: 0 candidates (0 quakes, 10 trending), 0 hazard alerts",
+  "outlets: 613 headlines from 29 feeds (21 owners), 18 matched to articles, 4 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide",
+  "quiet day (no Short yet today): 0 tribute candidates",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f1047df537\"]"
  ]
 }
