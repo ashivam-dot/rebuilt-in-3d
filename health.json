@@ -1,18 +1,14 @@
 {
- "at": "2026-12-26T20:39:46+00:00",
+ "at": "2026-12-26T21:10:49+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 27 units today",
-  "watch: 6 candidates (0 quakes, 15 trending), 1 hazard alerts",
-  "outlets: 641 headlines from 29 feeds (21 owners), 25 matched to articles, 8 candidates with 2+ owners, 7 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-florida-attack, nw-20261226-ecuador-landslide",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 28 units today",
+  "watch: 2 candidates (0 quakes, 15 trending), 1 hazard alerts",
+  "outlets: 639 headlines from 29 feeds (21 owners), 22 matched to articles, 8 candidates with 2+ owners, 7 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-florida-attack, nw-20261226-ecuador-landslide",
   "quiet day (no Short yet today): 0 tribute candidates",
-  "ad-suitability x0.85 (attack, not breaking): wp-2026_St_Petersburg_Florida_stabbing, nw-20261226-florida-attack, nw-20261226-florida-attack",
-  "wait wp-2026_St_Petersburg_Florida_stabbing: gate: the article is under 6 hours old; facts may still move (ready in 5.0 h)",
-  "skip nw-20261226-florida-attack: gate: faceless: no free photo shows Florida or the event itself (only 1 photos of places or things near it)",
-  "skip nw-20261226-florida-attack: gate: faceless: no free photo shows Florida or the event itself (only 0 photos of places or things near it)",
-  "skip nw-20261226-beirut-protest: gate: faceless: no free photo shows Beirut or the event itself (only 5 photos of places or things near it)",
-  "skip nw-20261226-beirut-protest: gate: faceless: no free photo shows Beirut or the event itself (only 3 photos of places or things near it)",
-  "wait wp-2026_Bauchi_crowd_crush: gate: the article is under 6 hours old; facts may still move (ready in 4.3 h)",
+  "ad-suitability x0.85 (attack, not breaking): wp-2026_St_Petersburg_Florida_stabbing",
+  "wait wp-2026_St_Petersburg_Florida_stabbing: gate: the article is under 6 hours old; facts may still move (ready in 4.5 h)",
+  "wait wp-2026_Bauchi_crowd_crush: gate: the article is under 6 hours old; facts may still move (ready in 3.8 h)",
   "nothing eligible to publish"
  ]
 }
