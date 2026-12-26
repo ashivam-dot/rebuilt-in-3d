@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T15:37:34+00:00",
+ "at": "2026-12-26T15:50:03+00:00",
  "quakes": [],
  "trending": [
   {
@@ -591,13 +591,22 @@
    "date": "2026-12-17"
   }
  ],
- "hazards": [],
- "candidates": [],
- "trend_errors": [
-  "gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f1047df537"
+ "hazards": [
+  {
+   "id": "gdacs-EQ-1584449",
+   "kind": "EQ",
+   "level": "Orange",
+   "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+   "country": "China",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
+   "published": "2026-12-26T09:18:16+00:00",
+   "lat": "29.0843",
+   "lon": "105.6369"
+  }
  ],
+ "candidates": [],
  "outlets": {
-  "headlines": 613,
+  "headlines": 615,
   "feeds": 29,
   "owners": 21,
   "matched": 18,
@@ -1035,7 +1044,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 613 headlines from 29 feeds (21 owners), 18 matched to articles, 4 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide",
- "quiet_note": "quiet day (no Short yet today): 0 tribute candidates",
- "hazards_error": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f1027477290>, 'Co"
+ "outlet_note": "outlets: 615 headlines from 29 feeds (21 owners), 18 matched to articles, 4 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide",
+ "quiet_note": "quiet day (no Short yet today): 0 tribute candidates"
 }
