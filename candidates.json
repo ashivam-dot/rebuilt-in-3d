@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T11:39:39+00:00",
+ "at": "2026-12-26T12:10:18+00:00",
  "quakes": [],
  "trending": [
   {
@@ -636,12 +636,51 @@
    "lon": "105.6369"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q143051808",
+   "title": "2026 Kinshasa floods",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-25T10:38:01+00:00",
+   "headlines": [
+    "At least 115 people killed in DR Congo after days of flooding in Kinshasa"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+    "outlet:France Médias Monde"
+   ],
+   "owners": [
+    "France Médias Monde"
+   ],
+   "reports": [
+    {
+     "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-25T10:38:01+00:00"
+    }
+   ],
+   "id": "wk-Q143051808",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-24",
+   "coords": null,
+   "has_coords": false
+  }
+ ],
  "outlets": {
-  "headlines": 622,
+  "headlines": 619,
   "feeds": 29,
   "owners": 21,
-  "matched": 20,
+  "matched": 18,
   "corroborated": 5
  },
  "emerging": [
@@ -1073,5 +1112,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 622 headlines from 29 feeds (21 owners), 20 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide"
+ "outlet_note": "outlets: 619 headlines from 29 feeds (21 owners), 18 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide"
 }
