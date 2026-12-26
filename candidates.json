@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T01:54:46+00:00",
+ "at": "2026-12-26T02:22:02+00:00",
  "quakes": [],
  "trending": [
   {
@@ -49,14 +49,15 @@
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T01:29:37+00:00",
+   "news_at": "2026-12-26T02:03:46+00:00",
    "owners": [
     "Fox Corporation",
     "Bennett, Coleman & Co.",
     "ABC (Australia)",
-    "BBC",
     "Al Jazeera Media Network",
-    "Paramount (CBS)"
+    "Paramount (CBS)",
+    "SCMP Group",
+    "BBC"
    ],
    "fame": 150000,
    "news": 150000,
@@ -66,8 +67,8 @@
     "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
     "Russia launches fresh missile attack on Kyiv as Christmas ceasefire expires",
     "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-    "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "Russian missile attack hits Kyiv after Christmas truce ends, says mayor"
+    "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+    "Russia attacks Kyiv with missiles after ceasefire ends, mayor says"
    ],
    "places": [
     "Kyiv"
@@ -93,7 +94,7 @@
      "owner": "BBC",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-26T01:15:47+00:00"
+     "at": "2026-12-26T02:03:46+00:00"
     },
     {
      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
@@ -104,6 +105,16 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-26T00:49:11+00:00"
+    },
+    {
+     "title": "Ukraine’s Kyiv hit by missiles after Christmas ceasefire ends, mayor says",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-26T02:00:36+00:00"
     },
     {
      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
@@ -123,7 +134,7 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-26T01:29:37+00:00"
+     "at": "2026-12-26T01:29:00+00:00"
     },
     {
      "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
@@ -150,36 +161,13 @@
     "outlet:Fox Corporation",
     "outlet:Bennett, Coleman & Co.",
     "outlet:ABC (Australia)",
-    "outlet:BBC",
     "outlet:Al Jazeera Media Network",
-    "outlet:Paramount (CBS)"
+    "outlet:Paramount (CBS)",
+    "outlet:SCMP Group",
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "qid": "Q143051769",
-   "title": "2026 Qambar Khel funeral bombing",
-   "fame": 125000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-24T13:57:21+00:00",
-   "headlines": [
-    "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q143051769",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-24",
-   "coords": null,
-   "has_coords": false
   },
   {
    "id": "nw-20261225-christmas-disaster",
@@ -509,213 +497,12 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "id": "nw-20261225-christmas-disaster",
-   "qid": null,
-   "title": "Nigeria: Christmas Day stampede leaves many dead",
-   "name": "Christmas",
-   "kind": "incident",
-   "category": "disaster",
-   "date": "2026-12-25",
-   "news_at": "2026-12-25T23:26:01+00:00",
-   "owners": [
-    "Disney (ABC News)",
-    "Al Jazeera Media Network",
-    "Deutsche Welle",
-    "Paramount (CBS)",
-    "SCMP Group"
-   ],
-   "fame": 125000,
-   "news": 125000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-    "Stampede at Nigeria Christmas charity event kills 19",
-    "Nigeria: Christmas Day stampede leaves many dead",
-    "Stampede at Christmas charity event in Nigeria kills at least 19"
-   ],
-   "places": [
-    "Nigeria"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Nigeria: Christmas Day stampede leaves many dead",
-     "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-25T18:50:00+00:00"
-    },
-    {
-     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-     "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-25T23:26:01+00:00"
-    },
-    {
-     "title": "Stampede at Nigeria Christmas charity event kills 19",
-     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-25T17:57:12+00:00"
-    },
-    {
-     "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
-     "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-25T19:51:00+00:00"
-    },
-    {
-     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-     "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-25T16:11:06+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Disney (ABC News)",
-    "outlet:Al Jazeera Media Network",
-    "outlet:Deutsche Welle",
-    "outlet:Paramount (CBS)",
-    "outlet:SCMP Group"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261225-christmas-disaster",
-   "qid": null,
-   "title": "Nigeria: Christmas Day stampede leaves many dead",
-   "name": "Christmas",
-   "kind": "incident",
-   "category": "disaster",
-   "date": "2026-12-25",
-   "news_at": "2026-12-25T23:26:01+00:00",
-   "owners": [
-    "Disney (ABC News)",
-    "Al Jazeera Media Network",
-    "Deutsche Welle",
-    "Paramount (CBS)",
-    "SCMP Group"
-   ],
-   "fame": 125000,
-   "news": 125000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-    "Stampede at Nigeria Christmas charity event kills 19",
-    "Nigeria: Christmas Day stampede leaves many dead",
-    "Stampede at Christmas charity event in Nigeria kills at least 19"
-   ],
-   "places": [
-    "Nigeria"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Nigeria: Christmas Day stampede leaves many dead",
-     "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-25T18:50:00+00:00"
-    },
-    {
-     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-     "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-25T23:26:01+00:00"
-    },
-    {
-     "title": "Stampede at Nigeria Christmas charity event kills 19",
-     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-25T17:57:12+00:00"
-    },
-    {
-     "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
-     "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-25T19:51:00+00:00"
-    },
-    {
-     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-     "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-25T16:11:06+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Disney (ABC News)",
-    "outlet:Al Jazeera Media Network",
-    "outlet:Deutsche Welle",
-    "outlet:Paramount (CBS)",
-    "outlet:SCMP Group"
-   ],
-   "emerging": true,
-   "article": null
-  }
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 645,
+  "headlines": 646,
   "feeds": 28,
   "owners": 20,
-  "matched": 19,
+  "matched": 27,
   "corroborated": 3
  },
  "emerging": [
@@ -727,14 +514,15 @@
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T01:29:37+00:00",
+   "news_at": "2026-12-26T02:03:46+00:00",
    "owners": [
     "Fox Corporation",
     "Bennett, Coleman & Co.",
     "ABC (Australia)",
-    "BBC",
     "Al Jazeera Media Network",
-    "Paramount (CBS)"
+    "Paramount (CBS)",
+    "SCMP Group",
+    "BBC"
    ],
    "fame": 150000,
    "news": 150000,
@@ -744,8 +532,8 @@
     "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
     "Russia launches fresh missile attack on Kyiv as Christmas ceasefire expires",
     "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-    "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "Russian missile attack hits Kyiv after Christmas truce ends, says mayor"
+    "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+    "Russia attacks Kyiv with missiles after ceasefire ends, mayor says"
    ],
    "places": [
     "Kyiv"
@@ -771,7 +559,7 @@
      "owner": "BBC",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-26T01:15:47+00:00"
+     "at": "2026-12-26T02:03:46+00:00"
     },
     {
      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
@@ -782,6 +570,16 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-26T00:49:11+00:00"
+    },
+    {
+     "title": "Ukraine’s Kyiv hit by missiles after Christmas ceasefire ends, mayor says",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-26T02:00:36+00:00"
     },
     {
      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
@@ -801,7 +599,7 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-26T01:29:37+00:00"
+     "at": "2026-12-26T01:29:00+00:00"
     },
     {
      "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
@@ -828,9 +626,10 @@
     "outlet:Fox Corporation",
     "outlet:Bennett, Coleman & Co.",
     "outlet:ABC (Australia)",
-    "outlet:BBC",
     "outlet:Al Jazeera Media Network",
-    "outlet:Paramount (CBS)"
+    "outlet:Paramount (CBS)",
+    "outlet:SCMP Group",
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
@@ -936,5 +735,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 645 headlines from 28 feeds (20 owners), 19 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster"
+ "outlet_note": "outlets: 646 headlines from 28 feeds (20 owners), 27 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster"
 }
