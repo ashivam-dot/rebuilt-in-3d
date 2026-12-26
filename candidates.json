@@ -1,13 +1,13 @@
 {
- "at": "2026-12-26T16:40:10+00:00",
+ "at": "2026-12-26T17:09:47+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 411300,
+   "fame": 413300,
    "views": 386300,
-   "traffic": 0,
+   "traffic": 2000,
    "news": 25000,
    "news_at": "2026-12-26T15:00:24+00:00",
    "headlines": [
@@ -16,6 +16,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-25",
+    "google-trends-GB:tribute",
     "google-news:Judi Dench thought Clint Eastwood's phone call was a prank and nearly hung up on him",
     "outlet:Fox Corporation"
    ],
@@ -178,118 +179,6 @@
    "article": null
   },
   {
-   "id": "nw-20261225-meghalaya-explosion",
-   "qid": null,
-   "title": "India news: Coal mine blast in Meghalaya kills 8",
-   "name": "Meghalaya",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-25",
-   "news_at": "2026-12-26T15:43:40+00:00",
-   "owners": [
-    "HT Media",
-    "Deutsche Welle",
-    "NDTV",
-    "Bennett, Coleman & Co."
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
-    "Meghalaya mine blast traps many",
-    "India news: Coal mine blast in Meghalaya kills 8",
-    "Meghalaya Sends Teams To Assam To Verify Reports of Bodies After Rat-Hole Coal Mine Blast",
-    "NDRF teams reach Meghalaya coal mine blast site, assess toxic gas levels before rescue operation"
-   ],
-   "places": [
-    "coal",
-    "Sends",
-    "Teams"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "IN",
-    "world"
-   ],
-   "region": "world",
-   "india_link": true,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "India news: Coal mine blast in Meghalaya kills 8",
-     "url": "https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-26T04:56:00+00:00"
-    },
-    {
-     "title": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
-     "url": "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-many-still-trapped-after-nine-bodies-recovered/articleshow/137065225.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T15:43:40+00:00"
-    },
-    {
-     "title": "NDRF teams reach Meghalaya coal mine blast site, assess toxic gas levels before rescue operation",
-     "url": "https://www.hindustantimes.com/india-news/ndrf-teams-reach-meghalaya-coal-mine-blast-site-assess-toxic-gas-levels-before-rescue-operation-101798285183150.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T12:51:19+00:00"
-    },
-    {
-     "title": "Meghalaya Sends Teams To Assam To Verify Reports of Bodies After Rat-Hole Coal Mine Blast",
-     "url": "https://www.ndtv.com/india-news/meghalaya-police-sends-teams-to-assam-to-verify-reports-of-bodies-after-rat-hole-coal-mine-blast-12515289#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T12:28:52+00:00"
-    },
-    {
-     "title": "Meghalaya mine blast traps many",
-     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T02:17:10+00:00"
-    },
-    {
-     "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
-     "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-25T12:17:02+00:00"
-    }
-   ],
-   "via": [
-    "outlet:HT Media",
-    "outlet:Deutsche Welle",
-    "outlet:NDTV",
-    "outlet:Bennett, Coleman & Co."
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
    "id": "nw-20261225-christmas-disaster",
    "qid": null,
    "title": "Nigeria: Christmas Day stampede leaves many dead",
@@ -297,15 +186,16 @@
    "kind": "incident",
    "category": "disaster",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T16:20:44+00:00",
+   "news_at": "2026-12-26T17:03:51+00:00",
    "owners": [
     "Deutsche Welle",
     "Paramount (CBS)",
     "SCMP Group",
-    "Bennett, Coleman & Co."
+    "Bennett, Coleman & Co.",
+    "Disney (ABC News)"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -347,6 +237,16 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-25T23:26:01+00:00"
+    },
+    {
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+     "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-26T17:03:51+00:00"
     },
     {
      "title": "20 women killed in Nigeria stampede during Christmas food distribution",
@@ -393,6 +293,119 @@
     "outlet:Deutsche Welle",
     "outlet:Paramount (CBS)",
     "outlet:SCMP Group",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Disney (ABC News)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261225-meghalaya-explosion",
+   "qid": null,
+   "title": "India news: Coal mine blast in Meghalaya kills 8",
+   "name": "Meghalaya",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-25",
+   "news_at": "2026-12-26T15:43:40+00:00",
+   "owners": [
+    "HT Media",
+    "Deutsche Welle",
+    "NDTV",
+    "Bennett, Coleman & Co."
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+    "Meghalaya mine blast traps many",
+    "India news: Coal mine blast in Meghalaya kills 8",
+    "Meghalaya Sends Teams To Assam To Verify Reports of Bodies After Rat-Hole Coal Mine Blast",
+    "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths"
+   ],
+   "places": [
+    "coal",
+    "Sends",
+    "Teams"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India news: Coal mine blast in Meghalaya kills 8",
+     "url": "https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T04:56:00+00:00"
+    },
+    {
+     "title": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
+     "url": "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-many-still-trapped-after-nine-bodies-recovered/articleshow/137065225.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T15:43:40+00:00"
+    },
+    {
+     "title": "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths",
+     "url": "https://www.hindustantimes.com/india-news/ndrf-teams-reach-meghalaya-coal-mine-blast-site-assess-toxic-gas-levels-before-rescue-operation-101798285183150.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T12:51:19+00:00"
+    },
+    {
+     "title": "Meghalaya Sends Teams To Assam To Verify Reports of Bodies After Rat-Hole Coal Mine Blast",
+     "url": "https://www.ndtv.com/india-news/meghalaya-police-sends-teams-to-assam-to-verify-reports-of-bodies-after-rat-hole-coal-mine-blast-12515289#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T12:28:52+00:00"
+    },
+    {
+     "title": "Meghalaya mine blast traps many",
+     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T02:17:10+00:00"
+    },
+    {
+     "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+     "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-25T12:17:02+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:Deutsche Welle",
+    "outlet:NDTV",
     "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
@@ -571,9 +584,9 @@
   {
    "qid": "Q465632",
    "title": "Frankie Valli",
-   "fame": 22024,
+   "fame": 22324,
    "views": 21824,
-   "traffic": 200,
+   "traffic": 500,
    "news": 0,
    "news_at": null,
    "headlines": [],
@@ -625,10 +638,10 @@
  ],
  "candidates": [],
  "outlets": {
-  "headlines": 625,
+  "headlines": 629,
   "feeds": 29,
   "owners": 21,
-  "matched": 22,
+  "matched": 18,
   "corroborated": 4
  },
  "emerging": [
@@ -771,118 +784,6 @@
    "article": null
   },
   {
-   "id": "nw-20261225-meghalaya-explosion",
-   "qid": null,
-   "title": "India news: Coal mine blast in Meghalaya kills 8",
-   "name": "Meghalaya",
-   "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-25",
-   "news_at": "2026-12-26T15:43:40+00:00",
-   "owners": [
-    "HT Media",
-    "Deutsche Welle",
-    "NDTV",
-    "Bennett, Coleman & Co."
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
-    "Meghalaya mine blast traps many",
-    "India news: Coal mine blast in Meghalaya kills 8",
-    "Meghalaya Sends Teams To Assam To Verify Reports of Bodies After Rat-Hole Coal Mine Blast",
-    "NDRF teams reach Meghalaya coal mine blast site, assess toxic gas levels before rescue operation"
-   ],
-   "places": [
-    "coal",
-    "Sends",
-    "Teams"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "IN",
-    "world"
-   ],
-   "region": "world",
-   "india_link": true,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "India news: Coal mine blast in Meghalaya kills 8",
-     "url": "https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-26T04:56:00+00:00"
-    },
-    {
-     "title": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
-     "url": "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-many-still-trapped-after-nine-bodies-recovered/articleshow/137065225.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T15:43:40+00:00"
-    },
-    {
-     "title": "NDRF teams reach Meghalaya coal mine blast site, assess toxic gas levels before rescue operation",
-     "url": "https://www.hindustantimes.com/india-news/ndrf-teams-reach-meghalaya-coal-mine-blast-site-assess-toxic-gas-levels-before-rescue-operation-101798285183150.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T12:51:19+00:00"
-    },
-    {
-     "title": "Meghalaya Sends Teams To Assam To Verify Reports of Bodies After Rat-Hole Coal Mine Blast",
-     "url": "https://www.ndtv.com/india-news/meghalaya-police-sends-teams-to-assam-to-verify-reports-of-bodies-after-rat-hole-coal-mine-blast-12515289#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T12:28:52+00:00"
-    },
-    {
-     "title": "Meghalaya mine blast traps many",
-     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T02:17:10+00:00"
-    },
-    {
-     "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
-     "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-25T12:17:02+00:00"
-    }
-   ],
-   "via": [
-    "outlet:HT Media",
-    "outlet:Deutsche Welle",
-    "outlet:NDTV",
-    "outlet:Bennett, Coleman & Co."
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
    "id": "nw-20261225-christmas-disaster",
    "qid": null,
    "title": "Nigeria: Christmas Day stampede leaves many dead",
@@ -890,15 +791,16 @@
    "kind": "incident",
    "category": "disaster",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T16:20:44+00:00",
+   "news_at": "2026-12-26T17:03:51+00:00",
    "owners": [
     "Deutsche Welle",
     "Paramount (CBS)",
     "SCMP Group",
-    "Bennett, Coleman & Co."
+    "Bennett, Coleman & Co.",
+    "Disney (ABC News)"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 125000,
+   "news": 125000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -940,6 +842,16 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-25T23:26:01+00:00"
+    },
+    {
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+     "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-26T17:03:51+00:00"
     },
     {
      "title": "20 women killed in Nigeria stampede during Christmas food distribution",
@@ -986,6 +898,119 @@
     "outlet:Deutsche Welle",
     "outlet:Paramount (CBS)",
     "outlet:SCMP Group",
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Disney (ABC News)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261225-meghalaya-explosion",
+   "qid": null,
+   "title": "India news: Coal mine blast in Meghalaya kills 8",
+   "name": "Meghalaya",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-25",
+   "news_at": "2026-12-26T15:43:40+00:00",
+   "owners": [
+    "HT Media",
+    "Deutsche Welle",
+    "NDTV",
+    "Bennett, Coleman & Co."
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+    "Meghalaya mine blast traps many",
+    "India news: Coal mine blast in Meghalaya kills 8",
+    "Meghalaya Sends Teams To Assam To Verify Reports of Bodies After Rat-Hole Coal Mine Blast",
+    "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths"
+   ],
+   "places": [
+    "coal",
+    "Sends",
+    "Teams"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India news: Coal mine blast in Meghalaya kills 8",
+     "url": "https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T04:56:00+00:00"
+    },
+    {
+     "title": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
+     "url": "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-many-still-trapped-after-nine-bodies-recovered/articleshow/137065225.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T15:43:40+00:00"
+    },
+    {
+     "title": "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths",
+     "url": "https://www.hindustantimes.com/india-news/ndrf-teams-reach-meghalaya-coal-mine-blast-site-assess-toxic-gas-levels-before-rescue-operation-101798285183150.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T12:51:19+00:00"
+    },
+    {
+     "title": "Meghalaya Sends Teams To Assam To Verify Reports of Bodies After Rat-Hole Coal Mine Blast",
+     "url": "https://www.ndtv.com/india-news/meghalaya-police-sends-teams-to-assam-to-verify-reports-of-bodies-after-rat-hole-coal-mine-blast-12515289#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T12:28:52+00:00"
+    },
+    {
+     "title": "Meghalaya mine blast traps many",
+     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T02:17:10+00:00"
+    },
+    {
+     "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+     "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-25T12:17:02+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:Deutsche Welle",
+    "outlet:NDTV",
     "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
@@ -1081,6 +1106,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 625 headlines from 29 feeds (21 owners), 22 matched to articles, 4 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-meghalaya-explosion, nw-20261225-christmas-disaster",
+ "outlet_note": "outlets: 629 headlines from 29 feeds (21 owners), 18 matched to articles, 4 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261225-meghalaya-explosion",
  "quiet_note": "quiet day (no Short yet today): 0 tribute candidates"
 }
