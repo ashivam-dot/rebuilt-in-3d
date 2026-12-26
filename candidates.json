@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T13:09:45+00:00",
+ "at": "2026-12-26T13:39:42+00:00",
  "quakes": [],
  "trending": [
   {
@@ -30,7 +30,7 @@
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T11:31:04+00:00",
+   "news_at": "2026-12-26T13:24:09+00:00",
    "owners": [
     "Fox Corporation",
     "ABC (Australia)",
@@ -38,8 +38,8 @@
     "Deutsche Welle",
     "Independent Digital News",
     "NPR",
-    "Paramount (CBS)",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "Paramount (CBS)"
    ],
    "fame": 150000,
    "news": 150000,
@@ -147,7 +147,7 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-26T11:15:34+00:00"
+     "at": "2026-12-26T13:24:09+00:00"
     }
    ],
    "via": [
@@ -157,8 +157,8 @@
     "outlet:Deutsche Welle",
     "outlet:Independent Digital News",
     "outlet:NPR",
-    "outlet:Paramount (CBS)",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
@@ -610,295 +610,12 @@
    "lon": "105.6369"
   }
  ],
- "candidates": [
-  {
-   "id": "nw-20261225-christmas-strike",
-   "qid": null,
-   "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
-   "name": "Christmas",
-   "kind": "incident",
-   "category": "strike",
-   "date": "2026-12-25",
-   "news_at": "2026-12-26T11:31:04+00:00",
-   "owners": [
-    "Fox Corporation",
-    "ABC (Australia)",
-    "SCMP Group",
-    "Deutsche Welle",
-    "Independent Digital News",
-    "NPR",
-    "Paramount (CBS)",
-    "Guardian Media Group"
-   ],
-   "fame": 150000,
-   "news": 150000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
-    "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-    "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-    "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-    "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Christmas ceasefire ends"
-   ],
-   "places": [
-    "Kyiv",
-    "One"
-   ],
-   "attackers": [
-    "Russia",
-    "Russian"
-   ],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
-     "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-26T10:56:53+00:00"
-    },
-    {
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-26T09:09:57+00:00"
-    },
-    {
-     "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-     "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-26T07:40:00+00:00"
-    },
-    {
-     "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-     "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-26T00:49:11+00:00"
-    },
-    {
-     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-26T11:31:04+00:00"
-    },
-    {
-     "title": "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Christmas ceasefire ends",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-26T09:05:51+00:00"
-    },
-    {
-     "title": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-26T02:00:36+00:00"
-    },
-    {
-     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-26T11:15:34+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Fox Corporation",
-    "outlet:ABC (Australia)",
-    "outlet:SCMP Group",
-    "outlet:Deutsche Welle",
-    "outlet:Independent Digital News",
-    "outlet:NPR",
-    "outlet:Paramount (CBS)",
-    "outlet:Guardian Media Group"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "id": "nw-20261225-christmas-strike",
-   "qid": null,
-   "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
-   "name": "Christmas",
-   "kind": "incident",
-   "category": "strike",
-   "date": "2026-12-25",
-   "news_at": "2026-12-26T11:31:04+00:00",
-   "owners": [
-    "Fox Corporation",
-    "ABC (Australia)",
-    "SCMP Group",
-    "Deutsche Welle",
-    "Independent Digital News",
-    "NPR",
-    "Paramount (CBS)",
-    "Guardian Media Group"
-   ],
-   "fame": 150000,
-   "news": 150000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
-    "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-    "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-    "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-    "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Christmas ceasefire ends"
-   ],
-   "places": [
-    "Kyiv",
-    "One"
-   ],
-   "attackers": [
-    "Russia",
-    "Russian"
-   ],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
-     "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-26T10:56:53+00:00"
-    },
-    {
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-26T09:09:57+00:00"
-    },
-    {
-     "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-     "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-26T07:40:00+00:00"
-    },
-    {
-     "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-     "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-26T00:49:11+00:00"
-    },
-    {
-     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-26T11:31:04+00:00"
-    },
-    {
-     "title": "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Christmas ceasefire ends",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-26T09:05:51+00:00"
-    },
-    {
-     "title": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-26T02:00:36+00:00"
-    },
-    {
-     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-26T11:15:34+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Fox Corporation",
-    "outlet:ABC (Australia)",
-    "outlet:SCMP Group",
-    "outlet:Deutsche Welle",
-    "outlet:Independent Digital News",
-    "outlet:NPR",
-    "outlet:Paramount (CBS)",
-    "outlet:Guardian Media Group"
-   ],
-   "emerging": true,
-   "article": null
-  }
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 612,
+  "headlines": 615,
   "feeds": 29,
   "owners": 21,
-  "matched": 17,
+  "matched": 18,
   "corroborated": 5
  },
  "emerging": [
@@ -910,7 +627,7 @@
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T11:31:04+00:00",
+   "news_at": "2026-12-26T13:24:09+00:00",
    "owners": [
     "Fox Corporation",
     "ABC (Australia)",
@@ -918,8 +635,8 @@
     "Deutsche Welle",
     "Independent Digital News",
     "NPR",
-    "Paramount (CBS)",
-    "Guardian Media Group"
+    "Guardian Media Group",
+    "Paramount (CBS)"
    ],
    "fame": 150000,
    "news": 150000,
@@ -1027,7 +744,7 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-26T11:15:34+00:00"
+     "at": "2026-12-26T13:24:09+00:00"
     }
    ],
    "via": [
@@ -1037,8 +754,8 @@
     "outlet:Deutsche Welle",
     "outlet:Independent Digital News",
     "outlet:NPR",
-    "outlet:Paramount (CBS)",
-    "outlet:Guardian Media Group"
+    "outlet:Guardian Media Group",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
@@ -1342,5 +1059,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 612 headlines from 29 feeds (21 owners), 17 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-meghalaya-explosion, nw-20261225-christmas-disaster"
+ "outlet_note": "outlets: 615 headlines from 29 feeds (21 owners), 18 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-meghalaya-explosion, nw-20261225-christmas-disaster"
 }
