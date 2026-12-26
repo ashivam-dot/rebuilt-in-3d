@@ -1,13 +1,13 @@
 {
- "at": "2026-12-26T04:38:13+00:00",
+ "at": "2026-12-26T05:08:55+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 536300,
+   "fame": 536400,
    "views": 386300,
-   "traffic": 0,
+   "traffic": 100,
    "news": 150000,
    "news_at": "2026-12-25T16:43:38+00:00",
    "headlines": [
@@ -17,6 +17,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-25",
+    "google-trends-GB:james garner",
     "google-news:Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
     "google-news:All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
     "outlet:Independent Digital News"
@@ -49,7 +50,7 @@
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T04:31:44+00:00",
+   "news_at": "2026-12-26T04:54:15+00:00",
    "owners": [
     "Fox Corporation",
     "Bennett, Coleman & Co.",
@@ -104,7 +105,7 @@
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-26T04:31:44+00:00"
+     "at": "2026-12-26T04:54:15+00:00"
     },
     {
      "title": "Ukraine’s Kyiv hit by missiles after Christmas ceasefire ends, mayor says",
@@ -323,6 +324,94 @@
    "has_coords": false
   },
   {
+   "id": "nw-20261225-meghalaya-explosion",
+   "qid": null,
+   "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+   "name": "Meghalaya",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-25",
+   "news_at": "2026-12-26T04:56:00+00:00",
+   "owners": [
+    "HT Media",
+    "The Hindu Group",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+    "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
+    "Meghalaya mine blast traps many",
+    "India News: 8 killed in explosion at illegal Meghalaya coal mine"
+   ],
+   "places": [
+    "Assam",
+    "News"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+     "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T04:56:00+00:00"
+    },
+    {
+     "title": "Meghalaya mine blast traps many",
+     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T02:17:10+00:00"
+    },
+    {
+     "title": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
+     "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T01:57:24+00:00"
+    },
+    {
+     "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+     "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-25T12:17:02+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:The Hindu Group",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q143049792",
    "title": "2026 Canterbury wildfires",
    "fame": 50000,
@@ -447,34 +536,188 @@
  "hazards": [],
  "candidates": [
   {
+   "id": "nw-20261225-meghalaya-explosion",
    "qid": null,
-   "title": "2026 Calabar crowd crush",
-   "fame": 50000,
+   "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+   "name": "Meghalaya",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-25",
+   "news_at": "2026-12-26T04:56:00+00:00",
+   "owners": [
+    "HT Media",
+    "The Hindu Group",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
-   "news": 0,
-   "news_at": "2026-12-26T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-25"
+   "headlines": [
+    "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+    "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
+    "Meghalaya mine blast traps many",
+    "India News: 8 killed in explosion at illegal Meghalaya coal mine"
    ],
-   "owners": [],
-   "reports": [],
-   "id": "wp-2026_Calabar_crowd_crush",
+   "places": [
+    "Assam",
+    "News"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+     "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T04:56:00+00:00"
+    },
+    {
+     "title": "Meghalaya mine blast traps many",
+     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T02:17:10+00:00"
+    },
+    {
+     "title": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
+     "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T01:57:24+00:00"
+    },
+    {
+     "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+     "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-25T12:17:02+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:The Hindu Group",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261225-meghalaya-explosion",
+   "qid": null,
+   "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+   "name": "Meghalaya",
    "kind": "incident",
-   "category": "disaster",
+   "category": "explosion",
    "date": "2026-12-25",
-   "coords": null,
-   "has_coords": false
+   "news_at": "2026-12-26T04:56:00+00:00",
+   "owners": [
+    "HT Media",
+    "The Hindu Group",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+    "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
+    "Meghalaya mine blast traps many",
+    "India News: 8 killed in explosion at illegal Meghalaya coal mine"
+   ],
+   "places": [
+    "Assam",
+    "News"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+     "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T04:56:00+00:00"
+    },
+    {
+     "title": "Meghalaya mine blast traps many",
+     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T02:17:10+00:00"
+    },
+    {
+     "title": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
+     "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T01:57:24+00:00"
+    },
+    {
+     "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+     "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-25T12:17:02+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:The Hindu Group",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
  "outlets": {
-  "headlines": 634,
+  "headlines": 631,
   "feeds": 28,
   "owners": 20,
-  "matched": 24,
-  "corroborated": 3
+  "matched": 23,
+  "corroborated": 4
  },
  "emerging": [
   {
@@ -485,7 +728,7 @@
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T04:31:44+00:00",
+   "news_at": "2026-12-26T04:54:15+00:00",
    "owners": [
     "Fox Corporation",
     "Bennett, Coleman & Co.",
@@ -540,7 +783,7 @@
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-26T04:31:44+00:00"
+     "at": "2026-12-26T04:54:15+00:00"
     },
     {
      "title": "Ukraine’s Kyiv hit by missiles after Christmas ceasefire ends, mayor says",
@@ -691,7 +934,95 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261225-meghalaya-explosion",
+   "qid": null,
+   "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+   "name": "Meghalaya",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-25",
+   "news_at": "2026-12-26T04:56:00+00:00",
+   "owners": [
+    "HT Media",
+    "The Hindu Group",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+    "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
+    "Meghalaya mine blast traps many",
+    "India News: 8 killed in explosion at illegal Meghalaya coal mine"
+   ],
+   "places": [
+    "Assam",
+    "News"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+     "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T04:56:00+00:00"
+    },
+    {
+     "title": "Meghalaya mine blast traps many",
+     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T02:17:10+00:00"
+    },
+    {
+     "title": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
+     "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T01:57:24+00:00"
+    },
+    {
+     "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+     "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-25T12:17:02+00:00"
+    }
+   ],
+   "via": [
+    "outlet:HT Media",
+    "outlet:The Hindu Group",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 634 headlines from 28 feeds (20 owners), 24 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster"
+ "outlet_note": "outlets: 631 headlines from 28 feeds (20 owners), 23 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261225-meghalaya-explosion"
 }
