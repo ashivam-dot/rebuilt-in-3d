@@ -1,9 +1,18 @@
 {
- "at": "2026-12-26T13:39:41+00:00",
+ "at": "2026-12-26T14:09:12+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 12 units today",
-  "watch: 0 candidates (0 quakes, 10 trending), 1 hazard alerts",
-  "outlets: 615 headlines from 29 feeds (21 owners), 18 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-meghalaya-explosion, nw-20261225-christmas-disaster"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 13 units today",
+  "watch: 12 candidates (0 quakes, 10 trending), 1 hazard alerts",
+  "outlets: 611 headlines from 29 feeds (21 owners), 11 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide",
+  "quiet day (no Short yet today): 9 tribute candidates: Erik Solér, Bernie Farber, Riccardo Pizzuti, David Manzur",
+  "trend radar errors: ['wikidata recent deaths: HTTP 502 (used the list from 0.5 h ago, 131 people)']",
+  "skip nw-20261225-christmas-disaster: gate: faceless: no free photo shows Christmas or the event itself (only 1 photos of places or things near it)",
+  "skip nw-20261225-christmas-disaster: gate: faceless: no free photo shows Christmas or the event itself (only 1 photos of places or things near it)",
+  "skip wk-Q143104808: gate: only 3 usable photos of 2026 Calabar crowd crush on Wikimedia Commons (want 4)",
+  "skip wk-Q508061: gate: only 2 usable photos of Erik Solér on Wikimedia Commons (want 4)",
+  "skip wk-Q468556: gate: only 2 usable photos of Anneli Saaristo on Wikimedia Commons (want 4)",
+  "skip wk-Q5800153: gate: only 2 usable photos of David Manzur on Wikimedia Commons (want 4)",
+  "nothing eligible to publish"
  ]
 }

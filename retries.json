@@ -3275,17 +3275,17 @@
   "kind": "incident"
  },
  "wk-Q508061": {
-  "count": 2,
+  "count": 3,
   "reason": "gate: only 2 usable photos of Erik Solér on Wikimedia Commons (want 4)",
-  "at": "2026-12-25T17:25:56+00:00",
+  "at": "2026-12-26T14:14:36+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
  },
  "wk-Q5800153": {
-  "count": 2,
+  "count": 3,
   "reason": "gate: only 2 usable photos of David Manzur on Wikimedia Commons (want 4)",
-  "at": "2026-12-25T17:25:57+00:00",
+  "at": "2026-12-26T14:14:38+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
@@ -3387,9 +3387,9 @@
   "kind": "incident"
  },
  "nw-20261225-christmas-disaster": {
-  "count": 2,
-  "reason": "gate: faceless: no free photo shows Christmas or the event itself (only 0 photos of places or things near it)",
-  "at": "2026-12-26T02:07:23+00:00",
+  "count": 4,
+  "reason": "gate: faceless: no free photo shows Christmas or the event itself (only 1 photos of places or things near it)",
+  "at": "2026-12-26T14:14:28+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"
@@ -3409,5 +3409,21 @@
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"
+ },
+ "wk-Q143104808": {
+  "count": 1,
+  "reason": "gate: only 3 usable photos of 2026 Calabar crowd crush on Wikimedia Commons (want 4)",
+  "at": "2026-12-26T14:14:35+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
+ },
+ "wk-Q468556": {
+  "count": 1,
+  "reason": "gate: only 2 usable photos of Anneli Saaristo on Wikimedia Commons (want 4)",
+  "at": "2026-12-26T14:14:37+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "death"
  }
 }
