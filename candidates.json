@@ -1,21 +1,23 @@
 {
- "at": "2026-12-26T04:07:01+00:00",
+ "at": "2026-12-26T04:38:13+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 411300,
+   "fame": 536300,
    "views": 386300,
    "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-25T05:45:28+00:00",
+   "news": 150000,
+   "news_at": "2026-12-25T16:43:38+00:00",
    "headlines": [
+    "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
     "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-25",
+    "google-news:Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
     "google-news:All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
     "outlet:Independent Digital News"
    ],
@@ -42,12 +44,12 @@
   {
    "id": "nw-20261225-christmas-strike",
    "qid": null,
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
    "name": "Christmas",
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T03:37:50+00:00",
+   "news_at": "2026-12-26T04:31:44+00:00",
    "owners": [
     "Fox Corporation",
     "Bennett, Coleman & Co.",
@@ -55,7 +57,6 @@
     "Al Jazeera Media Network",
     "Paramount (CBS)",
     "SCMP Group",
-    "BBC",
     "Independent Digital News"
    ],
    "fame": 150000,
@@ -70,8 +71,7 @@
     "Russia attacks Kyiv with missiles after ceasefire ends, mayor says"
    ],
    "places": [
-    "Kyiv",
-    "Residents"
+    "Kyiv"
    ],
    "attackers": [
     "Russia",
@@ -87,16 +87,6 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-26T02:03:46+00:00"
-    },
-    {
      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
      "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
      "outlet": "ABC News (Australia)",
@@ -107,14 +97,14 @@
      "at": "2026-12-26T00:49:11+00:00"
     },
     {
-     "title": "Ukraine-Russia war latest: Residents asked to seek shelter as Kyiv hit by missiles after Christmas ceasefire ends",
+     "title": "Ukraine-Russia war latest: Kyiv hit by missiles after Christmas ceasefire ends as residents asked to seek shelter",
      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-strikes-violation-trump-putin-zelensky-b3108333.html",
      "outlet": "The Independent",
      "outlet_hi": "द इंडिपेंडेंट",
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-26T03:37:50+00:00"
+     "at": "2026-12-26T04:31:44+00:00"
     },
     {
      "title": "Ukraine’s Kyiv hit by missiles after Christmas ceasefire ends, mayor says",
@@ -174,7 +164,6 @@
     "outlet:Al Jazeera Media Network",
     "outlet:Paramount (CBS)",
     "outlet:SCMP Group",
-    "outlet:BBC",
     "outlet:Independent Digital News"
    ],
    "emerging": true,
@@ -456,24 +445,47 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": null,
+   "title": "2026 Calabar crowd crush",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-26T00:00:00+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-25"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Calabar_crowd_crush",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-25",
+   "coords": null,
+   "has_coords": false
+  }
+ ],
  "outlets": {
-  "headlines": 635,
+  "headlines": 634,
   "feeds": 28,
   "owners": 20,
-  "matched": 25,
+  "matched": 24,
   "corroborated": 3
  },
  "emerging": [
   {
    "id": "nw-20261225-christmas-strike",
    "qid": null,
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
    "name": "Christmas",
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T03:37:50+00:00",
+   "news_at": "2026-12-26T04:31:44+00:00",
    "owners": [
     "Fox Corporation",
     "Bennett, Coleman & Co.",
@@ -481,7 +493,6 @@
     "Al Jazeera Media Network",
     "Paramount (CBS)",
     "SCMP Group",
-    "BBC",
     "Independent Digital News"
    ],
    "fame": 150000,
@@ -496,8 +507,7 @@
     "Russia attacks Kyiv with missiles after ceasefire ends, mayor says"
    ],
    "places": [
-    "Kyiv",
-    "Residents"
+    "Kyiv"
    ],
    "attackers": [
     "Russia",
@@ -513,16 +523,6 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-26T02:03:46+00:00"
-    },
-    {
      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
      "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
      "outlet": "ABC News (Australia)",
@@ -533,14 +533,14 @@
      "at": "2026-12-26T00:49:11+00:00"
     },
     {
-     "title": "Ukraine-Russia war latest: Residents asked to seek shelter as Kyiv hit by missiles after Christmas ceasefire ends",
+     "title": "Ukraine-Russia war latest: Kyiv hit by missiles after Christmas ceasefire ends as residents asked to seek shelter",
      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-strikes-violation-trump-putin-zelensky-b3108333.html",
      "outlet": "The Independent",
      "outlet_hi": "द इंडिपेंडेंट",
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-26T03:37:50+00:00"
+     "at": "2026-12-26T04:31:44+00:00"
     },
     {
      "title": "Ukraine’s Kyiv hit by missiles after Christmas ceasefire ends, mayor says",
@@ -600,7 +600,6 @@
     "outlet:Al Jazeera Media Network",
     "outlet:Paramount (CBS)",
     "outlet:SCMP Group",
-    "outlet:BBC",
     "outlet:Independent Digital News"
    ],
    "emerging": true,
@@ -694,5 +693,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 635 headlines from 28 feeds (20 owners), 25 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster"
+ "outlet_note": "outlets: 634 headlines from 28 feeds (20 owners), 24 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster"
 }
