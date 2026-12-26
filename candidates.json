@@ -1,20 +1,22 @@
 {
- "at": "2026-12-26T18:41:12+00:00",
+ "at": "2026-12-26T19:10:19+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 388300,
+   "fame": 511300,
    "views": 386300,
-   "traffic": 2000,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-26T15:42:00+00:00",
+   "headlines": [
+    "Clint Eastwood’s actor daughter pays tribute to legendary movie star"
+   ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-25",
-    "google-trends-GB:meryl streep"
+    "google-news:Clint Eastwood’s actor daughter pays tribute to legendary movie star"
    ],
    "owners": [],
    "reports": [],
@@ -26,19 +28,19 @@
   {
    "id": "nw-20261225-christmas-disaster",
    "qid": null,
-   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "title": "Nigeria: At least 20 women killed in second Christmas stampede",
    "name": "Christmas",
    "kind": "incident",
    "category": "disaster",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T18:18:43+00:00",
+   "news_at": "2026-12-26T19:00:00+00:00",
    "owners": [
-    "Deutsche Welle",
     "Paramount (CBS)",
     "SCMP Group",
     "Bennett, Coleman & Co.",
     "Disney (ABC News)",
-    "BBC"
+    "BBC",
+    "Deutsche Welle"
    ],
    "fame": 150000,
    "news": 150000,
@@ -64,6 +66,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+     "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T19:00:00+00:00"
+    },
     {
      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
@@ -133,25 +145,15 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-25T16:11:06+00:00"
-    },
-    {
-     "title": "20 women killed in Nigeria stampede, day after 19 die in Christmas food rush",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/20-women-killed-in-nigeria-stampede-day-after-19-die-in-christmas-food-rush/articleshow/137064622.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T14:27:49+00:00"
     }
    ],
    "via": [
-    "outlet:Deutsche Welle",
     "outlet:Paramount (CBS)",
     "outlet:SCMP Group",
     "outlet:Bennett, Coleman & Co.",
     "outlet:Disney (ABC News)",
-    "outlet:BBC"
+    "outlet:BBC",
+    "outlet:Deutsche Welle"
    ],
    "emerging": true,
    "article": null
@@ -553,6 +555,28 @@
    "has_coords": false
   },
   {
+   "qid": null,
+   "title": "2026 Bauchi crowd crush",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-26T19:10:19.885548+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-26"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Bauchi_crowd_crush",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-26",
+   "coords": null,
+   "has_coords": false
+  },
+  {
    "qid": "Q26704974",
    "title": "Clarence Munyai",
    "fame": 36579,
@@ -645,155 +669,221 @@
  ],
  "candidates": [
   {
-   "id": "nw-20261226-kyiv-strike",
    "qid": null,
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-   "name": "Kyiv",
+   "title": "2026 Bauchi crowd crush",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-26T19:10:19.885548+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-26"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wp-2026_Bauchi_crowd_crush",
    "kind": "incident",
-   "category": "strike",
+   "category": "disaster",
    "date": "2026-12-26",
-   "news_at": "2026-12-26T15:53:03+00:00",
+   "coords": null,
+   "has_coords": false
+  },
+  {
+   "id": "nw-20261225-meghalaya-explosion",
+   "qid": null,
+   "title": "India news: Coal mine blast in Meghalaya kills 8",
+   "name": "Meghalaya",
+   "kind": "incident",
+   "category": "explosion",
+   "date": "2026-12-25",
+   "news_at": "2026-12-26T15:43:40+00:00",
    "owners": [
-    "SCMP Group",
-    "NPR",
-    "Paramount (CBS)"
+    "HT Media",
+    "Deutsche Welle",
+    "Bennett, Coleman & Co."
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-    "Russia hits Kyiv with missiles after Christmas truce ends",
-    "Russia attacks Kyiv with missiles after ceasefire ends, mayor says"
+    "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+    "Meghalaya mine blast traps many",
+    "India news: Coal mine blast in Meghalaya kills 8",
+    "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths",
+    "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered"
    ],
    "places": [
-    "Christmas"
+    "coal",
+    "many"
    ],
-   "attackers": [
-    "Russia"
-   ],
+   "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
    "geos": [
+    "IN",
     "world"
    ],
    "region": "world",
-   "india_link": false,
+   "india_link": true,
    "label_hi": null,
    "reports": [
     {
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
+     "title": "India news: Coal mine blast in Meghalaya kills 8",
+     "url": "https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-26T09:09:57+00:00"
+     "at": "2026-12-26T04:56:00+00:00"
     },
     {
-     "title": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
+     "title": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
+     "url": "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-many-still-trapped-after-nine-bodies-recovered/articleshow/137065225.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
      "lang": "en",
-     "at": "2026-12-26T02:00:36+00:00"
+     "at": "2026-12-26T15:43:40+00:00"
     },
     {
-     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
+     "title": "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths",
+     "url": "https://www.hindustantimes.com/india-news/ndrf-teams-reach-meghalaya-coal-mine-blast-site-assess-toxic-gas-levels-before-rescue-operation-101798285183150.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
      "lang": "en",
-     "at": "2026-12-26T15:53:03+00:00"
+     "at": "2026-12-26T12:51:19+00:00"
+    },
+    {
+     "title": "Meghalaya mine blast traps many",
+     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T02:17:10+00:00"
+    },
+    {
+     "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+     "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-25T12:17:02+00:00"
     }
    ],
    "via": [
-    "outlet:SCMP Group",
-    "outlet:NPR",
-    "outlet:Paramount (CBS)"
+    "outlet:HT Media",
+    "outlet:Deutsche Welle",
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
   },
   {
-   "id": "nw-20261226-kyiv-strike",
+   "id": "nw-20261225-meghalaya-explosion",
    "qid": null,
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-   "name": "Kyiv",
+   "title": "India news: Coal mine blast in Meghalaya kills 8",
+   "name": "Meghalaya",
    "kind": "incident",
-   "category": "strike",
-   "date": "2026-12-26",
-   "news_at": "2026-12-26T15:53:03+00:00",
+   "category": "explosion",
+   "date": "2026-12-25",
+   "news_at": "2026-12-26T15:43:40+00:00",
    "owners": [
-    "SCMP Group",
-    "NPR",
-    "Paramount (CBS)"
+    "HT Media",
+    "Deutsche Welle",
+    "Bennett, Coleman & Co."
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-    "Russia hits Kyiv with missiles after Christmas truce ends",
-    "Russia attacks Kyiv with missiles after ceasefire ends, mayor says"
+    "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+    "Meghalaya mine blast traps many",
+    "India news: Coal mine blast in Meghalaya kills 8",
+    "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths",
+    "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered"
    ],
    "places": [
-    "Christmas"
+    "coal",
+    "many"
    ],
-   "attackers": [
-    "Russia"
-   ],
+   "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
    "geos": [
+    "IN",
     "world"
    ],
    "region": "world",
-   "india_link": false,
+   "india_link": true,
    "label_hi": null,
    "reports": [
     {
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
+     "title": "India news: Coal mine blast in Meghalaya kills 8",
+     "url": "https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-26T09:09:57+00:00"
+     "at": "2026-12-26T04:56:00+00:00"
     },
     {
-     "title": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
+     "title": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
+     "url": "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-many-still-trapped-after-nine-bodies-recovered/articleshow/137065225.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
      "lang": "en",
-     "at": "2026-12-26T02:00:36+00:00"
+     "at": "2026-12-26T15:43:40+00:00"
     },
     {
-     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
+     "title": "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths",
+     "url": "https://www.hindustantimes.com/india-news/ndrf-teams-reach-meghalaya-coal-mine-blast-site-assess-toxic-gas-levels-before-rescue-operation-101798285183150.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
      "lang": "en",
-     "at": "2026-12-26T15:53:03+00:00"
+     "at": "2026-12-26T12:51:19+00:00"
+    },
+    {
+     "title": "Meghalaya mine blast traps many",
+     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T02:17:10+00:00"
+    },
+    {
+     "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+     "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-25T12:17:02+00:00"
     }
    ],
    "via": [
-    "outlet:SCMP Group",
-    "outlet:NPR",
-    "outlet:Paramount (CBS)"
+    "outlet:HT Media",
+    "outlet:Deutsche Welle",
+    "outlet:Bennett, Coleman & Co."
    ],
    "emerging": true,
    "article": null
@@ -803,26 +893,26 @@
   "headlines": 634,
   "feeds": 29,
   "owners": 21,
-  "matched": 24,
+  "matched": 23,
   "corroborated": 5
  },
  "emerging": [
   {
    "id": "nw-20261225-christmas-disaster",
    "qid": null,
-   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "title": "Nigeria: At least 20 women killed in second Christmas stampede",
    "name": "Christmas",
    "kind": "incident",
    "category": "disaster",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T18:18:43+00:00",
+   "news_at": "2026-12-26T19:00:00+00:00",
    "owners": [
-    "Deutsche Welle",
     "Paramount (CBS)",
     "SCMP Group",
     "Bennett, Coleman & Co.",
     "Disney (ABC News)",
-    "BBC"
+    "BBC",
+    "Deutsche Welle"
    ],
    "fame": 150000,
    "news": 150000,
@@ -848,6 +938,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+     "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T19:00:00+00:00"
+    },
     {
      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
@@ -917,25 +1017,15 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-25T16:11:06+00:00"
-    },
-    {
-     "title": "20 women killed in Nigeria stampede, day after 19 die in Christmas food rush",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/20-women-killed-in-nigeria-stampede-day-after-19-die-in-christmas-food-rush/articleshow/137064622.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T14:27:49+00:00"
     }
    ],
    "via": [
-    "outlet:Deutsche Welle",
     "outlet:Paramount (CBS)",
     "outlet:SCMP Group",
     "outlet:Bennett, Coleman & Co.",
     "outlet:Disney (ABC News)",
-    "outlet:BBC"
+    "outlet:BBC",
+    "outlet:Deutsche Welle"
    ],
    "emerging": true,
    "article": null
@@ -1293,6 +1383,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 634 headlines from 29 feeds (21 owners), 24 matched to articles, 5 candidates with 2+ owners, 5 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide, nw-20261225-meghalaya-explosion",
+ "outlet_note": "outlets: 634 headlines from 29 feeds (21 owners), 23 matched to articles, 5 candidates with 2+ owners, 5 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide, nw-20261225-meghalaya-explosion",
  "quiet_note": "quiet day (no Short yet today): 0 tribute candidates"
 }
