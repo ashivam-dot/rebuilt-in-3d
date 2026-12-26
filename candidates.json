@@ -1,22 +1,19 @@
 {
- "at": "2026-12-26T21:41:35+00:00",
+ "at": "2026-12-26T22:10:56+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 511300,
+   "fame": 386300,
    "views": 386300,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-26T17:44:59+00:00",
-   "headlines": [
-    "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-25",
-    "google-news:Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”"
+    "wikipedia-top-2026-12-25"
    ],
    "owners": [],
    "reports": [],
@@ -32,7 +29,7 @@
    "views": 0,
    "traffic": 0,
    "news": 100000,
-   "news_at": "2026-12-26T21:41:35.447081+00:00",
+   "news_at": "2026-12-26T22:10:56.891729+00:00",
    "headlines": [
     "Man kills 4, including 3 children, in Florida stabbing",
     "‘Killed my family’: Florida man's chilling confession after stabbing woman, 3 children",
@@ -819,7 +816,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-26T21:41:35.447081+00:00",
+   "news_at": "2026-12-26T22:10:56.891729+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -933,7 +930,7 @@
    "views": 0,
    "traffic": 0,
    "news": 100000,
-   "news_at": "2026-12-26T21:41:35.447081+00:00",
+   "news_at": "2026-12-26T22:10:56.891729+00:00",
    "headlines": [
     "Man kills 4, including 3 children, in Florida stabbing",
     "‘Killed my family’: Florida man's chilling confession after stabbing woman, 3 children",
@@ -1013,7 +1010,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2026-12-26T21:41:35.447081+00:00",
+   "news_at": "2026-12-26T22:10:56.891729+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -1029,8 +1026,15 @@
    "has_coords": false
   }
  ],
+ "trend_errors": [
+  "google news IN: HTTP 503",
+  "google news IN-nation: HTTP 503",
+  "google news US: HTTP 503",
+  "google news world: HTTP 503",
+  "google news GB: HTTP 503"
+ ],
  "outlets": {
-  "headlines": 641,
+  "headlines": 642,
   "feeds": 29,
   "owners": 21,
   "matched": 23,
@@ -1701,6 +1705,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 641 headlines from 29 feeds (21 owners), 23 matched to articles, 8 candidates with 2+ owners, 7 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-florida-attack, nw-20261226-ecuador-landslide",
+ "outlet_note": "outlets: 642 headlines from 29 feeds (21 owners), 23 matched to articles, 8 candidates with 2+ owners, 7 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-florida-attack, nw-20261226-ecuador-landslide",
  "quiet_note": "quiet day (no Short yet today): 0 tribute candidates"
 }
