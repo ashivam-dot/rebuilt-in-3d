@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T09:38:29+00:00",
+ "at": "2026-12-26T10:09:27+00:00",
  "quakes": [],
  "trending": [
   {
@@ -342,7 +342,7 @@
   {
    "id": "nw-20261225-meghalaya-explosion",
    "qid": null,
-   "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+   "title": "India: Coal mine blast in Meghalaya kills 8",
    "name": "Meghalaya",
    "kind": "incident",
    "category": "explosion",
@@ -360,12 +360,12 @@
    "headlines": [
     "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
     "Meghalaya mine blast traps many",
-    "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+    "India: Coal mine blast in Meghalaya kills 8",
     "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped",
     "Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi"
    ],
    "places": [
-    "News",
+    "coal",
     "NDRF",
     "SDRF"
    ],
@@ -381,8 +381,8 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-     "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
+     "title": "India: Coal mine blast in Meghalaya kills 8",
+     "url": "https://www.dw.com/en/india-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
      "outlet": "DW",
      "outlet_hi": "डीडब्ल्यू",
      "owner": "Deutsche Welle",
@@ -627,13 +627,28 @@
    "date": "2026-12-17"
   }
  ],
- "hazards": [],
+ "hazards": [
+  {
+   "id": "gdacs-EQ-1584449",
+   "kind": "EQ",
+   "level": "Orange",
+   "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+   "country": "China",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
+   "published": "2026-12-26T09:18:16+00:00",
+   "lat": "29.0843",
+   "lon": "105.6369"
+  }
+ ],
  "candidates": [],
+ "trend_errors": [
+  "gdacs: 'query'"
+ ],
  "outlets": {
-  "headlines": 618,
+  "headlines": 616,
   "feeds": 28,
   "owners": 20,
-  "matched": 21,
+  "matched": 20,
   "corroborated": 6
  },
  "emerging": [
@@ -957,7 +972,7 @@
   {
    "id": "nw-20261225-meghalaya-explosion",
    "qid": null,
-   "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+   "title": "India: Coal mine blast in Meghalaya kills 8",
    "name": "Meghalaya",
    "kind": "incident",
    "category": "explosion",
@@ -975,12 +990,12 @@
    "headlines": [
     "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
     "Meghalaya mine blast traps many",
-    "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+    "India: Coal mine blast in Meghalaya kills 8",
     "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped",
     "Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi"
    ],
    "places": [
-    "News",
+    "coal",
     "NDRF",
     "SDRF"
    ],
@@ -996,8 +1011,8 @@
    "label_hi": null,
    "reports": [
     {
-     "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-     "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
+     "title": "India: Coal mine blast in Meghalaya kills 8",
+     "url": "https://www.dw.com/en/india-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
      "outlet": "DW",
      "outlet_hi": "डीडब्ल्यू",
      "owner": "Deutsche Welle",
@@ -1055,5 +1070,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 618 headlines from 28 feeds (20 owners), 21 matched to articles, 6 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide"
+ "outlet_note": "outlets: 616 headlines from 28 feeds (20 owners), 20 matched to articles, 6 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide"
 }
