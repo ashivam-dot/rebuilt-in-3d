@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T07:08:42+00:00",
+ "at": "2026-12-26T07:54:05+00:00",
  "quakes": [],
  "trending": [
   {
@@ -28,20 +28,21 @@
   {
    "id": "nw-20261225-christmas-strike",
    "qid": null,
-   "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+   "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
    "name": "Christmas",
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T07:04:33+00:00",
+   "news_at": "2026-12-26T07:46:50+00:00",
    "owners": [
     "Fox Corporation",
     "ABC (Australia)",
     "Al Jazeera Media Network",
-    "Paramount (CBS)",
     "SCMP Group",
     "Guardian Media Group",
-    "Independent Digital News"
+    "Independent Digital News",
+    "Deutsche Welle",
+    "Paramount (CBS)"
    ],
    "fame": 150000,
    "news": 150000,
@@ -51,11 +52,12 @@
     "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
     "Missile strikes reported in Kyiv moments after Christmas ceasefire",
     "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-    "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-    "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends"
+    "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
+    "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor"
    ],
    "places": [
-    "Kyiv"
+    "Kyiv",
+    "Eleven"
    ],
    "attackers": [
     "Russia",
@@ -71,6 +73,16 @@
    "label_hi": null,
    "reports": [
     {
+     "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+     "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T07:40:00+00:00"
+    },
+    {
      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
      "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
      "outlet": "ABC News (Australia)",
@@ -81,14 +93,14 @@
      "at": "2026-12-26T00:49:11+00:00"
     },
     {
-     "title": "Ukraine-Russia war latest: Kyiv hit by missiles after Christmas ceasefire ends as residents left without water",
+     "title": "Ukraine-Russia war latest: Eleven injured in missile attack on Kyiv as Russia ends Christmas ceasefire",
      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
      "outlet": "The Independent",
      "outlet_hi": "द इंडिपेंडेंट",
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-26T07:04:33+00:00"
+     "at": "2026-12-26T07:16:05+00:00"
     },
     {
      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
@@ -128,7 +140,7 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-26T01:29:00+00:00"
+     "at": "2026-12-26T07:46:50+00:00"
     },
     {
      "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
@@ -145,10 +157,11 @@
     "outlet:Fox Corporation",
     "outlet:ABC (Australia)",
     "outlet:Al Jazeera Media Network",
-    "outlet:Paramount (CBS)",
     "outlet:SCMP Group",
     "outlet:Guardian Media Group",
-    "outlet:Independent Digital News"
+    "outlet:Independent Digital News",
+    "outlet:Deutsche Welle",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
@@ -241,72 +254,6 @@
    "article": null
   },
   {
-   "qid": "Q143051808",
-   "title": "2026 Kinshasa floods",
-   "fame": 75000,
-   "views": 0,
-   "traffic": 0,
-   "news": 75000,
-   "news_at": "2026-12-25T10:38:01+00:00",
-   "headlines": [
-    "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-    "DR Congo floods kill at least 115 in Kinshasa",
-    "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-    "google-news:DR Congo floods kill at least 115 in Kinshasa",
-    "google-news:At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-    "outlet:France Médias Monde",
-    "outlet:BBC",
-    "outlet:Disney (ABC News)"
-   ],
-   "owners": [
-    "France Médias Monde",
-    "BBC",
-    "Disney (ABC News)"
-   ],
-   "reports": [
-    {
-     "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-25T10:38:01+00:00"
-    },
-    {
-     "title": "DR Congo floods kill at least 115 in Kinshasa",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T23:14:26+00:00"
-    },
-    {
-     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-     "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-24T19:47:07+00:00"
-    }
-   ],
-   "id": "wk-Q143051808",
-   "kind": "incident",
-   "category": "flood",
-   "date": "2026-12-24",
-   "coords": null,
-   "has_coords": false
-  },
-  {
    "id": "nw-20261225-meghalaya-explosion",
    "qid": null,
    "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
@@ -314,7 +261,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T06:35:30+00:00",
+   "news_at": "2026-12-26T07:32:48+00:00",
    "owners": [
     "HT Media",
     "The Hindu Group",
@@ -329,12 +276,12 @@
     "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
     "Meghalaya mine blast traps many",
     "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-    "Meghalaya mine blast: ‘How many more before government wakes up?’ asks Rahul Gandhi"
+    "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped"
    ],
    "places": [
     "Assam",
     "News",
-    "Rahul"
+    "NDRF"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -358,6 +305,16 @@
      "at": "2026-12-26T04:56:00+00:00"
     },
     {
+     "title": "Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi",
+     "url": "https://www.thehindu.com/news/national/rahul-gandhi-slams-government-over-meghalaya-coal-mine-tragedy-and-calls-for-accountability/article71858490.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T07:32:48+00:00"
+    },
+    {
      "title": "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped",
      "url": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece",
      "outlet": "The Hindu",
@@ -366,16 +323,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2026-12-26T06:35:30+00:00"
-    },
-    {
-     "title": "Meghalaya mine blast: ‘How many more before government wakes up?’ asks Rahul Gandhi",
-     "url": "https://www.thehindu.com/news/national/rahul-gandhi-slams-government-over-meghalaya-coal-mine-tragedy-and-calls-for-accountability/article71858490.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T06:28:16+00:00"
     },
     {
      "title": "Meghalaya mine blast traps many",
@@ -412,6 +359,81 @@
     "outlet:HT Media",
     "outlet:The Hindu Group",
     "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261226-ecuador-landslide",
+   "qid": null,
+   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+   "name": "Ecuador",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-26",
+   "news_at": "2026-12-26T07:27:33+00:00",
+   "owners": [
+    "SCMP Group",
+    "Independent Digital News",
+    "Guardian Media Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "At least 17 dead in Ecuador landslides triggered by heavy rains",
+    "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
+    "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70"
+   ],
+   "places": [
+    "Peru"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-26T07:27:33+00:00"
+    },
+    {
+     "title": "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
+     "url": "https://www.independent.co.uk/news/world/americas/ecuador-landslides-rains-deaths-el-nino-b3108524.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-26T06:06:13+00:00"
+    },
+    {
+     "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+     "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-26T04:15:07+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Independent Digital News",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
@@ -512,6 +534,58 @@
    "has_coords": false
   },
   {
+   "qid": "Q143051808",
+   "title": "2026 Kinshasa floods",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 50000,
+   "news_at": "2026-12-25T10:38:01+00:00",
+   "headlines": [
+    "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+    "DR Congo floods kill at least 115 in Kinshasa"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+    "google-news:DR Congo floods kill at least 115 in Kinshasa",
+    "outlet:France Médias Monde",
+    "outlet:BBC"
+   ],
+   "owners": [
+    "France Médias Monde",
+    "BBC"
+   ],
+   "reports": [
+    {
+     "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-25T10:38:01+00:00"
+    },
+    {
+     "title": "DR Congo floods kill at least 115 in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-24T23:14:26+00:00"
+    }
+   ],
+   "id": "wk-Q143051808",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2026-12-24",
+   "coords": null,
+   "has_coords": false
+  },
+  {
    "qid": "Q465632",
    "title": "Frankie Valli",
    "fame": 21824,
@@ -555,251 +629,182 @@
  "hazards": [],
  "candidates": [
   {
-   "id": "nw-20261225-meghalaya-explosion",
+   "id": "nw-20261226-ecuador-landslide",
    "qid": null,
-   "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-   "name": "Meghalaya",
+   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+   "name": "Ecuador",
    "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-25",
-   "news_at": "2026-12-26T06:35:30+00:00",
+   "category": "landslide",
+   "date": "2026-12-26",
+   "news_at": "2026-12-26T07:27:33+00:00",
    "owners": [
-    "HT Media",
-    "The Hindu Group",
-    "Deutsche Welle"
+    "SCMP Group",
+    "Independent Digital News",
+    "Guardian Media Group"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
-    "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
-    "Meghalaya mine blast traps many",
-    "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-    "Meghalaya mine blast: ‘How many more before government wakes up?’ asks Rahul Gandhi"
+    "At least 17 dead in Ecuador landslides triggered by heavy rains",
+    "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
+    "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70"
    ],
    "places": [
-    "Assam",
-    "News",
-    "Rahul"
+    "Peru"
    ],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
    "geos": [
-    "IN",
     "world"
    ],
    "region": "world",
-   "india_link": true,
+   "india_link": false,
    "label_hi": null,
    "reports": [
     {
-     "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-     "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
+     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
      "lang": "en",
-     "at": "2026-12-26T04:56:00+00:00"
+     "at": "2026-12-26T07:27:33+00:00"
     },
     {
-     "title": "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped",
-     "url": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
+     "title": "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
+     "url": "https://www.independent.co.uk/news/world/americas/ecuador-landslides-rains-deaths-el-nino-b3108524.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
      "lang": "en",
-     "at": "2026-12-26T06:35:30+00:00"
+     "at": "2026-12-26T06:06:13+00:00"
     },
     {
-     "title": "Meghalaya mine blast: ‘How many more before government wakes up?’ asks Rahul Gandhi",
-     "url": "https://www.thehindu.com/news/national/rahul-gandhi-slams-government-over-meghalaya-coal-mine-tragedy-and-calls-for-accountability/article71858490.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
+     "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+     "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
      "lang": "en",
-     "at": "2026-12-26T06:28:16+00:00"
-    },
-    {
-     "title": "Meghalaya mine blast traps many",
-     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T02:17:10+00:00"
-    },
-    {
-     "title": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
-     "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T01:57:24+00:00"
-    },
-    {
-     "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
-     "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-25T12:17:02+00:00"
+     "at": "2026-12-26T04:15:07+00:00"
     }
    ],
    "via": [
-    "outlet:HT Media",
-    "outlet:The Hindu Group",
-    "outlet:Deutsche Welle"
+    "outlet:SCMP Group",
+    "outlet:Independent Digital News",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
   },
   {
-   "id": "nw-20261225-meghalaya-explosion",
+   "id": "nw-20261226-ecuador-landslide",
    "qid": null,
-   "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-   "name": "Meghalaya",
+   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+   "name": "Ecuador",
    "kind": "incident",
-   "category": "explosion",
-   "date": "2026-12-25",
-   "news_at": "2026-12-26T06:35:30+00:00",
+   "category": "landslide",
+   "date": "2026-12-26",
+   "news_at": "2026-12-26T07:27:33+00:00",
    "owners": [
-    "HT Media",
-    "The Hindu Group",
-    "Deutsche Welle"
+    "SCMP Group",
+    "Independent Digital News",
+    "Guardian Media Group"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
-    "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
-    "Meghalaya mine blast traps many",
-    "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-    "Meghalaya mine blast: ‘How many more before government wakes up?’ asks Rahul Gandhi"
+    "At least 17 dead in Ecuador landslides triggered by heavy rains",
+    "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
+    "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70"
    ],
    "places": [
-    "Assam",
-    "News",
-    "Rahul"
+    "Peru"
    ],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
    "geos": [
-    "IN",
     "world"
    ],
    "region": "world",
-   "india_link": true,
+   "india_link": false,
    "label_hi": null,
    "reports": [
     {
-     "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-     "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
+     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
      "lang": "en",
-     "at": "2026-12-26T04:56:00+00:00"
+     "at": "2026-12-26T07:27:33+00:00"
     },
     {
-     "title": "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped",
-     "url": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
+     "title": "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
+     "url": "https://www.independent.co.uk/news/world/americas/ecuador-landslides-rains-deaths-el-nino-b3108524.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
      "lang": "en",
-     "at": "2026-12-26T06:35:30+00:00"
+     "at": "2026-12-26T06:06:13+00:00"
     },
     {
-     "title": "Meghalaya mine blast: ‘How many more before government wakes up?’ asks Rahul Gandhi",
-     "url": "https://www.thehindu.com/news/national/rahul-gandhi-slams-government-over-meghalaya-coal-mine-tragedy-and-calls-for-accountability/article71858490.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
+     "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+     "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
      "lang": "en",
-     "at": "2026-12-26T06:28:16+00:00"
-    },
-    {
-     "title": "Meghalaya mine blast traps many",
-     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T02:17:10+00:00"
-    },
-    {
-     "title": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
-     "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T01:57:24+00:00"
-    },
-    {
-     "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
-     "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-25T12:17:02+00:00"
+     "at": "2026-12-26T04:15:07+00:00"
     }
    ],
    "via": [
-    "outlet:HT Media",
-    "outlet:The Hindu Group",
-    "outlet:Deutsche Welle"
+    "outlet:SCMP Group",
+    "outlet:Independent Digital News",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
   }
  ],
  "outlets": {
-  "headlines": 617,
+  "headlines": 618,
   "feeds": 28,
   "owners": 20,
-  "matched": 12,
-  "corroborated": 5
+  "matched": 17,
+  "corroborated": 6
  },
  "emerging": [
   {
    "id": "nw-20261225-christmas-strike",
    "qid": null,
-   "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+   "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
    "name": "Christmas",
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T07:04:33+00:00",
+   "news_at": "2026-12-26T07:46:50+00:00",
    "owners": [
     "Fox Corporation",
     "ABC (Australia)",
     "Al Jazeera Media Network",
-    "Paramount (CBS)",
     "SCMP Group",
     "Guardian Media Group",
-    "Independent Digital News"
+    "Independent Digital News",
+    "Deutsche Welle",
+    "Paramount (CBS)"
    ],
    "fame": 150000,
    "news": 150000,
@@ -809,11 +814,12 @@
     "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
     "Missile strikes reported in Kyiv moments after Christmas ceasefire",
     "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-    "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-    "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends"
+    "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
+    "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor"
    ],
    "places": [
-    "Kyiv"
+    "Kyiv",
+    "Eleven"
    ],
    "attackers": [
     "Russia",
@@ -829,6 +835,16 @@
    "label_hi": null,
    "reports": [
     {
+     "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+     "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T07:40:00+00:00"
+    },
+    {
      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
      "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
      "outlet": "ABC News (Australia)",
@@ -839,14 +855,14 @@
      "at": "2026-12-26T00:49:11+00:00"
     },
     {
-     "title": "Ukraine-Russia war latest: Kyiv hit by missiles after Christmas ceasefire ends as residents left without water",
+     "title": "Ukraine-Russia war latest: Eleven injured in missile attack on Kyiv as Russia ends Christmas ceasefire",
      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
      "outlet": "The Independent",
      "outlet_hi": "द इंडिपेंडेंट",
      "owner": "Independent Digital News",
      "group": "international",
      "lang": "en",
-     "at": "2026-12-26T07:04:33+00:00"
+     "at": "2026-12-26T07:16:05+00:00"
     },
     {
      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
@@ -886,7 +902,7 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-26T01:29:00+00:00"
+     "at": "2026-12-26T07:46:50+00:00"
     },
     {
      "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
@@ -903,10 +919,11 @@
     "outlet:Fox Corporation",
     "outlet:ABC (Australia)",
     "outlet:Al Jazeera Media Network",
-    "outlet:Paramount (CBS)",
     "outlet:SCMP Group",
     "outlet:Guardian Media Group",
-    "outlet:Independent Digital News"
+    "outlet:Independent Digital News",
+    "outlet:Deutsche Welle",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
@@ -1006,7 +1023,7 @@
    "kind": "incident",
    "category": "explosion",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T06:35:30+00:00",
+   "news_at": "2026-12-26T07:32:48+00:00",
    "owners": [
     "HT Media",
     "The Hindu Group",
@@ -1021,12 +1038,12 @@
     "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
     "Meghalaya mine blast traps many",
     "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-    "Meghalaya mine blast: ‘How many more before government wakes up?’ asks Rahul Gandhi"
+    "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped"
    ],
    "places": [
     "Assam",
     "News",
-    "Rahul"
+    "NDRF"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -1050,6 +1067,16 @@
      "at": "2026-12-26T04:56:00+00:00"
     },
     {
+     "title": "Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi",
+     "url": "https://www.thehindu.com/news/national/rahul-gandhi-slams-government-over-meghalaya-coal-mine-tragedy-and-calls-for-accountability/article71858490.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-26T07:32:48+00:00"
+    },
+    {
      "title": "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped",
      "url": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece",
      "outlet": "The Hindu",
@@ -1058,16 +1085,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2026-12-26T06:35:30+00:00"
-    },
-    {
-     "title": "Meghalaya mine blast: ‘How many more before government wakes up?’ asks Rahul Gandhi",
-     "url": "https://www.thehindu.com/news/national/rahul-gandhi-slams-government-over-meghalaya-coal-mine-tragedy-and-calls-for-accountability/article71858490.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T06:28:16+00:00"
     },
     {
      "title": "Meghalaya mine blast traps many",
@@ -1107,7 +1124,82 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261226-ecuador-landslide",
+   "qid": null,
+   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+   "name": "Ecuador",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-26",
+   "news_at": "2026-12-26T07:27:33+00:00",
+   "owners": [
+    "SCMP Group",
+    "Independent Digital News",
+    "Guardian Media Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "At least 17 dead in Ecuador landslides triggered by heavy rains",
+    "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
+    "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70"
+   ],
+   "places": [
+    "Peru"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-26T07:27:33+00:00"
+    },
+    {
+     "title": "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
+     "url": "https://www.independent.co.uk/news/world/americas/ecuador-landslides-rains-deaths-el-nino-b3108524.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-26T06:06:13+00:00"
+    },
+    {
+     "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+     "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-26T04:15:07+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Independent Digital News",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 617 headlines from 28 feeds (20 owners), 12 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261225-meghalaya-explosion"
+ "outlet_note": "outlets: 618 headlines from 28 feeds (20 owners), 17 matched to articles, 6 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261225-meghalaya-explosion"
 }
