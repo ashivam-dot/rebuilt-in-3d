@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T11:08:59+00:00",
+ "at": "2026-12-26T11:39:39+00:00",
  "quakes": [],
  "trending": [
   {
@@ -30,16 +30,16 @@
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T10:56:53+00:00",
+   "news_at": "2026-12-26T11:31:04+00:00",
    "owners": [
     "Fox Corporation",
     "ABC (Australia)",
     "SCMP Group",
-    "Guardian Media Group",
     "Deutsche Welle",
-    "Paramount (CBS)",
     "Independent Digital News",
-    "NPR"
+    "NPR",
+    "Paramount (CBS)",
+    "Guardian Media Group"
    ],
    "fame": 150000,
    "news": 150000,
@@ -49,8 +49,8 @@
     "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
     "Missile strikes reported in Kyiv moments after Christmas ceasefire",
     "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-    "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-    "Ukraine: Russian missiles hit Kyiv as Christmas truce ends"
+    "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+    "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Christmas ceasefire ends"
    ],
    "places": [
     "Kyiv",
@@ -110,6 +110,16 @@
      "at": "2026-12-26T00:49:11+00:00"
     },
     {
+     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-26T11:31:04+00:00"
+    },
+    {
      "title": "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Christmas ceasefire ends",
      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
      "outlet": "The Independent",
@@ -118,16 +128,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-26T09:05:51+00:00"
-    },
-    {
-     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-26T05:10:34+00:00"
     },
     {
      "title": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
@@ -147,18 +147,18 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-26T07:46:50+00:00"
+     "at": "2026-12-26T11:15:34+00:00"
     }
    ],
    "via": [
     "outlet:Fox Corporation",
     "outlet:ABC (Australia)",
     "outlet:SCMP Group",
-    "outlet:Guardian Media Group",
     "outlet:Deutsche Welle",
-    "outlet:Paramount (CBS)",
     "outlet:Independent Digital News",
-    "outlet:NPR"
+    "outlet:NPR",
+    "outlet:Paramount (CBS)",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
@@ -547,25 +547,21 @@
   {
    "qid": "Q143051808",
    "title": "2026 Kinshasa floods",
-   "fame": 50000,
+   "fame": 25000,
    "views": 0,
    "traffic": 0,
-   "news": 50000,
+   "news": 25000,
    "news_at": "2026-12-25T10:38:01+00:00",
    "headlines": [
-    "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-    "DR Congo floods kill at least 115 in Kinshasa"
+    "At least 115 people killed in DR Congo after days of flooding in Kinshasa"
    ],
    "region": "world",
    "via": [
     "google-news:At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-    "google-news:DR Congo floods kill at least 115 in Kinshasa",
-    "outlet:France Médias Monde",
-    "outlet:BBC"
+    "outlet:France Médias Monde"
    ],
    "owners": [
-    "France Médias Monde",
-    "BBC"
+    "France Médias Monde"
    ],
    "reports": [
     {
@@ -577,16 +573,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2026-12-25T10:38:01+00:00"
-    },
-    {
-     "title": "DR Congo floods kill at least 115 in Kinshasa",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-     "outlet": "BBC",
-     "outlet_hi": "बीबीसी",
-     "owner": "BBC",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-24T23:14:26+00:00"
     }
    ],
    "id": "wk-Q143051808",
@@ -653,10 +639,10 @@
  "candidates": [],
  "outlets": {
   "headlines": 622,
-  "feeds": 28,
-  "owners": 20,
-  "matched": 17,
-  "corroborated": 6
+  "feeds": 29,
+  "owners": 21,
+  "matched": 20,
+  "corroborated": 5
  },
  "emerging": [
   {
@@ -667,16 +653,16 @@
    "kind": "incident",
    "category": "strike",
    "date": "2026-12-25",
-   "news_at": "2026-12-26T10:56:53+00:00",
+   "news_at": "2026-12-26T11:31:04+00:00",
    "owners": [
     "Fox Corporation",
     "ABC (Australia)",
     "SCMP Group",
-    "Guardian Media Group",
     "Deutsche Welle",
-    "Paramount (CBS)",
     "Independent Digital News",
-    "NPR"
+    "NPR",
+    "Paramount (CBS)",
+    "Guardian Media Group"
    ],
    "fame": 150000,
    "news": 150000,
@@ -686,8 +672,8 @@
     "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
     "Missile strikes reported in Kyiv moments after Christmas ceasefire",
     "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-    "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-    "Ukraine: Russian missiles hit Kyiv as Christmas truce ends"
+    "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+    "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Christmas ceasefire ends"
    ],
    "places": [
     "Kyiv",
@@ -747,6 +733,16 @@
      "at": "2026-12-26T00:49:11+00:00"
     },
     {
+     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-26T11:31:04+00:00"
+    },
+    {
      "title": "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Christmas ceasefire ends",
      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
      "outlet": "The Independent",
@@ -755,16 +751,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-26T09:05:51+00:00"
-    },
-    {
-     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-26T05:10:34+00:00"
     },
     {
      "title": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
@@ -784,18 +770,18 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-26T07:46:50+00:00"
+     "at": "2026-12-26T11:15:34+00:00"
     }
    ],
    "via": [
     "outlet:Fox Corporation",
     "outlet:ABC (Australia)",
     "outlet:SCMP Group",
-    "outlet:Guardian Media Group",
     "outlet:Deutsche Welle",
-    "outlet:Paramount (CBS)",
     "outlet:Independent Digital News",
-    "outlet:NPR"
+    "outlet:NPR",
+    "outlet:Paramount (CBS)",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
@@ -1087,5 +1073,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 622 headlines from 28 feeds (20 owners), 17 matched to articles, 6 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide"
+ "outlet_note": "outlets: 622 headlines from 29 feeds (21 owners), 20 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-strike, nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide"
 }
