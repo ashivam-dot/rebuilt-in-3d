@@ -1,13 +1,14 @@
 {
- "at": "2026-12-27T17:29:19+00:00",
+ "at": "2026-12-27T17:58:16+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 20 units today",
-  "watch: 3 candidates (0 quakes, 12 trending), 1 hazard alerts",
-  "outlets: 650 headlines from 29 feeds (21 owners), 33 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261227-tel-aviv-protest",
-  "wait wp-2026_Yaoundé_crowd_crush: gate: the article is under 6 hours old; facts may still move (ready in 4.6 h)",
-  "skip wk-Q267861: gate: no draft passed the fact checks: these names or numbers are not in the sources: Moiseeva, Orser",
-  "wait wk-Q143164255: gate: the article is under 6 hours old; facts may still move (ready in 5.5 h)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 21 units today",
+  "watch: 4 candidates (0 quakes, 12 trending), 1 hazard alerts",
+  "outlets: 650 headlines from 29 feeds (21 owners), 30 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261227-tel-aviv-protest",
+  "wait wk-Q143164255: gate: the article is under 6 hours old; facts may still move (ready in 5.2 h)",
+  "skip wk-Q267861: gate: no draft passed the fact checks: line 4 (She spent years coaching elite skaters and discussing progra): partly: The source confirms she coached elite skaters (listing many champions), but there is no mention of her 'discussing programs with fellow experts'. | second look: The source sentences do not state that she discussed programs with 'fellow experts.' While the sources confirm she was a coach for ten years and a coach to many",
+  "wait wp-2026_Yaoundé_crowd_crush: gate: the article is under 6 hours old; facts may still move (ready in 3.8 h)",
+  "skip wk-Q143165441: gate: faceless: no free photo shows 2026 Bauchi crowd crush or the event itself (only 5 photos of places or things near it)",
   "nothing eligible to publish"
  ]
 }

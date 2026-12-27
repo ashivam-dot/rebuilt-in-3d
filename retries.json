@@ -3523,11 +3523,19 @@
   "kind": "incident"
  },
  "wk-Q267861": {
-  "count": 1,
-  "reason": "gate: no draft passed the fact checks: these names or numbers are not in the sources: Moiseeva, Orser",
-  "at": "2026-12-27T17:47:07+00:00",
+  "count": 2,
+  "reason": "gate: no draft passed the fact checks: line 4 (She spent years coaching elite skaters and discussing progra): partly: The source confirms she coached elite skaters (listing many champions), but there is no mention of her 'discussing programs with fellow experts'. | second look: The source sentences ",
+  "at": "2026-12-27T18:21:47+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
+ },
+ "wk-Q143165441": {
+  "count": 1,
+  "reason": "gate: faceless: no free photo shows 2026 Bauchi crowd crush or the event itself (only 5 photos of places or things near it)",
+  "at": "2026-12-27T18:21:56+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
  }
 }
