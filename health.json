@@ -1,14 +1,18 @@
 {
- "at": "2026-12-27T17:58:16+00:00",
+ "at": "2026-12-27T18:29:28+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 21 units today",
-  "watch: 4 candidates (0 quakes, 12 trending), 1 hazard alerts",
-  "outlets: 650 headlines from 29 feeds (21 owners), 30 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261227-tel-aviv-protest",
-  "wait wk-Q143164255: gate: the article is under 6 hours old; facts may still move (ready in 5.2 h)",
-  "skip wk-Q267861: gate: no draft passed the fact checks: line 4 (She spent years coaching elite skaters and discussing progra): partly: The source confirms she coached elite skaters (listing many champions), but there is no mention of her 'discussing programs with fellow experts'. | second look: The source sentences do not state that she discussed programs with 'fellow experts.' While the sources confirm she was a coach for ten years and a coach to many",
-  "wait wp-2026_Yaoundé_crowd_crush: gate: the article is under 6 hours old; facts may still move (ready in 3.8 h)",
-  "skip wk-Q143165441: gate: faceless: no free photo shows 2026 Bauchi crowd crush or the event itself (only 5 photos of places or things near it)",
-  "nothing eligible to publish"
- ]
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 22 units today",
+  "watch: 3 candidates (0 quakes, 13 trending), 1 hazard alerts",
+  "outlets: 655 headlines from 29 feeds (21 owners), 30 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-tel-aviv-protest, nw-20261227-cameroon-disaster",
+  "wait wk-Q143164255: gate: the article is under 6 hours old; facts may still move (ready in 4.7 h)",
+  "published wk-Q267861: https://www.youtube.com/shorts/62TkYd53F30"
+ ],
+ "published": {
+  "video_id": "62TkYd53F30",
+  "url": "https://www.youtube.com/shorts/62TkYd53F30",
+  "title": "Tatiana Tarasova, Figure Skating Coach, Dies at 79",
+  "privacy": "public",
+  "synthetic_declared": true
+ }
 }
