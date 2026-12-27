@@ -1,22 +1,19 @@
 {
- "at": "2026-12-27T12:15:15+00:00",
+ "at": "2026-12-27T12:44:04+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 383215,
+   "fame": 258215,
    "views": 258215,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-26T15:42:00+00:00",
-   "headlines": [
-    "Clint Eastwood’s actor daughter pays tribute to legendary movie star"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-26",
-    "google-news:Clint Eastwood’s actor daughter pays tribute to legendary movie star"
+    "wikipedia-top-2026-12-26"
    ],
    "owners": [],
    "reports": [],
@@ -28,12 +25,13 @@
   {
    "qid": null,
    "title": "2026 St. Petersburg, Florida, stabbing",
-   "fame": 150000,
+   "fame": 177000,
    "views": 0,
-   "traffic": 0,
-   "news": 100000,
-   "news_at": "2026-12-27T00:11:41+00:00",
+   "traffic": 2000,
+   "news": 125000,
+   "news_at": "2026-12-27T12:18:08+00:00",
    "headlines": [
+    "Florida stabbing: Suspect who killed wife, 3 children had filed for divorce in October",
     "Three children are among four killed in stabbing at apartment in Florida",
     "Four killed, including three children, in stabbing in Florida apartment",
     "Man kills 4, including 3 children, in Florida stabbing",
@@ -41,22 +39,35 @@
    ],
    "region": "world",
    "via": [
+    "google-trends-US:stabbing",
     "wikipedia-current-events-2026-12-26",
+    "google-news:Florida stabbing: Suspect who killed wife, 3 children had filed for divorce in October",
     "google-news:Three children are among four killed in stabbing at apartment in Florida",
     "google-news:Four killed, including three children, in stabbing in Florida apartment",
-    "google-news:Man kills 4, including 3 children, in Florida stabbing",
+    "outlet:Bennett, Coleman & Co.",
     "outlet:Guardian Media Group",
     "outlet:Disney (ABC News)",
     "outlet:SCMP Group",
     "outlet:NBCUniversal"
    ],
    "owners": [
+    "Bennett, Coleman & Co.",
     "Guardian Media Group",
     "Disney (ABC News)",
     "SCMP Group",
     "NBCUniversal"
    ],
    "reports": [
+    {
+     "title": "Florida stabbing: Suspect who killed wife, 3 children had filed for divorce in October",
+     "url": "https://timesofindia.indiatimes.com/world/us/florida-stabbing-suspect-who-killed-wife-3-children-had-filed-for-divorce-in-october/articleshow/137081804.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-27T12:18:08+00:00"
+    },
     {
      "title": "Three children are among four killed in stabbing at apartment in Florida",
      "url": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children",
@@ -334,79 +345,6 @@
    "article": null
   },
   {
-   "id": "nw-20261226-eisenkot-protest",
-   "qid": null,
-   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-   "name": "Eisenkot",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-26",
-   "news_at": "2026-12-27T07:05:14+00:00",
-   "owners": [
-    "SCMP Group",
-    "Bennett, Coleman & Co.",
-    "NPR"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Israel’s new PM warns against incitement as anti-government protest turns violent",
-    "Netanyahu takes the fight to Israel's streets; protests against Eisenkot govt turn violent",
-    "Israeli protest against new government turns violent as Eisenkot warns against incitement"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-27T04:25:20+00:00"
-    },
-    {
-     "title": "Israel’s new PM warns against incitement as anti-government protest turns violent",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-26T21:43:38+00:00"
-    },
-    {
-     "title": "Netanyahu takes the fight to Israel's streets; protests against Eisenkot govt turn violent",
-     "url": "https://timesofindia.indiatimes.com/world/middle-east/netanyahu-takes-the-fight-to-israels-streets-protests-against-eisenkot-govt-turn-violent/articleshow/137076967.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-27T07:05:14+00:00"
-    }
-   ],
-   "via": [
-    "outlet:SCMP Group",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:NPR"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
    "id": "nw-20261227-tel-aviv-protest",
    "qid": null,
    "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
@@ -580,11 +518,11 @@
  ],
  "candidates": [],
  "outlets": {
-  "headlines": 645,
+  "headlines": 642,
   "feeds": 29,
   "owners": 21,
-  "matched": 25,
-  "corroborated": 5
+  "matched": 28,
+  "corroborated": 4
  },
  "emerging": [
   {
@@ -777,79 +715,6 @@
    "article": null
   },
   {
-   "id": "nw-20261226-eisenkot-protest",
-   "qid": null,
-   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-   "name": "Eisenkot",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-26",
-   "news_at": "2026-12-27T07:05:14+00:00",
-   "owners": [
-    "SCMP Group",
-    "Bennett, Coleman & Co.",
-    "NPR"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Israel’s new PM warns against incitement as anti-government protest turns violent",
-    "Netanyahu takes the fight to Israel's streets; protests against Eisenkot govt turn violent",
-    "Israeli protest against new government turns violent as Eisenkot warns against incitement"
-   ],
-   "places": [],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-     "outlet": "NPR",
-     "outlet_hi": "एनपीआर",
-     "owner": "NPR",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-27T04:25:20+00:00"
-    },
-    {
-     "title": "Israel’s new PM warns against incitement as anti-government protest turns violent",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-26T21:43:38+00:00"
-    },
-    {
-     "title": "Netanyahu takes the fight to Israel's streets; protests against Eisenkot govt turn violent",
-     "url": "https://timesofindia.indiatimes.com/world/middle-east/netanyahu-takes-the-fight-to-israels-streets-protests-against-eisenkot-govt-turn-violent/articleshow/137076967.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-27T07:05:14+00:00"
-    }
-   ],
-   "via": [
-    "outlet:SCMP Group",
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:NPR"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
    "id": "nw-20261227-tel-aviv-protest",
    "qid": null,
    "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
@@ -926,5 +791,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 645 headlines from 29 feeds (21 owners), 25 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261226-nigeria-disaster, nw-20261226-kyiv-strike, nw-20261226-eisenkot-protest"
+ "outlet_note": "outlets: 642 headlines from 29 feeds (21 owners), 28 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261226-nigeria-disaster, nw-20261226-kyiv-strike, nw-20261227-tel-aviv-protest"
 }
