@@ -1,13 +1,17 @@
 {
- "at": "2026-12-27T01:40:43+00:00",
+ "at": "2026-12-27T02:25:47+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 37 units today",
-  "watch: 2 candidates (0 quakes, 11 trending), 1 hazard alerts",
-  "outlets: 641 headlines from 29 feeds (21 owners), 39 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide, nw-20261226-meghalaya-explosion",
-  "ad-suitability x0.85 (attack, not breaking): wp-2026_St_Petersburg_Florida_stabbing",
-  "skip wp-2026_St_Petersburg_Florida_stabbing: gate: only 1 usable photos of 2026 St. Petersburg, Florida, stabbing on Wikimedia Commons (want 4)",
-  "skip wk-Q142407801-2026w52: gate: no draft passed the fact checks: these names or numbers are not in the sources: 2025",
-  "nothing eligible to publish"
- ]
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 38 units today",
+  "watch: 1 candidates (0 quakes, 10 trending), 1 hazard alerts",
+  "outlets: 634 headlines from 29 feeds (21 owners), 38 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide, nw-20261226-meghalaya-explosion",
+  "published wk-Q142407801-2026w52: https://www.youtube.com/shorts/8MZKMjpGftc"
+ ],
+ "published": {
+  "video_id": "8MZKMjpGftc",
+  "url": "https://www.youtube.com/shorts/8MZKMjpGftc",
+  "title": "2026 Lebanese Protests: Hezbollah Blocks Roads",
+  "privacy": "public",
+  "synthetic_declared": true
+ }
 }
