@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T08:43:10+00:00",
+ "at": "2026-12-27T09:14:38+00:00",
  "quakes": [],
  "trending": [
   {
@@ -21,31 +21,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-22"
-  },
-  {
-   "qid": "Q142407801",
-   "title": "2026 Lebanese protests",
-   "fame": 175000,
-   "views": 0,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-27T00:00:00+00:00",
-   "headlines": [
-    "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-26",
-    "google-news:Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142407801-2026w52",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-27",
-   "coords": null,
-   "has_coords": false
   },
   {
    "qid": null,
@@ -238,13 +213,12 @@
    "date": "2026-12-26",
    "news_at": "2026-12-27T02:05:49+00:00",
    "owners": [
-    "NPR",
     "Fox Corporation",
     "Guardian Media Group",
     "Paramount (CBS)"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -310,7 +284,6 @@
     }
    ],
    "via": [
-    "outlet:NPR",
     "outlet:Fox Corporation",
     "outlet:Guardian Media Group",
     "outlet:Paramount (CBS)"
@@ -390,6 +363,104 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261227-tel-aviv-protest",
+   "qid": null,
+   "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+   "name": "Tel Aviv",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T08:44:00+00:00",
+   "owners": [
+    "ABC (Australia)",
+    "BBC",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+    "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+    "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv"
+   ],
+   "places": [
+    "Aviv",
+    "Pro-Netanyahu"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T08:44:00+00:00"
+    },
+    {
+     "title": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+     "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T07:58:57+00:00"
+    },
+    {
+     "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+     "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T00:38:00+00:00"
+    }
+   ],
+   "via": [
+    "outlet:ABC (Australia)",
+    "outlet:BBC",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "qid": "Q142407801",
+   "title": "2026 Lebanese protests",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2026-12-27T00:00:00+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-26"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142407801-2026w52",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-27",
+   "coords": null,
+   "has_coords": false
   },
   {
    "qid": null,
@@ -489,6 +560,158 @@
  ],
  "candidates": [
   {
+   "id": "nw-20261227-tel-aviv-protest",
+   "qid": null,
+   "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+   "name": "Tel Aviv",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T08:44:00+00:00",
+   "owners": [
+    "ABC (Australia)",
+    "BBC",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+    "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+    "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv"
+   ],
+   "places": [
+    "Aviv",
+    "Pro-Netanyahu"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T08:44:00+00:00"
+    },
+    {
+     "title": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+     "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T07:58:57+00:00"
+    },
+    {
+     "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+     "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T00:38:00+00:00"
+    }
+   ],
+   "via": [
+    "outlet:ABC (Australia)",
+    "outlet:BBC",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261227-tel-aviv-protest",
+   "qid": null,
+   "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+   "name": "Tel Aviv",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T08:44:00+00:00",
+   "owners": [
+    "ABC (Australia)",
+    "BBC",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+    "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+    "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv"
+   ],
+   "places": [
+    "Aviv",
+    "Pro-Netanyahu"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T08:44:00+00:00"
+    },
+    {
+     "title": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+     "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T07:58:57+00:00"
+    },
+    {
+     "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+     "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T00:38:00+00:00"
+    }
+   ],
+   "via": [
+    "outlet:ABC (Australia)",
+    "outlet:BBC",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "id": "nw-20261226-eisenkot-protest",
    "qid": null,
    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
@@ -635,15 +858,12 @@
    "article": null
   }
  ],
- "trend_errors": [
-  "outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss"
- ],
  "outlets": {
-  "headlines": 608,
-  "feeds": 28,
-  "owners": 20,
-  "matched": 23,
-  "corroborated": 4
+  "headlines": 633,
+  "feeds": 29,
+  "owners": 21,
+  "matched": 22,
+  "corroborated": 5
  },
  "emerging": [
   {
@@ -757,13 +977,12 @@
    "date": "2026-12-26",
    "news_at": "2026-12-27T02:05:49+00:00",
    "owners": [
-    "NPR",
     "Fox Corporation",
     "Guardian Media Group",
     "Paramount (CBS)"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
@@ -829,7 +1048,6 @@
     }
    ],
    "via": [
-    "outlet:NPR",
     "outlet:Fox Corporation",
     "outlet:Guardian Media Group",
     "outlet:Paramount (CBS)"
@@ -909,7 +1127,83 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261227-tel-aviv-protest",
+   "qid": null,
+   "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+   "name": "Tel Aviv",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T08:44:00+00:00",
+   "owners": [
+    "ABC (Australia)",
+    "BBC",
+    "Deutsche Welle"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+    "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+    "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv"
+   ],
+   "places": [
+    "Aviv",
+    "Pro-Netanyahu"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T08:44:00+00:00"
+    },
+    {
+     "title": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+     "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T07:58:57+00:00"
+    },
+    {
+     "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+     "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T00:38:00+00:00"
+    }
+   ],
+   "via": [
+    "outlet:ABC (Australia)",
+    "outlet:BBC",
+    "outlet:Deutsche Welle"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 608 headlines from 28 feeds (20 owners), 23 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261226-nigeria-disaster, nw-20261226-kyiv-strike, nw-20261226-eisenkot-protest"
+ "outlet_note": "outlets: 633 headlines from 29 feeds (21 owners), 22 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261226-nigeria-disaster, nw-20261226-kyiv-strike, nw-20261226-eisenkot-protest"
 }
