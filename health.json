@@ -1,14 +1,13 @@
 {
- "at": "2026-12-27T01:12:11+00:00",
+ "at": "2026-12-27T01:40:43+00:00",
  "ok": true,
  "steps": [
-  "learn: 121 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 84, 'lift': 1.225, 'typical_views_24h': 581, 'n_retention': 83, 'typical_view_pct': 53.9}, 'kind:incident': {'n': 29, 'lift': 0.726, 'typical_views_24h': 170, 'n_retention': 29, 'typical_view_pct': 57.8}, 'category:death': {'n': 83, 'lift':",
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 36 units today",
-  "watch: 2 candidates (0 quakes, 12 trending), 1 hazard alerts",
-  "outlets: 638 headlines from 29 feeds (21 owners), 34 matched to articles, 7 candidates with 2+ owners, 6 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-florida-attack, nw-20261226-kyiv-strike",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 37 units today",
+  "watch: 2 candidates (0 quakes, 11 trending), 1 hazard alerts",
+  "outlets: 641 headlines from 29 feeds (21 owners), 39 matched to articles, 5 candidates with 2+ owners, 4 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide, nw-20261226-meghalaya-explosion",
   "ad-suitability x0.85 (attack, not breaking): wp-2026_St_Petersburg_Florida_stabbing",
-  "wait wp-2026_St_Petersburg_Florida_stabbing: gate: the article is under 6 hours old; facts may still move (ready in 0.5 h)",
-  "skip wp-2026_Bauchi_crowd_crush: gate: only 0 usable photos of 2026 Bauchi crowd crush on Wikimedia Commons (want 4)",
+  "skip wp-2026_St_Petersburg_Florida_stabbing: gate: only 1 usable photos of 2026 St. Petersburg, Florida, stabbing on Wikimedia Commons (want 4)",
+  "skip wk-Q142407801-2026w52: gate: no draft passed the fact checks: these names or numbers are not in the sources: 2025",
   "nothing eligible to publish"
  ]
 }
