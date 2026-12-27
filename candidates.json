@@ -1,22 +1,19 @@
 {
- "at": "2026-12-27T02:25:49+00:00",
+ "at": "2026-12-27T03:27:13+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 511300,
+   "fame": 386300,
    "views": 386300,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-26T17:44:59+00:00",
-   "headlines": [
-    "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”"
-   ],
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-25",
-    "google-news:Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”"
+    "wikipedia-top-2026-12-25"
    ],
    "owners": [],
    "reports": [],
@@ -28,24 +25,24 @@
   {
    "qid": null,
    "title": "2026 St. Petersburg, Florida, stabbing",
-   "fame": 175000,
+   "fame": 300000,
    "views": 0,
    "traffic": 0,
-   "news": 125000,
+   "news": 250000,
    "news_at": "2026-12-27T00:11:41+00:00",
    "headlines": [
+    "‘Killed my family’: Florida man's chilling confession after stabbing woman, 3 children",
     "Three children are among four killed in stabbing at apartment in Florida",
     "Four killed, including three children, in stabbing in Florida apartment",
     "Man kills 4, including 3 children, in Florida stabbing",
-    "‘Killed my family’: Florida man's chilling confession after stabbing woman, 3 children",
     "Four dead after Florida man told 911 he ‘killed his family’ in stabbing, police say"
    ],
    "region": "world",
    "via": [
     "wikipedia-current-events-2026-12-26",
+    "google-news:‘Killed my family’: Florida man's chilling confession after stabbing woman, 3 children",
     "google-news:Three children are among four killed in stabbing at apartment in Florida",
     "google-news:Four killed, including three children, in stabbing in Florida apartment",
-    "google-news:Man kills 4, including 3 children, in Florida stabbing",
     "outlet:Guardian Media Group",
     "outlet:Disney (ABC News)",
     "outlet:SCMP Group",
@@ -329,101 +326,91 @@
    "article": null
   },
   {
-   "id": "nw-20261226-meghalaya-explosion",
+   "id": "nw-20261226-kyiv-strike",
    "qid": null,
-   "title": "India news: Coal mine blast in Meghalaya kills 8",
-   "name": "Meghalaya",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "name": "Kyiv",
    "kind": "incident",
-   "category": "explosion",
+   "category": "strike",
    "date": "2026-12-26",
-   "news_at": "2026-12-27T01:28:33+00:00",
+   "news_at": "2026-12-27T02:05:49+00:00",
    "owners": [
-    "Deutsche Welle",
-    "HT Media",
-    "Bennett, Coleman & Co."
+    "NPR",
+    "Fox Corporation",
+    "Guardian Media Group",
+    "Paramount (CBS)"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Meghalaya mine blast traps many",
-    "India news: Coal mine blast in Meghalaya kills 8",
-    "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths",
-    "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
-    "10 bodies taken to Assam after Meghalaya mine blast"
+    "Russia hits Kyiv with missiles after Christmas truce ends",
+    "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+    "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+    "Russia attacks Kyiv with missiles after ceasefire ends, mayor says"
    ],
    "places": [
-    "Coal",
-    "many",
-    "Assam"
+    "Christmas"
    ],
-   "attackers": [],
+   "attackers": [
+    "Russia"
+   ],
    "hindi_headlines": [],
    "hindi_news": 0,
    "geos": [
-    "IN",
     "world"
    ],
    "region": "world",
-   "india_link": true,
+   "india_link": false,
    "label_hi": null,
    "reports": [
     {
-     "title": "India news: Coal mine blast in Meghalaya kills 8",
-     "url": "https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-26T04:56:00+00:00"
+     "at": "2026-12-26T09:09:57+00:00"
     },
     {
-     "title": "10 bodies taken to Assam after Meghalaya mine blast",
-     "url": "https://www.hindustantimes.com/india-news/bodies-taken-to-assam-after-meghalaya-coal-mine-blast-ndrf-national-disaster-response-force-search-operations-101798334568311.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
+     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
      "lang": "en",
-     "at": "2026-12-27T01:28:33+00:00"
+     "at": "2026-12-26T14:39:23+00:00"
     },
     {
-     "title": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
-     "url": "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-many-still-trapped-after-nine-bodies-recovered/articleshow/137065225.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
+     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
      "lang": "en",
-     "at": "2026-12-26T15:43:40+00:00"
+     "at": "2026-12-27T02:05:49+00:00"
     },
     {
-     "title": "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths",
-     "url": "https://www.hindustantimes.com/india-news/ndrf-teams-reach-meghalaya-coal-mine-blast-site-assess-toxic-gas-levels-before-rescue-operation-101798285183150.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
+     "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+     "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
      "lang": "en",
-     "at": "2026-12-26T12:51:19+00:00"
-    },
-    {
-     "title": "Meghalaya mine blast traps many",
-     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T02:17:10+00:00"
+     "at": "2026-12-26T13:06:43+00:00"
     }
    ],
    "via": [
-    "outlet:Deutsche Welle",
-    "outlet:HT Media",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:NPR",
+    "outlet:Fox Corporation",
+    "outlet:Guardian Media Group",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
@@ -563,35 +550,12 @@
    "lon": "105.6369"
   }
  ],
- "candidates": [
-  {
-   "qid": "Q142407801",
-   "title": "2026 Lebanese protests",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-12-27T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-26"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142407801-2026w52",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-27",
-   "coords": null,
-   "has_coords": false
-  }
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 634,
+  "headlines": 632,
   "feeds": 29,
   "owners": 21,
-  "matched": 38,
+  "matched": 37,
   "corroborated": 4
  },
  "emerging": [
@@ -806,105 +770,95 @@
    "article": null
   },
   {
-   "id": "nw-20261226-meghalaya-explosion",
+   "id": "nw-20261226-kyiv-strike",
    "qid": null,
-   "title": "India news: Coal mine blast in Meghalaya kills 8",
-   "name": "Meghalaya",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "name": "Kyiv",
    "kind": "incident",
-   "category": "explosion",
+   "category": "strike",
    "date": "2026-12-26",
-   "news_at": "2026-12-27T01:28:33+00:00",
+   "news_at": "2026-12-27T02:05:49+00:00",
    "owners": [
-    "Deutsche Welle",
-    "HT Media",
-    "Bennett, Coleman & Co."
+    "NPR",
+    "Fox Corporation",
+    "Guardian Media Group",
+    "Paramount (CBS)"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Meghalaya mine blast traps many",
-    "India news: Coal mine blast in Meghalaya kills 8",
-    "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths",
-    "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
-    "10 bodies taken to Assam after Meghalaya mine blast"
+    "Russia hits Kyiv with missiles after Christmas truce ends",
+    "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+    "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+    "Russia attacks Kyiv with missiles after ceasefire ends, mayor says"
    ],
    "places": [
-    "Coal",
-    "many",
-    "Assam"
+    "Christmas"
    ],
-   "attackers": [],
+   "attackers": [
+    "Russia"
+   ],
    "hindi_headlines": [],
    "hindi_news": 0,
    "geos": [
-    "IN",
     "world"
    ],
    "region": "world",
-   "india_link": true,
+   "india_link": false,
    "label_hi": null,
    "reports": [
     {
-     "title": "India news: Coal mine blast in Meghalaya kills 8",
-     "url": "https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-26T04:56:00+00:00"
+     "at": "2026-12-26T09:09:57+00:00"
     },
     {
-     "title": "10 bodies taken to Assam after Meghalaya mine blast",
-     "url": "https://www.hindustantimes.com/india-news/bodies-taken-to-assam-after-meghalaya-coal-mine-blast-ndrf-national-disaster-response-force-search-operations-101798334568311.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
+     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
      "lang": "en",
-     "at": "2026-12-27T01:28:33+00:00"
+     "at": "2026-12-26T14:39:23+00:00"
     },
     {
-     "title": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
-     "url": "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-many-still-trapped-after-nine-bodies-recovered/articleshow/137065225.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
+     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
      "lang": "en",
-     "at": "2026-12-26T15:43:40+00:00"
+     "at": "2026-12-27T02:05:49+00:00"
     },
     {
-     "title": "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths",
-     "url": "https://www.hindustantimes.com/india-news/ndrf-teams-reach-meghalaya-coal-mine-blast-site-assess-toxic-gas-levels-before-rescue-operation-101798285183150.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
+     "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+     "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
      "lang": "en",
-     "at": "2026-12-26T12:51:19+00:00"
-    },
-    {
-     "title": "Meghalaya mine blast traps many",
-     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-26T02:17:10+00:00"
+     "at": "2026-12-26T13:06:43+00:00"
     }
    ],
    "via": [
-    "outlet:Deutsche Welle",
-    "outlet:HT Media",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:NPR",
+    "outlet:Fox Corporation",
+    "outlet:Guardian Media Group",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 634 headlines from 29 feeds (21 owners), 38 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide, nw-20261226-meghalaya-explosion"
+ "outlet_note": "outlets: 632 headlines from 29 feeds (21 owners), 37 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-ecuador-landslide, nw-20261226-kyiv-strike"
 }
