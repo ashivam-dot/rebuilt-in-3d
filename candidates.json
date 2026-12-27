@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T07:43:15+00:00",
+ "at": "2026-12-27T08:14:24+00:00",
  "quakes": [],
  "trending": [
   {
@@ -21,6 +21,31 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-22"
+  },
+  {
+   "qid": "Q142407801",
+   "title": "2026 Lebanese protests",
+   "fame": 175000,
+   "views": 0,
+   "traffic": 0,
+   "news": 125000,
+   "news_at": "2026-12-27T05:47:00+00:00",
+   "headlines": [
+    "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2026-12-26",
+    "google-news:Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q142407801-2026w52",
+   "kind": "incident",
+   "category": "protest",
+   "date": "2026-12-27",
+   "coords": null,
+   "has_coords": false
   },
   {
    "qid": null,
@@ -103,13 +128,13 @@
    "has_coords": false
   },
   {
-   "id": "nw-20261225-christmas-disaster",
+   "id": "nw-20261226-nigeria-disaster",
    "qid": null,
    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "name": "Christmas",
+   "name": "Nigeria",
    "kind": "incident",
    "category": "disaster",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "news_at": "2026-12-26T20:45:16+00:00",
    "owners": [
     "Paramount (CBS)",
@@ -123,14 +148,14 @@
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Stampede at Christmas charity event in Nigeria kills at least 19",
     "20 women killed in Nigeria stampede during Christmas food distribution",
     "20 women killed in second Nigeria stampede during Christmas food distribution",
     "Nigeria: At least 20 women killed in second Christmas stampede",
-    "20 women killed in second Nigeria stampede during Christmas food distribution: officials"
+    "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+    "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
    ],
    "places": [
-    "Nigeria"
+    "Christmas"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -191,16 +216,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-26T16:20:44+00:00"
-    },
-    {
-     "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
-     "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-25T19:51:00+00:00"
     }
    ],
    "via": [
@@ -304,28 +319,6 @@
    "article": null
   },
   {
-   "qid": "Q142407801",
-   "title": "2026 Lebanese protests",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-12-27T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-26"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142407801-2026w52",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2026-12-27",
-   "coords": null,
-   "has_coords": false
-  },
-  {
    "qid": null,
    "title": "2026 Bauchi crowd crush",
    "fame": 50000,
@@ -346,43 +339,6 @@
    "date": "2026-12-26",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "qid": "Q26704974",
-   "title": "Clarence Munyai",
-   "fame": 35953,
-   "views": 10953,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2026-12-25T19:59:46+00:00",
-   "headlines": [
-    "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-26",
-    "google-news:Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
-    "outlet:ABC (Australia)"
-   ],
-   "owners": [
-    "ABC (Australia)"
-   ],
-   "reports": [
-    {
-     "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
-     "url": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-25T19:59:46+00:00"
-    }
-   ],
-   "id": "wk-Q26704974",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-24"
   },
   {
    "qid": "Q465632",
@@ -423,6 +379,46 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-17"
+  },
+  {
+   "qid": "Q26704974",
+   "title": "Clarence Munyai",
+   "fame": 10953,
+   "views": 10953,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-26"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q26704974",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-24"
+  },
+  {
+   "qid": "Q571707",
+   "title": "Mohamed Mounir",
+   "fame": 500,
+   "views": 0,
+   "traffic": 500,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "google-trends-GB:mohamed mounir"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q571707",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-21"
   }
  ],
  "hazards": [
@@ -438,23 +434,15 @@
    "lon": "105.6369"
   }
  ],
- "candidates": [],
- "outlets": {
-  "headlines": 629,
-  "feeds": 29,
-  "owners": 21,
-  "matched": 25,
-  "corroborated": 3
- },
- "emerging": [
+ "candidates": [
   {
-   "id": "nw-20261225-christmas-disaster",
+   "id": "nw-20261226-nigeria-disaster",
    "qid": null,
    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "name": "Christmas",
+   "name": "Nigeria",
    "kind": "incident",
    "category": "disaster",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "news_at": "2026-12-26T20:45:16+00:00",
    "owners": [
     "Paramount (CBS)",
@@ -468,14 +456,14 @@
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Stampede at Christmas charity event in Nigeria kills at least 19",
     "20 women killed in Nigeria stampede during Christmas food distribution",
     "20 women killed in second Nigeria stampede during Christmas food distribution",
     "Nigeria: At least 20 women killed in second Christmas stampede",
-    "20 women killed in second Nigeria stampede during Christmas food distribution: officials"
+    "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+    "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
    ],
    "places": [
-    "Nigeria"
+    "Christmas"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -536,16 +524,217 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-26T16:20:44+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Paramount (CBS)",
+    "outlet:Disney (ABC News)",
+    "outlet:Deutsche Welle",
+    "outlet:SCMP Group",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261226-nigeria-disaster",
+   "qid": null,
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "name": "Nigeria",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-26",
+   "news_at": "2026-12-26T20:45:16+00:00",
+   "owners": [
+    "Paramount (CBS)",
+    "Disney (ABC News)",
+    "Deutsche Welle",
+    "SCMP Group",
+    "BBC"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "20 women killed in Nigeria stampede during Christmas food distribution",
+    "20 women killed in second Nigeria stampede during Christmas food distribution",
+    "Nigeria: At least 20 women killed in second Christmas stampede",
+    "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+    "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
+   ],
+   "places": [
+    "Christmas"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T20:45:16+00:00"
     },
     {
-     "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
-     "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+     "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+     "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T19:00:00+00:00"
+    },
+    {
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+     "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-26T19:56:06+00:00"
+    },
+    {
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+     "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-26T17:03:51+00:00"
+    },
+    {
+     "title": "20 women killed in Nigeria stampede during Christmas food distribution",
+     "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
      "outlet": "CBS News",
      "outlet_hi": "सीबीएस न्यूज़",
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-25T19:51:00+00:00"
+     "at": "2026-12-26T16:20:44+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Paramount (CBS)",
+    "outlet:Disney (ABC News)",
+    "outlet:Deutsche Welle",
+    "outlet:SCMP Group",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlets": {
+  "headlines": 629,
+  "feeds": 29,
+  "owners": 21,
+  "matched": 25,
+  "corroborated": 3
+ },
+ "emerging": [
+  {
+   "id": "nw-20261226-nigeria-disaster",
+   "qid": null,
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "name": "Nigeria",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-26",
+   "news_at": "2026-12-26T20:45:16+00:00",
+   "owners": [
+    "Paramount (CBS)",
+    "Disney (ABC News)",
+    "Deutsche Welle",
+    "SCMP Group",
+    "BBC"
+   ],
+   "fame": 125000,
+   "news": 125000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "20 women killed in Nigeria stampede during Christmas food distribution",
+    "20 women killed in second Nigeria stampede during Christmas food distribution",
+    "Nigeria: At least 20 women killed in second Christmas stampede",
+    "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+    "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
+   ],
+   "places": [
+    "Christmas"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T20:45:16+00:00"
+    },
+    {
+     "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+     "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-26T19:00:00+00:00"
+    },
+    {
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+     "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-26T19:56:06+00:00"
+    },
+    {
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+     "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-26T17:03:51+00:00"
+    },
+    {
+     "title": "20 women killed in Nigeria stampede during Christmas food distribution",
+     "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-26T16:20:44+00:00"
     }
    ],
    "via": [
@@ -649,5 +838,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 629 headlines from 29 feeds (21 owners), 25 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-kyiv-strike"
+ "outlet_note": "outlets: 629 headlines from 29 feeds (21 owners), 25 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261226-nigeria-disaster, nw-20261226-kyiv-strike"
 }
