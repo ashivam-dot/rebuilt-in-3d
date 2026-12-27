@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T14:44:45+00:00",
+ "at": "2026-12-27T15:13:37+00:00",
  "quakes": [],
  "trending": [
   {
@@ -25,24 +25,25 @@
   {
    "qid": null,
    "title": "2026 St. Petersburg, Florida, stabbing",
-   "fame": 175000,
+   "fame": 200000,
    "views": 0,
    "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-27T12:18:08+00:00",
+   "news": 150000,
+   "news_at": "2026-12-27T14:59:31+00:00",
    "headlines": [
+    "3 children, 1 adult killed in Florida stabbing",
     "Florida stabbing: Suspect who killed wife, 3 children had filed for divorce in October",
     "Three children are among four killed in stabbing at apartment in Florida",
     "Four killed, including three children, in stabbing in Florida apartment",
-    "Man kills 4, including 3 children, in Florida stabbing",
-    "Four dead after Florida man told 911 he ‘killed his family’ in stabbing, police say"
+    "Man kills 4, including 3 children, in Florida stabbing"
    ],
    "region": "world",
    "via": [
     "wikipedia-current-events-2026-12-26",
+    "google-news:3 children, 1 adult killed in Florida stabbing",
     "google-news:Florida stabbing: Suspect who killed wife, 3 children had filed for divorce in October",
     "google-news:Three children are among four killed in stabbing at apartment in Florida",
-    "google-news:Four killed, including three children, in stabbing in Florida apartment",
+    "outlet:Paramount (CBS)",
     "outlet:Bennett, Coleman & Co.",
     "outlet:Guardian Media Group",
     "outlet:Disney (ABC News)",
@@ -50,6 +51,7 @@
     "outlet:NBCUniversal"
    ],
    "owners": [
+    "Paramount (CBS)",
     "Bennett, Coleman & Co.",
     "Guardian Media Group",
     "Disney (ABC News)",
@@ -57,6 +59,16 @@
     "NBCUniversal"
    ],
    "reports": [
+    {
+     "title": "3 children, 1 adult killed in Florida stabbing",
+     "url": "https://www.cbsnews.com/news/florida-stabbing-children-adult-killed/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-27T14:59:31+00:00"
+    },
     {
      "title": "Florida stabbing: Suspect who killed wife, 3 children had filed for divorce in October",
      "url": "https://timesofindia.indiatimes.com/world/us/florida-stabbing-suspect-who-killed-wife-3-children-had-filed-for-divorce-in-october/articleshow/137081804.cms",
@@ -345,6 +357,81 @@
    "has_coords": false
   },
   {
+   "id": "nw-20261227-cameroon-disaster",
+   "qid": null,
+   "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+   "name": "Cameroon",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T14:50:32+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "21 killed in stampede at Cameroon stadium ahead of French rapper Tiakola's concert",
+    "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+    "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show"
+   ],
+   "places": [
+    "Tiakola"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-27T14:50:32+00:00"
+    },
+    {
+     "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+     "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-27T12:42:33+00:00"
+    },
+    {
+     "title": "21 killed in stampede at Cameroon stadium ahead of French rapper Tiakola's concert",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/9-women-killed-in-stampede-at-cameroon-stadium-ahead-of-french-rapper-tiakolas-concert-top-developments/articleshow/137080885.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-27T11:31:29+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": null,
    "title": "2026 Bauchi crowd crush",
    "fame": 50000,
@@ -407,6 +494,26 @@
    "date": "2026-12-17"
   },
   {
+   "qid": "Q503443",
+   "title": "Mitch Murray",
+   "fame": 12298,
+   "views": 12298,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-26"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q503443",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-26"
+  },
+  {
    "qid": "Q26704974",
    "title": "Clarence Munyai",
    "fame": 10953,
@@ -440,13 +547,164 @@
    "lon": "105.6369"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "id": "nw-20261227-cameroon-disaster",
+   "qid": null,
+   "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+   "name": "Cameroon",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T14:50:32+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "21 killed in stampede at Cameroon stadium ahead of French rapper Tiakola's concert",
+    "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+    "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show"
+   ],
+   "places": [
+    "Tiakola"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-27T14:50:32+00:00"
+    },
+    {
+     "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+     "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-27T12:42:33+00:00"
+    },
+    {
+     "title": "21 killed in stampede at Cameroon stadium ahead of French rapper Tiakola's concert",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/9-women-killed-in-stampede-at-cameroon-stadium-ahead-of-french-rapper-tiakolas-concert-top-developments/articleshow/137080885.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-27T11:31:29+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261227-cameroon-disaster",
+   "qid": null,
+   "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+   "name": "Cameroon",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T14:50:32+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "21 killed in stampede at Cameroon stadium ahead of French rapper Tiakola's concert",
+    "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+    "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show"
+   ],
+   "places": [
+    "Tiakola"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-27T14:50:32+00:00"
+    },
+    {
+     "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+     "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-27T12:42:33+00:00"
+    },
+    {
+     "title": "21 killed in stampede at Cameroon stadium ahead of French rapper Tiakola's concert",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/9-women-killed-in-stampede-at-cameroon-stadium-ahead-of-french-rapper-tiakolas-concert-top-developments/articleshow/137080885.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-27T11:31:29+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
  "outlets": {
-  "headlines": 638,
+  "headlines": 642,
   "feeds": 29,
   "owners": 21,
-  "matched": 18,
-  "corroborated": 3
+  "matched": 19,
+  "corroborated": 4
  },
  "emerging": [
   {
@@ -638,7 +896,82 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261227-cameroon-disaster",
+   "qid": null,
+   "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+   "name": "Cameroon",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T14:50:32+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "Disney (ABC News)",
+    "Al Jazeera Media Network"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "21 killed in stampede at Cameroon stadium ahead of French rapper Tiakola's concert",
+    "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+    "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show"
+   ],
+   "places": [
+    "Tiakola"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-27T14:50:32+00:00"
+    },
+    {
+     "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+     "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-27T12:42:33+00:00"
+    },
+    {
+     "title": "21 killed in stampede at Cameroon stadium ahead of French rapper Tiakola's concert",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/9-women-killed-in-stampede-at-cameroon-stadium-ahead-of-french-rapper-tiakolas-concert-top-developments/articleshow/137080885.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-27T11:31:29+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Disney (ABC News)",
+    "outlet:Al Jazeera Media Network"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 638 headlines from 29 feeds (21 owners), 18 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261226-nigeria-disaster, nw-20261227-tel-aviv-protest"
+ "outlet_note": "outlets: 642 headlines from 29 feeds (21 owners), 19 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261226-nigeria-disaster, nw-20261227-tel-aviv-protest, nw-20261227-cameroon-disaster"
 }
