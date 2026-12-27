@@ -1,14 +1,15 @@
 {
- "at": "2026-12-27T06:41:51+00:00",
+ "at": "2026-12-27T07:11:31+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 46 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 47 units today",
   "watch: 4 candidates (0 quakes, 9 trending), 1 hazard alerts",
-  "outlets: 625 headlines from 29 feeds (21 owners), 25 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-kyiv-strike",
-  "hold nw-20261226-kyiv-strike: outside the world window",
-  "hold nw-20261226-kyiv-strike: outside the world window",
-  "hold wp-2026_St_Petersburg_Florida_stabbing: outside the world window",
-  "hold wp-2026_Bauchi_crowd_crush: outside the world window",
-  "ad-suitability x0.85 (attack, not breaking): wp-2026_St_Petersburg_Florida_stabbing"
+  "outlets: 629 headlines from 29 feeds (21 owners), 28 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261225-christmas-disaster, nw-20261226-kyiv-strike",
+  "ad-suitability x0.85 (attack, not breaking): wp-2026_St_Petersburg_Florida_stabbing",
+  "skip nw-20261226-kyiv-strike: gate: faceless: no free photo shows Kyiv or the event itself (only 8 photos of places or things near it)",
+  "skip nw-20261226-kyiv-strike: gate: faceless: no free photo shows Kyiv or the event itself (only 7 photos of places or things near it)",
+  "skip wp-2026_St_Petersburg_Florida_stabbing: gate: only 1 usable photos of 2026 St. Petersburg, Florida, stabbing on Wikimedia Commons (want 4)",
+  "skip wp-2026_Bauchi_crowd_crush: gate: only 3 usable photos of 2026 Bauchi crowd crush on Wikimedia Commons (want 4)",
+  "nothing eligible to publish"
  ]
 }
