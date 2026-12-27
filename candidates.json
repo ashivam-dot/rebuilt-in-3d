@@ -1,45 +1,26 @@
 {
- "at": "2026-12-27T22:28:23+00:00",
+ "at": "2026-12-27T22:59:34+00:00",
  "quakes": [],
  "trending": [
   {
-   "qid": "Q43203",
-   "title": "Clint Eastwood",
-   "fame": 258215,
-   "views": 258215,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-26"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q43203",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-22"
-  },
-  {
    "qid": "Q143164255",
    "title": "Tiakola concert crowd crush",
-   "fame": 175000,
+   "fame": 300000,
    "views": 0,
    "traffic": 0,
-   "news": 175000,
+   "news": 300000,
    "news_at": "2026-12-27T20:43:18+00:00",
    "headlines": [
+    "At least 21 dead in stampede ahead of French rapper's concert, authorities say",
     "At least 21 die in stampede before rapper Tiakola's stadium concert in Cameroon, authorities say",
     "At least 21 dead in stampede ahead of French rapper's concert",
     "Concert stampede kills 21 people in Cameroon"
    ],
    "region": "world",
    "via": [
+    "google-news:At least 21 dead in stampede ahead of French rapper's concert, authorities say",
     "google-news:At least 21 die in stampede before rapper Tiakola's stadium concert in Cameroon, authorities say",
     "google-news:At least 21 dead in stampede ahead of French rapper's concert",
-    "google-news:Concert stampede kills 21 people in Cameroon",
     "outlet:Paramount (CBS)",
     "outlet:ABC (Australia)"
    ],
@@ -78,6 +59,26 @@
     11.509096791330352
    ],
    "has_coords": true
+  },
+  {
+   "qid": "Q43203",
+   "title": "Clint Eastwood",
+   "fame": 258215,
+   "views": 258215,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-26"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q43203",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-22"
   },
   {
    "id": "nw-20261227-cameroon-disaster",
@@ -533,21 +534,22 @@
   {
    "qid": "Q143164255",
    "title": "Tiakola concert crowd crush",
-   "fame": 175000,
+   "fame": 300000,
    "views": 0,
    "traffic": 0,
-   "news": 175000,
+   "news": 300000,
    "news_at": "2026-12-27T20:43:18+00:00",
    "headlines": [
+    "At least 21 dead in stampede ahead of French rapper's concert, authorities say",
     "At least 21 die in stampede before rapper Tiakola's stadium concert in Cameroon, authorities say",
     "At least 21 dead in stampede ahead of French rapper's concert",
     "Concert stampede kills 21 people in Cameroon"
    ],
    "region": "world",
    "via": [
+    "google-news:At least 21 dead in stampede ahead of French rapper's concert, authorities say",
     "google-news:At least 21 die in stampede before rapper Tiakola's stadium concert in Cameroon, authorities say",
     "google-news:At least 21 dead in stampede ahead of French rapper's concert",
-    "google-news:Concert stampede kills 21 people in Cameroon",
     "outlet:Paramount (CBS)",
     "outlet:ABC (Australia)"
    ],
@@ -586,35 +588,13 @@
     11.509096791330352
    ],
    "has_coords": true
-  },
-  {
-   "qid": null,
-   "title": "2026 Yaoundé crowd crush",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2026-12-27T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-26"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wp-2026_Yaoundé_crowd_crush",
-   "kind": "incident",
-   "category": "disaster",
-   "date": "2026-12-27",
-   "coords": null,
-   "has_coords": false
   }
  ],
  "outlets": {
-  "headlines": 653,
+  "headlines": 639,
   "feeds": 29,
   "owners": 21,
-  "matched": 28,
+  "matched": 29,
   "corroborated": 4
  },
  "emerging": [
@@ -820,5 +800,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 653 headlines from 29 feeds (21 owners), 28 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-cameroon-disaster, nw-20261227-tel-aviv-protest"
+ "outlet_note": "outlets: 639 headlines from 29 feeds (21 owners), 29 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-cameroon-disaster, nw-20261227-tel-aviv-protest"
 }
