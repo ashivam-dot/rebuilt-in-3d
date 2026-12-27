@@ -1,11 +1,12 @@
 {
- "at": "2026-12-27T22:59:33+00:00",
+ "at": "2026-12-27T23:31:29+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 83 units today",
-  "watch: 1 candidates (0 quakes, 13 trending), 1 hazard alerts",
-  "outlets: 639 headlines from 29 feeds (21 owners), 29 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-cameroon-disaster, nw-20261227-tel-aviv-protest",
-  "wait wk-Q143164255: gate: the article is under 6 hours old; facts may still move (ready in 0.2 h)",
+  "learn: 121 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 84, 'lift': 1.225, 'typical_views_24h': 581, 'n_retention': 84, 'typical_view_pct': 54.1}, 'kind:incident': {'n': 29, 'lift': 0.725, 'typical_views_24h': 170, 'n_retention': 29, 'typical_view_pct': 57.9}, 'category:death': {'n': 83, 'lift':",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 84 units today",
+  "watch: 1 candidates (0 quakes, 11 trending), 1 hazard alerts",
+  "outlets: 633 headlines from 29 feeds (21 owners), 31 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261227-tel-aviv-protest",
+  "skip wk-Q143164255: gate: only 1 usable photos of Tiakola concert crowd crush on Wikimedia Commons (want 4)",
   "nothing eligible to publish"
  ]
 }
