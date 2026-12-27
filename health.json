@@ -1,14 +1,15 @@
 {
- "at": "2026-12-27T21:15:00+00:00",
+ "at": "2026-12-27T21:26:23+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 79 units today",
-  "watch: 3 candidates (0 quakes, 13 trending), 1 hazard alerts",
-  "outlets: 645 headlines from 29 feeds (21 owners), 33 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-cameroon-disaster, nw-20261227-tel-aviv-protest",
-  "ad-suitability x0.85 (attack, not breaking): wp-2026_St_Petersburg_Florida_stabbing",
-  "wait wk-Q143164255: gate: the article is under 6 hours old; facts may still move (ready in 2.0 h)",
-  "wait wp-2026_Yaoundé_crowd_crush: gate: the article is under 6 hours old; facts may still move (ready in 0.9 h)",
-  "skip wp-2026_St_Petersburg_Florida_stabbing: gate: only 1 usable photos of 2026 St. Petersburg, Florida, stabbing on Wikimedia Commons (want 4)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 80 units today",
+  "watch: 5 candidates (0 quakes, 11 trending), 1 hazard alerts",
+  "outlets: 649 headlines from 29 feeds (21 owners), 30 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-cameroon-disaster, nw-20261227-tel-aviv-protest",
+  "wait wk-Q143164255: gate: the article is under 6 hours old; facts may still move (ready in 1.7 h)",
+  "skip nw-20261227-tel-aviv-protest: gate: faceless: no free photo shows Tel Aviv or the event itself (only 6 photos of places or things near it)",
+  "skip nw-20261227-tel-aviv-protest: gate: faceless: no free photo shows Tel Aviv or the event itself (only 7 photos of places or things near it)",
+  "wait wp-2026_Yaoundé_crowd_crush: gate: the article is under 6 hours old; facts may still move (ready in 0.6 h)",
+  "skip wk-Q143165441: gate: only 3 usable photos of 2026 Bauchi crowd crush on Wikimedia Commons (want 4)",
   "nothing eligible to publish"
  ]
 }
