@@ -1,12 +1,16 @@
 {
- "at": "2026-12-28T13:32:03+00:00",
+ "at": "2026-12-28T14:01:03+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 12 units today",
-  "watch: 1 candidates (0 quakes, 11 trending), 1 hazard alerts",
-  "outlets: 693 headlines from 30 feeds (21 owners), 100 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261227-cameroon-disaster",
-  "ad-suitability x0.85 (attack, not breaking): wk-Q143198398",
-  "skip wk-Q143198398: gate: faceless: no free photo shows 2026 United States attack on Cuba or the event itself (only 8 photos of places or things near it)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 13 units today",
+  "watch: 13 candidates (0 quakes, 12 trending), 1 hazard alerts",
+  "outlets: 685 headlines from 29 feeds (20 owners), 94 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-eisenkot-protest, nw-20261227-cameroon-disaster",
+  "quiet day (no Short yet today): 13 tribute candidates: Justin Rigali, Lyukman Adams, Darrell Mansfield, Erik Solér",
+  "trend radar errors: ['outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss']",
+  "skip wk-Q2578539: gate: no photo on Wikimedia Commons shows Lyukman Adams's face (a tribute needs one)",
+  "skip wk-Q503833: gate: no photo on Wikimedia Commons shows Justin Francis Rigali's face (a tribute needs one)",
+  "skip wk-Q5224677: gate: Wikidata lacks an exact birth or death date",
+  "skip wk-Q143118422: gate: no photo on Wikimedia Commons shows Mohammad Ali Sharf's face (a tribute needs one)",
   "nothing eligible to publish"
  ]
 }
