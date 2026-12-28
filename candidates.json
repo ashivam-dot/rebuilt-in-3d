@@ -1,19 +1,20 @@
 {
- "at": "2026-12-27T23:31:32+00:00",
+ "at": "2026-12-27T23:59:17+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 258215,
+   "fame": 260215,
    "views": 258215,
-   "traffic": 0,
+   "traffic": 2000,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-26"
+    "wikipedia-top-2026-12-26",
+    "google-trends-GB:the good the bad and the ugly"
    ],
    "owners": [],
    "reports": [],
@@ -83,27 +84,24 @@
    "kind": "incident",
    "category": "protest",
    "date": "2026-12-27",
-   "news_at": "2026-12-27T15:00:43+00:00",
+   "news_at": "2026-12-27T10:20:13+00:00",
    "owners": [
     "BBC",
     "Deutsche Welle",
-    "Paramount (CBS)",
-    "Al Jazeera Media Network"
+    "Paramount (CBS)"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Police use stun grenades and water cannon on Tel Aviv protesters",
     "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-    "100 arrested, 74 injured in anti-government protests in Tel Aviv",
-    "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in"
+    "100 arrested, 74 injured in anti-government protests in Tel Aviv"
    ],
    "places": [
     "Aviv",
-    "Pro-Netanyahu",
-    "Daily"
+    "Pro-Netanyahu"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -136,16 +134,6 @@
      "at": "2026-12-27T07:58:57+00:00"
     },
     {
-     "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-27T15:00:43+00:00"
-    },
-    {
      "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
      "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
      "outlet": "CBS News",
@@ -159,8 +147,87 @@
    "via": [
     "outlet:BBC",
     "outlet:Deutsche Welle",
-    "outlet:Paramount (CBS)",
-    "outlet:Al Jazeera Media Network"
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261227-zelensky-strike",
+   "qid": null,
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "name": "Zelensky",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T23:05:52+00:00",
+   "owners": [
+    "Independent Digital News",
+    "NDTV",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
+    "Ukraine Strikes Russian Missile Plant Using Domestic Missiles, Says Zelensky",
+    "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+   ],
+   "places": [
+    "Kyiv",
+    "plant",
+    "Using"
+   ],
+   "attackers": [
+    "Russian",
+    "Ukraine"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T23:05:52+00:00"
+    },
+    {
+     "title": "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ceasefire-missiles-b3108793.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-27T13:52:29+00:00"
+    },
+    {
+     "title": "Ukraine Strikes Russian Missile Plant Using Domestic Missiles, Says Zelensky",
+     "url": "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-27T18:02:28+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:NDTV",
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
@@ -396,67 +463,172 @@
  ],
  "candidates": [
   {
-   "qid": "Q143164255",
-   "title": "Tiakola concert crowd crush",
-   "fame": 50000,
+   "id": "nw-20261227-zelensky-strike",
+   "qid": null,
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "name": "Zelensky",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T23:05:52+00:00",
+   "owners": [
+    "Independent Digital News",
+    "NDTV",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
-   "news": 50000,
-   "news_at": "2026-12-27T20:43:18+00:00",
    "headlines": [
-    "At least 21 dead in stampede ahead of French rapper's concert",
-    "Concert stampede kills 21 people in Cameroon"
+    "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
+    "Ukraine Strikes Russian Missile Plant Using Domestic Missiles, Says Zelensky",
+    "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+   ],
+   "places": [
+    "Kyiv",
+    "plant",
+    "Using"
+   ],
+   "attackers": [
+    "Russian",
+    "Ukraine"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
    ],
    "region": "world",
-   "via": [
-    "google-news:At least 21 dead in stampede ahead of French rapper's concert",
-    "google-news:Concert stampede kills 21 people in Cameroon",
-    "outlet:Paramount (CBS)",
-    "outlet:ABC (Australia)"
-   ],
-   "owners": [
-    "Paramount (CBS)",
-    "ABC (Australia)"
-   ],
+   "india_link": false,
+   "label_hi": null,
    "reports": [
     {
-     "title": "At least 21 dead in stampede ahead of French rapper's concert",
-     "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-27T20:43:18+00:00"
-    },
-    {
-     "title": "Concert stampede kills 21 people in Cameroon",
-     "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
      "group": "public broadcaster",
      "lang": "en",
-     "at": "2026-12-27T20:35:02+00:00"
+     "at": "2026-12-27T23:05:52+00:00"
+    },
+    {
+     "title": "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ceasefire-missiles-b3108793.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-27T13:52:29+00:00"
+    },
+    {
+     "title": "Ukraine Strikes Russian Missile Plant Using Domestic Missiles, Says Zelensky",
+     "url": "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-27T18:02:28+00:00"
     }
    ],
-   "id": "wk-Q143164255",
-   "kind": "incident",
-   "category": "disaster",
-   "date": "2026-12-26",
-   "coords": [
-    3.855091963727679,
-    11.509096791330352
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:NDTV",
+    "outlet:BBC"
    ],
-   "has_coords": true
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261227-zelensky-strike",
+   "qid": null,
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "name": "Zelensky",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T23:05:52+00:00",
+   "owners": [
+    "Independent Digital News",
+    "NDTV",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
+    "Ukraine Strikes Russian Missile Plant Using Domestic Missiles, Says Zelensky",
+    "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+   ],
+   "places": [
+    "Kyiv",
+    "plant",
+    "Using"
+   ],
+   "attackers": [
+    "Russian",
+    "Ukraine"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T23:05:52+00:00"
+    },
+    {
+     "title": "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ceasefire-missiles-b3108793.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-27T13:52:29+00:00"
+    },
+    {
+     "title": "Ukraine Strikes Russian Missile Plant Using Domestic Missiles, Says Zelensky",
+     "url": "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-27T18:02:28+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:NDTV",
+    "outlet:BBC"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
  "outlets": {
-  "headlines": 633,
+  "headlines": 631,
   "feeds": 29,
   "owners": 21,
-  "matched": 31,
-  "corroborated": 3
+  "matched": 34,
+  "corroborated": 4
  },
  "emerging": [
   {
@@ -467,27 +639,24 @@
    "kind": "incident",
    "category": "protest",
    "date": "2026-12-27",
-   "news_at": "2026-12-27T15:00:43+00:00",
+   "news_at": "2026-12-27T10:20:13+00:00",
    "owners": [
     "BBC",
     "Deutsche Welle",
-    "Paramount (CBS)",
-    "Al Jazeera Media Network"
+    "Paramount (CBS)"
    ],
-   "fame": 100000,
-   "news": 100000,
+   "fame": 75000,
+   "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Police use stun grenades and water cannon on Tel Aviv protesters",
     "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-    "100 arrested, 74 injured in anti-government protests in Tel Aviv",
-    "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in"
+    "100 arrested, 74 injured in anti-government protests in Tel Aviv"
    ],
    "places": [
     "Aviv",
-    "Pro-Netanyahu",
-    "Daily"
+    "Pro-Netanyahu"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -520,16 +689,6 @@
      "at": "2026-12-27T07:58:57+00:00"
     },
     {
-     "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-27T15:00:43+00:00"
-    },
-    {
      "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
      "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
      "outlet": "CBS News",
@@ -543,12 +702,91 @@
    "via": [
     "outlet:BBC",
     "outlet:Deutsche Welle",
-    "outlet:Paramount (CBS)",
-    "outlet:Al Jazeera Media Network"
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261227-zelensky-strike",
+   "qid": null,
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "name": "Zelensky",
+   "kind": "incident",
+   "category": "strike",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T23:05:52+00:00",
+   "owners": [
+    "Independent Digital News",
+    "NDTV",
+    "BBC"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
+    "Ukraine Strikes Russian Missile Plant Using Domestic Missiles, Says Zelensky",
+    "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+   ],
+   "places": [
+    "Kyiv",
+    "plant",
+    "Using"
+   ],
+   "attackers": [
+    "Russian",
+    "Ukraine"
+   ],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T23:05:52+00:00"
+    },
+    {
+     "title": "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ceasefire-missiles-b3108793.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-27T13:52:29+00:00"
+    },
+    {
+     "title": "Ukraine Strikes Russian Missile Plant Using Domestic Missiles, Says Zelensky",
+     "url": "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-27T18:02:28+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Independent Digital News",
+    "outlet:NDTV",
+    "outlet:BBC"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 633 headlines from 29 feeds (21 owners), 31 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261227-tel-aviv-protest"
+ "outlet_note": "outlets: 631 headlines from 29 feeds (21 owners), 34 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-tel-aviv-protest, nw-20261227-zelensky-strike"
 }
