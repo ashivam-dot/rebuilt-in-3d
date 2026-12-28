@@ -1,13 +1,15 @@
 {
- "at": "2026-12-28T12:02:05+00:00",
+ "at": "2026-12-28T12:30:31+00:00",
  "ok": true,
  "steps": [
-  "learn: 122 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 84, 'lift': 1.221, 'typical_views_24h': 581, 'n_retention': 84, 'typical_view_pct': 54.1}, 'kind:incident': {'n': 30, 'lift': 0.74, 'typical_views_24h': 180, 'n_retention': 29, 'typical_view_pct': 57.9}, 'category:death': {'n': 83, 'lift': ",
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 9 units today",
-  "watch: 1 candidates (0 quakes, 11 trending), 1 hazard alerts",
-  "outlets: 685 headlines from 30 feeds (21 owners), 90 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-eisenkot-protest, nw-20261227-cameroon-disaster",
-  "ad-suitability x0.85 (attack, not breaking): wk-Q143198398",
-  "wait wk-Q143198398: gate: the article is under 6 hours old; facts may still move (ready in 1.3 h)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 10 units today",
+  "watch: 4 candidates (0 quakes, 12 trending), 1 hazard alerts",
+  "outlets: 690 headlines from 30 feeds (21 owners), 94 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-eisenkot-protest, nw-20261227-cameroon-disaster",
+  "ad-suitability x0.85 (attack, not breaking): wk-Q143198398, wp-2026_California_Sikh_temple_shooting",
+  "wait wk-Q143198398: gate: the article is under 6 hours old; facts may still move (ready in 0.8 h)",
+  "skip nw-20261227-eisenkot-protest: gate: faceless: no free photo shows Eisenkot or the event itself (only 5 photos of places or things near it)",
+  "skip nw-20261227-eisenkot-protest: gate: faceless: no free photo shows Eisenkot or the event itself (only 5 photos of places or things near it)",
+  "skip wp-2026_California_Sikh_temple_shooting: gate: only 0 usable photos of 2026 California Sikh temple shooting on Wikimedia Commons (want 4)",
   "nothing eligible to publish"
  ]
 }
