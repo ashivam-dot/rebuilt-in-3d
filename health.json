@@ -1,9 +1,13 @@
 {
- "at": "2026-12-28T03:16:06+00:00",
+ "at": "2026-12-28T03:44:12+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 92 units today",
-  "watch: 0 candidates (0 quakes, 10 trending), 1 hazard alerts",
-  "outlets: 628 headlines from 30 feeds (21 owners), 26 matched to articles, 4 candidates with 2+ owners, 4 nw- stories (on): nw-20261227-cameroon-disaster, nw-20261227-eisenkot-protest, nw-20261227-tel-aviv-protest"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 93 units today",
+  "watch: 2 candidates (0 quakes, 11 trending), 1 hazard alerts",
+  "outlets: 628 headlines from 30 feeds (21 owners), 27 matched to articles, 3 candidates with 2+ owners, 3 nw- stories (on): nw-20261227-cameroon-disaster, nw-20261227-eisenkot-protest, nw-20261227-tel-aviv-protest",
+  "ad-suitability x0.85 (attack, not breaking): wp-2026_California_Sikh_temple_shooting",
+  "wait wp-2026_California_Sikh_temple_shooting: gate: the article is under 6 hours old; facts may still move (ready in 5.4 h)",
+  "skip wk-Q27468256: gate: Wikidata lacks an exact birth or death date",
+  "nothing eligible to publish"
  ]
 }
