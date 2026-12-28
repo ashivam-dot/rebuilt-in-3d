@@ -1,15 +1,16 @@
 {
- "at": "2026-12-28T14:32:39+00:00",
+ "at": "2026-12-28T15:01:00+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 14 units today",
-  "watch: 10 candidates (0 quakes, 11 trending), 1 hazard alerts",
-  "outlets: 702 headlines from 30 feeds (21 owners), 107 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261227-cameroon-disaster",
-  "quiet day (no Short yet today): 10 tribute candidates: Erik Solér, John Grant, 13th Earl of Dysart, David Manzur, A. S. M. Abdur Rab",
-  "skip wk-Q6236010: gate: no photo on Wikimedia Commons shows John Grant, 13th Earl of Dysart's face (a tribute needs one)",
-  "skip wk-Q508061: gate: only 2 usable photos of Erik Solér on Wikimedia Commons (want 4)",
-  "skip wk-Q13580438: gate: no photo on Wikimedia Commons shows Nicolae Mătcaș's face (a tribute needs one)",
-  "skip wk-Q64875585: gate: no photo on Wikimedia Commons shows Godfrey Stephen's face (a tribute needs one)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 15 units today",
+  "watch: 6 candidates (0 quakes, 10 trending), 1 hazard alerts",
+  "outlets: 686 headlines from 29 feeds (20 owners), 102 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261227-cameroon-disaster",
+  "quiet day (no Short yet today): 6 tribute candidates: David Manzur, A. S. M. Abdur Rab, Anneli Saaristo, Gisela von Wobeser",
+  "trend radar errors: ['outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss']",
+  "skip wk-Q468556: gate: only 3 usable photos of Anneli Saaristo on Wikimedia Commons (want 4)",
+  "skip wk-Q56882698: gate: Wikidata lacks an exact birth or death date",
+  "skip wk-Q5800153: gate: only 2 usable photos of David Manzur on Wikimedia Commons (want 4)",
+  "skip wk-Q13056906: gate: only 2 usable photos of A. S. M. Abdur Rab on Wikimedia Commons (want 4)",
   "nothing eligible to publish"
  ]
 }
