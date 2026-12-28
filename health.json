@@ -1,12 +1,12 @@
 {
- "at": "2026-12-28T13:01:46+00:00",
+ "at": "2026-12-28T13:32:03+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 11 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 12 units today",
   "watch: 1 candidates (0 quakes, 11 trending), 1 hazard alerts",
-  "outlets: 688 headlines from 30 feeds (21 owners), 101 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261227-cameroon-disaster",
+  "outlets: 693 headlines from 30 feeds (21 owners), 100 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20261227-cameroon-disaster",
   "ad-suitability x0.85 (attack, not breaking): wk-Q143198398",
-  "wait wk-Q143198398: gate: the article is under 6 hours old; facts may still move (ready in 0.3 h)",
+  "skip wk-Q143198398: gate: faceless: no free photo shows 2026 United States attack on Cuba or the event itself (only 8 photos of places or things near it)",
   "nothing eligible to publish"
  ]
 }
