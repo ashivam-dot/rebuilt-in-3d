@@ -1,14 +1,15 @@
 {
- "at": "2026-12-28T06:46:37+00:00",
+ "at": "2026-12-28T07:16:43+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 99 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 100 units today",
   "watch: 4 candidates (0 quakes, 10 trending), 1 hazard alerts",
-  "outlets: 620 headlines from 30 feeds (21 owners), 23 matched to articles, 2 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-tel-aviv-protest, nw-20261227-cameroon-disaster",
-  "hold wp-2026_California_Sikh_temple_shooting: outside the world window",
-  "hold wk-Q503443: outside the world window",
-  "hold wk-Q3057261: outside the world window",
-  "hold wk-Q5606196: outside the world window",
-  "ad-suitability x0.85 (attack, not breaking): wp-2026_California_Sikh_temple_shooting"
+  "outlets: 622 headlines from 30 feeds (21 owners), 21 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-tel-aviv-protest, nw-20261227-cameroon-disaster",
+  "ad-suitability x0.85 (attack, not breaking): wp-2026_California_Sikh_temple_shooting",
+  "wait wp-2026_California_Sikh_temple_shooting: gate: the article is under 6 hours old; facts may still move (ready in 1.9 h)",
+  "skip wk-Q503443: gate: only 1 usable photos of Mitch Murray on Wikimedia Commons (want 4)",
+  "skip wk-Q3057261: gate: the article has no infobox to confirm the death",
+  "skip wk-Q5606196: gate: no draft passed the fact checks: line 3 (In 2017, Dreadzone performed in London following the release): partly: The source confirms the release of 'Dread Times' in 2017, but there is no mention of a performance in London. | second look: The source sentences do not state that Dreadzone performed in London in 2017. While the sources confirm the release of 'Dread Times' in 2017 and the band's origin/members, there is no information ",
+  "nothing eligible to publish"
  ]
 }
