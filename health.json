@@ -1,15 +1,13 @@
 {
- "at": "2026-12-28T09:30:32+00:00",
+ "at": "2026-12-28T10:00:39+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 4 units today",
-  "watch: 4 candidates (0 quakes, 12 trending), 1 hazard alerts",
-  "outlets: 654 headlines from 30 feeds (21 owners), 74 matched to articles, 5 candidates with 2+ owners, 3 nw- stories (on): nw-20261228-trump-strike, nw-20261227-eisenkot-protest, nw-20261227-cameroon-disaster",
-  "ad-suitability x0.85 (attack, not breaking): wk-Q143198398, wp-2026_California_Sikh_temple_shooting",
-  "wait wk-Q143198398: gate: the article is under 6 hours old; facts may still move (ready in 3.8 h)",
-  "skip wp-2026_California_Sikh_temple_shooting: gate: only 0 usable photos of 2026 California Sikh temple shooting on Wikimedia Commons (want 4)",
-  "skip nw-20261228-trump-strike: gate: faceless: no free photo shows Trump or the event itself (only 4 photos of places or things near it)",
-  "skip nw-20261228-trump-strike: gate: faceless: no free photo shows Trump or the event itself (only 4 photos of places or things near it)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 5 units today",
+  "watch: 2 candidates (0 quakes, 12 trending), 1 hazard alerts",
+  "outlets: 661 headlines from 30 feeds (21 owners), 75 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261228-trump-strike, nw-20261227-eisenkot-protest",
+  "ad-suitability x0.85 (attack, not breaking): wk-Q143198398",
+  "wait wk-Q143198398: gate: the article is under 6 hours old; facts may still move (ready in 3.3 h)",
+  "skip wk-Q5606196: gate: no draft passed the fact checks: line 4 (Dreadzone performed live while his son, Blake Roberts, joine): partly: The source does not state that Blake Roberts joined the band specifically to perform 'live' or that he joined 'Dreadzone' specifically; it only states he joined 'the band' (referring to the context of Roberts' career/Drea | second look: The source sentences do not state that Dreadzone performed 'live' at a specific time",
   "nothing eligible to publish"
  ]
 }
