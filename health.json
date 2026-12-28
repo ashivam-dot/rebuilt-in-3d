@@ -1,13 +1,16 @@
 {
- "at": "2026-12-28T04:46:39+00:00",
+ "at": "2026-12-28T05:16:02+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 95 units today",
-  "watch: 2 candidates (0 quakes, 10 trending), 1 hazard alerts",
-  "outlets: 625 headlines from 30 feeds (21 owners), 25 matched to articles, 3 candidates with 2+ owners, 2 nw- stories (on): nw-20261227-tel-aviv-protest, nw-20261227-cameroon-disaster",
-  "ad-suitability x0.85 (attack, not breaking): wp-2026_California_Sikh_temple_shooting",
-  "wait wp-2026_California_Sikh_temple_shooting: gate: the article is under 6 hours old; facts may still move (ready in 4.4 h)",
-  "skip wk-Q3057261: gate: the article has no infobox to confirm the death",
-  "nothing eligible to publish"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 96 units today",
+  "watch: 6 candidates (0 quakes, 11 trending), 1 hazard alerts",
+  "outlets: 616 headlines from 30 feeds (21 owners), 22 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261227-tel-aviv-protest, nw-20261227-bank-cyberattack, nw-20261227-cameroon-disaster",
+  "hold wp-2026_California_Sikh_temple_shooting: outside the world window",
+  "hold nw-20261227-bank-cyberattack: outside the world window",
+  "hold nw-20261227-bank-cyberattack: outside the world window",
+  "hold wk-Q503443: outside the world window",
+  "hold wk-Q3057261: outside the world window",
+  "hold wk-Q5606196: outside the world window",
+  "ad-suitability x0.85 (attack, not breaking): wp-2026_California_Sikh_temple_shooting"
  ]
 }
