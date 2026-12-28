@@ -1,19 +1,19 @@
 {
- "at": "2026-12-28T03:44:13+00:00",
+ "at": "2026-12-28T04:15:59+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q43203",
    "title": "Clint Eastwood",
-   "fame": 258215,
-   "views": 258215,
+   "fame": 200954,
+   "views": 200954,
    "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-26"
+    "wikipedia-top-2026-12-27"
    ],
    "owners": [],
    "reports": [],
@@ -23,92 +23,60 @@
    "date": "2026-12-22"
   },
   {
-   "id": "nw-20261227-cameroon-disaster",
    "qid": null,
-   "title": "Concert stampede kills 21 people in Cameroon",
-   "name": "Cameroon",
-   "kind": "incident",
-   "category": "disaster",
-   "date": "2026-12-27",
-   "news_at": "2026-12-27T20:35:02+00:00",
-   "owners": [
-    "Bennett, Coleman & Co.",
-    "SCMP Group",
-    "Disney (ABC News)",
-    "ABC (Australia)"
-   ],
+   "title": "2026 California Sikh temple shooting",
    "fame": 100000,
-   "news": 100000,
    "views": 0,
    "traffic": 0,
+   "news": 50000,
+   "news_at": "2026-12-28T04:14:56+00:00",
    "headlines": [
-    "Panic, yells, ambulances: Over 20 dead in stampede at Cameroon concert",
-    "Cameroon arrests organisers of French rapper’s concert after crowd crush kills 21",
-    "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-    "Concert stampede kills 21 people in Cameroon"
-   ],
-   "places": [
-    "Tiakola"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
+    "6 hospitalized after shooting at Sikh temple in California: Sheriff",
+    "Six injured in shooting at California Sikh temple, suspect arrested"
    ],
    "region": "world",
-   "india_link": false,
-   "label_hi": null,
+   "via": [
+    "wikipedia-current-events-2026-12-27",
+    "google-news:6 hospitalized after shooting at Sikh temple in California: Sheriff",
+    "google-news:Six injured in shooting at California Sikh temple, suspect arrested",
+    "outlet:Disney (ABC News)",
+    "outlet:Fox Corporation"
+   ],
+   "owners": [
+    "Disney (ABC News)",
+    "Fox Corporation"
+   ],
    "reports": [
     {
-     "title": "Concert stampede kills 21 people in Cameroon",
-     "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-27T20:35:02+00:00"
-    },
-    {
-     "title": "Cameroon arrests organisers of French rapper’s concert after crowd crush kills 21",
-     "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-27T15:52:04+00:00"
-    },
-    {
-     "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-     "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+     "title": "6 hospitalized after shooting at Sikh temple in California: Sheriff",
+     "url": "https://abcnews.com/US/6-hospitalized-after-shooting-sikh-temple-california-sheriff/story?id=139203332",
      "outlet": "ABC News",
      "outlet_hi": "एबीसी न्यूज़",
      "owner": "Disney (ABC News)",
      "group": "national",
      "lang": "en",
-     "at": "2026-12-27T18:02:30+00:00"
+     "at": "2026-12-28T04:14:56+00:00"
     },
     {
-     "title": "Panic, yells, ambulances: Over 20 dead in stampede at Cameroon concert",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/panic-yells-ambulances-over-20-dead-in-stampede-at-cameroon-concert-videos-show-crowd-surge/articleshow/137084815.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
+     "title": "Six injured in shooting at California Sikh temple, suspect arrested",
+     "url": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
      "lang": "en",
-     "at": "2026-12-27T14:57:38+00:00"
+     "at": "2026-12-28T03:23:28+00:00"
     }
    ],
-   "via": [
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:SCMP Group",
-    "outlet:Disney (ABC News)",
-    "outlet:ABC (Australia)"
+   "id": "wp-2026_California_Sikh_temple_shooting",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-28",
+   "coords": [
+    37.8699,
+    -121.2915
    ],
-   "emerging": true,
-   "article": null
+   "has_coords": true
   },
   {
    "id": "nw-20261227-eisenkot-protest",
@@ -262,10 +230,85 @@
    "article": null
   },
   {
+   "id": "nw-20261227-cameroon-disaster",
+   "qid": null,
+   "title": "Concert stampede kills 21 people in Cameroon",
+   "name": "Cameroon",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T20:35:02+00:00",
+   "owners": [
+    "SCMP Group",
+    "Disney (ABC News)",
+    "ABC (Australia)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Cameroon arrests organisers of French rapper’s concert after crowd crush kills 21",
+    "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+    "Concert stampede kills 21 people in Cameroon"
+   ],
+   "places": [
+    "Tiakola"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Concert stampede kills 21 people in Cameroon",
+     "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T20:35:02+00:00"
+    },
+    {
+     "title": "Cameroon arrests organisers of French rapper’s concert after crowd crush kills 21",
+     "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-27T15:52:04+00:00"
+    },
+    {
+     "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+     "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-27T18:02:30+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Disney (ABC News)",
+    "outlet:ABC (Australia)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
    "qid": "Q267861",
    "title": "Tatiana Tarasova",
-   "fame": 25000,
-   "views": 0,
+   "fame": 43601,
+   "views": 18601,
    "traffic": 0,
    "news": 25000,
    "news_at": "2026-12-27T17:22:16+00:00",
@@ -274,6 +317,7 @@
    ],
    "region": "world",
    "via": [
+    "wikipedia-top-2026-12-27",
     "google-news:Legendary figure skating coach Tatiana Tarasova dies aged 79",
     "outlet:Independent Digital News"
    ],
@@ -336,37 +380,37 @@
    "has_coords": false
   },
   {
-   "qid": "Q465632",
-   "title": "Frankie Valli",
-   "fame": 18094,
-   "views": 18094,
+   "qid": "Q5606196",
+   "title": "Greg Roberts (musician)",
+   "fame": 15022,
+   "views": 15022,
    "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-26"
+    "wikipedia-top-2026-12-27"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q465632",
+   "id": "wk-Q5606196",
    "kind": "death",
    "category": "death",
-   "date": "2026-12-20"
+   "date": "2026-12-24"
   },
   {
    "qid": "Q503443",
    "title": "Mitch Murray",
-   "fame": 12298,
-   "views": 12298,
+   "fame": 13704,
+   "views": 13704,
    "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-26"
+    "wikipedia-top-2026-12-27"
    ],
    "owners": [],
    "reports": [],
@@ -376,66 +420,44 @@
    "date": "2026-12-26"
   },
   {
-   "qid": "Q26704974",
-   "title": "Clarence Munyai",
-   "fame": 10953,
-   "views": 10953,
+   "qid": "Q465632",
+   "title": "Frankie Valli",
+   "fame": 13350,
+   "views": 13350,
    "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "wikipedia-top-2026-12-26"
+    "wikipedia-top-2026-12-27"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q26704974",
+   "id": "wk-Q465632",
    "kind": "death",
    "category": "death",
-   "date": "2026-12-24"
+   "date": "2026-12-20"
   },
   {
-   "qid": null,
-   "title": "2026 California Sikh temple shooting",
-   "fame": 2000,
-   "views": 0,
-   "traffic": 2000,
+   "qid": "Q3057261",
+   "title": "Ernesto Colnago",
+   "fame": 11370,
+   "views": 11370,
+   "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "google-trends-US:french camp"
+    "wikipedia-top-2026-12-27"
    ],
    "owners": [],
    "reports": [],
-   "id": "wp-2026_California_Sikh_temple_shooting",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-28",
-   "coords": null,
-   "has_coords": false
-  },
-  {
-   "qid": "Q27468256",
-   "title": "Boots Southerland",
-   "fame": 200,
-   "views": 0,
-   "traffic": 200,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-US:yellowstone cast member boots southerland"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q27468256",
+   "id": "wk-Q3057261",
    "kind": "death",
    "category": "death",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   }
  ],
  "hazards": [
@@ -455,142 +477,108 @@
   {
    "qid": null,
    "title": "2026 California Sikh temple shooting",
-   "fame": 2000,
+   "fame": 100000,
    "views": 0,
-   "traffic": 2000,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
+   "traffic": 0,
+   "news": 50000,
+   "news_at": "2026-12-28T04:14:56+00:00",
+   "headlines": [
+    "6 hospitalized after shooting at Sikh temple in California: Sheriff",
+    "Six injured in shooting at California Sikh temple, suspect arrested"
+   ],
    "region": "world",
    "via": [
-    "google-trends-US:french camp"
+    "wikipedia-current-events-2026-12-27",
+    "google-news:6 hospitalized after shooting at Sikh temple in California: Sheriff",
+    "google-news:Six injured in shooting at California Sikh temple, suspect arrested",
+    "outlet:Disney (ABC News)",
+    "outlet:Fox Corporation"
    ],
-   "owners": [],
-   "reports": [],
+   "owners": [
+    "Disney (ABC News)",
+    "Fox Corporation"
+   ],
+   "reports": [
+    {
+     "title": "6 hospitalized after shooting at Sikh temple in California: Sheriff",
+     "url": "https://abcnews.com/US/6-hospitalized-after-shooting-sikh-temple-california-sheriff/story?id=139203332",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-28T04:14:56+00:00"
+    },
+    {
+     "title": "Six injured in shooting at California Sikh temple, suspect arrested",
+     "url": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-28T03:23:28+00:00"
+    }
+   ],
    "id": "wp-2026_California_Sikh_temple_shooting",
    "kind": "incident",
    "category": "attack",
    "date": "2026-12-28",
-   "coords": null,
-   "has_coords": false
+   "coords": [
+    37.8699,
+    -121.2915
+   ],
+   "has_coords": true
   },
   {
-   "qid": "Q27468256",
-   "title": "Boots Southerland",
-   "fame": 200,
-   "views": 0,
-   "traffic": 200,
+   "qid": "Q3057261",
+   "title": "Ernesto Colnago",
+   "fame": 11370,
+   "views": 11370,
+   "traffic": 0,
    "news": 0,
    "news_at": null,
    "headlines": [],
    "region": "world",
    "via": [
-    "google-trends-US:yellowstone cast member boots southerland"
+    "wikipedia-top-2026-12-27"
    ],
    "owners": [],
    "reports": [],
-   "id": "wk-Q27468256",
+   "id": "wk-Q3057261",
    "kind": "death",
    "category": "death",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
+  },
+  {
+   "qid": "Q5606196",
+   "title": "Greg Roberts (musician)",
+   "fame": 15022,
+   "views": 15022,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-27"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q5606196",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-24"
   }
  ],
  "outlets": {
   "headlines": 628,
   "feeds": 30,
   "owners": 21,
-  "matched": 27,
-  "corroborated": 3
+  "matched": 22,
+  "corroborated": 4
  },
  "emerging": [
-  {
-   "id": "nw-20261227-cameroon-disaster",
-   "qid": null,
-   "title": "Concert stampede kills 21 people in Cameroon",
-   "name": "Cameroon",
-   "kind": "incident",
-   "category": "disaster",
-   "date": "2026-12-27",
-   "news_at": "2026-12-27T20:35:02+00:00",
-   "owners": [
-    "Bennett, Coleman & Co.",
-    "SCMP Group",
-    "Disney (ABC News)",
-    "ABC (Australia)"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Panic, yells, ambulances: Over 20 dead in stampede at Cameroon concert",
-    "Cameroon arrests organisers of French rapper’s concert after crowd crush kills 21",
-    "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-    "Concert stampede kills 21 people in Cameroon"
-   ],
-   "places": [
-    "Tiakola"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Concert stampede kills 21 people in Cameroon",
-     "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-27T20:35:02+00:00"
-    },
-    {
-     "title": "Cameroon arrests organisers of French rapper’s concert after crowd crush kills 21",
-     "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-27T15:52:04+00:00"
-    },
-    {
-     "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-     "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-27T18:02:30+00:00"
-    },
-    {
-     "title": "Panic, yells, ambulances: Over 20 dead in stampede at Cameroon concert",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/panic-yells-ambulances-over-20-dead-in-stampede-at-cameroon-concert-videos-show-crowd-surge/articleshow/137084815.cms",
-     "outlet": "Times of India",
-     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
-     "owner": "Bennett, Coleman & Co.",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-27T14:57:38+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Bennett, Coleman & Co.",
-    "outlet:SCMP Group",
-    "outlet:Disney (ABC News)",
-    "outlet:ABC (Australia)"
-   ],
-   "emerging": true,
-   "article": null
-  },
   {
    "id": "nw-20261227-eisenkot-protest",
    "qid": null,
@@ -741,7 +729,82 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "id": "nw-20261227-cameroon-disaster",
+   "qid": null,
+   "title": "Concert stampede kills 21 people in Cameroon",
+   "name": "Cameroon",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-27",
+   "news_at": "2026-12-27T20:35:02+00:00",
+   "owners": [
+    "SCMP Group",
+    "Disney (ABC News)",
+    "ABC (Australia)"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Cameroon arrests organisers of French rapper’s concert after crowd crush kills 21",
+    "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+    "Concert stampede kills 21 people in Cameroon"
+   ],
+   "places": [
+    "Tiakola"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Concert stampede kills 21 people in Cameroon",
+     "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-27T20:35:02+00:00"
+    },
+    {
+     "title": "Cameroon arrests organisers of French rapper’s concert after crowd crush kills 21",
+     "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-27T15:52:04+00:00"
+    },
+    {
+     "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+     "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-27T18:02:30+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Disney (ABC News)",
+    "outlet:ABC (Australia)"
+   ],
+   "emerging": true,
+   "article": null
   }
  ],
- "outlet_note": "outlets: 628 headlines from 30 feeds (21 owners), 27 matched to articles, 3 candidates with 2+ owners, 3 nw- stories (on): nw-20261227-cameroon-disaster, nw-20261227-eisenkot-protest, nw-20261227-tel-aviv-protest"
+ "outlet_note": "outlets: 628 headlines from 30 feeds (21 owners), 22 matched to articles, 4 candidates with 2+ owners, 3 nw- stories (on): nw-20261227-eisenkot-protest, nw-20261227-tel-aviv-protest, nw-20261227-cameroon-disaster"
 }
