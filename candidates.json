@@ -1,21 +1,21 @@
 {
- "at": "2026-12-29T22:50:38+00:00",
+ "at": "2026-12-29T23:21:52+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 2264004,
+   "fame": 2164004,
    "views": 239004,
    "traffic": 0,
-   "news": 1925000,
-   "news_at": "2026-12-29T22:50:38.087588+00:00",
+   "news": 1825000,
+   "news_at": "2026-12-29T23:21:52.663576+00:00",
    "headlines": [
     "U.S. attack on Cuba LIVE updates: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
-    "Democrats vow to restrain Trump on Cuba, plan war-powers vote",
     "'Good thing': Shashi Tharoor breaks ranks with Congress, backs Centre's stand on Cuba strikes",
     "US faces criticism at UN over Cuba strike, but Security Council takes no action",
-    "House to vote next week on Cuba war powers resolution limiting Trump"
+    "House to vote next week on Cuba war powers resolution limiting Trump",
+    "Trump’s Strike on Cuba Could Embolden China on Taiwan"
    ],
    "region": "world",
    "via": [
@@ -23,12 +23,14 @@
     "wikipedia-current-events-2026-12-28",
     "wikipedia-current-events-2026-12-29",
     "google-news:U.S. attack on Cuba LIVE updates: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
-    "google-news:Democrats vow to restrain Trump on Cuba, plan war-powers vote",
     "google-news:'Good thing': Shashi Tharoor breaks ranks with Congress, backs Centre's stand on Cuba strikes",
-    "outlet:Paramount (CBS)",
-    "outlet:Fox Corporation",
+    "google-news:US faces criticism at UN over Cuba strike, but Security Council takes no action",
     "outlet:Guardian Media Group",
     "outlet:Independent Digital News",
+    "outlet:SCMP Group",
+    "outlet:Paramount (CBS)",
+    "outlet:NDTV",
+    "outlet:Fox Corporation",
     "outlet:NBCUniversal",
     "outlet:Bennett, Coleman & Co.",
     "outlet:Al Jazeera Media Network",
@@ -37,8 +39,6 @@
     "outlet:BBC",
     "outlet:ABC (Australia)",
     "outlet:Los Angeles Times",
-    "outlet:SCMP Group",
-    "outlet:NDTV",
     "outlet:France Médias Monde",
     "outlet:Euronews",
     "outlet:The Hindu Group",
@@ -46,10 +46,12 @@
     "outlet:United Nations"
    ],
    "owners": [
-    "Paramount (CBS)",
-    "Fox Corporation",
     "Guardian Media Group",
     "Independent Digital News",
+    "SCMP Group",
+    "Paramount (CBS)",
+    "NDTV",
+    "Fox Corporation",
     "NBCUniversal",
     "Bennett, Coleman & Co.",
     "Al Jazeera Media Network",
@@ -58,8 +60,6 @@
     "BBC",
     "ABC (Australia)",
     "Los Angeles Times",
-    "SCMP Group",
-    "NDTV",
     "France Médias Monde",
     "Euronews",
     "The Hindu Group",
@@ -67,6 +67,36 @@
     "United Nations"
    ],
    "reports": [
+    {
+     "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-29T23:09:29+00:00"
+    },
+    {
+     "title": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago",
+     "url": "https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-29T23:08:28+00:00"
+    },
+    {
+     "title": "North Korea’s Kim condemns US attack on Cuba as ‘gravest form of violation of sovereignty’",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3379736/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-29T22:55:02+00:00"
+    },
     {
      "title": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
@@ -78,6 +108,16 @@
      "at": "2026-12-29T22:40:40+00:00"
     },
     {
+     "title": "Kim Jong Un Condemns Cuba Attack, But Says Ties With Trump Are \"Excellent\"",
+     "url": "https://www.ndtv.com/world-news/kim-jong-un-says-he-has-positive-feelings-toward-trump-12528270#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-29T22:39:04+00:00"
+    },
+    {
      "title": "Dan Le Batard wants his far-left audience to know he still hates Trump, despite his Cuba comments",
      "url": "https://www.foxnews.com/outkick-sports/dan-le-batard-wants-far-left-audience-know-he-still-hates-trump-despite-cuba-comments",
      "outlet": "Fox News",
@@ -86,16 +126,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-29T22:32:36+00:00"
-    },
-    {
-     "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-     "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-29T22:17:46+00:00"
     },
     {
      "title": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’",
@@ -116,36 +146,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-29T22:14:57+00:00"
-    },
-    {
-     "title": "Amb. Waltz says ‘all options’ remain on the table after U.S. strikes on Cuba",
-     "url": "https://www.nbcnews.com/meet-the-press/video/amb-waltz-says-all-options-remain-on-the-table-after-u-s-strikes-on-cuba-276055621735",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-29T22:14:02+00:00"
-    },
-    {
-     "title": "New details emerge about Cuba military plant bombed by US forces",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/emi-granma-cuba-strike-trump-military-site-b3109273.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-29T22:12:58+00:00"
-    },
-    {
-     "title": "Nicaragua's pro-Marxist-run baseball league expels Cuban player over Instagram post urging freedom for Cuba",
-     "url": "https://www.foxnews.com/outkick-sports/nicaraguas-pro-marxist-run-baseball-league-expels-cuban-player-instagram-post-urging-freedom-cuba",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-29T22:05:41+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -157,72 +157,6 @@
     -82.33333333
    ],
    "has_coords": true
-  },
-  {
-   "qid": "Q16236787",
-   "title": "Jarman Impey",
-   "fame": 346666,
-   "views": 146666,
-   "traffic": 0,
-   "news": 200000,
-   "news_at": "2026-12-29T06:36:00+00:00",
-   "headlines": [
-    "AFL star Jarman Impey killed in boating accident ahead of former teammate’s New Year’s Eve wedding",
-    "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-    "Australian football star Jarman Impey’s body found after river boating accident",
-    "'Loved by everyone': Jarman Impey to be remembered as one of the best"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-28",
-    "google-news:AFL star Jarman Impey killed in boating accident ahead of former teammate’s New Year’s Eve wedding",
-    "google-news:Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-    "google-news:Australian football star Jarman Impey’s body found after river boating accident",
-    "outlet:Guardian Media Group",
-    "outlet:Independent Digital News",
-    "outlet:ABC (Australia)"
-   ],
-   "owners": [
-    "Guardian Media Group",
-    "Independent Digital News",
-    "ABC (Australia)"
-   ],
-   "reports": [
-    {
-     "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-29T05:53:47+00:00"
-    },
-    {
-     "title": "Australian football star Jarman Impey’s body found after river boating accident",
-     "url": "https://www.independent.co.uk/news/world/australasia/jarman-impey-afl-murray-river-accident-body-recovered-b3109378.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-29T05:05:21+00:00"
-    },
-    {
-     "title": "'Loved by everyone': Jarman Impey to be remembered as one of the best",
-     "url": "https://www.abc.net.au/news/2026-12-29/jarman-impey-beloved-by-teammates-and-wider-afl-community/107542510",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-29T04:38:13+00:00"
-    }
-   ],
-   "id": "wk-Q16236787",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-28"
   },
   {
    "qid": "Q43203",
@@ -262,6 +196,57 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-22"
+  },
+  {
+   "qid": "Q16236787",
+   "title": "Jarman Impey",
+   "fame": 196666,
+   "views": 146666,
+   "traffic": 0,
+   "news": 50000,
+   "news_at": "2026-12-29T05:05:21+00:00",
+   "headlines": [
+    "Australian football star Jarman Impey’s body found after river boating accident",
+    "'Loved by everyone': Jarman Impey to be remembered as one of the best"
+   ],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-28",
+    "google-news:Australian football star Jarman Impey’s body found after river boating accident",
+    "google-news:'Loved by everyone': Jarman Impey to be remembered as one of the best",
+    "outlet:Independent Digital News",
+    "outlet:ABC (Australia)"
+   ],
+   "owners": [
+    "Independent Digital News",
+    "ABC (Australia)"
+   ],
+   "reports": [
+    {
+     "title": "Australian football star Jarman Impey’s body found after river boating accident",
+     "url": "https://www.independent.co.uk/news/world/australasia/jarman-impey-afl-murray-river-accident-body-recovered-b3109378.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-29T05:05:21+00:00"
+    },
+    {
+     "title": "'Loved by everyone': Jarman Impey to be remembered as one of the best",
+     "url": "https://www.abc.net.au/news/2026-12-29/jarman-impey-beloved-by-teammates-and-wider-afl-community/107542510",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-29T04:38:13+00:00"
+    }
+   ],
+   "id": "wk-Q16236787",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-28"
   },
   {
    "qid": "Q143227305",
@@ -340,7 +325,7 @@
    "kind": "incident",
    "category": "landslide",
    "date": "2026-12-29",
-   "news_at": "2026-12-29T22:50:59.371320+00:00",
+   "news_at": "2026-12-29T23:24:34.714402+00:00",
    "owners": [
     "HT Media",
     "Bennett, Coleman & Co.",
@@ -378,7 +363,7 @@
      "owner": "Government of India",
      "group": "official",
      "lang": "en",
-     "at": "2026-12-29T22:50:59.371320+00:00"
+     "at": "2026-12-29T23:24:34.714402+00:00"
     },
     {
      "title": "2 truckers found alive after 4 days under snow in Ladakh; Kashmir avalanche toll hits 25",
@@ -512,7 +497,7 @@
    "kind": "incident",
    "category": "landslide",
    "date": "2026-12-29",
-   "news_at": "2026-12-29T22:50:59.371320+00:00",
+   "news_at": "2026-12-29T23:24:34.714402+00:00",
    "owners": [
     "HT Media",
     "Bennett, Coleman & Co.",
@@ -550,7 +535,7 @@
      "owner": "Government of India",
      "group": "official",
      "lang": "en",
-     "at": "2026-12-29T22:50:59.371320+00:00"
+     "at": "2026-12-29T23:24:34.714402+00:00"
     },
     {
      "title": "2 truckers found alive after 4 days under snow in Ladakh; Kashmir avalanche toll hits 25",
@@ -589,7 +574,7 @@
    "kind": "incident",
    "category": "landslide",
    "date": "2026-12-29",
-   "news_at": "2026-12-29T22:50:59.371320+00:00",
+   "news_at": "2026-12-29T23:24:34.714402+00:00",
    "owners": [
     "HT Media",
     "Bennett, Coleman & Co.",
@@ -627,7 +612,7 @@
      "owner": "Government of India",
      "group": "official",
      "lang": "en",
-     "at": "2026-12-29T22:50:59.371320+00:00"
+     "at": "2026-12-29T23:24:34.714402+00:00"
     },
     {
      "title": "2 truckers found alive after 4 days under snow in Ladakh; Kashmir avalanche toll hits 25",
@@ -660,10 +645,10 @@
   }
  ],
  "outlets": {
-  "headlines": 784,
+  "headlines": 786,
   "feeds": 29,
   "owners": 21,
-  "matched": 167,
+  "matched": 170,
   "corroborated": 4
  },
  "emerging": [
@@ -675,7 +660,7 @@
    "kind": "incident",
    "category": "landslide",
    "date": "2026-12-29",
-   "news_at": "2026-12-29T22:50:59.371320+00:00",
+   "news_at": "2026-12-29T23:24:34.714402+00:00",
    "owners": [
     "HT Media",
     "Bennett, Coleman & Co.",
@@ -713,7 +698,7 @@
      "owner": "Government of India",
      "group": "official",
      "lang": "en",
-     "at": "2026-12-29T22:50:59.371320+00:00"
+     "at": "2026-12-29T23:24:34.714402+00:00"
     },
     {
      "title": "2 truckers found alive after 4 days under snow in Ladakh; Kashmir avalanche toll hits 25",
@@ -745,6 +730,6 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 784 headlines from 29 feeds (21 owners), 167 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261229-kashmir-landslide",
+ "outlet_note": "outlets: 786 headlines from 29 feeds (21 owners), 170 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261229-kashmir-landslide",
  "quiet_note": "quiet day (no Short yet today): 0 tribute candidates"
 }
