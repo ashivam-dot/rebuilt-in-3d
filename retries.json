@@ -3507,9 +3507,9 @@
   "kind": "incident"
  },
  "wk-Q503443": {
-  "count": 3,
+  "count": 4,
   "reason": "gate: only 1 usable photos of Mitch Murray on Wikimedia Commons (want 4)",
-  "at": "2026-12-28T07:19:10+00:00",
+  "at": "2026-12-29T14:54:00+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
@@ -3686,6 +3686,22 @@
   "count": 1,
   "reason": "gate: only 2 usable photos of Levon Julfalakyan on Wikimedia Commons (want 4)",
   "at": "2026-12-29T14:38:35+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "death"
+ },
+ "wk-Q7050359": {
+  "count": 1,
+  "reason": "gate: only 1 usable photos of Norbert Putnam on Wikimedia Commons (want 4)",
+  "at": "2026-12-29T14:54:01+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "death"
+ },
+ "wk-Q7938419": {
+  "count": 1,
+  "reason": "gate: the article has no infobox to confirm the death",
+  "at": "2026-12-29T14:54:01+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
