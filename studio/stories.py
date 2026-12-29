@@ -113,10 +113,10 @@ def infobox_date(fields: dict, raw: dict | None = None) -> date | None:
             try:
                 parts = [str(template.get(str(i)).value).strip() for i in (1, 2, 3)]
                 if not all(re.fullmatch(r"\d{1,4}", part) for part in parts):
-                    return None
+                    continue
                 dates.append(date(*(int(part) for part in parts)))
             except (ValueError, TypeError):
-                return None
+                continue
         return dates[0] if len(dates) == 1 else None
     m = re.search(r"(\d{1,2})(?:\s*[–-]\s*\d{1,2})?\s+(" + "|".join(MONTHS) + r")\s+(\d{4})", text)
     if m:
