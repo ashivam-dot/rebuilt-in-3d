@@ -3651,11 +3651,19 @@
   "kind": "incident"
  },
  "wk-Q16236787": {
-  "count": 4,
-  "reason": "gate: no draft passed the fact checks: line 6 (After a serious injury in 2019, he returned to reach a caree): partly: The source states the 2019 injury ended his season, but does not state that he 'returned' specifically because of that injury to reach the 2026 season. | second look: The source sent",
-  "at": "2026-12-29T08:57:58+00:00",
+  "count": 5,
+  "reason": "gate: no draft passed the fact checks: line 7 (Defending against the competition's best small forwards beca): partly: The source states he played this role in his first season, but does not state it was his 'signature role'. | second look: The line claims that defending against the competition's bes",
+  "at": "2026-12-29T09:26:15+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
+ },
+ "nw-20261228-cameroon-disaster": {
+  "count": 2,
+  "reason": "gate: faceless: no free photo shows Cameroon or the event itself (only 0 photos of places or things near it)",
+  "at": "2026-12-29T09:26:43+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "incident"
  }
 }
