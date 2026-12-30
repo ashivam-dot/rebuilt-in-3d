@@ -1,10 +1,22 @@
 {
- "at": "2026-12-30T13:23:52+00:00",
+ "at": "2026-12-30T14:14:25+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 11 units today",
-  "watch: 0 candidates (0 quakes, 9 trending), 1 hazard alerts",
-  "outlets: 788 headlines from 30 feeds (21 owners), 119 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)",
-  "trend radar errors: [\"gdacs: 'query'\"]"
- ]
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 12 units today",
+  "watch: 11 candidates (0 quakes, 8 trending), 1 hazard alerts",
+  "outlets: 788 headlines from 30 feeds (21 owners), 124 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)",
+  "quiet day (no Short yet today): 10 tribute candidates: Julián Herranz Casado, Annette Smith-Knight, Shigeru Saeki, Vadim Sharifijanov",
+  "wait wp-2026_Leverkusen_building_collapse: gate: the article is under 6 hours old; facts may still move (ready in 5.7 h)",
+  "skip wk-Q711525: gate: no photo on Wikimedia Commons shows Julián Herranz Casado's face (a tribute needs one)",
+  "skip wk-Q6531343: gate: the article has no infobox to confirm the death",
+  "skip wk-Q504561: gate: no photo on Wikimedia Commons shows Vadim Sharifijanov's face (a tribute needs one)",
+  "published wk-Q58287: https://www.youtube.com/shorts/y3U3-ZxhVc0"
+ ],
+ "published": {
+  "video_id": "y3U3-ZxhVc0",
+  "url": "https://www.youtube.com/shorts/y3U3-ZxhVc0",
+  "title": "Hor Namhong, Cambodia's Longest Serving Foreign Minister, Dies at 91",
+  "privacy": "public",
+  "synthetic_declared": true
+ }
 }
