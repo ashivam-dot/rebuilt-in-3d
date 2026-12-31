@@ -1,28 +1,29 @@
 {
- "at": "2026-12-31T01:09:41+00:00",
+ "at": "2026-12-31T01:39:35+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 2459204,
+   "fame": 2334204,
    "views": 159204,
    "traffic": 0,
-   "news": 2300000,
-   "news_at": "2026-12-31T00:55:08+00:00",
+   "news": 2175000,
+   "news_at": "2026-12-31T01:18:20+00:00",
    "headlines": [
     "'Patience is not unlimited': Trump claims US holding 'extremely good' talks with Cuba after Havana strike",
-    "Cuba's leadership remains firmly in control despite Trump's escalating pressure, US intelligence finds | Hindustan Times",
     "Middle East war: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
     "'Agree with our govt': Tharoor breaks ranks with Congress, backs India's Cuba stand amid...",
-    "Trump formally informs Congress of Cuba strikes"
+    "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
+    "How potential 2028 presidential candidates responded to Trump's Cuba strikes"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-29",
     "google-news:'Patience is not unlimited': Trump claims US holding 'extremely good' talks with Cuba after Havana strike",
-    "google-news:Cuba's leadership remains firmly in control despite Trump's escalating pressure, US intelligence finds | Hindustan Times",
     "google-news:Middle East war: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
+    "google-news:'Agree with our govt': Tharoor breaks ranks with Congress, backs India's Cuba stand amid...",
+    "outlet:Disney (ABC News)",
     "outlet:Paramount (CBS)",
     "outlet:NBCUniversal",
     "outlet:NDTV",
@@ -33,13 +34,13 @@
     "outlet:Al Jazeera Media Network",
     "outlet:SCMP Group",
     "outlet:BBC",
-    "outlet:Disney (ABC News)",
     "outlet:Deutsche Welle",
     "outlet:NPR",
     "outlet:Euronews",
     "outlet:Los Angeles Times"
    ],
    "owners": [
+    "Disney (ABC News)",
     "Paramount (CBS)",
     "NBCUniversal",
     "NDTV",
@@ -50,13 +51,22 @@
     "Al Jazeera Media Network",
     "SCMP Group",
     "BBC",
-    "Disney (ABC News)",
     "Deutsche Welle",
     "NPR",
     "Euronews",
     "Los Angeles Times"
    ],
    "reports": [
+    {
+     "title": "White House sends war powers notification on Cuba to Congress",
+     "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-31T01:18:20+00:00"
+    },
     {
      "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
@@ -126,16 +136,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-30T23:25:00+00:00"
-    },
-    {
-     "title": "Trump Notifies Congress Of Cuba Strikes, Calls Attack \"Limited, Planned\"",
-     "url": "https://www.ndtv.com/world-news/donakd-trump-notifies-congress-of-cuba-strikes-calls-attack-limited-planned-12532697#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-30T23:03:33+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -157,14 +157,14 @@
    "news": 175000,
    "news_at": "2026-12-30T20:22:05+00:00",
    "headlines": [
-    "Clint Eastwood’s Ex-Wife Dina Ruiz Reflects on Their Nearly 20-Year Marriage as His Long-Lost Daughter Laurie Murray Shares Rare Photos",
+    "Clint Eastwood's Ex-Wife Dina Ruiz and Long-Lost Daughter Pay Tribute",
     "A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood",
     "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-29",
-    "google-news:Clint Eastwood’s Ex-Wife Dina Ruiz Reflects on Their Nearly 20-Year Marriage as His Long-Lost Daughter Laurie Murray Shares Rare Photos",
+    "google-news:Clint Eastwood's Ex-Wife Dina Ruiz and Long-Lost Daughter Pay Tribute",
     "google-news:A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood",
     "google-news:All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
     "outlet:France Médias Monde",
@@ -561,37 +561,15 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-28"
-  },
-  {
-   "qid": null,
-   "title": "2026 Woolworths cyber attacks",
-   "fame": 200,
-   "views": 0,
-   "traffic": 200,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "india",
-   "via": [
-    "google-trends-IN:cyber attacks banks"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wp-2026_Woolworths_cyber_attacks",
-   "kind": "incident",
-   "category": "attack",
-   "date": "2026-12-11",
-   "coords": null,
-   "has_coords": false
   }
  ],
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 782,
+  "headlines": 784,
   "feeds": 30,
   "owners": 21,
-  "matched": 105,
+  "matched": 111,
   "corroborated": 4
  },
  "emerging": [
@@ -686,5 +664,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 782 headlines from 30 feeds (21 owners), 105 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261230-california-flood"
+ "outlet_note": "outlets: 784 headlines from 30 feeds (21 owners), 111 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261230-california-flood"
 }
