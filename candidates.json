@@ -1,15 +1,15 @@
 {
- "at": "2026-12-31T22:27:09+00:00",
+ "at": "2026-12-31T22:57:32+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 975862,
+   "fame": 851062,
    "views": 75862,
-   "traffic": 0,
-   "news": 900000,
-   "news_at": "2026-12-31T22:09:32+00:00",
+   "traffic": 200,
+   "news": 775000,
+   "news_at": "2026-12-31T22:55:39+00:00",
    "headlines": [
     "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
     "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
@@ -20,37 +20,58 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-30",
+    "google-trends-GB:cuban donald trump",
     "google-news:‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
     "google-news:US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
     "google-news:Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
+    "outlet:NPR",
+    "outlet:Independent Digital News",
     "outlet:BBC",
     "outlet:Fox Corporation",
     "outlet:Guardian Media Group",
     "outlet:France Médias Monde",
     "outlet:Al Jazeera Media Network",
-    "outlet:Independent Digital News",
     "outlet:Disney (ABC News)",
     "outlet:ABC (Australia)",
     "outlet:Paramount (CBS)",
     "outlet:NBCUniversal",
-    "outlet:NPR",
     "outlet:Euronews"
    ],
    "owners": [
+    "NPR",
+    "Independent Digital News",
     "BBC",
     "Fox Corporation",
     "Guardian Media Group",
     "France Médias Monde",
     "Al Jazeera Media Network",
-    "Independent Digital News",
     "Disney (ABC News)",
     "ABC (Australia)",
     "Paramount (CBS)",
     "NBCUniversal",
-    "NPR",
     "Euronews"
    ],
    "reports": [
+    {
+     "title": "One photojournalist's account of the aftermath of the U.S. strike on Cuba",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097378/one-photojournalists-account-of-the-aftermath-of-the-u-s-strike-on-cuba",
+     "outlet": "NPR",
+     "outlet_hi": "एनपीआर",
+     "owner": "NPR",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-31T22:55:39+00:00"
+    },
+    {
+     "title": "Democratic Socialists of America condemned Trump’s Cuba attack. Now he’s using a Red Scare-era law in response",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-dsa-cuba-communist-control-act-b3110731.html",
+     "outlet": "The Independent",
+     "outlet_hi": "द इंडिपेंडेंट",
+     "owner": "Independent Digital News",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-31T22:27:18+00:00"
+    },
     {
      "title": "Trump says US working to get stranded Americans out of Cuba",
      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
@@ -110,26 +131,6 @@
      "group": "international",
      "lang": "en",
      "at": "2026-12-31T19:42:42+00:00"
-    },
-    {
-     "title": "Cuba releases dissident who was detained after US strikes",
-     "url": "https://www.independent.co.uk/news/world/americas/cuba-dissident-detained-manuel-cuesta-morua-us-strikes-b3110809.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-31T19:27:34+00:00"
-    },
-    {
-     "title": "Home security footage captures US strike on Cuba",
-     "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-31T18:46:23+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -149,10 +150,10 @@
    "views": 0,
    "traffic": 0,
    "news": 350000,
-   "news_at": "2026-12-31T22:27:09.356956+00:00",
+   "news_at": "2026-12-31T22:57:32.845592+00:00",
    "headlines": [
     "J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
-    "Gurez avalanche tragedy: 31 bodies recovered, 25 remain missing; child rescued alive as fresh snowfall ha",
+    "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
     "Gurez avalanche in Kashmir region reported days after it struck",
     "Gurez avalanche: Why it took three days for news of buried village to reach authorities",
     "Gurez tragedy brings back memories of past avalanches that wreaked havoc in Himalayas"
@@ -161,7 +162,7 @@
    "via": [
     "wikipedia-current-events-2026-12-31",
     "google-news:J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
-    "google-news:Gurez avalanche tragedy: 31 bodies recovered, 25 remain missing; child rescued alive as fresh snowfall ha",
+    "google-news:At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
     "google-news:Gurez avalanche in Kashmir region reported days after it struck",
     "outlet:Al Jazeera Media Network",
     "outlet:The Hindu Group",
@@ -576,10 +577,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 767,
+  "headlines": 762,
   "feeds": 30,
   "owners": 21,
-  "matched": 91,
+  "matched": 94,
   "corroborated": 3
  },
  "emerging": [
@@ -712,5 +713,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 767 headlines from 30 feeds (21 owners), 91 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
+ "outlet_note": "outlets: 762 headlines from 30 feeds (21 owners), 94 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
 }
