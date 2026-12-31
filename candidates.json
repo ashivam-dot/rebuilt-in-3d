@@ -1,28 +1,30 @@
 {
- "at": "2026-12-31T01:39:35+00:00",
+ "at": "2026-12-31T02:09:35+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 2334204,
+   "fame": 2209704,
    "views": 159204,
-   "traffic": 0,
-   "news": 2175000,
-   "news_at": "2026-12-31T01:18:20+00:00",
+   "traffic": 500,
+   "news": 2050000,
+   "news_at": "2026-12-31T01:25:51+00:00",
    "headlines": [
     "'Patience is not unlimited': Trump claims US holding 'extremely good' talks with Cuba after Havana strike",
-    "Middle East war: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
     "'Agree with our govt': Tharoor breaks ranks with Congress, backs India's Cuba stand amid...",
+    "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
     "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
-    "How potential 2028 presidential candidates responded to Trump's Cuba strikes"
+    "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-29",
+    "google-trends-US:dsa",
     "google-news:'Patience is not unlimited': Trump claims US holding 'extremely good' talks with Cuba after Havana strike",
-    "google-news:Middle East war: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
     "google-news:'Agree with our govt': Tharoor breaks ranks with Congress, backs India's Cuba stand amid...",
+    "google-news:At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
+    "outlet:Al Jazeera Media Network",
     "outlet:Disney (ABC News)",
     "outlet:Paramount (CBS)",
     "outlet:NBCUniversal",
@@ -31,7 +33,6 @@
     "outlet:France Médias Monde",
     "outlet:Fox Corporation",
     "outlet:Independent Digital News",
-    "outlet:Al Jazeera Media Network",
     "outlet:SCMP Group",
     "outlet:BBC",
     "outlet:Deutsche Welle",
@@ -40,6 +41,7 @@
     "outlet:Los Angeles Times"
    ],
    "owners": [
+    "Al Jazeera Media Network",
     "Disney (ABC News)",
     "Paramount (CBS)",
     "NBCUniversal",
@@ -48,7 +50,6 @@
     "France Médias Monde",
     "Fox Corporation",
     "Independent Digital News",
-    "Al Jazeera Media Network",
     "SCMP Group",
     "BBC",
     "Deutsche Welle",
@@ -57,6 +58,16 @@
     "Los Angeles Times"
    ],
    "reports": [
+    {
+     "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+     "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-31T01:25:51+00:00"
+    },
     {
      "title": "White House sends war powers notification on Cuba to Congress",
      "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663",
@@ -126,16 +137,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2026-12-30T23:30:01+00:00"
-    },
-    {
-     "title": "Investors see opening in Cuba's cobalt, golf and hotel ventures",
-     "url": "https://www.cbsnews.com/news/cuba-cobalt-golf-hotel-ventures/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-30T23:25:00+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -467,6 +468,44 @@
    "article": null
   },
   {
+   "qid": null,
+   "title": "2026 Woolworths cyber attacks",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2026-12-31T01:39:03+00:00",
+   "headlines": [
+    "Woolworths reveals $1 billion cost of cyber attack"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Woolworths reveals $1 billion cost of cyber attack",
+    "outlet:ABC (Australia)"
+   ],
+   "owners": [
+    "ABC (Australia)"
+   ],
+   "reports": [
+    {
+     "title": "Woolworths reveals $1 billion cost of cyber attack",
+     "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+     "outlet": "ABC News (Australia)",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "ABC (Australia)",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-31T01:39:03+00:00"
+    }
+   ],
+   "id": "wp-2026_Woolworths_cyber_attacks",
+   "kind": "incident",
+   "category": "attack",
+   "date": "2026-12-11",
+   "coords": null,
+   "has_coords": false
+  },
+  {
    "qid": "Q124528484",
    "title": "Diógenes (footballer, born 2001)",
    "fame": 25000,
@@ -566,10 +605,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 784,
+  "headlines": 779,
   "feeds": 30,
   "owners": 21,
-  "matched": 111,
+  "matched": 110,
   "corroborated": 4
  },
  "emerging": [
@@ -664,5 +703,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 784 headlines from 30 feeds (21 owners), 111 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261230-california-flood"
+ "outlet_note": "outlets: 779 headlines from 30 feeds (21 owners), 110 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261230-california-flood"
 }
