@@ -1,29 +1,28 @@
 {
- "at": "2026-12-31T20:57:51+00:00",
+ "at": "2026-12-31T21:28:13+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 726062,
+   "fame": 725862,
    "views": 75862,
-   "traffic": 200,
+   "traffic": 0,
    "news": 650000,
    "news_at": "2026-12-31T20:47:18+00:00",
    "headlines": [
+    "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
     "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
     "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
-    "From Venezuela to Cuba, Trump promised change. Now, people wait",
     "CIA contradicts Trump’s claims over Cuba drone threat",
     "Inside Havana, some fear more bombs as Trump keeps Cuba guessing"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-30",
-    "google-trends-GB:ho chi minh",
+    "google-news:‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
     "google-news:US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
     "google-news:Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
-    "google-news:From Venezuela to Cuba, Trump promised change. Now, people wait",
     "outlet:ABC (Australia)",
     "outlet:Guardian Media Group",
     "outlet:France Médias Monde",
@@ -152,7 +151,7 @@
    "views": 0,
    "traffic": 0,
    "news": 350000,
-   "news_at": "2026-12-31T20:57:51.202351+00:00",
+   "news_at": "2026-12-31T21:28:13.628041+00:00",
    "headlines": [
     "J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
     "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
@@ -270,29 +269,6 @@
    "has_coords": true
   },
   {
-   "qid": "Q43203",
-   "title": "Clint Eastwood",
-   "fame": 239666,
-   "views": 114666,
-   "traffic": 0,
-   "news": 125000,
-   "news_at": "2026-12-31T14:44:00+00:00",
-   "headlines": [
-    "Clint Eastwood’s death certificate reveals surprising decision over his ashes"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-30",
-    "google-news:Clint Eastwood’s death certificate reveals surprising decision over his ashes"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q43203",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-22"
-  },
-  {
    "qid": "Q124528484",
    "title": "Diógenes (footballer, born 2001)",
    "fame": 156615,
@@ -322,29 +298,29 @@
    "date": "2026-12-31",
    "news_at": "2026-12-31T17:53:40+00:00",
    "owners": [
-    "ABC (Australia)",
     "Deutsche Welle",
     "Disney (ABC News)",
     "Guardian Media Group",
     "The Hindu Group",
     "HT Media",
-    "BBC"
+    "BBC",
+    "Paramount (CBS)"
    ],
    "fame": 150000,
    "news": 150000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Dozens dead after avalanche hits Indian Kashmir Valley",
     "India news: Scores feared dead after avalanche buries Kashmir village",
     "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
     "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-    "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora"
+    "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora",
+    "31 dead, 25 missing in remote Kashmir village as reports of avalanche emerge after 3 days"
    ],
    "places": [
-    "Valley",
     "Scores",
-    "Himalayan"
+    "Himalayan",
+    "Gund"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -378,16 +354,6 @@
      "at": "2026-12-31T09:38:00+00:00"
     },
     {
-     "title": "Dozens dead after avalanche hits Indian Kashmir Valley",
-     "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-31T08:38:58+00:00"
-    },
-    {
      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
      "outlet": "The Guardian",
@@ -406,6 +372,16 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-31T13:22:16+00:00"
+    },
+    {
+     "title": "Avalanche kills at least 65 people in India's Kashmir region",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-31T11:28:51+00:00"
     },
     {
      "title": "31 dead, 25 missing in remote Kashmir village as reports of avalanche emerge after 3 days",
@@ -429,16 +405,36 @@
     }
    ],
    "via": [
-    "outlet:ABC (Australia)",
     "outlet:Deutsche Welle",
     "outlet:Disney (ABC News)",
     "outlet:Guardian Media Group",
     "outlet:The Hindu Group",
     "outlet:HT Media",
-    "outlet:BBC"
+    "outlet:BBC",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q43203",
+   "title": "Clint Eastwood",
+   "fame": 114666,
+   "views": 114666,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-30"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q43203",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-22"
   },
   {
    "qid": "Q18044571",
@@ -580,15 +576,7 @@
   }
  ],
  "hazards": [],
- "candidates": [],
- "outlets": {
-  "headlines": 769,
-  "feeds": 29,
-  "owners": 21,
-  "matched": 88,
-  "corroborated": 3
- },
- "emerging": [
+ "candidates": [
   {
    "id": "nw-20261231-kashmir-landslide",
    "qid": null,
@@ -599,29 +587,29 @@
    "date": "2026-12-31",
    "news_at": "2026-12-31T17:53:40+00:00",
    "owners": [
-    "ABC (Australia)",
     "Deutsche Welle",
     "Disney (ABC News)",
     "Guardian Media Group",
     "The Hindu Group",
     "HT Media",
-    "BBC"
+    "BBC",
+    "Paramount (CBS)"
    ],
    "fame": 150000,
    "news": 150000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "Dozens dead after avalanche hits Indian Kashmir Valley",
     "India news: Scores feared dead after avalanche buries Kashmir village",
     "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
     "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-    "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora"
+    "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora",
+    "31 dead, 25 missing in remote Kashmir village as reports of avalanche emerge after 3 days"
    ],
    "places": [
-    "Valley",
     "Scores",
-    "Himalayan"
+    "Himalayan",
+    "Gund"
    ],
    "attackers": [],
    "hindi_headlines": [],
@@ -655,16 +643,6 @@
      "at": "2026-12-31T09:38:00+00:00"
     },
     {
-     "title": "Dozens dead after avalanche hits Indian Kashmir Valley",
-     "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-31T08:38:58+00:00"
-    },
-    {
      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
      "outlet": "The Guardian",
@@ -683,6 +661,16 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-31T13:22:16+00:00"
+    },
+    {
+     "title": "Avalanche kills at least 65 people in India's Kashmir region",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-31T11:28:51+00:00"
     },
     {
      "title": "31 dead, 25 missing in remote Kashmir village as reports of avalanche emerge after 3 days",
@@ -706,17 +694,282 @@
     }
    ],
    "via": [
-    "outlet:ABC (Australia)",
     "outlet:Deutsche Welle",
     "outlet:Disney (ABC News)",
     "outlet:Guardian Media Group",
     "outlet:The Hindu Group",
     "outlet:HT Media",
-    "outlet:BBC"
+    "outlet:BBC",
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20261231-kashmir-landslide",
+   "qid": null,
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "name": "Kashmir",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-31",
+   "news_at": "2026-12-31T17:53:40+00:00",
+   "owners": [
+    "Deutsche Welle",
+    "Disney (ABC News)",
+    "Guardian Media Group",
+    "The Hindu Group",
+    "HT Media",
+    "BBC",
+    "Paramount (CBS)"
+   ],
+   "fame": 150000,
+   "news": 150000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "India news: Scores feared dead after avalanche buries Kashmir village",
+    "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
+    "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+    "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora",
+    "31 dead, 25 missing in remote Kashmir village as reports of avalanche emerge after 3 days"
+   ],
+   "places": [
+    "Scores",
+    "Himalayan",
+    "Gund"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-31T17:53:40+00:00"
+    },
+    {
+     "title": "India news: Scores feared dead after avalanche buries Kashmir village",
+     "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-31T09:38:00+00:00"
+    },
+    {
+     "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+     "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-31T14:46:28+00:00"
+    },
+    {
+     "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
+     "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-31T13:22:16+00:00"
+    },
+    {
+     "title": "Avalanche kills at least 65 people in India's Kashmir region",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-31T11:28:51+00:00"
+    },
+    {
+     "title": "31 dead, 25 missing in remote Kashmir village as reports of avalanche emerge after 3 days",
+     "url": "https://www.hindustantimes.com/india-news/31-dead-25-missing-in-remote-kashmir-village-as-reports-of-gurez-valley-avalanche-emerge-after-3-days-101798738240275.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-31T17:44:56+00:00"
+    },
+    {
+     "title": "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-31T17:33:22+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Deutsche Welle",
+    "outlet:Disney (ABC News)",
+    "outlet:Guardian Media Group",
+    "outlet:The Hindu Group",
+    "outlet:HT Media",
+    "outlet:BBC",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 769 headlines from 29 feeds (21 owners), 88 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
+ "outlets": {
+  "headlines": 769,
+  "feeds": 30,
+  "owners": 21,
+  "matched": 91,
+  "corroborated": 3
+ },
+ "emerging": [
+  {
+   "id": "nw-20261231-kashmir-landslide",
+   "qid": null,
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "name": "Kashmir",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-31",
+   "news_at": "2026-12-31T17:53:40+00:00",
+   "owners": [
+    "Deutsche Welle",
+    "Disney (ABC News)",
+    "Guardian Media Group",
+    "The Hindu Group",
+    "HT Media",
+    "BBC",
+    "Paramount (CBS)"
+   ],
+   "fame": 150000,
+   "news": 150000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "India news: Scores feared dead after avalanche buries Kashmir village",
+    "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
+    "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+    "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora",
+    "31 dead, 25 missing in remote Kashmir village as reports of avalanche emerge after 3 days"
+   ],
+   "places": [
+    "Scores",
+    "Himalayan",
+    "Gund"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-31T17:53:40+00:00"
+    },
+    {
+     "title": "India news: Scores feared dead after avalanche buries Kashmir village",
+     "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+     "outlet": "DW",
+     "outlet_hi": "डीडब्ल्यू",
+     "owner": "Deutsche Welle",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-31T09:38:00+00:00"
+    },
+    {
+     "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+     "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-31T14:46:28+00:00"
+    },
+    {
+     "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
+     "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-31T13:22:16+00:00"
+    },
+    {
+     "title": "Avalanche kills at least 65 people in India's Kashmir region",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2026-12-31T11:28:51+00:00"
+    },
+    {
+     "title": "31 dead, 25 missing in remote Kashmir village as reports of avalanche emerge after 3 days",
+     "url": "https://www.hindustantimes.com/india-news/31-dead-25-missing-in-remote-kashmir-village-as-reports-of-gurez-valley-avalanche-emerge-after-3-days-101798738240275.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-31T17:44:56+00:00"
+    },
+    {
+     "title": "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-31T17:33:22+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Deutsche Welle",
+    "outlet:Disney (ABC News)",
+    "outlet:Guardian Media Group",
+    "outlet:The Hindu Group",
+    "outlet:HT Media",
+    "outlet:BBC",
+    "outlet:Paramount (CBS)"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 769 headlines from 30 feeds (21 owners), 91 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
 }
