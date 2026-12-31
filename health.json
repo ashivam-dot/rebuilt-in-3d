@@ -1,15 +1,19 @@
 {
- "at": "2026-12-31T15:20:26+00:00",
+ "at": "2026-12-31T15:55:58+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 15 units today",
-  "watch: 10 candidates (0 quakes, 9 trending), 0 hazard alerts",
-  "outlets: 768 headlines from 29 feeds (21 owners), 90 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide",
-  "quiet day (no Short yet today): 9 tribute candidates: Mitch Murray, Shigeru Saeki, Levon Julfalakyan, Paula Jacques",
-  "skip wk-Q143394592: gate: only 1 usable photos of 2026 Leverkusen building collapse on Wikimedia Commons (want 4)",
-  "skip wk-Q503443: gate: only 1 usable photos of Mitch Murray on Wikimedia Commons (want 4)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 16 units today",
+  "watch: 8 candidates (0 quakes, 9 trending), 0 hazard alerts",
+  "outlets: 778 headlines from 29 feeds (21 owners), 82 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide",
+  "quiet day (no Short yet today): 8 tribute candidates: Shigeru Saeki, Levon Julfalakyan, Paula Jacques, Sitara Begum",
   "skip wk-Q6531343: gate: the article has no infobox to confirm the death",
-  "skip wk-Q1237699: voice: beat 1 came out garbled (75% of words heard)",
-  "nothing eligible to publish"
- ]
+  "published wk-Q1237699: https://www.youtube.com/shorts/q5kmhyK1dDI"
+ ],
+ "published": {
+  "video_id": "q5kmhyK1dDI",
+  "url": "https://www.youtube.com/shorts/q5kmhyK1dDI",
+  "title": "Paula Jacques, Novelist and Radio Host, Dies at 77",
+  "privacy": "public",
+  "synthetic_declared": true
+ }
 }
