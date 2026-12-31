@@ -1,20 +1,21 @@
 # What this channel's own numbers say
 
-Updated 2026-12-31T14:41:52+00:00. Scored Shorts (views at 24 h): 123. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
+Updated 2026-12-31T17:53:44+00:00. Scored Shorts (views at 24 h): 124. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
 
-Baseline: a typical Short has 379 views at 24 h.
+Baseline: a typical Short has 381 views at 24 h.
 Retention: a typical Short is watched 55.5% through; a group's retention is blended into its lift at 0.5.
-- category:cyclone: x1.278 ranking lift (4 Shorts, typical 508 views; 4 with retention, typically 111.5% watched)
-- kind:death: x1.223 ranking lift (85 Shorts, typical 591 views; 85 with retention, typically 54.3% watched)
-- category:death: x1.218 ranking lift (84 Shorts, typical 584 views; 84 with retention, typically 54.4% watched)
-- category:attack: x0.765 ranking lift (4 Shorts, typical 128 views; 4 with retention, typically 55.8% watched)
+- category:cyclone: x1.276 ranking lift (4 Shorts, typical 508 views; 4 with retention, typically 111.5% watched)
+- kind:death: x1.222 ranking lift (86 Shorts, typical 594 views; 85 with retention, typically 54.3% watched)
+- category:death: x1.217 ranking lift (85 Shorts, typical 587 views; 84 with retention, typically 54.4% watched)
+- category:attack: x0.763 ranking lift (4 Shorts, typical 128 views; 4 with retention, typically 55.8% watched)
 - kind:quake: x0.75 ranking lift (8 Shorts, typical 54 views; 7 with retention, typically 61.9% watched)
-- kind:incident: x0.733 ranking lift (30 Shorts, typical 180 views; 30 with retention, typically 57.5% watched)
-- category:protest: x0.666 ranking lift (10 Shorts, typical 121 views; 10 with retention, typically 55.1% watched)
+- kind:incident: x0.731 ranking lift (30 Shorts, typical 180 views; 30 with retention, typically 57.5% watched)
+- category:protest: x0.664 ranking lift (10 Shorts, typical 121 views; 10 with retention, typically 55.1% watched)
 
 | Short | published | kind | category | views now | views at 24 h |
 |---|---|---|---|---|---|
-| wk-Q58287 | 2026-12-30T14:51 | death | death | 912 |  |
+| wk-Q1237699 | 2026-12-31T16:24 | death | death | 73 |  |
+| wk-Q58287 | 2026-12-30T14:51 | death | death | 915 | 912 |
 | wk-Q267861 | 2026-12-27T19:07 | death | death | 2970 | 2385 |
 | wk-Q142407801-2026w52 | 2026-12-27T03:22 | incident | protest | 1014 | 950 |
 | wk-Q114554113 | 2026-12-24T18:12 | death | death | 1194 | 1170 |
@@ -43,4 +44,3 @@ Retention: a typical Short is watched 55.5% through; a group's retention is blen
 | wk-Q5145363 | 2026-12-06T03:53 | death | death | 1077 | 1061 |
 | wk-Q665856 | 2026-12-05T20:30 | death | death | 895 | 706 |
 | wk-Q324405 | 2026-12-03T20:30 | death | death | 942 | 524 |
-| wk-Q455018 | 2026-12-02T20:30 | death | death | 416 | 380 |

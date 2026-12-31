@@ -1,10 +1,12 @@
 {
- "at": "2026-12-31T17:41:48+00:00",
+ "at": "2026-12-31T17:53:44+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 71 units today",
-  "watch: 1 candidates (0 quakes, 10 trending), 0 hazard alerts",
-  "outlets: 753 headlines from 28 feeds (20 owners), 79 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide",
-  "hold wk-Q143051808: last Short went out 1.3 h ago"
+  "learn: 124 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 86, 'lift': 1.222, 'typical_views_24h': 594, 'n_retention': 85, 'typical_view_pct': 54.3}, 'kind:incident': {'n': 30, 'lift': 0.731, 'typical_views_24h': 180, 'n_retention': 30, 'typical_view_pct': 57.5}, 'category:death': {'n': 85, 'lift':",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 72 units today",
+  "watch: 2 candidates (0 quakes, 10 trending), 0 hazard alerts",
+  "outlets: 754 headlines from 28 feeds (20 owners), 77 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide",
+  "hold wk-Q143432501: last Short went out 1.5 h ago",
+  "hold wk-Q143051808: last Short went out 1.5 h ago"
  ]
 }
