@@ -1,21 +1,21 @@
 {
- "at": "2026-12-31T21:57:23+00:00",
+ "at": "2026-12-31T22:27:09+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 600862,
+   "fame": 975862,
    "views": 75862,
    "traffic": 0,
-   "news": 525000,
-   "news_at": "2026-12-31T21:30:52+00:00",
+   "news": 900000,
+   "news_at": "2026-12-31T22:09:32+00:00",
    "headlines": [
     "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
     "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
     "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
-    "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
-    "Trump says US working to get stranded Americans out of Cuba"
+    "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+    "From Venezuela to Cuba, Trump promised change. Now, people wait"
    ],
    "region": "world",
    "via": [
@@ -23,6 +23,7 @@
     "google-news:‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
     "google-news:US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
     "google-news:Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
+    "outlet:BBC",
     "outlet:Fox Corporation",
     "outlet:Guardian Media Group",
     "outlet:France Médias Monde",
@@ -32,11 +33,11 @@
     "outlet:ABC (Australia)",
     "outlet:Paramount (CBS)",
     "outlet:NBCUniversal",
-    "outlet:BBC",
     "outlet:NPR",
     "outlet:Euronews"
    ],
    "owners": [
+    "BBC",
     "Fox Corporation",
     "Guardian Media Group",
     "France Médias Monde",
@@ -46,11 +47,20 @@
     "ABC (Australia)",
     "Paramount (CBS)",
     "NBCUniversal",
-    "BBC",
     "NPR",
     "Euronews"
    ],
    "reports": [
+    {
+     "title": "Trump says US working to get stranded Americans out of Cuba",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+     "outlet": "BBC",
+     "outlet_hi": "बीबीसी",
+     "owner": "BBC",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2026-12-31T21:46:27+00:00"
+    },
     {
      "title": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
      "url": "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike",
@@ -120,16 +130,6 @@
      "group": "national",
      "lang": "en",
      "at": "2026-12-31T18:46:23+00:00"
-    },
-    {
-     "title": "Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader",
-     "url": "https://www.abc.net.au/news/2027-01-01/news-quiz-january-1/107546742",
-     "outlet": "ABC News (Australia)",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "ABC (Australia)",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2026-12-31T18:30:00+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -149,10 +149,10 @@
    "views": 0,
    "traffic": 0,
    "news": 350000,
-   "news_at": "2026-12-31T21:57:23.517627+00:00",
+   "news_at": "2026-12-31T22:27:09.356956+00:00",
    "headlines": [
     "J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
-    "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+    "Gurez avalanche tragedy: 31 bodies recovered, 25 remain missing; child rescued alive as fresh snowfall ha",
     "Gurez avalanche in Kashmir region reported days after it struck",
     "Gurez avalanche: Why it took three days for news of buried village to reach authorities",
     "Gurez tragedy brings back memories of past avalanches that wreaked havoc in Himalayas"
@@ -161,7 +161,7 @@
    "via": [
     "wikipedia-current-events-2026-12-31",
     "google-news:J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
-    "google-news:At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+    "google-news:Gurez avalanche tragedy: 31 bodies recovered, 25 remain missing; child rescued alive as fresh snowfall ha",
     "google-news:Gurez avalanche in Kashmir region reported days after it struck",
     "outlet:Al Jazeera Media Network",
     "outlet:The Hindu Group",
@@ -579,7 +579,7 @@
   "headlines": 767,
   "feeds": 30,
   "owners": 21,
-  "matched": 85,
+  "matched": 91,
   "corroborated": 3
  },
  "emerging": [
@@ -712,5 +712,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 767 headlines from 30 feeds (21 owners), 85 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
+ "outlet_note": "outlets: 767 headlines from 30 feeds (21 owners), 91 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
 }
