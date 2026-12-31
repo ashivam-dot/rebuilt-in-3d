@@ -3507,9 +3507,9 @@
   "kind": "incident"
  },
  "wk-Q503443": {
-  "count": 4,
+  "count": 5,
   "reason": "gate: only 1 usable photos of Mitch Murray on Wikimedia Commons (want 4)",
-  "at": "2026-12-29T14:54:00+00:00",
+  "at": "2026-12-31T15:23:30+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
@@ -3731,9 +3731,9 @@
   "kind": "incident"
  },
  "wk-Q6531343": {
-  "count": 2,
+  "count": 3,
   "reason": "gate: the article has no infobox to confirm the death",
-  "at": "2026-12-31T14:45:13+00:00",
+  "at": "2026-12-31T15:23:30+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
@@ -3755,9 +3755,9 @@
   "kind": "incident"
  },
  "wk-Q143394592": {
-  "count": 2,
+  "count": 3,
   "reason": "gate: only 1 usable photos of 2026 Leverkusen building collapse on Wikimedia Commons (want 4)",
-  "at": "2026-12-31T03:14:50+00:00",
+  "at": "2026-12-31T15:23:29+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"
@@ -3777,5 +3777,13 @@
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"
+ },
+ "wk-Q1237699": {
+  "count": 1,
+  "reason": "voice: beat 1 came out garbled (75% of words heard)",
+  "at": "2026-12-31T15:44:03+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "death"
  }
 }
