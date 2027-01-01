@@ -1,29 +1,29 @@
 {
- "at": "2027-01-01T05:27:48+00:00",
+ "at": "2027-01-01T05:59:03+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 503284,
+   "fame": 628284,
    "views": 53284,
    "traffic": 0,
-   "news": 400000,
+   "news": 525000,
    "news_at": "2027-01-01T05:15:18+00:00",
    "headlines": [
     "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
+    "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
     "Trump's doctrine of power: The ‘extortion’ deal Cuba rejected and a regime that refuses to fall",
     "Former Trump staffer says JD Vance must pipe up on Cuba strikes or step down",
-    "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-    "'We're working to get them out': Trump on Americans stranded in Cuba"
+    "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-31",
     "wikipedia-current-events-2026-12-31",
     "google-news:‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
+    "google-news:US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
     "google-news:Trump's doctrine of power: The ‘extortion’ deal Cuba rejected and a regime that refuses to fall",
-    "google-news:Former Trump staffer says JD Vance must pipe up on Cuba strikes or step down",
     "outlet:Independent Digital News",
     "outlet:Al Jazeera Media Network",
     "outlet:Bennett, Coleman & Co.",
@@ -144,31 +144,41 @@
    "views": 0,
    "traffic": 0,
    "news": 100000,
-   "news_at": "2027-01-01T04:22:36+00:00",
+   "news_at": "2027-01-01T05:13:43+00:00",
    "headlines": [
+    "Km-Long Trek, Frantic Call: How J&K Officials Were Alerted Of Gurez Avalanche",
     "J&K avalanche LIVE updates: Army teams reach avalanche-hit Gurez; death toll at 31",
     "Days after avalanche, 7-year-old boy found alive in Jammu and Kashmir's Gurez",
-    "Over 65 Dead, Many Missing As Massive Avalanche Buries Village In J&K's Gurez",
     "Gurez avalanche in Kashmir region reported days after it struck"
    ],
    "region": "india",
    "via": [
     "wikipedia-current-events-2026-12-31",
+    "google-news:Km-Long Trek, Frantic Call: How J&K Officials Were Alerted Of Gurez Avalanche",
     "google-news:J&K avalanche LIVE updates: Army teams reach avalanche-hit Gurez; death toll at 31",
     "google-news:Days after avalanche, 7-year-old boy found alive in Jammu and Kashmir's Gurez",
-    "google-news:Over 65 Dead, Many Missing As Massive Avalanche Buries Village In J&K's Gurez",
+    "outlet:NDTV",
     "outlet:The Hindu Group",
     "outlet:HT Media",
-    "outlet:NDTV",
     "outlet:Al Jazeera Media Network"
    ],
    "owners": [
+    "NDTV",
     "The Hindu Group",
     "HT Media",
-    "NDTV",
     "Al Jazeera Media Network"
    ],
    "reports": [
+    {
+     "title": "Km-Long Trek, Frantic Call: How J&K Officials Were Alerted Of Gurez Avalanche",
+     "url": "https://www.ndtv.com/india-news/gurez-avalanche-gg-sheikh-village-km-long-trek-frantic-call-how-jammu-and-kashmir-officials-were-alerted-of-gurez-avalanche-12537237#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-01T05:13:43+00:00"
+    },
     {
      "title": "J&K avalanche LIVE updates: Army teams reach avalanche-hit Gurez; death toll at 31",
      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
@@ -208,16 +218,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2027-01-01T02:25:38+00:00"
-    },
-    {
-     "title": "Over 65 Dead, Many Missing As Massive Avalanche Buries Village In J&K's Gurez",
-     "url": "https://www.ndtv.com/india-news/over-60-feared-buried-under-massive-avalanche-in-j-ks-gurez-village-12533983#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-01T02:01:54+00:00"
     },
     {
      "title": "Gurez avalanche in Kashmir region reported days after it struck",
@@ -468,6 +468,28 @@
    "date": "2026-12-30"
   },
   {
+   "qid": "Q12065632",
+   "title": "Louie Pérez",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2027-01-01T04:21:00+00:00",
+   "headlines": [
+    "Louie Pérez, Co-Founder of Los Lobos, Dies at 73"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Louie Pérez, Co-Founder of Los Lobos, Dies at 73"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q12065632",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-31"
+  },
+  {
    "qid": "Q143394592",
    "title": "2026 Leverkusen building collapse",
    "fame": 25000,
@@ -547,12 +569,35 @@
   }
  ],
  "hazards": [],
- "candidates": [],
+ "candidates": [
+  {
+   "qid": "Q12065632",
+   "title": "Louie Pérez",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2027-01-01T04:21:00+00:00",
+   "headlines": [
+    "Louie Pérez, Co-Founder of Los Lobos, Dies at 73"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Louie Pérez, Co-Founder of Los Lobos, Dies at 73"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q12065632",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-31"
+  }
+ ],
  "outlets": {
   "headlines": 745,
   "feeds": 30,
   "owners": 21,
-  "matched": 82,
+  "matched": 73,
   "corroborated": 4
  },
  "emerging": [
@@ -673,5 +718,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 745 headlines from 30 feeds (21 owners), 82 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
+ "outlet_note": "outlets: 745 headlines from 30 feeds (21 owners), 73 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
 }
