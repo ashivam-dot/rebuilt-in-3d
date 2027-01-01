@@ -1,30 +1,30 @@
 {
- "at": "2027-01-01T22:31:39+00:00",
+ "at": "2027-01-01T22:59:58+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 528784,
+   "fame": 528284,
    "views": 53284,
-   "traffic": 500,
+   "traffic": 0,
    "news": 425000,
-   "news_at": "2027-01-01T21:17:09+00:00",
+   "news_at": "2027-01-01T22:32:50+00:00",
    "headlines": [
-    "Cuba relying on China to develop drones, US intel assessment claims",
     "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+    "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
     "The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
-    "Cuba marks revolution anniversary amid questions over US strikes",
-    "Cuba says drones targeted in US strikes were for 'defensive' use"
+    "Did Iran supply Cuba with drones? What we know about US claims",
+    "Cuba marks revolution anniversary amid questions over US strikes"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-31",
-    "google-trends-US:fll airport",
     "wikipedia-current-events-2026-12-31",
-    "google-news:Cuba relying on China to develop drones, US intel assessment claims",
     "google-news:Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+    "google-news:Trump says he expects Castros to leave Cuba at New Year's Eve bash",
     "google-news:The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
+    "outlet:Al Jazeera Media Network",
     "outlet:Deutsche Welle",
     "outlet:ABC (Australia)",
     "outlet:Disney (ABC News)",
@@ -32,7 +32,6 @@
     "outlet:BBC",
     "outlet:Paramount (CBS)",
     "outlet:SCMP Group",
-    "outlet:Al Jazeera Media Network",
     "outlet:NBCUniversal",
     "outlet:Bennett, Coleman & Co.",
     "outlet:Guardian Media Group",
@@ -42,6 +41,7 @@
     "outlet:Independent Digital News"
    ],
    "owners": [
+    "Al Jazeera Media Network",
     "Deutsche Welle",
     "ABC (Australia)",
     "Disney (ABC News)",
@@ -49,7 +49,6 @@
     "BBC",
     "Paramount (CBS)",
     "SCMP Group",
-    "Al Jazeera Media Network",
     "NBCUniversal",
     "Bennett, Coleman & Co.",
     "Guardian Media Group",
@@ -59,6 +58,16 @@
     "Independent Digital News"
    ],
    "reports": [
+    {
+     "title": "Did Iran supply Cuba with drones? What we know about US claims",
+     "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2027-01-01T22:32:50+00:00"
+    },
     {
      "title": "Cuba marks revolution anniversary amid questions over US strikes",
      "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
@@ -128,16 +137,6 @@
      "group": "national",
      "lang": "en",
      "at": "2027-01-01T18:11:32+00:00"
-    },
-    {
-     "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
-     "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-01T17:57:19+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -570,10 +569,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 729,
+  "headlines": 732,
   "feeds": 30,
   "owners": 21,
-  "matched": 68,
+  "matched": 72,
   "corroborated": 3
  },
  "emerging": [
@@ -699,5 +698,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 729 headlines from 30 feeds (21 owners), 68 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
+ "outlet_note": "outlets: 732 headlines from 30 feeds (21 owners), 72 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
 }
