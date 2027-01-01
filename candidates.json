@@ -1,56 +1,67 @@
 {
- "at": "2027-01-01T12:38:20+00:00",
+ "at": "2027-01-01T13:15:12+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 503384,
+   "fame": 628884,
    "views": 53284,
-   "traffic": 100,
-   "news": 400000,
-   "news_at": "2027-01-01T12:30:23+00:00",
+   "traffic": 600,
+   "news": 525000,
+   "news_at": "2027-01-01T13:03:19+00:00",
    "headlines": [
     "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
     "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
-    "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
-    "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
-    "China to keep up energy aid to Cuba in aftermath of US air strikes"
+    "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+    "Trump raises Castro family on Cuba",
+    "Iran denies sending weapons to Cuba: \"Absolutely a lie\""
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-31",
-    "google-trends-US:u.s. cuba news",
+    "google-trends-US:donald trump cuban",
+    "google-trends-GB:trump on castros leaving",
     "wikipedia-current-events-2026-12-31",
     "google-news:‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
     "google-news:Trump says he expects Castros to leave Cuba at New Year's Eve bash",
-    "google-news:Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
+    "google-news:From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+    "outlet:France Médias Monde",
     "outlet:Paramount (CBS)",
     "outlet:Fox Corporation",
     "outlet:SCMP Group",
     "outlet:BBC",
     "outlet:Al Jazeera Media Network",
     "outlet:Euronews",
-    "outlet:France Médias Monde",
     "outlet:Independent Digital News",
     "outlet:Guardian Media Group",
     "outlet:Disney (ABC News)",
     "outlet:NBCUniversal"
    ],
    "owners": [
+    "France Médias Monde",
     "Paramount (CBS)",
     "Fox Corporation",
     "SCMP Group",
     "BBC",
     "Al Jazeera Media Network",
     "Euronews",
-    "France Médias Monde",
     "Independent Digital News",
     "Guardian Media Group",
     "Disney (ABC News)",
     "NBCUniversal"
    ],
    "reports": [
+    {
+     "title": "Trump raises Castro family on Cuba",
+     "url": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2027-01-01T13:03:19+00:00"
+    },
     {
      "title": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
      "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/",
@@ -120,16 +131,6 @@
      "group": "international",
      "lang": "en",
      "at": "2027-01-01T09:03:58+00:00"
-    },
-    {
-     "title": "Raul Castro says Cuba can 'overcome' as Trump warns Castros will leave",
-     "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2027-01-01T08:45:27+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -149,12 +150,12 @@
    "views": 0,
    "traffic": 0,
    "news": 350000,
-   "news_at": "2027-01-01T12:20:23+00:00",
+   "news_at": "2027-01-01T13:04:50+00:00",
    "headlines": [
     "J&K avalanche LIVE updates: Army team finds another avalanche-hit village in Gurez, 13 bodies found",
     "Kashmir avalanche: More than 40 dead and dozens missing after avalanche buries Gurez village",
     "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 55",
-    "Another avalanche strikes J&K's Gurez; more casualties feared in the valley",
+    "Another village hit by avalanche in J&K's Gurez; at least 13 bodies recovered",
     "Gurez avalanche: Army teams, Air Force choppers join rescue efforts; 30 bodies recovered, 26 missing"
    ],
    "region": "india",
@@ -183,7 +184,7 @@
      "owner": "The Hindu Group",
      "group": "Indian national",
      "lang": "en",
-     "at": "2027-01-01T12:20:23+00:00"
+     "at": "2027-01-01T13:04:50+00:00"
     },
     {
      "title": "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 55",
@@ -196,7 +197,7 @@
      "at": "2027-01-01T11:58:26+00:00"
     },
     {
-     "title": "Another avalanche strikes J&K's Gurez; more casualties feared in the valley",
+     "title": "Another village hit by avalanche in J&K's Gurez; at least 13 bodies recovered",
      "url": "https://timesofindia.indiatimes.com/india/another-avalanche-strikes-jks-gurez-13-bodies-recovered-from-abdulahan-village/articleshow/137223709.cms",
      "outlet": "Times of India",
      "outlet_hi": "टाइम्स ऑफ़ इंडिया",
@@ -789,10 +790,10 @@
   }
  ],
  "outlets": {
-  "headlines": 733,
+  "headlines": 735,
   "feeds": 29,
   "owners": 21,
-  "matched": 57,
+  "matched": 59,
   "corroborated": 4
  },
  "emerging": [
@@ -1019,5 +1020,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 733 headlines from 29 feeds (21 owners), 57 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261231-kashmir-landslide, nw-20270101-indonesia-sulawesi-flood"
+ "outlet_note": "outlets: 735 headlines from 29 feeds (21 owners), 59 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261231-kashmir-landslide, nw-20270101-indonesia-sulawesi-flood"
 }
