@@ -1,6 +1,6 @@
 # What this channel's own numbers say
 
-Updated 2027-01-01T06:59:40+00:00. Scored Shorts (views at 24 h): 124. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
+Updated 2027-01-01T10:14:21+00:00. Scored Shorts (views at 24 h): 124. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
 
 Baseline: a typical Short has 381 views at 24 h.
 Retention: a typical Short is watched 55.5% through; a group's retention is blended into its lift at 0.5.
@@ -14,14 +14,15 @@ Retention: a typical Short is watched 55.5% through; a group's retention is blen
 
 | Short | published | kind | category | views now | views at 24 h |
 |---|---|---|---|---|---|
+| wk-Q12065632 | 2027-01-01T07:27 | death | death | 564 |  |
 | wk-Q1237699 | 2026-12-31T16:24 | death | death | 229 |  |
-| wk-Q58287 | 2026-12-30T14:51 | death | death | 933 | 912 |
+| wk-Q58287 | 2026-12-30T14:51 | death | death | 1019 | 912 |
 | wk-Q267861 | 2026-12-27T19:07 | death | death | 2983 | 2385 |
 | wk-Q142407801-2026w52 | 2026-12-27T03:22 | incident | protest | 1014 | 950 |
 | wk-Q114554113 | 2026-12-24T18:12 | death | death | 1194 | 1170 |
 | wk-Q43203 | 2026-12-23T02:40 | death | death | 4127 | 3700 |
 | wk-Q630738 | 2026-12-22T15:12 | death | death | 1327 | 1263 |
-| wk-Q571707 | 2026-12-21T20:30 | death | death | 2098 | 1598 |
+| wk-Q571707 | 2026-12-21T20:30 | death | death | 2099 | 1598 |
 | wk-Q312077 | 2026-12-21T11:18 | death | death | 3515 | 3173 |
 | wk-Q465632 | 2026-12-21T08:04 | death | death | 1349 | 1261 |
 | wk-Q1451226 | 2026-12-20T16:39 | death | death | 596 | 439 |
@@ -43,4 +44,3 @@ Retention: a typical Short is watched 55.5% through; a group's retention is blen
 | wk-Q6381184 | 2026-12-07T15:54 | death | death | 1008 | 914 |
 | wk-Q5145363 | 2026-12-06T03:53 | death | death | 1077 | 1061 |
 | wk-Q665856 | 2026-12-05T20:30 | death | death | 895 | 706 |
-| wk-Q324405 | 2026-12-03T20:30 | death | death | 942 | 524 |
