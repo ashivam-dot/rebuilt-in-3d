@@ -1,29 +1,31 @@
 {
- "at": "2027-01-01T12:14:31+00:00",
+ "at": "2027-01-01T12:38:20+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 503284,
+   "fame": 503384,
    "views": 53284,
-   "traffic": 0,
+   "traffic": 100,
    "news": 400000,
-   "news_at": "2027-01-01T11:30:10+00:00",
+   "news_at": "2027-01-01T12:30:23+00:00",
    "headlines": [
     "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
-    "Trump’s Warnings on Phase Two For Cuba: What He’s Said on Further Strikes",
+    "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
+    "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
     "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
-    "China to keep up energy aid to Cuba in aftermath of US air strikes",
-    "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country"
+    "China to keep up energy aid to Cuba in aftermath of US air strikes"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-31",
+    "google-trends-US:u.s. cuba news",
     "wikipedia-current-events-2026-12-31",
     "google-news:‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
-    "google-news:Trump’s Warnings on Phase Two For Cuba: What He’s Said on Further Strikes",
-    "google-news:Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
+    "google-news:Trump says he expects Castros to leave Cuba at New Year's Eve bash",
+    "google-news:Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
+    "outlet:Paramount (CBS)",
     "outlet:Fox Corporation",
     "outlet:SCMP Group",
     "outlet:BBC",
@@ -31,11 +33,12 @@
     "outlet:Euronews",
     "outlet:France Médias Monde",
     "outlet:Independent Digital News",
-    "outlet:Paramount (CBS)",
     "outlet:Guardian Media Group",
-    "outlet:Disney (ABC News)"
+    "outlet:Disney (ABC News)",
+    "outlet:NBCUniversal"
    ],
    "owners": [
+    "Paramount (CBS)",
     "Fox Corporation",
     "SCMP Group",
     "BBC",
@@ -43,11 +46,21 @@
     "Euronews",
     "France Médias Monde",
     "Independent Digital News",
-    "Paramount (CBS)",
     "Guardian Media Group",
-    "Disney (ABC News)"
+    "Disney (ABC News)",
+    "NBCUniversal"
    ],
    "reports": [
+    {
+     "title": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
+     "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-01T12:30:23+00:00"
+    },
     {
      "title": "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
      "url": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
@@ -117,16 +130,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2027-01-01T08:45:27+00:00"
-    },
-    {
-     "title": "From Havana: Cuba on edge amid fears of another US attack",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-01T08:12:45+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -142,35 +145,58 @@
   {
    "qid": "Q143432501",
    "title": "2026 Gurez avalanche",
-   "fame": 250000,
+   "fame": 400000,
    "views": 0,
    "traffic": 0,
-   "news": 200000,
-   "news_at": "2027-01-01T11:52:20+00:00",
+   "news": 350000,
+   "news_at": "2027-01-01T12:20:23+00:00",
    "headlines": [
+    "J&K avalanche LIVE updates: Army team finds another avalanche-hit village in Gurez, 13 bodies found",
     "Kashmir avalanche: More than 40 dead and dozens missing after avalanche buries Gurez village",
-    "Another avalanche strikes J&K's Gurez, 13 bodies recovered from Abdulahan village",
-    "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 42",
+    "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 55",
+    "Another avalanche strikes J&K's Gurez; more casualties feared in the valley",
     "Gurez avalanche: Army teams, Air Force choppers join rescue efforts; 30 bodies recovered, 26 missing"
    ],
    "region": "india",
    "via": [
     "wikipedia-current-events-2026-12-31",
+    "google-news:J&K avalanche LIVE updates: Army team finds another avalanche-hit village in Gurez, 13 bodies found",
     "google-news:Kashmir avalanche: More than 40 dead and dozens missing after avalanche buries Gurez village",
-    "google-news:Another avalanche strikes J&K's Gurez, 13 bodies recovered from Abdulahan village",
-    "google-news:Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 42",
-    "outlet:Bennett, Coleman & Co.",
+    "google-news:Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 55",
+    "outlet:The Hindu Group",
     "outlet:NDTV",
+    "outlet:Bennett, Coleman & Co.",
     "outlet:HT Media"
    ],
    "owners": [
-    "Bennett, Coleman & Co.",
+    "The Hindu Group",
     "NDTV",
+    "Bennett, Coleman & Co.",
     "HT Media"
    ],
    "reports": [
     {
-     "title": "Another avalanche strikes J&K's Gurez, 13 bodies recovered from Abdulahan village",
+     "title": "J&K avalanche LIVE updates: Army team finds another avalanche-hit village in Gurez, 13 bodies found",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-01T12:20:23+00:00"
+    },
+    {
+     "title": "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 55",
+     "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-01T11:58:26+00:00"
+    },
+    {
+     "title": "Another avalanche strikes J&K's Gurez; more casualties feared in the valley",
      "url": "https://timesofindia.indiatimes.com/india/another-avalanche-strikes-jks-gurez-13-bodies-recovered-from-abdulahan-village/articleshow/137223709.cms",
      "outlet": "Times of India",
      "outlet_hi": "टाइम्स ऑफ़ इंडिया",
@@ -200,16 +226,6 @@
      "at": "2027-01-01T10:00:00+00:00"
     },
     {
-     "title": "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 42",
-     "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-01T09:30:31+00:00"
-    },
-    {
      "title": "Gurez avalanche: Army teams, Air Force choppers join rescue efforts; 30 bodies recovered, 26 missing",
      "url": "https://www.hindustantimes.com/india-news/gurez-avalanche-army-teams-air-force-choppers-join-rescue-efforts-30-bodies-recovered-26-missing-101798781746552.html",
      "outlet": "Hindustan Times",
@@ -230,7 +246,7 @@
      "at": "2027-01-01T04:13:41+00:00"
     },
     {
-     "title": "Gurez avalanche LIVE updates: Search halted amid bad weather; 42 bodies recovered, 2 rescued alive",
+     "title": "Gurez avalanche LIVE updates: Search halted amid bad weather; Army locates another avalanche-hit village",
      "url": "https://www.hindustantimes.com/india-news/jammu-and-kashmir-gurez-avalanche-live-j-k-weather-today-avalanche-death-toll-army-rescue-operation-latest-updates-101798773949733.html",
      "outlet": "Hindustan Times",
      "outlet_hi": "हिंदुस्तान टाइम्स",
@@ -238,16 +254,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2027-01-01T04:09:35+00:00"
-    },
-    {
-     "title": "Gurez tragedy brings back memories of past avalanches that wreaked havoc in Himalayas",
-     "url": "https://www.hindustantimes.com/india-news/gurez-tragedy-brings-back-memories-of-past-avalanches-that-wreaked-havoc-in-himalayas-101798725450692.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-31T15:24:33+00:00"
     }
    ],
    "id": "wk-Q143432501",
@@ -783,7 +789,7 @@
   }
  ],
  "outlets": {
-  "headlines": 736,
+  "headlines": 733,
   "feeds": 29,
   "owners": 21,
   "matched": 57,
@@ -1013,5 +1019,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 736 headlines from 29 feeds (21 owners), 57 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261231-kashmir-landslide, nw-20270101-indonesia-sulawesi-flood"
+ "outlet_note": "outlets: 733 headlines from 29 feeds (21 owners), 57 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261231-kashmir-landslide, nw-20270101-indonesia-sulawesi-flood"
 }
