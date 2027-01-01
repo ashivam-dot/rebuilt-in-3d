@@ -1,18 +1,18 @@
 {
- "at": "2027-01-01T22:59:58+00:00",
+ "at": "2027-01-01T23:43:15+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 528284,
+   "fame": 628484,
    "views": 53284,
-   "traffic": 0,
-   "news": 425000,
+   "traffic": 200,
+   "news": 525000,
    "news_at": "2027-01-01T22:32:50+00:00",
    "headlines": [
-    "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-    "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
+    "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+    "DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
     "The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
     "Did Iran supply Cuba with drones? What we know about US claims",
     "Cuba marks revolution anniversary amid questions over US strikes"
@@ -20,9 +20,10 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-31",
+    "google-trends-US:jennifer griffin",
     "wikipedia-current-events-2026-12-31",
-    "google-news:Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-    "google-news:Trump says he expects Castros to leave Cuba at New Year's Eve bash",
+    "google-news:US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+    "google-news:DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
     "google-news:The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
     "outlet:Al Jazeera Media Network",
     "outlet:Deutsche Welle",
@@ -270,43 +271,6 @@
    "has_coords": true
   },
   {
-   "qid": "Q43203",
-   "title": "Clint Eastwood",
-   "fame": 112156,
-   "views": 87156,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2027-01-01T18:54:18+00:00",
-   "headlines": [
-    "Clint Eastwood's ex-wife post first and last photos with the actor in moving Instagram tribute after his death"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-31",
-    "google-news:Clint Eastwood's ex-wife post first and last photos with the actor in moving Instagram tribute after his death",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "Clint Eastwood's ex-wife post first and last photos with the actor in moving Instagram tribute after his death",
-     "url": "https://www.foxnews.com/entertainment/clint-eastwood-ex-wife-post-first-last-photos-actor-moving-instagram-tribute-after-death",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-01T18:54:18+00:00"
-    }
-   ],
-   "id": "wk-Q43203",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-22"
-  },
-  {
    "id": "nw-20261231-kashmir-landslide",
    "qid": null,
    "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
@@ -426,6 +390,26 @@
    ],
    "emerging": true,
    "article": null
+  },
+  {
+   "qid": "Q43203",
+   "title": "Clint Eastwood",
+   "fame": 87156,
+   "views": 87156,
+   "traffic": 0,
+   "news": 0,
+   "news_at": null,
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-top-2026-12-31"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q43203",
+   "kind": "death",
+   "category": "death",
+   "date": "2026-12-22"
   },
   {
    "qid": "Q124528484",
@@ -572,7 +556,7 @@
   "headlines": 732,
   "feeds": 30,
   "owners": 21,
-  "matched": 72,
+  "matched": 80,
   "corroborated": 3
  },
  "emerging": [
@@ -698,5 +682,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 732 headlines from 30 feeds (21 owners), 72 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
+ "outlet_note": "outlets: 732 headlines from 30 feeds (21 owners), 80 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
 }
