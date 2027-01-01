@@ -1,29 +1,30 @@
 {
- "at": "2027-01-01T20:14:34+00:00",
+ "at": "2027-01-01T20:32:16+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 753284,
+   "fame": 628284,
    "views": 53284,
    "traffic": 0,
-   "news": 650000,
-   "news_at": "2027-01-01T18:49:16+00:00",
+   "news": 525000,
+   "news_at": "2027-01-01T20:21:27+00:00",
    "headlines": [
-    "Cuba relying on China to develop drones, US intel assessment claims",
     "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
     "Taiwan is not Cuba | Taiwan News | Dec. 31, 2026 17:49",
     "The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
+    "US intel officials say Cuba is 'moving forward rapidly' with drone capabilities",
     "Marco Rubio wanted to take Cuba long before Trump became president"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-31",
     "wikipedia-current-events-2026-12-31",
-    "google-news:Cuba relying on China to develop drones, US intel assessment claims",
     "google-news:Read what intelligence agencies told Congress about Cuba after U.S. strikes",
     "google-news:Taiwan is not Cuba | Taiwan News | Dec. 31, 2026 17:49",
+    "google-news:The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
+    "outlet:Disney (ABC News)",
     "outlet:ABC (Australia)",
     "outlet:NDTV",
     "outlet:BBC",
@@ -36,10 +37,10 @@
     "outlet:Guardian Media Group",
     "outlet:Fox Corporation",
     "outlet:France Médias Monde",
-    "outlet:Euronews",
-    "outlet:Disney (ABC News)"
+    "outlet:Euronews"
    ],
    "owners": [
+    "Disney (ABC News)",
     "ABC (Australia)",
     "NDTV",
     "BBC",
@@ -52,10 +53,19 @@
     "Guardian Media Group",
     "Fox Corporation",
     "France Médias Monde",
-    "Euronews",
-    "Disney (ABC News)"
+    "Euronews"
    ],
    "reports": [
+    {
+     "title": "US intel officials say Cuba is 'moving forward rapidly' with drone capabilities",
+     "url": "https://abcnews.com/Politics/us-intelligence-officials-cuba-moving-forward-rapidly-drone/story?id=139300504",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-01T20:21:27+00:00"
+    },
     {
      "title": "Marco Rubio wanted to take Cuba long before Trump became president",
      "url": "https://www.abc.net.au/news/2027-01-02/rubio-career-aspiration-of-regime-change/107548574",
@@ -125,16 +135,6 @@
      "group": "national",
      "lang": "en",
      "at": "2027-01-01T17:47:27+00:00"
-    },
-    {
-     "title": "Cuba relying on China to develop drones, US intel assessment claims",
-     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-01T17:42:13+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -150,14 +150,12 @@
   {
    "qid": "Q143432501",
    "title": "2026 Gurez avalanche",
-   "fame": 375000,
+   "fame": 125000,
    "views": 0,
    "traffic": 0,
-   "news": 325000,
-   "news_at": "2027-01-01T17:37:50+00:00",
+   "news": 75000,
+   "news_at": "2027-01-01T17:30:41+00:00",
    "headlines": [
-    "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
-    "Gurez avalanche: Kashmir villagers say it was days before help arrived",
     "No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
     "72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops",
     "'Our house shook like world was falling apart': Gurez survivor recalls avalanche horror"
@@ -165,9 +163,9 @@
    "region": "india",
    "via": [
     "wikipedia-current-events-2026-12-31",
-    "google-news:Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
-    "google-news:Gurez avalanche: Kashmir villagers say it was days before help arrived",
     "google-news:No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
+    "google-news:72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops",
+    "google-news:'Our house shook like world was falling apart': Gurez survivor recalls avalanche horror",
     "outlet:The Hindu Group",
     "outlet:HT Media",
     "outlet:Bennett, Coleman & Co."
@@ -570,10 +568,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 735,
+  "headlines": 736,
   "feeds": 30,
   "owners": 21,
-  "matched": 53,
+  "matched": 55,
   "corroborated": 3
  },
  "emerging": [
@@ -699,5 +697,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 735 headlines from 30 feeds (21 owners), 53 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
+ "outlet_note": "outlets: 736 headlines from 30 feeds (21 owners), 55 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
 }
