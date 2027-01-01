@@ -1,9 +1,10 @@
 {
- "at": "2027-01-01T01:58:08+00:00",
+ "at": "2027-01-01T02:29:00+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 89 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 90 units today",
   "watch: 0 candidates (0 quakes, 9 trending), 0 hazard alerts",
-  "outlets: 756 headlines from 30 feeds (21 owners), 74 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
+  "outlets: 752 headlines from 30 feeds (21 owners), 78 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7fc1f33f8dd\"]"
  ]
 }
