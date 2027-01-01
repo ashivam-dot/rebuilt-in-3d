@@ -1,11 +1,10 @@
 {
- "at": "2027-01-01T14:45:53+00:00",
+ "at": "2027-01-01T15:13:35+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 14 units today",
-  "watch: 1 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 743 headlines from 30 feeds (21 owners), 64 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261231-kashmir-landslide, nw-20270101-indonesia-sulawesi-flood",
-  "skip wk-Q61338688: gate: Wikidata lacks an exact birth or death date",
-  "nothing eligible to publish"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 15 units today",
+  "watch: 0 candidates (0 quakes, 11 trending), 0 hazard alerts",
+  "outlets: 742 headlines from 30 feeds (21 owners), 58 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261231-kashmir-landslide, nw-20270101-indonesia-sulawesi-flood",
+  "trend radar errors: [\"gdacs: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f9fdd1fc86\"]"
  ]
 }
