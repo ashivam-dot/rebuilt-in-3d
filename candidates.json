@@ -1,29 +1,28 @@
 {
- "at": "2027-01-02T16:17:22+00:00",
+ "at": "2027-01-02T16:48:38+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 566087,
+   "fame": 565887,
    "views": 40887,
-   "traffic": 200,
+   "traffic": 0,
    "news": 525000,
    "news_at": "2027-01-02T16:00:18+00:00",
    "headlines": [
-    "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
     "With strikes on Cuba and Iran Trump looks past risks to his legacy",
     "The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
+    "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
     "Missing in Cuba, isolated in Russia, trapped in Iran: The Americans still held in hostile prisons",
     "Fury over Cuba attack, G20 rejection, China currency swap: 7 Latin America relations reads"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2027-01-01",
-    "google-trends-IN:marco rubio",
-    "google-news:Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
     "google-news:With strikes on Cuba and Iran Trump looks past risks to his legacy",
     "google-news:The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
+    "google-news:From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
     "outlet:Fox Corporation",
     "outlet:SCMP Group",
     "outlet:Euronews",
@@ -138,13 +137,51 @@
    "has_coords": true
   },
   {
+   "qid": "Q635059",
+   "title": "Saeed Jalili",
+   "fame": 150000,
+   "views": 0,
+   "traffic": 0,
+   "news": 150000,
+   "news_at": "2027-01-02T12:50:59+00:00",
+   "headlines": [
+    "Saeed Jalili: The death of the ‘living martyr’",
+    "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Saeed Jalili: The death of the ‘living martyr’",
+    "google-news:Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+    "outlet:Fox Corporation"
+   ],
+   "owners": [
+    "Fox Corporation"
+   ],
+   "reports": [
+    {
+     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+     "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-02T04:16:13+00:00"
+    }
+   ],
+   "id": "wk-Q635059",
+   "kind": "death",
+   "category": "death",
+   "date": "2027-01-02"
+  },
+  {
    "qid": "Q143559629",
    "title": "2027 Israeli–United States strikes on Iran",
    "fame": 100000,
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T16:17:22.033841+00:00",
+   "news_at": "2027-01-02T16:48:38.675120+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -161,34 +198,29 @@
    "has_coords": false
   },
   {
-   "id": "nw-20270101-california-flood",
+   "id": "nw-20270102-california-flood",
    "qid": null,
    "title": "California storm washes away roads and floods homes as river levees fail",
    "name": "California",
    "kind": "incident",
    "category": "flood",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "news_at": "2027-01-02T15:53:22+00:00",
    "owners": [
-    "Guardian Media Group",
     "Bennett, Coleman & Co.",
-    "Paramount (CBS)"
+    "Paramount (CBS)",
+    "Guardian Media Group"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl",
-    "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
     "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides",
     "Storm batters California with flash floods, tornadoes and a blizzard",
     "California storm washes away roads and floods homes as river levees fail"
    ],
-   "places": [
-    "Rose",
-    "Bowl"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -210,16 +242,6 @@
      "at": "2027-01-02T15:53:22+00:00"
     },
     {
-     "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
-     "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-01T19:07:23+00:00"
-    },
-    {
      "title": "Storm batters California with flash floods, tornadoes and a blizzard",
      "url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
      "outlet": "CBS News",
@@ -228,16 +250,6 @@
      "group": "national",
      "lang": "en",
      "at": "2027-01-02T15:10:04+00:00"
-    },
-    {
-     "title": "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl",
-     "url": "https://www.nbcnews.com/weather/storms/new-year-starts-california-drenching-rains-blizzard-conditions-mountai-rcna617347",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-01T14:09:20+00:00"
     },
     {
      "title": "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides",
@@ -251,9 +263,9 @@
     }
    ],
    "via": [
-    "outlet:Guardian Media Group",
     "outlet:Bennett, Coleman & Co.",
-    "outlet:Paramount (CBS)"
+    "outlet:Paramount (CBS)",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
@@ -297,42 +309,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-31"
-  },
-  {
-   "qid": "Q635059",
-   "title": "Saeed Jalili",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2027-01-02T04:16:13+00:00",
-   "headlines": [
-    "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-     "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-02T04:16:13+00:00"
-    }
-   ],
-   "id": "wk-Q635059",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-02"
   },
   {
    "qid": "Q971994",
@@ -448,44 +424,31 @@
   }
  ],
  "hazards": [],
- "candidates": [],
- "outlets": {
-  "headlines": 682,
-  "feeds": 30,
-  "owners": 21,
-  "matched": 64,
-  "corroborated": 2
- },
- "emerging": [
+ "candidates": [
   {
-   "id": "nw-20270101-california-flood",
+   "id": "nw-20270102-california-flood",
    "qid": null,
    "title": "California storm washes away roads and floods homes as river levees fail",
    "name": "California",
    "kind": "incident",
    "category": "flood",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "news_at": "2027-01-02T15:53:22+00:00",
    "owners": [
-    "Guardian Media Group",
     "Bennett, Coleman & Co.",
-    "Paramount (CBS)"
+    "Paramount (CBS)",
+    "Guardian Media Group"
    ],
    "fame": 75000,
    "news": 75000,
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl",
-    "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
     "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides",
     "Storm batters California with flash floods, tornadoes and a blizzard",
     "California storm washes away roads and floods homes as river levees fail"
    ],
-   "places": [
-    "Rose",
-    "Bowl"
-   ],
+   "places": [],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
@@ -507,16 +470,6 @@
      "at": "2027-01-02T15:53:22+00:00"
     },
     {
-     "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
-     "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-01T19:07:23+00:00"
-    },
-    {
      "title": "Storm batters California with flash floods, tornadoes and a blizzard",
      "url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
      "outlet": "CBS News",
@@ -525,16 +478,6 @@
      "group": "national",
      "lang": "en",
      "at": "2027-01-02T15:10:04+00:00"
-    },
-    {
-     "title": "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl",
-     "url": "https://www.nbcnews.com/weather/storms/new-year-starts-california-drenching-rains-blizzard-conditions-mountai-rcna617347",
-     "outlet": "NBC News",
-     "outlet_hi": "एनबीसी न्यूज़",
-     "owner": "NBCUniversal",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-01T14:09:20+00:00"
     },
     {
      "title": "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides",
@@ -548,13 +491,168 @@
     }
    ],
    "via": [
-    "outlet:Guardian Media Group",
     "outlet:Bennett, Coleman & Co.",
-    "outlet:Paramount (CBS)"
+    "outlet:Paramount (CBS)",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "id": "nw-20270102-california-flood",
+   "qid": null,
+   "title": "California storm washes away roads and floods homes as river levees fail",
+   "name": "California",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2027-01-02",
+   "news_at": "2027-01-02T15:53:22+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "Paramount (CBS)",
+    "Guardian Media Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides",
+    "Storm batters California with flash floods, tornadoes and a blizzard",
+    "California storm washes away roads and floods homes as river levees fail"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "California storm washes away roads and floods homes as river levees fail",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2027-01-02T15:53:22+00:00"
+    },
+    {
+     "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+     "url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-02T15:10:04+00:00"
+    },
+    {
+     "title": "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides",
+     "url": "https://timesofindia.indiatimes.com/world/us/california-highway-collapses-into-ravine-as-powerful-winter-storm-brings-flash-floods-mudslides/articleshow/137249889.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-02T13:42:48+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Paramount (CBS)",
+    "outlet:Guardian Media Group"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 682 headlines from 30 feeds (21 owners), 64 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-california-flood"
+ "outlets": {
+  "headlines": 685,
+  "feeds": 30,
+  "owners": 21,
+  "matched": 68,
+  "corroborated": 2
+ },
+ "emerging": [
+  {
+   "id": "nw-20270102-california-flood",
+   "qid": null,
+   "title": "California storm washes away roads and floods homes as river levees fail",
+   "name": "California",
+   "kind": "incident",
+   "category": "flood",
+   "date": "2027-01-02",
+   "news_at": "2027-01-02T15:53:22+00:00",
+   "owners": [
+    "Bennett, Coleman & Co.",
+    "Paramount (CBS)",
+    "Guardian Media Group"
+   ],
+   "fame": 75000,
+   "news": 75000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides",
+    "Storm batters California with flash floods, tornadoes and a blizzard",
+    "California storm washes away roads and floods homes as river levees fail"
+   ],
+   "places": [],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "world"
+   ],
+   "region": "world",
+   "india_link": false,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "California storm washes away roads and floods homes as river levees fail",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2027-01-02T15:53:22+00:00"
+    },
+    {
+     "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+     "url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-02T15:10:04+00:00"
+    },
+    {
+     "title": "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides",
+     "url": "https://timesofindia.indiatimes.com/world/us/california-highway-collapses-into-ravine-as-powerful-winter-storm-brings-flash-floods-mudslides/articleshow/137249889.cms",
+     "outlet": "Times of India",
+     "outlet_hi": "टाइम्स ऑफ़ इंडिया",
+     "owner": "Bennett, Coleman & Co.",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-02T13:42:48+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Paramount (CBS)",
+    "outlet:Guardian Media Group"
+   ],
+   "emerging": true,
+   "article": null
+  }
+ ],
+ "outlet_note": "outlets: 685 headlines from 30 feeds (21 owners), 68 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20270102-california-flood"
 }
