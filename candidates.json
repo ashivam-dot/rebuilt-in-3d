@@ -1,13 +1,13 @@
 {
- "at": "2027-01-02T15:19:04+00:00",
+ "at": "2027-01-02T15:57:54+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 566587,
+   "fame": 575887,
    "views": 40887,
-   "traffic": 700,
+   "traffic": 10000,
    "news": 525000,
    "news_at": "2027-01-02T14:00:12+00:00",
    "headlines": [
@@ -20,8 +20,7 @@
    "region": "world",
    "via": [
     "wikipedia-top-2027-01-01",
-    "google-trends-US:dan caine",
-    "google-trends-GB:rubio",
+    "google-trends-US:mike waltz",
     "google-news:Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
     "google-news:With strikes on Cuba and Iran Trump looks past risks to his legacy",
     "google-news:The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
@@ -145,7 +144,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T15:19:04.758022+00:00",
+   "news_at": "2027-01-02T15:57:54.550689+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -289,6 +288,78 @@
    "date": "2026-12-31"
   },
   {
+   "qid": "Q635059",
+   "title": "Saeed Jalili",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2027-01-02T04:16:13+00:00",
+   "headlines": [
+    "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+    "outlet:Fox Corporation"
+   ],
+   "owners": [
+    "Fox Corporation"
+   ],
+   "reports": [
+    {
+     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+     "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-02T04:16:13+00:00"
+    }
+   ],
+   "id": "wk-Q635059",
+   "kind": "death",
+   "category": "death",
+   "date": "2027-01-02"
+  },
+  {
+   "qid": "Q971994",
+   "title": "Stewart Brand",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2027-01-02T03:31:17+00:00",
+   "headlines": [
+    "Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies",
+    "outlet:Los Angeles Times"
+   ],
+   "owners": [
+    "Los Angeles Times"
+   ],
+   "reports": [
+    {
+     "title": "Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies",
+     "url": "https://www.latimes.com/california/story/2027-01-01/stewart-brand-noted-futurist-who-published-whole-earth-catalog-dies",
+     "outlet": "Los Angeles Times",
+     "outlet_hi": "लॉस एंजेलिस टाइम्स",
+     "owner": "Los Angeles Times",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-02T03:31:17+00:00"
+    }
+   ],
+   "id": "wk-Q971994",
+   "kind": "death",
+   "category": "death",
+   "date": "2027-01-01"
+  },
+  {
    "qid": "Q7614024",
    "title": "Steve Stacey (footballer)",
    "fame": 25000,
@@ -368,10 +439,10 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 679,
+  "headlines": 678,
   "feeds": 30,
   "owners": 21,
-  "matched": 45,
+  "matched": 65,
   "corroborated": 2
  },
  "emerging": [
@@ -463,5 +534,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 679 headlines from 30 feeds (21 owners), 45 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-california-flood"
+ "outlet_note": "outlets: 678 headlines from 30 feeds (21 owners), 65 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-california-flood"
 }
