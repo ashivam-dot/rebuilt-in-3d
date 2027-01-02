@@ -1,12 +1,17 @@
 {
- "at": "2027-01-02T03:47:31+00:00",
+ "at": "2027-01-02T04:17:23+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 41 units today",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 42 units today",
   "watch: 2 candidates (0 quakes, 11 trending), 0 hazard alerts",
-  "outlets: 699 headlines from 30 feeds (21 owners), 96 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide",
-  "skip wk-Q971994: gate: no draft passed the fact checks: line 4 (He co-founded the Long Now Foundation to help humanity resha): partly: The source confirms he founded the Long Now Foundation, but it does not state that the specific purpose of that foundation was 'to help humanity reshape the world'; that specific phrasing/goal is attributed to his surmise | second look: The source sentences do not state that the purpose of the Long Now Foundation is to ",
-  "wait wk-Q143559629: gate: the article is under 6 hours old; facts may still move (ready in 0.7 h)",
-  "nothing eligible to publish"
- ]
+  "outlets: 701 headlines from 30 feeds (21 owners), 90 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide",
+  "published wk-Q971994: https://www.youtube.com/shorts/4QJr_0dH4AY"
+ ],
+ "published": {
+  "video_id": "4QJr_0dH4AY",
+  "url": "https://www.youtube.com/shorts/4QJr_0dH4AY",
+  "title": "Stewart Brand, Whole Earth Catalog Co-Founder, Dies at 88",
+  "privacy": "public",
+  "synthetic_declared": true
+ }
 }
