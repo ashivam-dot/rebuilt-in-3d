@@ -1,13 +1,13 @@
 {
- "at": "2027-01-02T14:47:20+00:00",
+ "at": "2027-01-02T15:19:04+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 565887,
+   "fame": 566587,
    "views": 40887,
-   "traffic": 0,
+   "traffic": 700,
    "news": 525000,
    "news_at": "2027-01-02T14:00:12+00:00",
    "headlines": [
@@ -20,6 +20,8 @@
    "region": "world",
    "via": [
     "wikipedia-top-2027-01-01",
+    "google-trends-US:dan caine",
+    "google-trends-GB:rubio",
     "google-news:Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
     "google-news:With strikes on Cuba and Iran Trump looks past risks to his legacy",
     "google-news:The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
@@ -137,6 +139,29 @@
    "has_coords": true
   },
   {
+   "qid": "Q143559629",
+   "title": "2027 Israeli–United States strikes on Iran",
+   "fame": 100000,
+   "views": 0,
+   "traffic": 0,
+   "news": 0,
+   "news_at": "2027-01-02T15:19:04.758022+00:00",
+   "headlines": [],
+   "region": "world",
+   "via": [
+    "wikipedia-current-events-2027-01-01",
+    "wikipedia-current-events-2027-01-02"
+   ],
+   "owners": [],
+   "reports": [],
+   "id": "wk-Q143559629",
+   "kind": "incident",
+   "category": "conflict",
+   "date": "2027-01-01",
+   "coords": null,
+   "has_coords": false
+  },
+  {
    "id": "nw-20270101-california-flood",
    "qid": null,
    "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
@@ -144,11 +169,11 @@
    "kind": "incident",
    "category": "flood",
    "date": "2027-01-01",
-   "news_at": "2027-01-02T13:42:48+00:00",
+   "news_at": "2027-01-02T15:10:04+00:00",
    "owners": [
     "Guardian Media Group",
-    "Paramount (CBS)",
-    "Bennett, Coleman & Co."
+    "Bennett, Coleman & Co.",
+    "Paramount (CBS)"
    ],
    "fame": 75000,
    "news": 75000,
@@ -157,8 +182,8 @@
    "headlines": [
     "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl",
     "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
-    "Storm batters California with flash floods, tornadoes and a blizzard",
-    "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides"
+    "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides",
+    "Storm batters California with flash floods, tornadoes and a blizzard"
    ],
    "places": [
     "Rose",
@@ -192,7 +217,7 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2027-01-02T10:51:47+00:00"
+     "at": "2027-01-02T15:10:04+00:00"
     },
     {
      "title": "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl",
@@ -217,62 +242,11 @@
    ],
    "via": [
     "outlet:Guardian Media Group",
-    "outlet:Paramount (CBS)",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
-  },
-  {
-   "qid": "Q2919350",
-   "title": "Mojtaba Khamenei",
-   "fame": 68342,
-   "views": 18342,
-   "traffic": 0,
-   "news": 50000,
-   "news_at": "2027-01-02T13:04:18+00:00",
-   "headlines": [
-    "Mojtaba Khamenei: Iran’s supreme leader targeted by Trump after vanishing for a year",
-    "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2027-01-01",
-    "google-news:Mojtaba Khamenei: Iran’s supreme leader targeted by Trump after vanishing for a year",
-    "google-news:Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
-    "outlet:Independent Digital News",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "Independent Digital News",
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "Mojtaba Khamenei: Iran’s supreme leader targeted by Trump after vanishing for a year",
-     "url": "https://www.independent.co.uk/news/world/middle-east/iran-mojtaba-khamenei-supreme-leader-ayatollah-b3111265.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-02T13:04:18+00:00"
-    },
-    {
-     "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
-     "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-02T01:11:40+00:00"
-    }
-   ],
-   "id": "wk-Q2919350",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-02"
   },
   {
    "qid": "Q107445349",
@@ -313,78 +287,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-31"
-  },
-  {
-   "qid": "Q635059",
-   "title": "Saeed Jalili",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2027-01-02T04:16:13+00:00",
-   "headlines": [
-    "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-     "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-02T04:16:13+00:00"
-    }
-   ],
-   "id": "wk-Q635059",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-02"
-  },
-  {
-   "qid": "Q971994",
-   "title": "Stewart Brand",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2027-01-02T03:31:17+00:00",
-   "headlines": [
-    "Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies",
-    "outlet:Los Angeles Times"
-   ],
-   "owners": [
-    "Los Angeles Times"
-   ],
-   "reports": [
-    {
-     "title": "Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies",
-     "url": "https://www.latimes.com/california/story/2027-01-01/stewart-brand-noted-futurist-who-published-whole-earth-catalog-dies",
-     "outlet": "Los Angeles Times",
-     "outlet_hi": "लॉस एंजेलिस टाइम्स",
-     "owner": "Los Angeles Times",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-02T03:31:17+00:00"
-    }
-   ],
-   "id": "wk-Q971994",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-01"
   },
   {
    "qid": "Q7614024",
@@ -464,101 +366,13 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q2919350",
-   "title": "Mojtaba Khamenei",
-   "fame": 68342,
-   "views": 18342,
-   "traffic": 0,
-   "news": 50000,
-   "news_at": "2027-01-02T13:04:18+00:00",
-   "headlines": [
-    "Mojtaba Khamenei: Iran’s supreme leader targeted by Trump after vanishing for a year",
-    "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials"
-   ],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2027-01-01",
-    "google-news:Mojtaba Khamenei: Iran’s supreme leader targeted by Trump after vanishing for a year",
-    "google-news:Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
-    "outlet:Independent Digital News",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "Independent Digital News",
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "Mojtaba Khamenei: Iran’s supreme leader targeted by Trump after vanishing for a year",
-     "url": "https://www.independent.co.uk/news/world/middle-east/iran-mojtaba-khamenei-supreme-leader-ayatollah-b3111265.html",
-     "outlet": "The Independent",
-     "outlet_hi": "द इंडिपेंडेंट",
-     "owner": "Independent Digital News",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-02T13:04:18+00:00"
-    },
-    {
-     "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
-     "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-02T01:11:40+00:00"
-    }
-   ],
-   "id": "wk-Q2919350",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-02"
-  },
-  {
-   "qid": "Q635059",
-   "title": "Saeed Jalili",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2027-01-02T04:16:13+00:00",
-   "headlines": [
-    "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-     "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-02T04:16:13+00:00"
-    }
-   ],
-   "id": "wk-Q635059",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-02"
-  }
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 676,
+  "headlines": 679,
   "feeds": 30,
   "owners": 21,
-  "matched": 56,
-  "corroborated": 3
+  "matched": 45,
+  "corroborated": 2
  },
  "emerging": [
   {
@@ -569,11 +383,11 @@
    "kind": "incident",
    "category": "flood",
    "date": "2027-01-01",
-   "news_at": "2027-01-02T13:42:48+00:00",
+   "news_at": "2027-01-02T15:10:04+00:00",
    "owners": [
     "Guardian Media Group",
-    "Paramount (CBS)",
-    "Bennett, Coleman & Co."
+    "Bennett, Coleman & Co.",
+    "Paramount (CBS)"
    ],
    "fame": 75000,
    "news": 75000,
@@ -582,8 +396,8 @@
    "headlines": [
     "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl",
     "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
-    "Storm batters California with flash floods, tornadoes and a blizzard",
-    "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides"
+    "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides",
+    "Storm batters California with flash floods, tornadoes and a blizzard"
    ],
    "places": [
     "Rose",
@@ -617,7 +431,7 @@
      "owner": "Paramount (CBS)",
      "group": "national",
      "lang": "en",
-     "at": "2027-01-02T10:51:47+00:00"
+     "at": "2027-01-02T15:10:04+00:00"
     },
     {
      "title": "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl",
@@ -642,12 +456,12 @@
    ],
    "via": [
     "outlet:Guardian Media Group",
-    "outlet:Paramount (CBS)",
-    "outlet:Bennett, Coleman & Co."
+    "outlet:Bennett, Coleman & Co.",
+    "outlet:Paramount (CBS)"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 676 headlines from 30 feeds (21 owners), 56 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-california-flood"
+ "outlet_note": "outlets: 679 headlines from 30 feeds (21 owners), 45 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-california-flood"
 }

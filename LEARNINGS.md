@@ -1,24 +1,24 @@
 # What this channel's own numbers say
 
-Updated 2027-01-02T12:18:50+00:00. Scored Shorts (views at 24 h): 126. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
+Updated 2027-01-02T15:19:02+00:00. Scored Shorts (views at 24 h): 126. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
 
 Baseline: a typical Short has 383 views at 24 h.
-Retention: a typical Short is watched 55.5% through; a group's retention is blended into its lift at 0.5.
-- category:cyclone: x1.274 ranking lift (4 Shorts, typical 508 views; 4 with retention, typically 111.5% watched)
-- kind:death: x1.218 ranking lift (88 Shorts, typical 592 views; 85 with retention, typically 54.3% watched)
-- category:death: x1.213 ranking lift (87 Shorts, typical 585 views; 84 with retention, typically 54.5% watched)
-- category:attack: x0.762 ranking lift (4 Shorts, typical 128 views; 4 with retention, typically 55.8% watched)
+Retention: a typical Short is watched 55.4% through; a group's retention is blended into its lift at 0.5.
+- category:cyclone: x1.275 ranking lift (4 Shorts, typical 508 views; 4 with retention, typically 111.5% watched)
+- kind:death: x1.218 ranking lift (88 Shorts, typical 592 views; 86 with retention, typically 54.2% watched)
+- category:death: x1.213 ranking lift (87 Shorts, typical 585 views; 85 with retention, typically 54.3% watched)
+- category:attack: x0.763 ranking lift (4 Shorts, typical 128 views; 4 with retention, typically 55.8% watched)
 - kind:quake: x0.75 ranking lift (8 Shorts, typical 54 views; 7 with retention, typically 61.9% watched)
 - kind:incident: x0.729 ranking lift (30 Shorts, typical 180 views; 30 with retention, typically 57.5% watched)
 - category:protest: x0.663 ranking lift (10 Shorts, typical 121 views; 10 with retention, typically 55.1% watched)
 
 | Short | published | kind | category | views now | views at 24 h |
 |---|---|---|---|---|---|
-| wk-Q971994 | 2027-01-02T04:44 | death | death | 712 |  |
-| wk-Q12065632 | 2027-01-01T07:27 | death | death | 1224 | 1204 |
+| wk-Q971994 | 2027-01-02T04:44 | death | death | 755 |  |
+| wk-Q12065632 | 2027-01-01T07:27 | death | death | 1220 | 1204 |
 | wk-Q1237699 | 2026-12-31T16:24 | death | death | 225 | 231 |
-| wk-Q58287 | 2026-12-30T14:51 | death | death | 1049 | 912 |
-| wk-Q267861 | 2026-12-27T19:07 | death | death | 2996 | 2385 |
+| wk-Q58287 | 2026-12-30T14:51 | death | death | 1050 | 912 |
+| wk-Q267861 | 2026-12-27T19:07 | death | death | 2998 | 2385 |
 | wk-Q142407801-2026w52 | 2026-12-27T03:22 | incident | protest | 1016 | 950 |
 | wk-Q114554113 | 2026-12-24T18:12 | death | death | 1194 | 1170 |
 | wk-Q43203 | 2026-12-23T02:40 | death | death | 4128 | 3700 |
