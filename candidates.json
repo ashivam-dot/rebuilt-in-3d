@@ -1,29 +1,28 @@
 {
- "at": "2027-01-02T05:01:06+00:00",
+ "at": "2027-01-02T05:16:22+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 566387,
+   "fame": 440887,
    "views": 40887,
-   "traffic": 500,
-   "news": 525000,
+   "traffic": 0,
+   "news": 400000,
    "news_at": "2027-01-02T03:55:26+00:00",
    "headlines": [
-    "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
+    "Trump officials say China, possibly Russia are helping Cuba with drones",
     "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
-    "The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
     "Cuba rejects US threat claims over bombed Havana shipyard drones",
-    "Cuba shows strike damage as U.S. intelligence offers cautious assessment"
+    "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+    "Celebration and fear collide on Cuba’s revolutionary anniversary"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2027-01-01",
-    "google-trends-US:mike lawler",
-    "google-news:Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
+    "google-news:Trump officials say China, possibly Russia are helping Cuba with drones",
     "google-news:From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
-    "google-news:The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
+    "google-news:Cuba rejects US threat claims over bombed Havana shipyard drones",
     "outlet:SCMP Group",
     "outlet:NPR",
     "outlet:Al Jazeera Media Network",
@@ -254,7 +253,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T05:01:06.001738+00:00",
+   "news_at": "2027-01-02T05:16:22.997376+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -430,6 +429,42 @@
    "date": "2026-12-31"
   },
   {
+   "qid": "Q635059",
+   "title": "Saeed Jalili",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2027-01-02T04:16:13+00:00",
+   "headlines": [
+    "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+    "outlet:Fox Corporation"
+   ],
+   "owners": [
+    "Fox Corporation"
+   ],
+   "reports": [
+    {
+     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+     "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-02T04:16:13+00:00"
+    }
+   ],
+   "id": "wk-Q635059",
+   "kind": "death",
+   "category": "death",
+   "date": "2027-01-02"
+  },
+  {
    "qid": "Q971994",
    "title": "Stewart Brand",
    "fame": 25000,
@@ -562,30 +597,46 @@
    "date": "2026-12-11",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "qid": "Q5679016",
-   "title": "Ali Bagheri Kani",
-   "fame": 200,
-   "views": 0,
-   "traffic": 200,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-GB:saeed jalili"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q5679016",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-02"
   }
  ],
  "hazards": [],
  "candidates": [
+  {
+   "qid": "Q635059",
+   "title": "Saeed Jalili",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2027-01-02T04:16:13+00:00",
+   "headlines": [
+    "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+    "outlet:Fox Corporation"
+   ],
+   "owners": [
+    "Fox Corporation"
+   ],
+   "reports": [
+    {
+     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+     "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-02T04:16:13+00:00"
+    }
+   ],
+   "id": "wk-Q635059",
+   "kind": "death",
+   "category": "death",
+   "date": "2027-01-02"
+  },
   {
    "qid": "Q143559629",
    "title": "2027 Israeli–United States strikes on Iran",
@@ -593,7 +644,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T05:01:06.001738+00:00",
+   "news_at": "2027-01-02T05:16:22.997376+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -608,30 +659,10 @@
    "date": "2027-01-01",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "qid": "Q5679016",
-   "title": "Ali Bagheri Kani",
-   "fame": 200,
-   "views": 0,
-   "traffic": 200,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "google-trends-GB:saeed jalili"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q5679016",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-02"
   }
  ],
  "outlets": {
-  "headlines": 698,
+  "headlines": 692,
   "feeds": 30,
   "owners": 21,
   "matched": 84,
@@ -741,5 +772,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 698 headlines from 30 feeds (21 owners), 84 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide"
+ "outlet_note": "outlets: 692 headlines from 30 feeds (21 owners), 84 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide"
 }
