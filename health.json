@@ -1,11 +1,13 @@
 {
- "at": "2027-01-02T07:47:51+00:00",
+ "at": "2027-01-02T08:32:07+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 101 units today",
-  "watch: 1 candidates (0 quakes, 11 trending), 0 hazard alerts",
-  "outlets: 681 headlines from 30 feeds (21 owners), 64 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide",
-  "skip wk-Q143559629: gate: no draft passed the fact checks: beat 6 says 'killed': the sources agree on no toll, so never mention deaths, injuries or casualties",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 1 units today",
+  "watch: 3 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 675 headlines from 30 feeds (21 owners), 66 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide",
+  "skip wk-Q635059: gate: no draft passed the fact checks: line 3 (He taught at Sharif University of Technology and authored a ): partly: The line states he taught at Sharif University of Technology, but the source states he taught at Imam Sadiq University. | second look: The line contains a factual error regarding the location of his teaching. The source sentences state he taught at Imam Sadiq University, not Sharif University of Technology. Additionally",
+  "skip wk-Q5679016: gate: Wikidata lacks an exact birth or death date",
+  "skip wk-Q143559629: gate: event date conflicts between the structured source (2027-01-01) and article lead (2027-01-02)",
   "nothing eligible to publish"
  ]
 }
