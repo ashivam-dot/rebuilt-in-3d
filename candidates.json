@@ -1,29 +1,29 @@
 {
- "at": "2027-01-02T07:17:37+00:00",
+ "at": "2027-01-02T07:47:52+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 570887,
+   "fame": 820887,
    "views": 40887,
    "traffic": 5000,
-   "news": 525000,
+   "news": 775000,
    "news_at": "2027-01-02T07:00:06+00:00",
    "headlines": [
     "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
+    "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+    "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
     "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
-    "The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
-    "Condemn loudly, act never: Why the US gets away with striking Cuba",
-    "Cuba rejects US threat claims over bombed Havana shipyard drones"
+    "The Donroe Doctrine: Why Trump bombed Cuba and who could be next"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2027-01-01",
     "google-trends-US:cuban drones",
     "google-news:Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
-    "google-news:From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
-    "google-news:The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
+    "google-news:Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+    "google-news:Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
     "outlet:Al Jazeera Media Network",
     "outlet:SCMP Group",
     "outlet:NPR",
@@ -148,7 +148,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T07:17:37.132189+00:00",
+   "news_at": "2027-01-02T07:47:52.945233+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -163,6 +163,108 @@
    "date": "2027-01-01",
    "coords": null,
    "has_coords": false
+  },
+  {
+   "id": "nw-20270101-kashmir-landslide",
+   "qid": null,
+   "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+   "name": "Kashmir",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2027-01-01",
+   "news_at": "2027-01-02T06:05:04+00:00",
+   "owners": [
+    "Euronews",
+    "Disney (ABC News)",
+    "Paramount (CBS)",
+    "The Hindu Group"
+   ],
+   "fame": 100000,
+   "news": 100000,
+   "views": 0,
+   "traffic": 0,
+   "headlines": [
+    "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+    "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
+    "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+    "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+    "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works"
+   ],
+   "places": [
+    "death",
+    "Himalayan",
+    "January"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+     "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2027-01-01T10:07:24+00:00"
+    },
+    {
+     "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-01T16:45:03+00:00"
+    },
+    {
+     "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
+     "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-01T14:10:20+00:00"
+    },
+    {
+     "title": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+     "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-02T06:05:04+00:00"
+    },
+    {
+     "title": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-01T21:22:17+00:00"
+    }
+   ],
+   "via": [
+    "outlet:Euronews",
+    "outlet:Disney (ABC News)",
+    "outlet:Paramount (CBS)",
+    "outlet:The Hindu Group"
+   ],
+   "emerging": true,
+   "article": null
   },
   {
    "qid": "Q107445349",
@@ -204,28 +306,24 @@
   {
    "qid": "Q143432501",
    "title": "2026 Gurez avalanche",
-   "fame": 75000,
+   "fame": 50000,
    "views": 0,
    "traffic": 0,
-   "news": 75000,
+   "news": 50000,
    "news_at": "2027-01-02T06:39:51+00:00",
    "headlines": [
     "Jammu & Kashmir Avalanche Updates: Army Intensifies Rescue Operations In Avalanche-Hit Gurez Valley",
-    "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
     "72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops"
    ],
    "region": "india",
    "via": [
     "google-news:Jammu & Kashmir Avalanche Updates: Army Intensifies Rescue Operations In Avalanche-Hit Gurez Valley",
-    "google-news:Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
     "google-news:72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops",
     "outlet:NDTV",
-    "outlet:The Hindu Group",
     "outlet:HT Media"
    ],
    "owners": [
     "NDTV",
-    "The Hindu Group",
     "HT Media"
    ],
    "reports": [
@@ -238,36 +336,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2027-01-02T06:39:51+00:00"
-    },
-    {
-     "title": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
-     "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-02T06:05:04+00:00"
-    },
-    {
-     "title": "No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/no-candles-to-light-gurez-avalanche-survivors-fear-nights-and-more-snow-slides-say-kin/article71881372.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-01T17:30:41+00:00"
-    },
-    {
-     "title": "Gurez avalanche toll touches 72; rescue operations stepped up",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-in-gurez-rescue-operations-gund-gul-sheikh-village-january-1-2027/article71879022.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-01T17:25:52+00:00"
     },
     {
      "title": "72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops",
@@ -309,81 +377,6 @@
     75.11
    ],
    "has_coords": true
-  },
-  {
-   "id": "nw-20270101-kashmir-landslide",
-   "qid": null,
-   "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-   "name": "Kashmir",
-   "kind": "incident",
-   "category": "landslide",
-   "date": "2027-01-01",
-   "news_at": "2027-01-01T16:45:03+00:00",
-   "owners": [
-    "Euronews",
-    "Disney (ABC News)",
-    "Paramount (CBS)"
-   ],
-   "fame": 75000,
-   "news": 75000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-    "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-    "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13"
-   ],
-   "places": [
-    "Himalayan"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "world"
-   ],
-   "region": "world",
-   "india_link": false,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-     "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-01T10:07:24+00:00"
-    },
-    {
-     "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
-     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-01T16:45:03+00:00"
-    },
-    {
-     "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-     "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-01T14:10:20+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Euronews",
-    "outlet:Disney (ABC News)",
-    "outlet:Paramount (CBS)"
-   ],
-   "emerging": true,
-   "article": null
   },
   {
    "qid": "Q635059",
@@ -571,63 +564,13 @@
  "hazards": [],
  "candidates": [
   {
-   "qid": "Q635059",
-   "title": "Saeed Jalili",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 50000,
-   "news_at": "2027-01-02T05:33:42+00:00",
-   "headlines": [
-    "Iran's Former Nuclear Negotiator Saeed Jalili Killed In US-Israeli Airstrikes",
-    "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Iran's Former Nuclear Negotiator Saeed Jalili Killed In US-Israeli Airstrikes",
-    "google-news:Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-    "outlet:NDTV",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "NDTV",
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "Iran's Former Nuclear Negotiator Saeed Jalili Killed In US-Israeli Airstrikes",
-     "url": "https://www.ndtv.com/world-news/us-iran-israel-war-irans-former-nuclear-negotiator-saeed-jalili-killed-in-us-israeli-airstrikes-12540802#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-02T05:33:42+00:00"
-    },
-    {
-     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-     "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-02T04:16:13+00:00"
-    }
-   ],
-   "id": "wk-Q635059",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-02"
-  },
-  {
    "qid": "Q143559629",
    "title": "2027 United States–Israeli strikes on Iran",
    "fame": 100000,
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T07:17:37.132189+00:00",
+   "news_at": "2027-01-02T07:47:52.945233+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -642,122 +585,13 @@
    "date": "2027-01-01",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "qid": "Q143432501",
-   "title": "2026 Gurez avalanche",
-   "fame": 75000,
-   "views": 0,
-   "traffic": 0,
-   "news": 75000,
-   "news_at": "2027-01-02T06:39:51+00:00",
-   "headlines": [
-    "Jammu & Kashmir Avalanche Updates: Army Intensifies Rescue Operations In Avalanche-Hit Gurez Valley",
-    "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
-    "72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops"
-   ],
-   "region": "india",
-   "via": [
-    "google-news:Jammu & Kashmir Avalanche Updates: Army Intensifies Rescue Operations In Avalanche-Hit Gurez Valley",
-    "google-news:Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
-    "google-news:72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops",
-    "outlet:NDTV",
-    "outlet:The Hindu Group",
-    "outlet:HT Media"
-   ],
-   "owners": [
-    "NDTV",
-    "The Hindu Group",
-    "HT Media"
-   ],
-   "reports": [
-    {
-     "title": "Jammu & Kashmir Avalanche Updates: Army Intensifies Rescue Operations In Avalanche-Hit Gurez Valley",
-     "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-02T06:39:51+00:00"
-    },
-    {
-     "title": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
-     "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-02T06:05:04+00:00"
-    },
-    {
-     "title": "No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/no-candles-to-light-gurez-avalanche-survivors-fear-nights-and-more-snow-slides-say-kin/article71881372.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-01T17:30:41+00:00"
-    },
-    {
-     "title": "Gurez avalanche toll touches 72; rescue operations stepped up",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-in-gurez-rescue-operations-gund-gul-sheikh-village-january-1-2027/article71879022.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-01T17:25:52+00:00"
-    },
-    {
-     "title": "72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops",
-     "url": "https://www.hindustantimes.com/india-news/jammu-and-kashmir-avalanche-in-multiple-villages-of-gurez-and-tulail-death-toll-missing-rescue-ops-police-101798814314253.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-01T16:31:20+00:00"
-    },
-    {
-     "title": "Locals protest, seek urgent evacuation in Gurez as bad weather hits avalanche search ops; CM heckled",
-     "url": "https://www.hindustantimes.com/india-news/locals-protest-seek-urgent-evacuation-in-gurez-as-bad-weather-hits-avalanche-search-ops-cm-heckled-101798802553918.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-01T13:10:48+00:00"
-    },
-    {
-     "title": "Gurez avalanche: Army teams, Air Force choppers join rescue efforts; 30 bodies recovered, 26 missing",
-     "url": "https://www.hindustantimes.com/india-news/gurez-avalanche-army-teams-air-force-choppers-join-rescue-efforts-30-bodies-recovered-26-missing-101798781746552.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-01T05:55:36+00:00"
-    }
-   ],
-   "id": "wk-Q143432501",
-   "kind": "incident",
-   "category": "disaster",
-   "date": "2026-12-31",
-   "coords": [
-    34.53,
-    75.11
-   ],
-   "has_coords": true
   }
  ],
  "outlets": {
-  "headlines": 679,
+  "headlines": 681,
   "feeds": 30,
   "owners": 21,
-  "matched": 69,
+  "matched": 64,
   "corroborated": 4
  },
  "emerging": [
@@ -769,32 +603,38 @@
    "kind": "incident",
    "category": "landslide",
    "date": "2027-01-01",
-   "news_at": "2027-01-01T16:45:03+00:00",
+   "news_at": "2027-01-02T06:05:04+00:00",
    "owners": [
     "Euronews",
     "Disney (ABC News)",
-    "Paramount (CBS)"
+    "Paramount (CBS)",
+    "The Hindu Group"
    ],
-   "fame": 75000,
-   "news": 75000,
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
    "headlines": [
     "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
     "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-    "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13"
+    "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+    "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+    "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works"
    ],
    "places": [
-    "Himalayan"
+    "death",
+    "Himalayan",
+    "January"
    ],
    "attackers": [],
    "hindi_headlines": [],
    "hindi_news": 0,
    "geos": [
+    "IN",
     "world"
    ],
    "region": "world",
-   "india_link": false,
+   "india_link": true,
    "label_hi": null,
    "reports": [
     {
@@ -826,16 +666,37 @@
      "group": "national",
      "lang": "en",
      "at": "2027-01-01T14:10:20+00:00"
+    },
+    {
+     "title": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+     "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-02T06:05:04+00:00"
+    },
+    {
+     "title": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-01T21:22:17+00:00"
     }
    ],
    "via": [
     "outlet:Euronews",
     "outlet:Disney (ABC News)",
-    "outlet:Paramount (CBS)"
+    "outlet:Paramount (CBS)",
+    "outlet:The Hindu Group"
    ],
    "emerging": true,
    "article": null
   }
  ],
- "outlet_note": "outlets: 679 headlines from 30 feeds (21 owners), 69 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide"
+ "outlet_note": "outlets: 681 headlines from 30 feeds (21 owners), 64 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide"
 }
