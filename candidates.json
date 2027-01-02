@@ -1,19 +1,19 @@
 {
- "at": "2027-01-02T09:48:12+00:00",
+ "at": "2027-01-02T10:17:06+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 565887,
+   "fame": 440887,
    "views": 40887,
    "traffic": 0,
-   "news": 525000,
-   "news_at": "2027-01-02T09:01:35+00:00",
+   "news": 400000,
+   "news_at": "2027-01-02T09:50:02+00:00",
    "headlines": [
     "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
-    "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
-    "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+    "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+    "Cuba calls drones targeted in US strikes 'purely defensive'",
     "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
     "Condemn loudly, act never: Why the US gets away with striking Cuba"
    ],
@@ -21,8 +21,9 @@
    "via": [
     "wikipedia-top-2027-01-01",
     "google-news:Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
-    "google-news:Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
-    "google-news:From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+    "google-news:With strikes on Cuba and Iran Trump looks past risks to his legacy",
+    "google-news:Cuba calls drones targeted in US strikes 'purely defensive'",
+    "outlet:Euronews",
     "outlet:Guardian Media Group",
     "outlet:Al Jazeera Media Network",
     "outlet:SCMP Group",
@@ -32,10 +33,10 @@
     "outlet:Paramount (CBS)",
     "outlet:NBCUniversal",
     "outlet:Fox Corporation",
-    "outlet:France Médias Monde",
-    "outlet:Euronews"
+    "outlet:France Médias Monde"
    ],
    "owners": [
+    "Euronews",
     "Guardian Media Group",
     "Al Jazeera Media Network",
     "SCMP Group",
@@ -45,10 +46,19 @@
     "Paramount (CBS)",
     "NBCUniversal",
     "Fox Corporation",
-    "France Médias Monde",
-    "Euronews"
+    "France Médias Monde"
    ],
    "reports": [
+    {
+     "title": "Cuba calls drones targeted in US strikes 'purely defensive'",
+     "url": "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2027-01-02T09:50:02+00:00"
+    },
     {
      "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
      "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
@@ -118,16 +128,6 @@
      "group": "national",
      "lang": "en",
      "at": "2027-01-01T18:11:32+00:00"
-    },
-    {
-     "title": "Cuba and Nicaragua depend on China for drone systems, US intelligence says",
-     "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-01T17:57:19+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -147,7 +147,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T09:48:12.692672+00:00",
+   "news_at": "2027-01-02T10:17:06.674369+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -162,108 +162,6 @@
    "date": "2027-01-01",
    "coords": null,
    "has_coords": false
-  },
-  {
-   "id": "nw-20270101-kashmir-landslide",
-   "qid": null,
-   "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-   "name": "Kashmir",
-   "kind": "incident",
-   "category": "landslide",
-   "date": "2027-01-01",
-   "news_at": "2027-01-02T06:05:04+00:00",
-   "owners": [
-    "Euronews",
-    "Disney (ABC News)",
-    "Paramount (CBS)",
-    "The Hindu Group"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-    "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-    "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
-    "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
-    "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works"
-   ],
-   "places": [
-    "death",
-    "Himalayan",
-    "January"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "IN",
-    "world"
-   ],
-   "region": "world",
-   "india_link": true,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-     "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-01T10:07:24+00:00"
-    },
-    {
-     "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
-     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-01T16:45:03+00:00"
-    },
-    {
-     "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-     "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-01T14:10:20+00:00"
-    },
-    {
-     "title": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
-     "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-02T06:05:04+00:00"
-    },
-    {
-     "title": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-01T21:22:17+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Euronews",
-    "outlet:Disney (ABC News)",
-    "outlet:Paramount (CBS)",
-    "outlet:The Hindu Group"
-   ],
-   "emerging": true,
-   "article": null
   },
   {
    "qid": "Q107445349",
@@ -303,56 +201,6 @@
    "date": "2027-01-01"
   },
   {
-   "qid": "Q635059",
-   "title": "Saeed Jalili",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 50000,
-   "news_at": "2027-01-02T08:01:11+00:00",
-   "headlines": [
-    "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
-    "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
-    "google-news:Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-    "outlet:Al Jazeera Media Network",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "Al Jazeera Media Network",
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
-     "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-02T08:01:11+00:00"
-    },
-    {
-     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-     "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-02T04:16:13+00:00"
-    }
-   ],
-   "id": "wk-Q635059",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-02"
-  },
-  {
    "qid": "Q12065632",
    "title": "Louie Pérez",
    "fame": 38830,
@@ -371,42 +219,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-31"
-  },
-  {
-   "qid": "Q5679016",
-   "title": "Ali Bagheri Kani",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2027-01-02T08:16:59+00:00",
-   "headlines": [
-    "Iran's Ex-Foreign Minister Ali Bagheri Kani Killed In New US-Israeli Strikes"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Iran's Ex-Foreign Minister Ali Bagheri Kani Killed In New US-Israeli Strikes",
-    "outlet:NDTV"
-   ],
-   "owners": [
-    "NDTV"
-   ],
-   "reports": [
-    {
-     "title": "Iran's Ex-Foreign Minister Ali Bagheri Kani Killed In New US-Israeli Strikes",
-     "url": "https://www.ndtv.com/world-news/irans-ex-foreign-minister-ali-bagheri-kani-killed-in-new-us-israeli-strikes-12541366#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-02T08:16:59+00:00"
-    }
-   ],
-   "id": "wk-Q5679016",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-02"
   },
   {
    "qid": "Q971994",
@@ -524,63 +336,13 @@
  "hazards": [],
  "candidates": [
   {
-   "qid": "Q635059",
-   "title": "Saeed Jalili",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 50000,
-   "news_at": "2027-01-02T08:01:11+00:00",
-   "headlines": [
-    "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
-    "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
-    "google-news:Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-    "outlet:Al Jazeera Media Network",
-    "outlet:Fox Corporation"
-   ],
-   "owners": [
-    "Al Jazeera Media Network",
-    "Fox Corporation"
-   ],
-   "reports": [
-    {
-     "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
-     "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
-     "outlet": "Al Jazeera",
-     "outlet_hi": "अल जज़ीरा",
-     "owner": "Al Jazeera Media Network",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-02T08:01:11+00:00"
-    },
-    {
-     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-     "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
-     "outlet": "Fox News",
-     "outlet_hi": "फ़ॉक्स न्यूज़",
-     "owner": "Fox Corporation",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-02T04:16:13+00:00"
-    }
-   ],
-   "id": "wk-Q635059",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-02"
-  },
-  {
    "qid": "Q143559629",
    "title": "2027 United States–Israeli strikes on Iran",
    "fame": 100000,
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T09:48:12.692672+00:00",
+   "news_at": "2027-01-02T10:17:06.674369+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -598,115 +360,12 @@
   }
  ],
  "outlets": {
-  "headlines": 666,
+  "headlines": 671,
   "feeds": 30,
   "owners": 21,
-  "matched": 72,
-  "corroborated": 3
+  "matched": 60,
+  "corroborated": 1
  },
- "emerging": [
-  {
-   "id": "nw-20270101-kashmir-landslide",
-   "qid": null,
-   "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-   "name": "Kashmir",
-   "kind": "incident",
-   "category": "landslide",
-   "date": "2027-01-01",
-   "news_at": "2027-01-02T06:05:04+00:00",
-   "owners": [
-    "Euronews",
-    "Disney (ABC News)",
-    "Paramount (CBS)",
-    "The Hindu Group"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-    "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-    "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
-    "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
-    "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works"
-   ],
-   "places": [
-    "death",
-    "Himalayan",
-    "January"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "IN",
-    "world"
-   ],
-   "region": "world",
-   "india_link": true,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-     "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-01T10:07:24+00:00"
-    },
-    {
-     "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
-     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-01T16:45:03+00:00"
-    },
-    {
-     "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-     "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-01T14:10:20+00:00"
-    },
-    {
-     "title": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
-     "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-02T06:05:04+00:00"
-    },
-    {
-     "title": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-     "outlet": "The Hindu",
-     "outlet_hi": "द हिंदू",
-     "owner": "The Hindu Group",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-01T21:22:17+00:00"
-    }
-   ],
-   "via": [
-    "outlet:Euronews",
-    "outlet:Disney (ABC News)",
-    "outlet:Paramount (CBS)",
-    "outlet:The Hindu Group"
-   ],
-   "emerging": true,
-   "article": null
-  }
- ],
- "outlet_note": "outlets: 666 headlines from 30 feeds (21 owners), 72 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide"
+ "emerging": [],
+ "outlet_note": "outlets: 671 headlines from 30 feeds (21 owners), 60 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
 }
