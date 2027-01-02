@@ -1,6 +1,6 @@
 # What this channel's own numbers say
 
-Updated 2027-01-01T22:59:56+00:00. Scored Shorts (views at 24 h): 125. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
+Updated 2027-01-02T02:18:07+00:00. Scored Shorts (views at 24 h): 125. A lift needs 4 scored Shorts in a group; it is shrunk toward 1 and kept within 0.75-1.35 (0.5-2.0 from 20 Shorts, 0.6-1.7 from 10 Shorts).
 
 Baseline: a typical Short has 380 views at 24 h.
 Retention: a typical Short is watched 55.5% through; a group's retention is blended into its lift at 0.5.
@@ -14,18 +14,18 @@ Retention: a typical Short is watched 55.5% through; a group's retention is blen
 
 | Short | published | kind | category | views now | views at 24 h |
 |---|---|---|---|---|---|
-| wk-Q12065632 | 2027-01-01T07:27 | death | death | 1147 |  |
+| wk-Q12065632 | 2027-01-01T07:27 | death | death | 1170 |  |
 | wk-Q1237699 | 2026-12-31T16:24 | death | death | 224 | 231 |
-| wk-Q58287 | 2026-12-30T14:51 | death | death | 1038 | 912 |
-| wk-Q267861 | 2026-12-27T19:07 | death | death | 2990 | 2385 |
-| wk-Q142407801-2026w52 | 2026-12-27T03:22 | incident | protest | 1015 | 950 |
+| wk-Q58287 | 2026-12-30T14:51 | death | death | 1043 | 912 |
+| wk-Q267861 | 2026-12-27T19:07 | death | death | 2995 | 2385 |
+| wk-Q142407801-2026w52 | 2026-12-27T03:22 | incident | protest | 1016 | 950 |
 | wk-Q114554113 | 2026-12-24T18:12 | death | death | 1194 | 1170 |
 | wk-Q43203 | 2026-12-23T02:40 | death | death | 4127 | 3700 |
 | wk-Q630738 | 2026-12-22T15:12 | death | death | 1328 | 1263 |
 | wk-Q571707 | 2026-12-21T20:30 | death | death | 2120 | 1598 |
 | wk-Q312077 | 2026-12-21T11:18 | death | death | 3518 | 3173 |
 | wk-Q465632 | 2026-12-21T08:04 | death | death | 1349 | 1261 |
-| wk-Q1451226 | 2026-12-20T16:39 | death | death | 598 | 439 |
+| wk-Q1451226 | 2026-12-20T16:39 | death | death | 599 | 439 |
 | wk-Q2253290 | 2026-12-19T15:17 | death | death | 1017 | 928 |
 | wk-Q2121969 | 2026-12-18T04:25 | death | death | 1424 | 986 |
 | wk-Q4443185 | 2026-12-17T20:30 | death | death | 1145 | 994 |
@@ -43,4 +43,4 @@ Retention: a typical Short is watched 55.5% through; a group's retention is blen
 | wk-Q207676 | 2026-12-08T18:29 | death | death | 1434 | 1379 |
 | wk-Q6381184 | 2026-12-07T15:54 | death | death | 1008 | 914 |
 | wk-Q5145363 | 2026-12-06T03:53 | death | death | 1077 | 1061 |
-| wk-Q665856 | 2026-12-05T20:30 | death | death | 895 | 706 |
+| wk-Q665856 | 2026-12-05T20:30 | death | death | 897 | 706 |

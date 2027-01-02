@@ -1,9 +1,13 @@
 {
- "at": "2027-01-02T01:41:09+00:00",
+ "at": "2027-01-02T02:18:06+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 37 units today",
-  "watch: 0 candidates (0 quakes, 8 trending), 0 hazard alerts",
-  "outlets: 713 headlines from 30 feeds (21 owners), 84 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
+  "learn: 125 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 87, 'lift': 1.219, 'typical_views_24h': 587, 'n_retention': 85, 'typical_view_pct': 54.3}, 'kind:incident': {'n': 30, 'lift': 0.732, 'typical_views_24h': 180, 'n_retention': 30, 'typical_view_pct': 57.5}, 'category:death': {'n': 86, 'lift':",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 38 units today",
+  "watch: 2 candidates (0 quakes, 9 trending), 0 hazard alerts",
+  "outlets: 713 headlines from 30 feeds (21 owners), 85 matched to articles, 4 candidates with 2+ owners, 2 nw- stories (on): nw-20261231-kashmir-landslide, nw-20270101-indian-administered-kashmir-landslide",
+  "skip nw-20270101-indian-administered-kashmir-landslide: gate: faceless: no free photo shows Indian-administered Kashmir or the event itself (only 0 photos of places or things near it)",
+  "skip nw-20270101-indian-administered-kashmir-landslide: gate: faceless: no free photo shows Indian-administered Kashmir or the event itself (only 0 photos of places or things near it)",
+  "nothing eligible to publish"
  ]
 }
