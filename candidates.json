@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T06:47:28+00:00",
+ "at": "2027-01-02T07:17:37+00:00",
  "quakes": [],
  "trending": [
   {
@@ -9,24 +9,24 @@
    "views": 40887,
    "traffic": 5000,
    "news": 525000,
-   "news_at": "2027-01-02T03:55:26+00:00",
+   "news_at": "2027-01-02T07:00:06+00:00",
    "headlines": [
-    "Ottawa not offering flights for Canadians in Cuba after U.S. strikes",
     "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
     "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
-    "Cuba rejects US threat claims over bombed Havana shipyard drones",
-    "Cuba shows strike damage as U.S. intelligence offers cautious assessment"
+    "The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
+    "Condemn loudly, act never: Why the US gets away with striking Cuba",
+    "Cuba rejects US threat claims over bombed Havana shipyard drones"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2027-01-01",
     "google-trends-US:cuban drones",
-    "google-news:Ottawa not offering flights for Canadians in Cuba after U.S. strikes",
     "google-news:Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
     "google-news:From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+    "google-news:The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
+    "outlet:Al Jazeera Media Network",
     "outlet:SCMP Group",
     "outlet:NPR",
-    "outlet:Al Jazeera Media Network",
     "outlet:Deutsche Welle",
     "outlet:BBC",
     "outlet:Paramount (CBS)",
@@ -37,9 +37,9 @@
     "outlet:Euronews"
    ],
    "owners": [
+    "Al Jazeera Media Network",
     "SCMP Group",
     "NPR",
-    "Al Jazeera Media Network",
     "Deutsche Welle",
     "BBC",
     "Paramount (CBS)",
@@ -50,6 +50,16 @@
     "Euronews"
    ],
    "reports": [
+    {
+     "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+     "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2027-01-02T07:00:06+00:00"
+    },
     {
      "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
      "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
@@ -119,16 +129,6 @@
      "group": "national",
      "lang": "en",
      "at": "2027-01-01T18:11:32+00:00"
-    },
-    {
-     "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
-     "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-01T17:57:19+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -148,7 +148,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T06:47:28.398930+00:00",
+   "news_at": "2027-01-02T07:17:37.132189+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -298,16 +298,6 @@
      "group": "Indian national",
      "lang": "en",
      "at": "2027-01-01T05:55:36+00:00"
-    },
-    {
-     "title": "Days after avalanche, 7-year-old boy found alive in Jammu and Kashmir's Gurez",
-     "url": "https://www.hindustantimes.com/india-news/days-after-avalanche-boy-found-alive-in-jammu-and-kashmirs-gurez-101798771298302.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-01T04:13:41+00:00"
     }
    ],
    "id": "wk-Q143432501",
@@ -637,7 +627,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T06:47:28.398930+00:00",
+   "news_at": "2027-01-02T07:17:37.132189+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -652,13 +642,122 @@
    "date": "2027-01-01",
    "coords": null,
    "has_coords": false
+  },
+  {
+   "qid": "Q143432501",
+   "title": "2026 Gurez avalanche",
+   "fame": 75000,
+   "views": 0,
+   "traffic": 0,
+   "news": 75000,
+   "news_at": "2027-01-02T06:39:51+00:00",
+   "headlines": [
+    "Jammu & Kashmir Avalanche Updates: Army Intensifies Rescue Operations In Avalanche-Hit Gurez Valley",
+    "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+    "72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops"
+   ],
+   "region": "india",
+   "via": [
+    "google-news:Jammu & Kashmir Avalanche Updates: Army Intensifies Rescue Operations In Avalanche-Hit Gurez Valley",
+    "google-news:Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+    "google-news:72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops",
+    "outlet:NDTV",
+    "outlet:The Hindu Group",
+    "outlet:HT Media"
+   ],
+   "owners": [
+    "NDTV",
+    "The Hindu Group",
+    "HT Media"
+   ],
+   "reports": [
+    {
+     "title": "Jammu & Kashmir Avalanche Updates: Army Intensifies Rescue Operations In Avalanche-Hit Gurez Valley",
+     "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-02T06:39:51+00:00"
+    },
+    {
+     "title": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+     "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-02T06:05:04+00:00"
+    },
+    {
+     "title": "No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/no-candles-to-light-gurez-avalanche-survivors-fear-nights-and-more-snow-slides-say-kin/article71881372.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-01T17:30:41+00:00"
+    },
+    {
+     "title": "Gurez avalanche toll touches 72; rescue operations stepped up",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-in-gurez-rescue-operations-gund-gul-sheikh-village-january-1-2027/article71879022.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-01T17:25:52+00:00"
+    },
+    {
+     "title": "72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops",
+     "url": "https://www.hindustantimes.com/india-news/jammu-and-kashmir-avalanche-in-multiple-villages-of-gurez-and-tulail-death-toll-missing-rescue-ops-police-101798814314253.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-01T16:31:20+00:00"
+    },
+    {
+     "title": "Locals protest, seek urgent evacuation in Gurez as bad weather hits avalanche search ops; CM heckled",
+     "url": "https://www.hindustantimes.com/india-news/locals-protest-seek-urgent-evacuation-in-gurez-as-bad-weather-hits-avalanche-search-ops-cm-heckled-101798802553918.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-01T13:10:48+00:00"
+    },
+    {
+     "title": "Gurez avalanche: Army teams, Air Force choppers join rescue efforts; 30 bodies recovered, 26 missing",
+     "url": "https://www.hindustantimes.com/india-news/gurez-avalanche-army-teams-air-force-choppers-join-rescue-efforts-30-bodies-recovered-26-missing-101798781746552.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-01T05:55:36+00:00"
+    }
+   ],
+   "id": "wk-Q143432501",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-31",
+   "coords": [
+    34.53,
+    75.11
+   ],
+   "has_coords": true
   }
  ],
  "outlets": {
-  "headlines": 683,
+  "headlines": 679,
   "feeds": 30,
   "owners": 21,
-  "matched": 82,
+  "matched": 69,
   "corroborated": 4
  },
  "emerging": [
@@ -738,5 +837,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 683 headlines from 30 feeds (21 owners), 82 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide"
+ "outlet_note": "outlets: 679 headlines from 30 feeds (21 owners), 69 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide"
 }

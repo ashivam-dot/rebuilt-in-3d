@@ -1,11 +1,13 @@
 {
- "at": "2027-01-02T06:47:27+00:00",
+ "at": "2027-01-02T07:17:36+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 99 units today",
-  "watch: 2 candidates (0 quakes, 11 trending), 0 hazard alerts",
-  "outlets: 683 headlines from 30 feeds (21 owners), 82 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide",
-  "hold wk-Q635059: outside the world window",
-  "hold wk-Q143559629: outside the world window"
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 100 units today",
+  "watch: 3 candidates (0 quakes, 11 trending), 0 hazard alerts",
+  "outlets: 679 headlines from 30 feeds (21 owners), 69 matched to articles, 4 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide",
+  "skip wk-Q635059: gate: no draft passed the fact checks: beat 3, 4 name(s) nothing its photo shows (only 49% of the script shows what it says; want 70%): in each, name who or what a photo shows (Saeed Jalili, Sharif University of Technology), or say what an EVENT photo itself shows (the words of its description: the march, the smoke, the police line) without naming someone who has no photo",
+  "skip wk-Q143559629: gate: event date conflicts between the structured source (2027-01-01) and article lead (2027-01-02)",
+  "skip wk-Q143432501: gate: faceless: no free photo shows 2026 Gurez avalanche or the event itself (only 9 photos of places or things near it)",
+  "nothing eligible to publish"
  ]
 }
