@@ -1,17 +1,17 @@
 {
- "at": "2027-01-01T23:59:27+00:00",
+ "at": "2027-01-02T00:31:18+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 503284,
+   "fame": 455784,
    "views": 53284,
-   "traffic": 0,
+   "traffic": 2500,
    "news": 400000,
    "news_at": "2027-01-01T23:32:57+00:00",
    "headlines": [
-    "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+    "Trump officials say China, possibly Russia are helping Cuba with drones",
     "The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
     "Celebration and fear collide on Cuba’s revolutionary anniversary",
     "Cuba marks revolution anniversary amid questions over US strikes",
@@ -20,8 +20,9 @@
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-31",
-    "wikipedia-current-events-2026-12-31",
-    "google-news:US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+    "google-trends-US:gang of eight",
+    "google-trends-US:cuba strikes",
+    "google-news:Trump officials say China, possibly Russia are helping Cuba with drones",
     "google-news:The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
     "google-news:Celebration and fear collide on Cuba’s revolutionary anniversary",
     "outlet:Al Jazeera Media Network",
@@ -150,25 +151,134 @@
    "has_coords": true
   },
   {
-   "qid": "Q143432501",
-   "title": "2026 Gurez avalanche",
-   "fame": 250000,
+   "id": "nw-20261231-kashmir-landslide",
+   "qid": null,
+   "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+   "name": "Kashmir",
+   "kind": "incident",
+   "category": "landslide",
+   "date": "2026-12-31",
+   "news_at": "2027-01-01T18:02:14+00:00",
+   "owners": [
+    "SCMP Group",
+    "Euronews",
+    "Disney (ABC News)",
+    "France Médias Monde"
+   ],
+   "fame": 100000,
+   "news": 100000,
    "views": 0,
    "traffic": 0,
-   "news": 200000,
-   "news_at": "2027-01-01T18:47:53+00:00",
    "headlines": [
-    "J&K avalanche | Death toll in Gurez climbs to 72, rescue operations paused amid bad weather",
+    "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+    "65 feared killed as avalanche smothers remote Jammu and Kashmir village",
+    "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+    "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+    "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days"
+   ],
+   "places": [
+    "Himalayan",
+    "Jammu"
+   ],
+   "attackers": [],
+   "hindi_headlines": [],
+   "hindi_news": 0,
+   "geos": [
+    "IN",
+    "world"
+   ],
+   "region": "world",
+   "india_link": true,
+   "label_hi": null,
+   "reports": [
+    {
+     "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+     "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+     "outlet": "France 24",
+     "outlet_hi": "फ़्रांस 24",
+     "owner": "France Médias Monde",
+     "group": "public broadcaster",
+     "lang": "en",
+     "at": "2027-01-01T18:02:14+00:00"
+    },
+    {
+     "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+     "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
+     "outlet": "Euronews",
+     "outlet_hi": "यूरोन्यूज़",
+     "owner": "Euronews",
+     "group": "international",
+     "lang": "en",
+     "at": "2027-01-01T10:07:24+00:00"
+    },
+    {
+     "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
+     "outlet": "South China Morning Post",
+     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
+     "owner": "SCMP Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2027-01-01T06:18:54+00:00"
+    },
+    {
+     "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+     "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2026-12-31T14:46:28+00:00"
+    },
+    {
+     "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
+     "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
+     "outlet": "ABC News",
+     "outlet_hi": "एबीसी न्यूज़",
+     "owner": "Disney (ABC News)",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-01T14:10:20+00:00"
+    },
+    {
+     "title": "65 feared killed as avalanche smothers remote Jammu and Kashmir village",
+     "url": "https://www.hindustantimes.com/india-news/31-dead-25-missing-in-remote-kashmir-village-as-reports-of-gurez-valley-avalanche-emerge-after-3-days-101798738240275.html",
+     "outlet": "Hindustan Times",
+     "outlet_hi": "हिंदुस्तान टाइम्स",
+     "owner": "HT Media",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2026-12-31T17:44:56+00:00"
+    }
+   ],
+   "via": [
+    "outlet:SCMP Group",
+    "outlet:Euronews",
+    "outlet:Disney (ABC News)",
+    "outlet:France Médias Monde"
+   ],
+   "emerging": true,
+   "article": null
+  },
+  {
+   "qid": "Q143432501",
+   "title": "2026 Gurez avalanche",
+   "fame": 75000,
+   "views": 0,
+   "traffic": 0,
+   "news": 75000,
+   "news_at": "2027-01-01T17:30:41+00:00",
+   "headlines": [
     "No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
     "72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops",
     "'Our house shook like world was falling apart': Gurez survivor recalls avalanche horror"
    ],
    "region": "india",
    "via": [
-    "wikipedia-current-events-2026-12-31",
-    "google-news:J&K avalanche | Death toll in Gurez climbs to 72, rescue operations paused amid bad weather",
     "google-news:No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
     "google-news:72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops",
+    "google-news:'Our house shook like world was falling apart': Gurez survivor recalls avalanche horror",
     "outlet:The Hindu Group",
     "outlet:HT Media",
     "outlet:Bennett, Coleman & Co."
@@ -271,147 +381,6 @@
    "has_coords": true
   },
   {
-   "id": "nw-20261231-kashmir-landslide",
-   "qid": null,
-   "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
-   "name": "Kashmir",
-   "kind": "incident",
-   "category": "landslide",
-   "date": "2026-12-31",
-   "news_at": "2027-01-01T18:02:14+00:00",
-   "owners": [
-    "SCMP Group",
-    "Euronews",
-    "Disney (ABC News)",
-    "France Médias Monde"
-   ],
-   "fame": 100000,
-   "news": 100000,
-   "views": 0,
-   "traffic": 0,
-   "headlines": [
-    "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
-    "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-    "65 feared killed as avalanche smothers remote Jammu and Kashmir village",
-    "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
-    "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll"
-   ],
-   "places": [
-    "Himalayan",
-    "Jammu"
-   ],
-   "attackers": [],
-   "hindi_headlines": [],
-   "hindi_news": 0,
-   "geos": [
-    "IN",
-    "world"
-   ],
-   "region": "world",
-   "india_link": true,
-   "label_hi": null,
-   "reports": [
-    {
-     "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
-     "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
-     "outlet": "France 24",
-     "outlet_hi": "फ़्रांस 24",
-     "owner": "France Médias Monde",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2027-01-01T18:02:14+00:00"
-    },
-    {
-     "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-     "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
-     "outlet": "Euronews",
-     "outlet_hi": "यूरोन्यूज़",
-     "owner": "Euronews",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-01T10:07:24+00:00"
-    },
-    {
-     "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
-     "outlet": "South China Morning Post",
-     "outlet_hi": "साउथ चाइना मॉर्निंग पोस्ट",
-     "owner": "SCMP Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2027-01-01T06:18:54+00:00"
-    },
-    {
-     "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-     "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-     "outlet": "The Guardian",
-     "outlet_hi": "द गार्डियन",
-     "owner": "Guardian Media Group",
-     "group": "international",
-     "lang": "en",
-     "at": "2026-12-31T14:46:28+00:00"
-    },
-    {
-     "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-     "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-01T14:10:20+00:00"
-    },
-    {
-     "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
-     "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-31T13:22:16+00:00"
-    },
-    {
-     "title": "65 feared killed as avalanche smothers remote Jammu and Kashmir village",
-     "url": "https://www.hindustantimes.com/india-news/31-dead-25-missing-in-remote-kashmir-village-as-reports-of-gurez-valley-avalanche-emerge-after-3-days-101798738240275.html",
-     "outlet": "Hindustan Times",
-     "outlet_hi": "हिंदुस्तान टाइम्स",
-     "owner": "HT Media",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2026-12-31T17:44:56+00:00"
-    }
-   ],
-   "via": [
-    "outlet:SCMP Group",
-    "outlet:Euronews",
-    "outlet:Disney (ABC News)",
-    "outlet:France Médias Monde"
-   ],
-   "emerging": true,
-   "article": null
-  },
-  {
-   "qid": "Q43203",
-   "title": "Clint Eastwood",
-   "fame": 87156,
-   "views": 87156,
-   "traffic": 0,
-   "news": 0,
-   "news_at": null,
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-top-2026-12-31"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q43203",
-   "kind": "death",
-   "category": "death",
-   "date": "2026-12-22"
-  },
-  {
    "qid": "Q124528484",
    "title": "Diógenes (footballer, born 2001)",
    "fame": 56657,
@@ -430,28 +399,6 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-30"
-  },
-  {
-   "qid": "Q142407801",
-   "title": "2026–2027 Lebanese protests",
-   "fame": 50000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2027-01-01T00:00:00+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2026-12-31"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q142407801-2026w53",
-   "kind": "incident",
-   "category": "protest",
-   "date": "2027-01-01",
-   "coords": null,
-   "has_coords": false
   },
   {
    "qid": "Q7614024",
@@ -552,11 +499,14 @@
  ],
  "hazards": [],
  "candidates": [],
+ "trend_errors": [
+  "google news IN: HTTP 429"
+ ],
  "outlets": {
-  "headlines": 732,
+  "headlines": 715,
   "feeds": 30,
   "owners": 21,
-  "matched": 80,
+  "matched": 88,
   "corroborated": 3
  },
  "emerging": [
@@ -580,11 +530,11 @@
    "views": 0,
    "traffic": 0,
    "headlines": [
-    "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
     "Dozens feared dead after avalanche ‘buries’ Kashmir village",
     "65 feared killed as avalanche smothers remote Jammu and Kashmir village",
     "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
-    "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll"
+    "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+    "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days"
    ],
    "places": [
     "Himalayan",
@@ -652,16 +602,6 @@
      "at": "2027-01-01T14:10:20+00:00"
     },
     {
-     "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
-     "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2026-12-31T13:22:16+00:00"
-    },
-    {
      "title": "65 feared killed as avalanche smothers remote Jammu and Kashmir village",
      "url": "https://www.hindustantimes.com/india-news/31-dead-25-missing-in-remote-kashmir-village-as-reports-of-gurez-valley-avalanche-emerge-after-3-days-101798738240275.html",
      "outlet": "Hindustan Times",
@@ -682,5 +622,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 732 headlines from 30 feeds (21 owners), 80 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
+ "outlet_note": "outlets: 715 headlines from 30 feeds (21 owners), 88 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
 }
