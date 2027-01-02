@@ -1,12 +1,12 @@
 {
- "at": "2027-01-02T11:17:29+00:00",
+ "at": "2027-01-02T11:47:43+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 6 units today",
-  "watch: 2 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 673 headlines from 30 feeds (21 owners), 73 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-california-flood",
-  "skip nw-20270101-california-flood: gate: faceless: no free photo shows California or the event itself (only 2 photos of places or things near it)",
-  "skip nw-20270101-california-flood: gate: faceless: no free photo shows California or the event itself (only 2 photos of places or things near it)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 7 units today",
+  "watch: 1 candidates (0 quakes, 13 trending), 0 hazard alerts",
+  "outlets: 653 headlines from 29 feeds (20 owners), 67 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-california-flood",
+  "trend radar errors: ['outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss']",
+  "skip wk-Q6101121: gate: no photo on Wikimedia Commons shows Raúl Cimas's face (a tribute needs one)",
   "nothing eligible to publish"
  ]
 }
