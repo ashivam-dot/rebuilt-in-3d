@@ -1,12 +1,12 @@
 {
- "at": "2027-01-02T08:32:07+00:00",
+ "at": "2027-01-02T09:11:03+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 1 units today",
-  "watch: 3 candidates (0 quakes, 12 trending), 0 hazard alerts",
-  "outlets: 675 headlines from 30 feeds (21 owners), 66 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide",
-  "skip wk-Q635059: gate: no draft passed the fact checks: line 3 (He taught at Sharif University of Technology and authored a ): partly: The line states he taught at Sharif University of Technology, but the source states he taught at Imam Sadiq University. | second look: The line contains a factual error regarding the location of his teaching. The source sentences state he taught at Imam Sadiq University, not Sharif University of Technology. Additionally",
-  "skip wk-Q5679016: gate: Wikidata lacks an exact birth or death date",
+  "learn: 126 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 88, 'lift': 1.218, 'typical_views_24h': 592, 'n_retention': 85, 'typical_view_pct': 54.3}, 'kind:incident': {'n': 30, 'lift': 0.729, 'typical_views_24h': 180, 'n_retention': 30, 'typical_view_pct': 57.5}, 'category:death': {'n': 87, 'lift':",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 2 units today",
+  "watch: 2 candidates (0 quakes, 12 trending), 0 hazard alerts",
+  "outlets: 673 headlines from 30 feeds (21 owners), 67 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide",
+  "skip wk-Q635059: gate: no draft passed the fact checks: line 4 (Sharif University of Technology stands as a place where his ): unsupported: No source mentions Sharif University of Technology in relation to Saeed Jalili. | second look: The source sentences do not mention Sharif University of Technology at all. The sources only mention Imam Sadiq University (or Imam Sadeq University) as the location of his doctoral degree and teaching.",
   "skip wk-Q143559629: gate: event date conflicts between the structured source (2027-01-01) and article lead (2027-01-02)",
   "nothing eligible to publish"
  ]

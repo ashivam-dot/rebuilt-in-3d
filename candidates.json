@@ -1,15 +1,15 @@
 {
- "at": "2027-01-02T08:32:08+00:00",
+ "at": "2027-01-02T09:11:05+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 820887,
+   "fame": 815887,
    "views": 40887,
-   "traffic": 5000,
+   "traffic": 0,
    "news": 775000,
-   "news_at": "2027-01-02T07:47:03+00:00",
+   "news_at": "2027-01-02T09:01:35+00:00",
    "headlines": [
     "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
     "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
@@ -20,10 +20,10 @@
    "region": "world",
    "via": [
     "wikipedia-top-2027-01-01",
-    "google-trends-US:cuban drones",
     "google-news:Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
     "google-news:Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
     "google-news:With strikes on Cuba and Iran Trump looks past risks to his legacy",
+    "outlet:Guardian Media Group",
     "outlet:Al Jazeera Media Network",
     "outlet:SCMP Group",
     "outlet:NPR",
@@ -31,12 +31,12 @@
     "outlet:BBC",
     "outlet:Paramount (CBS)",
     "outlet:NBCUniversal",
-    "outlet:Guardian Media Group",
     "outlet:Fox Corporation",
     "outlet:France Médias Monde",
     "outlet:Euronews"
    ],
    "owners": [
+    "Guardian Media Group",
     "Al Jazeera Media Network",
     "SCMP Group",
     "NPR",
@@ -44,12 +44,21 @@
     "BBC",
     "Paramount (CBS)",
     "NBCUniversal",
-    "Guardian Media Group",
     "Fox Corporation",
     "France Médias Monde",
     "Euronews"
    ],
    "reports": [
+    {
+     "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2027-01-02T09:01:35+00:00"
+    },
     {
      "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
      "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
@@ -119,16 +128,6 @@
      "group": "international",
      "lang": "en",
      "at": "2027-01-01T17:57:19+00:00"
-    },
-    {
-     "title": "U.S. intel officials reveal details about Cuba drone program",
-     "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
-     "outlet": "CBS News",
-     "outlet_hi": "सीबीएस न्यूज़",
-     "owner": "Paramount (CBS)",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-01T17:47:27+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -148,7 +147,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T08:32:08.602266+00:00",
+   "news_at": "2027-01-02T09:11:05.378402+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -617,49 +616,13 @@
    "date": "2027-01-02"
   },
   {
-   "qid": "Q5679016",
-   "title": "Ali Bagheri Kani",
-   "fame": 25000,
-   "views": 0,
-   "traffic": 0,
-   "news": 25000,
-   "news_at": "2027-01-02T08:16:59+00:00",
-   "headlines": [
-    "Iran's Ex-Foreign Minister Ali Bagheri Kani Killed In New US-Israeli Strikes"
-   ],
-   "region": "world",
-   "via": [
-    "google-news:Iran's Ex-Foreign Minister Ali Bagheri Kani Killed In New US-Israeli Strikes",
-    "outlet:NDTV"
-   ],
-   "owners": [
-    "NDTV"
-   ],
-   "reports": [
-    {
-     "title": "Iran's Ex-Foreign Minister Ali Bagheri Kani Killed In New US-Israeli Strikes",
-     "url": "https://www.ndtv.com/world-news/irans-ex-foreign-minister-ali-bagheri-kani-killed-in-new-us-israeli-strikes-12541366#publisher=newsstand",
-     "outlet": "NDTV",
-     "outlet_hi": "एनडीटीवी",
-     "owner": "NDTV",
-     "group": "Indian national",
-     "lang": "en",
-     "at": "2027-01-02T08:16:59+00:00"
-    }
-   ],
-   "id": "wk-Q5679016",
-   "kind": "death",
-   "category": "death",
-   "date": "2027-01-02"
-  },
-  {
    "qid": "Q143559629",
    "title": "2027 United States–Israeli strikes on Iran",
    "fame": 100000,
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T08:32:08.602266+00:00",
+   "news_at": "2027-01-02T09:11:05.378402+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -677,10 +640,10 @@
   }
  ],
  "outlets": {
-  "headlines": 675,
+  "headlines": 673,
   "feeds": 30,
   "owners": 21,
-  "matched": 66,
+  "matched": 67,
   "corroborated": 3
  },
  "emerging": [
@@ -760,5 +723,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 675 headlines from 30 feeds (21 owners), 66 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide"
+ "outlet_note": "outlets: 673 headlines from 30 feeds (21 owners), 67 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide"
 }
