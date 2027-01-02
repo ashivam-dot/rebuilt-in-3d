@@ -1,28 +1,29 @@
 {
- "at": "2027-01-02T10:17:06+00:00",
+ "at": "2027-01-02T10:47:43+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 440887,
+   "fame": 690987,
    "views": 40887,
-   "traffic": 0,
-   "news": 400000,
+   "traffic": 100,
+   "news": 650000,
    "news_at": "2027-01-02T09:50:02+00:00",
    "headlines": [
     "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
     "With strikes on Cuba and Iran Trump looks past risks to his legacy",
-    "Cuba calls drones targeted in US strikes 'purely defensive'",
-    "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
-    "Condemn loudly, act never: Why the US gets away with striking Cuba"
+    "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+    "The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
+    "Cuba calls drones targeted in US strikes 'purely defensive'"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2027-01-01",
+    "google-trends-US:la habana",
     "google-news:Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
     "google-news:With strikes on Cuba and Iran Trump looks past risks to his legacy",
-    "google-news:Cuba calls drones targeted in US strikes 'purely defensive'",
+    "google-news:From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
     "outlet:Euronews",
     "outlet:Guardian Media Group",
     "outlet:Al Jazeera Media Network",
@@ -32,8 +33,7 @@
     "outlet:BBC",
     "outlet:Paramount (CBS)",
     "outlet:NBCUniversal",
-    "outlet:Fox Corporation",
-    "outlet:France Médias Monde"
+    "outlet:Fox Corporation"
    ],
    "owners": [
     "Euronews",
@@ -45,8 +45,7 @@
     "BBC",
     "Paramount (CBS)",
     "NBCUniversal",
-    "Fox Corporation",
-    "France Médias Monde"
+    "Fox Corporation"
    ],
    "reports": [
     {
@@ -147,7 +146,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T10:17:06.674369+00:00",
+   "news_at": "2027-01-02T10:47:43.172343+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -201,6 +200,56 @@
    "date": "2027-01-01"
   },
   {
+   "qid": "Q635059",
+   "title": "Saeed Jalili",
+   "fame": 50000,
+   "views": 0,
+   "traffic": 0,
+   "news": 50000,
+   "news_at": "2027-01-02T08:01:11+00:00",
+   "headlines": [
+    "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+    "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+    "google-news:Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+    "outlet:Al Jazeera Media Network",
+    "outlet:Fox Corporation"
+   ],
+   "owners": [
+    "Al Jazeera Media Network",
+    "Fox Corporation"
+   ],
+   "reports": [
+    {
+     "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+     "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+     "outlet": "Al Jazeera",
+     "outlet_hi": "अल जज़ीरा",
+     "owner": "Al Jazeera Media Network",
+     "group": "international",
+     "lang": "en",
+     "at": "2027-01-02T08:01:11+00:00"
+    },
+    {
+     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+     "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-02T04:16:13+00:00"
+    }
+   ],
+   "id": "wk-Q635059",
+   "kind": "death",
+   "category": "death",
+   "date": "2027-01-02"
+  },
+  {
    "qid": "Q12065632",
    "title": "Louie Pérez",
    "fame": 38830,
@@ -219,6 +268,83 @@
    "kind": "death",
    "category": "death",
    "date": "2026-12-31"
+  },
+  {
+   "qid": "Q143432501",
+   "title": "2026 Gurez avalanche",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2027-01-02T10:32:00+00:00",
+   "headlines": [
+    "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue"
+   ],
+   "region": "india",
+   "via": [
+    "google-news:Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+    "outlet:The Hindu Group"
+   ],
+   "owners": [
+    "The Hindu Group"
+   ],
+   "reports": [
+    {
+     "title": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+     "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
+     "outlet": "The Hindu",
+     "outlet_hi": "द हिंदू",
+     "owner": "The Hindu Group",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-02T10:32:00+00:00"
+    }
+   ],
+   "id": "wk-Q143432501",
+   "kind": "incident",
+   "category": "disaster",
+   "date": "2026-12-31",
+   "coords": [
+    34.53,
+    75.11
+   ],
+   "has_coords": true
+  },
+  {
+   "qid": "Q5679016",
+   "title": "Ali Bagheri Kani",
+   "fame": 25000,
+   "views": 0,
+   "traffic": 0,
+   "news": 25000,
+   "news_at": "2027-01-02T08:16:59+00:00",
+   "headlines": [
+    "Iran's Ex-Foreign Minister Ali Bagheri Kani Killed In New US-Israeli Strikes"
+   ],
+   "region": "world",
+   "via": [
+    "google-news:Iran's Ex-Foreign Minister Ali Bagheri Kani Killed In New US-Israeli Strikes",
+    "outlet:NDTV"
+   ],
+   "owners": [
+    "NDTV"
+   ],
+   "reports": [
+    {
+     "title": "Iran's Ex-Foreign Minister Ali Bagheri Kani Killed In New US-Israeli Strikes",
+     "url": "https://www.ndtv.com/world-news/irans-ex-foreign-minister-ali-bagheri-kani-killed-in-new-us-israeli-strikes-12541366#publisher=newsstand",
+     "outlet": "NDTV",
+     "outlet_hi": "एनडीटीवी",
+     "owner": "NDTV",
+     "group": "Indian national",
+     "lang": "en",
+     "at": "2027-01-02T08:16:59+00:00"
+    }
+   ],
+   "id": "wk-Q5679016",
+   "kind": "death",
+   "category": "death",
+   "date": "2027-01-02"
   },
   {
    "qid": "Q971994",
@@ -334,38 +460,14 @@
   }
  ],
  "hazards": [],
- "candidates": [
-  {
-   "qid": "Q143559629",
-   "title": "2027 United States–Israeli strikes on Iran",
-   "fame": 100000,
-   "views": 0,
-   "traffic": 0,
-   "news": 0,
-   "news_at": "2027-01-02T10:17:06.674369+00:00",
-   "headlines": [],
-   "region": "world",
-   "via": [
-    "wikipedia-current-events-2027-01-01",
-    "wikipedia-current-events-2027-01-02"
-   ],
-   "owners": [],
-   "reports": [],
-   "id": "wk-Q143559629",
-   "kind": "incident",
-   "category": "conflict",
-   "date": "2027-01-01",
-   "coords": null,
-   "has_coords": false
-  }
- ],
+ "candidates": [],
  "outlets": {
-  "headlines": 671,
+  "headlines": 668,
   "feeds": 30,
   "owners": 21,
-  "matched": 60,
-  "corroborated": 1
+  "matched": 70,
+  "corroborated": 2
  },
  "emerging": [],
- "outlet_note": "outlets: 671 headlines from 30 feeds (21 owners), 60 matched to articles, 1 candidates with 2+ owners, 0 nw- stories (on)"
+ "outlet_note": "outlets: 668 headlines from 30 feeds (21 owners), 70 matched to articles, 2 candidates with 2+ owners, 0 nw- stories (on)"
 }
