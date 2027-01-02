@@ -1,12 +1,11 @@
 {
- "at": "2027-01-02T11:47:43+00:00",
+ "at": "2027-01-02T12:18:50+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 7 units today",
-  "watch: 1 candidates (0 quakes, 13 trending), 0 hazard alerts",
-  "outlets: 653 headlines from 29 feeds (20 owners), 67 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-california-flood",
-  "trend radar errors: ['outlet france24: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/rss']",
-  "skip wk-Q6101121: gate: no photo on Wikimedia Commons shows Raúl Cimas's face (a tribute needs one)",
-  "nothing eligible to publish"
+  "learn: 126 scored Shorts, lifts {'kind:quake': {'n': 8, 'lift': 0.75, 'typical_views_24h': 54, 'n_retention': 7, 'typical_view_pct': 61.9}, 'kind:death': {'n': 88, 'lift': 1.218, 'typical_views_24h': 592, 'n_retention': 85, 'typical_view_pct': 54.3}, 'kind:incident': {'n': 30, 'lift': 0.729, 'typical_views_24h': 180, 'n_retention': 30, 'typical_view_pct': 57.5}, 'category:death': {'n': 87, 'lift':",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 8 units today",
+  "watch: 0 candidates (0 quakes, 13 trending), 0 hazard alerts",
+  "outlets: 674 headlines from 30 feeds (21 owners), 71 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-california-flood",
+  "trend radar errors: ['google news IN: HTTP 503', 'google news IN-nation: HTTP 503', 'google news US: HTTP 503', 'google news world: HTTP 503', 'google news GB: HTTP 503']"
  ]
 }
