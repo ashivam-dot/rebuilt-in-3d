@@ -1,34 +1,31 @@
 {
- "at": "2027-01-02T00:31:18+00:00",
+ "at": "2027-01-02T00:59:21+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 455784,
+   "fame": 703284,
    "views": 53284,
-   "traffic": 2500,
-   "news": 400000,
-   "news_at": "2027-01-01T23:32:57+00:00",
+   "traffic": 0,
+   "news": 650000,
+   "news_at": "2027-01-02T00:28:00+00:00",
    "headlines": [
     "Trump officials say China, possibly Russia are helping Cuba with drones",
+    "DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
+    "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
     "The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
-    "Celebration and fear collide on Cuba’s revolutionary anniversary",
-    "Cuba marks revolution anniversary amid questions over US strikes",
-    "Cuba says drones targeted in US strikes were for 'defensive' use"
+    "Celebration and fear collide on Cuba’s revolutionary anniversary"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2026-12-31",
-    "google-trends-US:gang of eight",
-    "google-trends-US:cuba strikes",
     "google-news:Trump officials say China, possibly Russia are helping Cuba with drones",
-    "google-news:The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
-    "google-news:Celebration and fear collide on Cuba’s revolutionary anniversary",
+    "google-news:DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
+    "google-news:From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
     "outlet:Al Jazeera Media Network",
     "outlet:Deutsche Welle",
     "outlet:ABC (Australia)",
-    "outlet:Disney (ABC News)",
     "outlet:NDTV",
     "outlet:BBC",
     "outlet:Paramount (CBS)",
@@ -39,13 +36,13 @@
     "outlet:Fox Corporation",
     "outlet:France Médias Monde",
     "outlet:Euronews",
-    "outlet:Independent Digital News"
+    "outlet:Independent Digital News",
+    "outlet:Disney (ABC News)"
    ],
    "owners": [
     "Al Jazeera Media Network",
     "Deutsche Welle",
     "ABC (Australia)",
-    "Disney (ABC News)",
     "NDTV",
     "BBC",
     "Paramount (CBS)",
@@ -56,7 +53,8 @@
     "Fox Corporation",
     "France Médias Monde",
     "Euronews",
-    "Independent Digital News"
+    "Independent Digital News",
+    "Disney (ABC News)"
    ],
    "reports": [
     {
@@ -100,16 +98,6 @@
      "at": "2027-01-01T20:32:05+00:00"
     },
     {
-     "title": "US intel officials say Cuba is 'moving forward rapidly' with drone capabilities",
-     "url": "https://abcnews.com/Politics/us-intelligence-officials-cuba-moving-forward-rapidly-drone/story?id=139300504",
-     "outlet": "ABC News",
-     "outlet_hi": "एबीसी न्यूज़",
-     "owner": "Disney (ABC News)",
-     "group": "national",
-     "lang": "en",
-     "at": "2027-01-01T20:21:27+00:00"
-    },
-    {
      "title": "Rubio wanted to take Cuba long before Trump became president",
      "url": "https://www.abc.net.au/news/2027-01-02/rubio-career-aspiration-of-regime-change/107548574",
      "outlet": "ABC News (Australia)",
@@ -138,6 +126,16 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2027-01-01T18:18:02+00:00"
+    },
+    {
+     "title": "Cuba says drones at military site bombed by U.S. were defensive",
+     "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
+     "outlet": "CBS News",
+     "outlet_hi": "सीबीएस न्यूज़",
+     "owner": "Paramount (CBS)",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-01T18:11:32+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -499,14 +497,11 @@
  ],
  "hazards": [],
  "candidates": [],
- "trend_errors": [
-  "google news IN: HTTP 429"
- ],
  "outlets": {
-  "headlines": 715,
+  "headlines": 716,
   "feeds": 30,
   "owners": 21,
-  "matched": 88,
+  "matched": 80,
   "corroborated": 3
  },
  "emerging": [
@@ -622,5 +617,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 715 headlines from 30 feeds (21 owners), 88 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
+ "outlet_note": "outlets: 716 headlines from 30 feeds (21 owners), 80 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20261231-kashmir-landslide"
 }
