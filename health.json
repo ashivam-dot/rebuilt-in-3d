@@ -1,13 +1,12 @@
 {
- "at": "2027-01-02T02:46:43+00:00",
+ "at": "2027-01-02T03:16:29+00:00",
  "ok": true,
  "steps": [
-  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 39 units today",
-  "watch: 3 candidates (0 quakes, 10 trending), 0 hazard alerts",
-  "outlets: 712 headlines from 30 feeds (21 owners), 88 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide",
-  "skip nw-20270101-kashmir-landslide: gate: faceless: no free photo shows Kashmir or the event itself (only 3 photos of places or things near it)",
-  "skip nw-20270101-kashmir-landslide: gate: faceless: no free photo shows Kashmir or the event itself (only 3 photos of places or things near it)",
-  "wait wk-Q143559629: gate: the article is under 6 hours old; facts may still move (ready in 2.0 h)",
+  "channel jobs (setup+untag): untag finished 2026-10-23T11:24:10+00:00; 40 units today",
+  "watch: 2 candidates (0 quakes, 10 trending), 0 hazard alerts",
+  "outlets: 706 headlines from 30 feeds (21 owners), 93 matched to articles, 3 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-kashmir-landslide",
+  "wait wk-Q143559629: gate: the article is under 6 hours old; facts may still move (ready in 1.5 h)",
+  "skip wk-Q273712: gate: no photo on Wikimedia Commons shows Caroline Thompson's face (a tribute needs one)",
   "nothing eligible to publish"
  ]
 }
