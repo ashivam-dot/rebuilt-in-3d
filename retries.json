@@ -3819,9 +3819,9 @@
   "kind": "death"
  },
  "wk-Q635059": {
-  "count": 5,
-  "reason": "gate: no draft passed the fact checks: line 3 (Sharif University of Technology was where he studied for his): partly: The line states he studied at Sharif University of Technology, but the source states he held a PhD from Imam Sadeq University. | second look: The source sentences state that Jalili h",
-  "at": "2027-01-02T14:35:23+00:00",
+  "count": 6,
+  "reason": "gate: no draft passed the fact checks: beat 3, 4 name(s) nothing its photo shows (only 54% of the script shows what it says; want 70%): in each, name who or what a photo shows (Saeed Jalili, Sharif University of Technology), or say what an EVENT photo itself shows (the words of its description: the ",
+  "at": "2027-01-02T15:02:13+00:00",
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "death"
@@ -3841,5 +3841,13 @@
   "rules": "anchored-2026-10",
   "draft_rules": "exact-photo-count-2026-10-25",
   "kind": "incident"
+ },
+ "wk-Q2919350": {
+  "count": 1,
+  "reason": "gate: Wikipedia's infobox does not confirm the death yet",
+  "at": "2027-01-02T14:49:28+00:00",
+  "rules": "anchored-2026-10",
+  "draft_rules": "exact-photo-count-2026-10-25",
+  "kind": "death"
  }
 }
