@@ -1,31 +1,30 @@
 {
- "at": "2027-01-02T15:57:54+00:00",
+ "at": "2027-01-02T16:07:12+00:00",
  "quakes": [],
  "trending": [
   {
    "qid": "Q143198398",
    "title": "2026 United States attack on Cuba",
-   "fame": 575887,
+   "fame": 565887,
    "views": 40887,
-   "traffic": 10000,
+   "traffic": 0,
    "news": 525000,
-   "news_at": "2027-01-02T14:00:12+00:00",
+   "news_at": "2027-01-02T16:00:18+00:00",
    "headlines": [
     "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
     "With strikes on Cuba and Iran Trump looks past risks to his legacy",
     "The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
-    "Fury over Cuba attack, G20 rejection, China currency swap: 7 Latin America relations reads",
-    "Trump’s Cuba airstrikes treated as pointless and almost universally condemned"
+    "Missing in Cuba, isolated in Russia, trapped in Iran: The Americans still held in hostile prisons",
+    "Fury over Cuba attack, G20 rejection, China currency swap: 7 Latin America relations reads"
    ],
    "region": "world",
    "via": [
     "wikipedia-top-2027-01-01",
-    "google-trends-US:mike waltz",
     "google-news:Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
     "google-news:With strikes on Cuba and Iran Trump looks past risks to his legacy",
     "google-news:The Donroe Doctrine: Why Trump bombed Cuba and who could be next",
-    "outlet:SCMP Group",
     "outlet:Fox Corporation",
+    "outlet:SCMP Group",
     "outlet:Euronews",
     "outlet:Guardian Media Group",
     "outlet:NPR",
@@ -35,8 +34,8 @@
     "outlet:NBCUniversal"
    ],
    "owners": [
-    "SCMP Group",
     "Fox Corporation",
+    "SCMP Group",
     "Euronews",
     "Guardian Media Group",
     "NPR",
@@ -46,6 +45,16 @@
     "NBCUniversal"
    ],
    "reports": [
+    {
+     "title": "Missing in Cuba, isolated in Russia, trapped in Iran: The Americans still held in hostile prisons",
+     "url": "https://www.foxnews.com/politics/missing-cuba-isolated-russia-trapped-iran-americans-held-hostile-prisons",
+     "outlet": "Fox News",
+     "outlet_hi": "फ़ॉक्स न्यूज़",
+     "owner": "Fox Corporation",
+     "group": "national",
+     "lang": "en",
+     "at": "2027-01-02T16:00:18+00:00"
+    },
     {
      "title": "Fury over Cuba attack, G20 rejection, China currency swap: 7 Latin America relations reads",
      "url": "https://www.scmp.com/news/china/diplomacy/article/3379997/fury-over-cuba-attack-g20-rejection-china-currency-swap-7-latin-america-relations-reads",
@@ -115,16 +124,6 @@
      "group": "public broadcaster",
      "lang": "en",
      "at": "2027-01-02T03:38:24+00:00"
-    },
-    {
-     "title": "Cuba marks revolution anniversary amid questions over US strikes",
-     "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
-     "outlet": "DW",
-     "outlet_hi": "डीडब्ल्यू",
-     "owner": "Deutsche Welle",
-     "group": "public broadcaster",
-     "lang": "en",
-     "at": "2027-01-01T20:48:00+00:00"
     }
    ],
    "id": "wk-Q143198398",
@@ -144,7 +143,7 @@
    "views": 0,
    "traffic": 0,
    "news": 0,
-   "news_at": "2027-01-02T15:57:54.550689+00:00",
+   "news_at": "2027-01-02T16:07:12.135053+00:00",
    "headlines": [],
    "region": "world",
    "via": [
@@ -163,12 +162,12 @@
   {
    "id": "nw-20270101-california-flood",
    "qid": null,
-   "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+   "title": "California storm washes away roads and floods homes as river levees fail",
    "name": "California",
    "kind": "incident",
    "category": "flood",
    "date": "2027-01-01",
-   "news_at": "2027-01-02T15:10:04+00:00",
+   "news_at": "2027-01-02T15:53:22+00:00",
    "owners": [
     "Guardian Media Group",
     "Bennett, Coleman & Co.",
@@ -182,7 +181,8 @@
     "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl",
     "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
     "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides",
-    "Storm batters California with flash floods, tornadoes and a blizzard"
+    "Storm batters California with flash floods, tornadoes and a blizzard",
+    "California storm washes away roads and floods homes as river levees fail"
    ],
    "places": [
     "Rose",
@@ -198,6 +198,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "California storm washes away roads and floods homes as river levees fail",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2027-01-02T15:53:22+00:00"
+    },
     {
      "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
      "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
@@ -439,7 +449,7 @@
  "hazards": [],
  "candidates": [],
  "outlets": {
-  "headlines": 678,
+  "headlines": 683,
   "feeds": 30,
   "owners": 21,
   "matched": 65,
@@ -449,12 +459,12 @@
   {
    "id": "nw-20270101-california-flood",
    "qid": null,
-   "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+   "title": "California storm washes away roads and floods homes as river levees fail",
    "name": "California",
    "kind": "incident",
    "category": "flood",
    "date": "2027-01-01",
-   "news_at": "2027-01-02T15:10:04+00:00",
+   "news_at": "2027-01-02T15:53:22+00:00",
    "owners": [
     "Guardian Media Group",
     "Bennett, Coleman & Co.",
@@ -468,7 +478,8 @@
     "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl",
     "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
     "California highway collapses into ravine as powerful winter storm brings flash floods, mudslides",
-    "Storm batters California with flash floods, tornadoes and a blizzard"
+    "Storm batters California with flash floods, tornadoes and a blizzard",
+    "California storm washes away roads and floods homes as river levees fail"
    ],
    "places": [
     "Rose",
@@ -484,6 +495,16 @@
    "india_link": false,
    "label_hi": null,
    "reports": [
+    {
+     "title": "California storm washes away roads and floods homes as river levees fail",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding",
+     "outlet": "The Guardian",
+     "outlet_hi": "द गार्डियन",
+     "owner": "Guardian Media Group",
+     "group": "international",
+     "lang": "en",
+     "at": "2027-01-02T15:53:22+00:00"
+    },
     {
      "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
      "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
@@ -534,5 +555,5 @@
    "article": null
   }
  ],
- "outlet_note": "outlets: 678 headlines from 30 feeds (21 owners), 65 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-california-flood"
+ "outlet_note": "outlets: 683 headlines from 30 feeds (21 owners), 65 matched to articles, 2 candidates with 2+ owners, 1 nw- stories (on): nw-20270101-california-flood"
 }
